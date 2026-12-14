@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "BCHM in Lean"
+  authors: [Brian Nugent, AxiomMath]
+  license: "Apache-2.0"
+  description: >-
+    A Lean 4 formalization of the existence of log terminal and log canonical
+    models and finite generation of the relative log canonical ring under
+    BCHM's hypotheses. It also proves finite generation of the canonical ring
+    of smooth projective and smooth proper complex varieties.
+
+sources:
+  - title: "Existence of minimal models for varieties of log general type"
+    authors: [Caucher Birkar, Paolo Cascini, Christopher D. Hacon, James McKernan]
+    id: "https://arxiv.org/abs/math/0610203"
+    type: article
+    location: "Theorem 1.2 and Corollary 1.1.2"
+    relationship: formalizes
+
+classification:
+  arxiv: [math.AG]
+
+status:
+  scope: >-
+    All three parts of Theorem 1.2 over the complex numbers in arbitrary
+    dimension, finite generation for smooth projective complex varieties, and
+    the smooth proper canonical-ring challenge solution.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: MMP.Mori.IsQuasiProjectiveVariety.exists_isLogTerminalModel
+      file: MMP/Formalized/thm_bmn_main_ltm.lean
+    - declaration: MMP.Mori.IsQuasiProjectiveVariety.exists_isLogCanonicalModel
+      file: MMP/Formalized/thm_bmn_main_lcm.lean
+    - declaration: MMP.Mori.IsQuasiProjectiveVariety.sectionAlgebraFiniteType
+      file: MMP/Formalized/thm_bmn_main_fg.lean
+    - declaration: MMP.Mori.Divisor.IsCanonicalDivisor.finiteType_sectionRing
+      file: MMP/Formalized/thm_iit_canonical_ring_fg.lean
+    - declaration: AlgebraicGeometry.Scheme.canonicalRing_finiteType
+      file: Solution/CanonicalRing.lean
+
+automation:
+  methods:
+    - method: autonomous
+      models: [Claude Opus 5.5, Claude Sonnet 5.5]
+      framework: AxiomCode Fleet
+  notes: >-
+    Human-guided decomposition into Lean proof tasks supported parallel
+    development. A subsequent automated cleanup used Claude Sonnet 5.5.
+
+fidelity:
+  divergences: >-
+    The formalization works over the complex numbers. The challenge solution
+    formulates the canonical ring using rational pluricanonical forms regular
+    at every point, then uses a smooth projective birational model to prove
+    finite generation for smooth proper varieties.
+
+review:
+  status: self-assessed
+  notes: >-
+    The reported axioms are those found for the five main declarations in the
+    development checks. Independent human review of the full formalization
+    has not been established.
