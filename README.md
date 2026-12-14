@@ -1,74 +1,43 @@
-[![](logo.svg)](https://axiommath.ai/)
+[![AxiomMath](logo.svg)](https://axiommath.ai/)
 
-# The Minimal Model Program in Lean
+# BCHM in Lean
 
-A Lean 4 (v4.35.0) formalization of the minimal model program for log canonical pairs in dimension at most four, built on [Mathlib](https://github.com/leanprover-community/mathlib4) and on [the Stacks Project in Lean](https://github.com/AxiomMath/Stacks). The four-dimensional theorem follows OpenAI, *Termination for projective log canonical fourfolds with rational boundary* (2026); the classical background follows J. Kollár and S. Mori, *Birational Geometry of Algebraic Varieties* (Cambridge University Press, 1998), and *Flips and Abundance for Algebraic Threefolds* (J. Kollár et al., Astérisque 211, 1992). Lean's kernel checks every proof. There is no `sorry`, no `native_decide` and no added axiom.
+This repository formalizes Theorem 1.2 of Birkar, Cascini, Hacon, and McKernan in Lean 4. The theorem gives conditions under which a complex variety with a boundary divisor admits a log terminal or log canonical model. One consequence is that the canonical ring of a smooth projective complex variety is finitely generated in every dimension. [*Existence of minimal models for varieties of log general type*](https://arxiv.org/abs/math/0610203)
 
-## The minimal model program for fourfolds
+## Theorem 1.2
 
-Let `k` be an algebraically closed field of characteristic zero and `(X, B)` a projective log canonical pair of dimension four over `k` with rational boundary `B`. A program from `(X, B)` runs the minimal model program: at each stage it contracts a `(K + B)`-negative extremal ray, and continues with the flip or divisorial contraction, or stops at a Mori fibre space. If the program is maximal, it has finitely many birational steps and ends either with a model `(Xₙ, Bₙ)` on which `K_{Xₙ} + Bₙ` is nef, or with a Mori fibre space:
+Let $(X,\Delta)$ be a Kawamata log terminal (klt) pair, let $D = K_X + \Delta$ be $\mathbb{R}$-Cartier, and let $\pi\colon X \to U$ be a projective morphism of quasi-projective complex varieties. All positivity conditions below are relative to $U$.
 
-```lean
-theorem MMP.Fourfold.Program.IsMaximal.isNefOnCurves_or_isMoriFibreSpace {k : Type} [Field k]
-    [IsAlgClosed k] [CharZero k] {X : Scheme.{0}} {sX : X ⟶ Spec (.of k)} [IsIntegral X]
-    [CompactSpace X] [IsLocallyNoetherian X] [IsNormal X] {K : Divisor X} {B : QDivisor X}
-    (hdim : topologicalKrullDim X = 4) {P : Program sX K B} (hP : P.IsMaximal) :
-    P.n ≠ ⊤ ∧
-      ((MMP.Mori.IsProjectiveVariety k (modelStr sX P.sY P.n.toNat) ∧
-          MMP.Intersection.IsLogCanonicalPair (modelStr sX P.sY P.n.toNat)
-            (divisorSeq B P.BY P.n.toNat) ∧
-          (∃ m : ℕ, Divisor.IsCanonicalDivisor (modelStr sX P.sY P.n.toNat) m
-            (divisorSeq K P.KY P.n.toNat)) ∧
-          QDivisor.IsNefOnCurves (modelStr sX P.sY P.n.toNat)
-            (Divisor.toQDivisor (divisorSeq K P.KY P.n.toNat) + divisorSeq B P.BY P.n.toNat)) ∨
-        (P.hasFinal ∧
-          IsMoriFibreSpace (modelStr sX P.sY P.n.toNat) P.sT (divisorSeq K P.KY P.n.toNat)
-            (divisorSeq B P.BY P.n.toNat) P.g))
-```
+| Part | Hypotheses on the divisors | Conclusion over $U$ | Lean proof |
+| --- | --- | --- | --- |
+| (1) | $D$ is big, or $\Delta$ is big and $D$ is pseudo-effective | $(X,\Delta)$ has a log terminal model. | [`exists_isLogTerminalModel`](MMP/Formalized/thm_bmn_main_ltm.lean) |
+| (2) | $D$ is big | $(X,\Delta)$ has a log canonical model. | [`exists_isLogCanonicalModel`](MMP/Formalized/thm_bmn_main_lcm.lean) |
+| (3) | The hypotheses of (1) hold and $D$ is $\mathbb{Q}$-Cartier | The relative section algebra of $D$ is finitely generated. | [`sectionAlgebraFiniteType`](MMP/Formalized/thm_bmn_main_fg.lean) |
 
-([MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/ProgramEndpoints.lean](MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/ProgramEndpoints.lean).) It combines two theorems:
+The proof proceeds by induction on dimension. The Lean theorem `MMP.BCHM.theoremsAToF` brings together the six statements used in the induction, including existence of pl-flips, non-vanishing, and finiteness of models. [Theorems A–F in every dimension](MMP/Formalized/thm_bmn_all_dimensions.lean)
 
-- **Continuation** (`MMP.Fourfold.Program.isContinuableRay`, [MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/RayContinuable.lean](MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/RayContinuable.lean)): at every stage of a program, every `(K + B)`-negative extremal ray of the cone of curves has a contraction, and, when that contraction is birational, a permitted next step (a divisorial contraction or a flip).
-- **Termination** (`MMP.Fourfold.Program.n_ne_top_of_isAlgClosed`, [MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/Termination.lean](MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/Termination.lean)): every program has finitely many birational steps.
+## The canonical ring
 
-Neither `ℚ`-factoriality nor pseudo-effectivity of `K + B` is assumed.
+For a smooth projective complex variety $X$, the degree-$m$ part of the canonical ring consists of the global sections of the $m$th tensor power of its canonical line bundle. Finitely many such sections generate the entire graded algebra
 
-## Dimension at most three
+$$
+R(X,K_X) = \bigoplus_{m\ge 0} H^0(X,\omega_X^{\otimes m}).
+$$
 
-The proof runs through the relative minimal model program for `ℚ`-factorial dlt pairs of dimension at most three over `ℂ`, a theorem in its own right:
+The library proves the projective case using a canonical divisor. It specializes the finite-generation theorem for projective klt pairs (Corollary 1.1.2) to the boundary $\Delta=0$. [Canonical divisor proof](MMP/Formalized/thm_iit_canonical_ring_fg.lean) · [Projective klt pairs](MMP/Formalized/thm_iit_klt_ring_fg.lean)
 
-```lean
-theorem MMP.Fourfold.projectiveLowerLogMMP_three : ProjectiveLowerLogMMP 3
-```
-
-([MMP/AlgebraicGeometry/MMP/Threefold/LogMMP.lean](MMP/AlgebraicGeometry/MMP/Threefold/LogMMP.lean).) `ProjectiveLowerLogMMP n` ([MMP/AlgebraicGeometry/MMP/Fourfold/DltProgram.lean](MMP/AlgebraicGeometry/MMP/Fourfold/DltProgram.lean)) says: for every projective morphism `π : X → S` of complex projective varieties with `dim X ≤ n` and every projective `ℚ`-factorial dlt pair `(X, B)` with rational boundary, every `(K_X + B)`-negative extremal ray over `S` has a contraction and, when the contraction is small, a flip; every projective dlt program over `S` terminates; and some program ends with `K + B` nef over `S` or with a Mori fibre space.
-
-## Structure
-
-`import MMP` brings in the whole library, [MMP](MMP/), about 2,270 modules written by AI agents. Every proof is kernel-checked; the code has not yet been reviewed by humans.
-
-A declaration that formalizes an item of the minimal model program or of the background it uses carries the attribute `@[mmp "label"]` (defined in [MMP/Attr.lean](MMP/Attr.lean)), where the label names the item, for example `thm_main` for the theorem above.
-
-The library uses the Stacks Project in Lean for schemes, sheaf cohomology, Chow groups and divisors, and builds on it, among others: the cone and contraction theorems, Kawamata–Viehweg vanishing and the basepoint-free theorem, resolution of singularities in characteristic zero, singularities of pairs (klt, plt, dlt, lc), the construction of flips, termination, and, for the comparison with complex geometry, Borel–Moore homology, the cycle class map and GAGA for projective schemes.
-
-## Axioms
-
-Proofs use only the standard axioms `propext`, `Classical.choice` and `Quot.sound`. After `import MMP`, `#print axioms` on any declaration lists exactly what it rests on, for example
-
-```lean
-#print axioms MMP.Fourfold.Program.IsMaximal.isNefOnCurves_or_isMoriFibreSpace
--- 'MMP.Fourfold.Program.IsMaximal.isNefOnCurves_or_isMoriFibreSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
-```
+The challenge asks for finite generation for a **smooth proper** complex variety. It defines the ring using rational pluricanonical forms that are regular at every point. The solution passes to a smooth projective birational model and proves that the two canonical rings are isomorphic. Both files name the theorem `AlgebraicGeometry.Scheme.canonicalRing_finiteType`. The challenge leaves the proof as `sorry`. [Challenge statement](Challenge/CanonicalRing.lean) · [Solution](Solution/CanonicalRing.lean)
 
 ## Building
 
-```
-lake exe cache get
-lake build
-```
+The formalization was developed with AI assistance. The project uses Lean 4.35.0 with pinned revisions of Mathlib and the Stacks Project in Lean. From the repository root, fetch the Mathlib cache and build the three parts of Theorem 1.2 and the canonical-ring solution. [Toolchain](lean-toolchain) · [Dependency manifest](lake-manifest.json)
 
-`lake exe cache get` downloads Mathlib's compiled files. The Stacks Project modules this library uses are compiled locally, so the first build takes a long time and a lot of memory.
+```sh
+lake exe cache get
+lake build +MMP.Formalized.thm_bmn_main_ltm +MMP.Formalized.thm_bmn_main_lcm +MMP.Formalized.thm_bmn_main_fg
+lake build +Solution.CanonicalRing
+```
 
 ## License
 
-[Apache 2.0](LICENSE).
+[Apache License 2.0](LICENSE)
