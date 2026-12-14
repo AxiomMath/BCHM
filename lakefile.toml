@@ -25,11 +25,6 @@ rev = "c496df0d9beea9deaeabcea8492605f9a0a2313b"
 name = "MMP"
 roots = ["MMP"]
 
-# Auxiliary Lean modules.
-[[lean_lib]]
-name = "MMPCards"
-globs = ["MMPCards.+"]
-
 # The comparator challenge (statement with `sorry`): never a default target.
 [[lean_lib]]
 name = "Challenge"
