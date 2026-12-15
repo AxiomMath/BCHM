@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.def_tzn1_qt_stabilizer
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
 public import StacksFrontier.RingTheory.Henselian.Henselization.Defs
 
 /-!

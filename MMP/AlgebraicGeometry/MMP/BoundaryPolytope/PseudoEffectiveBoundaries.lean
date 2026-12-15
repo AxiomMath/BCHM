@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 
 /-!
 # Log canonical boundaries with pseudo-effective log canonical divisor

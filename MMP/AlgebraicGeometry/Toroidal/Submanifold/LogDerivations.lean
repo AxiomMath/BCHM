@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.lem_tzn1_derivation_radical
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.RingTheory.Derivation.Radical
 public import StacksFrontier.AlgebraicGeometry.ResolutionsAndBounds.IdealSheafResolution
 
 /-!

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
 
 /-!
 # Stable base primes of a log terminal model with free adjoint

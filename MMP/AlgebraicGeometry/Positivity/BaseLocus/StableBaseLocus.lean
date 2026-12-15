@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_real_linear_system
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
 
 /-!
 # The stable base locus of an `ℝ`-divisor over a base

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_order_real_homogeneous
-public import MMP.Formalized.lem_nak_order_subadditive
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RealHomogeneous
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Subadditive
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 

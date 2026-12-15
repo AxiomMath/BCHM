@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_blow_birational
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_monomial_ideal
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Birational
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
 public import MMP.AlgebraicGeometry.Divisor.Principal
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_normalized_blowup_charts
-public import MMP.Formalized.lem_tsr_toric_divisor_complete
-public import MMP.Formalized.lem_tsr_toric_divisor_valuation
-public import MMP.Formalized.lem_tsr_monomial_valuation_monomial
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeDivisorOutsideTorus
+public import MMP.AlgebraicGeometry.Toric.Divisor.Valuation
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationSingle
+public import MMP.Analysis.Convex.Fan.LinearityCone
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.MMP.Threefold.Canonical
 

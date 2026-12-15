@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_or_minkowski_weyl
+public import MMP.Analysis.Convex.Polyhedron.MinkowskiWeylCone
 public import Mathlib.Algebra.BigOperators.Field
 public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.Analysis.Convex.Combination

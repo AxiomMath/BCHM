@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bpr_ample_avoiding_points
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective_given
-public import MMP.Formalized.lem_bpr_real_members_avoiding_points
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.EffectiveAvoidingPoints
+public import MMP.AlgebraicGeometry.Positivity.Big.BigGivenAmplePlusEffective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealMemberAvoidingPoints
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 

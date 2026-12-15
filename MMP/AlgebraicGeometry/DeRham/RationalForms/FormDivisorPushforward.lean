@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_form_divisor
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 
 /-!

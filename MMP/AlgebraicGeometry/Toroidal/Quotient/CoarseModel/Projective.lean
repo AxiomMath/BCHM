@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tzn1_qt_projective_composite
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjectiveComp
 
 /-!
 # Projectivity of the log smooth coarse model

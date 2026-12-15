@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_iso_near
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_small_birational_map
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.IsoNear
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallBirationalMap
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.lem_bsl_morphism_near_divisor
-public import MMP.Formalized.lem_bsl_induced_map_birational
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.MorphismNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMapBirational
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapGerm
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!

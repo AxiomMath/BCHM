@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.def_tsr_ws_cone
-public import MMP.Formalized.def_tsr_ws_height
-public import MMP.Formalized.def_tsr_ws_base_set
-public import MMP.Formalized.lem_tsr_ws_height_shift
-public import MMP.Formalized.lem_tsr_ws_monoid_height
-public import MMP.Formalized.lem_tsr_monoid_ray_description
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Height
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BaseSet
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.HeightAdd
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.ToricMonoidHeight
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidRays
 
 /-!
 # The zero fibre of a weakly semistable toric morphism is reduced

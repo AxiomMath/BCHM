@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_general_ample
-public import MMP.Formalized.def_bcv_general_ample_divisor
-public import MMP.Formalized.def_bcv_general_ample_family
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.lem_bcv_general_ample_exists
-public import MMP.Formalized.lem_bcv_general_ample_klt
-public import MMP.Formalized.lem_bcv_linear_ample
-public import MMP.Formalized.lem_bfd_ample_absorption
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.LogResolutionTriple
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleDivisor
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamilyExists
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleKlt
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmpleLinear
+public import MMP.AlgebraicGeometry.Singularities.KltAmpleAbsorption
 public import MMP.AlgebraicGeometry.Divisor.LinearlyTrivialOver
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 

@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-import all MMP.Formalized.lem_tzn1_base_change_chart_integral_closure
-public import MMP.Formalized.lem_tzn1_base_change_chart_localized_pushout
-public import MMP.Formalized.lem_tzn1_base_change_chart_torsion_split
-public import MMP.Formalized.def_tzn1_base_change_chart_saturated_pushout
-public import MMP.Formalized.def_tzn1_toric_monoid
+import all MMP.RingTheory.MonoidAlgebra.PushoutNormalization
+public import MMP.RingTheory.MonoidAlgebra.LocalizedPushout
+public import MMP.RingTheory.MonoidAlgebra.GroupAlgebraTorsionSplit
+public import MMP.Algebra.Monoid.SaturatedPushout
+public import MMP.Algebra.Monoid.ToricMonoid
 
 /-!
 # The normalized model of a base change

@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 
 /-!
 # Pull-back of adjoint divisors along a birational morphism contracting no divisor

@@ -1,8 +1,8 @@
 module
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_monomial_ideal
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
 public import MMP.AlgebraicGeometry.Singularities.Semismooth.Defs
 public import MMP.AlgebraicGeometry.RegularEmbedding.ConesBlowups
 public import StacksFrontier.AlgebraicGeometry.Blowup.ReesAlgebra.BlowUp

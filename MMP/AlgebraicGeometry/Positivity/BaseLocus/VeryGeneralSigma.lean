@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_very_general
-public import MMP.Formalized.def_voc_stable_base_locus
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_sigma_off_base_locus
-public import MMP.Formalized.lem_bfd_r_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.Topology.VeryGeneral
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderOffBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverPoint
 
 /-!
 # The numerical order vanishes at a very general point

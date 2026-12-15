@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bnv_unbounded_datum
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
-public import MMP.Formalized.lem_bnv_absolute_linear_equivalence
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.Defs
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverSpec
 
 /-!
 # The adjoint divisor of `Φ_t` for an unbounded datum

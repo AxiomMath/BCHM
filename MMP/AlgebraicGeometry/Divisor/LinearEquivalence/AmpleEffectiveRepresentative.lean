@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bpr_ample_avoiding_points
-public import MMP.Formalized.lem_bfd_r_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Positivity.Ample.EffectiveAvoidingPoints
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverPoint
 
 /-!
 # An ample `ℝ`-divisor is `ℝ`-linearly equivalent to an effective one

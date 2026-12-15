@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_gluing_neighbourhood
-public import MMP.Formalized.lem_tzn1_al_coefficient_class
-public import MMP.Formalized.lem_tzn1_al_etale_class
-public import MMP.Formalized.lem_tzn1_mk_functorial_coefficient
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-import all MMP.Formalized.lem_tzn1_mk_functorial_coefficient
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.GluingNeighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.EtalePullbackClass
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdealTestPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdealTestPullback
 
 /-!
 # Coefficient ideals restricted to the preimage of a maximal contact

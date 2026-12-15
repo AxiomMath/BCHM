@@ -1,6 +1,6 @@
 module
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_uniqueness
-public import MMP.Formalized.def_tzn1_or_sharp_chart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExtAux
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.Defs
 
 /-!
 # The coordinate derivations on the completed local ring of a sharp chart

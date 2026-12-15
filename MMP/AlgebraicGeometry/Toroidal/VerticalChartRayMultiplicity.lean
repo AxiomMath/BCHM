@@ -3,16 +3,16 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Vanishing.CoveringTrick
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.def_tsr_vertical_cone
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_dimension
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_monomial_valuation_monomial
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_toric_divisor_prime
-public import MMP.Formalized.lem_tsr_toric_divisor_valuation
-public import MMP.Formalized.lem_tsr_toric_variety_normal
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Vertical
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackGenericPointDimension
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationSingle
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.AlgebraicGeometry.Toric.Divisor.IsPrimeDivisor
+public import MMP.AlgebraicGeometry.Toric.Divisor.Valuation
+public import MMP.AlgebraicGeometry.Toric.Normal
 public import MMP.AlgebraicGeometry.Divisor.PullbackColength
 
 /-!

@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Projective.Composition
 
 /-!

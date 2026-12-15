@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_log_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
 
 /-!
 # Coherence of the sheaf of logarithmic derivations

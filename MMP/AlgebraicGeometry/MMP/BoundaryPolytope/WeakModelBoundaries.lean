@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_pseff
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_weak_lc_model
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PseudoEffectiveBoundaries
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
 
 /-!
 # Boundaries for which a birational contraction is a weak log canonical model

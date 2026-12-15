@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_section_ring
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.SectionRing
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-import MMP.Formalized.thm_iit_fm_reduction
-import MMP.Formalized.thm_bmn_main_fg
-import MMP.Formalized.lem_iit_kappa_negative_ring
+import MMP.AlgebraicGeometry.MMP.FiniteGeneration.FujinoMoriReduction
+import MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogCanonicalRingFG
+import MMP.AlgebraicGeometry.Divisor.IitakaDimension.NegativeSectionRing
 import MMP.AlgebraicGeometry.MMP.Flip.FiniteGeneration
 import MMP.AlgebraicGeometry.Divisor.Canonical.TopFormGenerator
-import MMP.Formalized.lem_iit_mathlib_trdeg_mono
+import MMP.FieldTheory.Transcendental.TrdegTower
 
 /-!
 # Finite generation of log canonical rings of projective klt pairs

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step_glue
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step_good
-public import MMP.Formalized.lem_tzn1_qt_tower_finite_generation
-public import MMP.Formalized.lem_tzn1_qt_proj_projective
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_qt_tower_transfer
-import all MMP.Formalized.lem_tzn1_qt_submanifold_simple
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepGlue
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepGood
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebraFG
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.RelativeProjProjective
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.GoodQuotient.TransferAlongGroupIso
+import all MMP.AlgebraicGeometry.Toroidal.Action.StableSubmanifoldSimple
 
 /-!
 # The good quotient of a cobordant blow-up as a relative `Proj`

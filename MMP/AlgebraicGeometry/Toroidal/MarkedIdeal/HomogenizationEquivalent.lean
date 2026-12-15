@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_equivalence
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.lem_tzn1_mk_derivative_admissible
-public import MMP.Formalized.lem_tzn1_mk_derivative_supports
-public import MMP.Formalized.lem_tzn1_mk_derivative_transform
-public import MMP.Formalized.lem_tzn1_mk_log_order_power
-public import MMP.Formalized.lem_tzn1_mk_log_order_product
-public import MMP.Formalized.lem_tzn1_mk_log_order_sum
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-import all MMP.Formalized.lem_tzn1_cb_flem
-import all MMP.Formalized.lem_tzn1_mk_maximal_contact_transform
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_mk_sum_transform
-import all MMP.Formalized.lem_tzn1_mk_sum_admissible
-import all MMP.Formalized.lem_tzn1_mk_sum_support
-import all MMP.Formalized.lem_tzn1_mk_derivative_transform
-import all MMP.Formalized.lem_tzn1_mk_derivative_admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Equivalence
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeAdmissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeSupport
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeTransform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.LogOrderPow
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.LogOrderMul
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.LogOrderSum
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ControlledTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContactTransform
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSumTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSumAdmissible
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSumSupport
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeAdmissible
 
 /-!
 # Equivalence of a marked ideal and its homogenization

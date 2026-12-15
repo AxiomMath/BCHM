@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_cb_rees_algebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebra
 
 /-!
 # The vertex of the Rees algebra of `K^{1/d}`

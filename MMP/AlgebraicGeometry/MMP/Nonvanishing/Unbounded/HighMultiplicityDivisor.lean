@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_bfd_high_multiplicity_divisor
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.HighMultiplicityAtPoint
 
 /-!
 # An `ℝ`-divisor of high multiplicity in the class of `mD + A`

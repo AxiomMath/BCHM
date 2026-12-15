@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Toroidal charts with an identity étale morphism

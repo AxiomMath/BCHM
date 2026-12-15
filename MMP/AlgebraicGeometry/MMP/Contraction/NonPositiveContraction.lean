@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_common_resolution
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
 
 /-!
 # `D`-non-positive birational contractions

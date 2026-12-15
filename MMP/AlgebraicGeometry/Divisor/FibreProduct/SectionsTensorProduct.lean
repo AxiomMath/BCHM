@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_rank_one_generic_fibre
-public import MMP.Formalized.lem_msp_power_rank_one_product_mem
-public import MMP.Formalized.lem_msp_power_rank_one_product_injective
-public import MMP.Formalized.lem_msp_power_rank_one_product_dimension
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.HorizontalEffectivityGenericFibre
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.SectionsProduct
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.FunctionFieldProductInjective
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.SectionsFinrank
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Sections on a fibre power of a proper scheme over a field

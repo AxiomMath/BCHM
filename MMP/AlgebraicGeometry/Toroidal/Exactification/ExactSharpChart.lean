@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_or_sharp_chart
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.Defs
 
 /-!
 # Exact sharp charts

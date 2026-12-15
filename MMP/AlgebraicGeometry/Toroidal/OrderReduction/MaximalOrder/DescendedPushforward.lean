@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_contact
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_cover
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_descent
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_two_contacts
-public import MMP.Formalized.lem_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductCover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.Etale
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.TwoContacts
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceLabelled
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
 
 /-!
 # Descending the pushforward of the value on a maximal contact

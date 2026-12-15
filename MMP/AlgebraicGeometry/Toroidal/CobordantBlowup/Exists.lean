@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_rees_spectrum
-import all MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_rees_spectrum
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ReesSpectrum
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ReesSpectrum
 
 /-!
 # Cobordant blow-ups exist

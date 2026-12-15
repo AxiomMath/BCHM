@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_untouched_open
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-import all MMP.Formalized.lem_tzn1_qt_untouched_product
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.UntouchedOpen
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedTorusBundle
 
 /-!
 # The untouched opens of a cobordant sequence are trivial torus bundles

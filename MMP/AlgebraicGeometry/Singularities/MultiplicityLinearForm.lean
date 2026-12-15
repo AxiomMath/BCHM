@@ -2,7 +2,7 @@ module
 
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyComparison
-public import MMP.Helpers.lem_bcv_non_klt_centres_strata
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.NonKltCentresStrataAux
 
 /-!
 # The multiplicity along a divisor over `X` is linear on `ℝ`-Cartier divisors

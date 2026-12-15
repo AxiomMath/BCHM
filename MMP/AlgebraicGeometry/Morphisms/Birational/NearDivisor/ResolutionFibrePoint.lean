@@ -1,19 +1,19 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_common_resolution
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bqp_birational_contraction_normal
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalOntoNormal
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
 public import MMP.AlgebraicGeometry.FiberSpace.VerticalFibreDivisor
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
-public import MMP.Formalized.lem_nud_curve_degree_bridge
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalNullDivisor
 public import MMP.AlgebraicGeometry.Resolution.OrderReduction.EmptyEntriesInert
-public import MMP.Formalized.lem_bcv_stacks_proper_curve_projective
+public import MMP.AlgebraicGeometry.Curves.ProperCurveProjective
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleContractedCurve
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.Combinatorics.WeightedGraph.ChainDeterminant

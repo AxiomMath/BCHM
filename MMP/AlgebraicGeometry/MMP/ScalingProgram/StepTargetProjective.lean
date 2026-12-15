@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_scaling_step_base_projective
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepTargetNormalProjective
 
 /-!
 # Steps of the minimal model program have projective targets

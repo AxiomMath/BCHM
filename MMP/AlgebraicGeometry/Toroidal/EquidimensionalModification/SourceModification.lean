@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_normalized_blowup_base_change
-public import MMP.Formalized.lem_tsr_snc_monomial_ideal_chart
-public import MMP.Formalized.lem_tsr_ak_base_chart
-import all MMP.Formalized.lem_tsr_ak_base_chart
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChart
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.SncChartNormalizedBlowup
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.SncChartNormalizedBlowup
 
 /-!
 # The modification of the source over a toroidal chart

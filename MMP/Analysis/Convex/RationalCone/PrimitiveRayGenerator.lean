@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.lem_tsr_cone_face_is_cone
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.SupportingFace
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.RegularLocalRing.Defs

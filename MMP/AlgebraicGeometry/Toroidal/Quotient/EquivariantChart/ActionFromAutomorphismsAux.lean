@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_kernel_characters
+public import MMP.AlgebraicGeometry.Toric.FiniteKernelCharactersAux
 
 /-!
 Helpers of card `lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms`, copied by the card engine from its accepted proof file.

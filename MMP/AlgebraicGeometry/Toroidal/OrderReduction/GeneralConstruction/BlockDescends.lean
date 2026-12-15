@@ -1,27 +1,27 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_replace
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_empty_block
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_transform
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_clean_part
-public import MMP.Formalized.prop_tzn1_al_general_case_slice_cover
-public import MMP.Formalized.prop_tzn1_al_general_case_slice_values_spread
-public import MMP.Formalized.lem_tzn1_al_equivariant_value
-public import MMP.Formalized.lem_tzn1_al_slice_class
-public import MMP.Formalized.lem_tzn1_al_slices_exist
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_slice_chart
-public import MMP.Formalized.lem_tzn1_cb_sequence_pullback
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_mk_maximal_order_criterion
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_log_order
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_al_slices_exist
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.prop_tzn1_al_general_case_unique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Replace
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlocksPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.EmptyBlock
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.TransformPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.PullbackCleanPart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.SliceCover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.SliceValuesSpread
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.MarkedIdealRestriction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackSliceChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrderCriterion
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.LogOrder
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
 
 /-!
 # Blocks of the general construction descend along étale covers

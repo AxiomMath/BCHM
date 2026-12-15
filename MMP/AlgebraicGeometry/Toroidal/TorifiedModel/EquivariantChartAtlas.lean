@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.lem_tzn1_qt_drop_units_grading_action
-public import MMP.Formalized.lem_tzn1_qt_model_torific_chart_action
-public import MMP.Formalized.lem_tzn1_qt_model_torific_model_charts
-public import MMP.Formalized.lem_tzn1_qt_model_torific_model_bridge
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-import all MMP.Formalized.lem_tzn1_qt_drop_units_model_action
-import all MMP.Formalized.lem_tzn1_qt_model_torific_chart_action
-import all MMP.Formalized.lem_tzn1_qt_model_torific_model_charts
-import all MMP.Formalized.lem_tzn1_qt_model_torific_toric_charts
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.GradingDiagonalizableAction
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ChartAction
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ModelCharts
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FreeCoordinatesFibreProduct
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ChartAction
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ModelCharts
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.MonomialBlowupCharts
 
 /-!
 # Equivariant charts of the normalized blow-up of a toric model

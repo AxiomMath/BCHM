@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
 
 /-!
 # Toroidal centres under reassociation of a product

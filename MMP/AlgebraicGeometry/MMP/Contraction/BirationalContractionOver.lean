@@ -1,7 +1,7 @@
 module
 
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 
 /-!

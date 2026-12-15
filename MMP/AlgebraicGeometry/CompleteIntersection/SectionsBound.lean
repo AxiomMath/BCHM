@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nud_section_zero_scheme
+public import MMP.AlgebraicGeometry.CompleteIntersection.SectionZeroScheme
 public import MMP.AlgebraicGeometry.Cohomology.LongExactDimensionBounds
 
 /-!

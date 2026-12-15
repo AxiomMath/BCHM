@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_qt_monoid_algebra_pushout
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.Pushout
 public import MMP.RingTheory.Etale.AddMonoidAlgebra
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.Combinatorics.Quiver.ReflQuiver

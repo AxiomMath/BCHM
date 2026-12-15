@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_faithfully_flat
-import all MMP.Formalized.lem_tzn1_al_full_pullback
-import all MMP.Formalized.lem_tzn1_al_full_pullback_keep
-import all MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+public import MMP.AlgebraicGeometry.IdealSheafFlatSurjective
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.FullKeptIndex
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
 
 /-!
 # Equality of labelled cobordant sequences is smooth local

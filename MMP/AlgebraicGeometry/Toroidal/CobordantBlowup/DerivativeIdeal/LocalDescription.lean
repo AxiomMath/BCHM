@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
-import all MMP.Formalized.lem_tzn1_mk_derivative_ideal_coherent
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealCoherent
 
 /-!
 # Local description of derivative ideals of a submodule of finite type

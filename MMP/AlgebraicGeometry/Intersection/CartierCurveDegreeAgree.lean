@@ -3,8 +3,8 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Resolution.Blowup
 public import MMP.AlgebraicGeometry.Curves.DegreeEuler
-public import MMP.Formalized.lem_nud_curve_degree_bridge
-public import MMP.Formalized.lem_bcv_stacks_proper_curve_projective
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
+public import MMP.AlgebraicGeometry.Curves.ProperCurveProjective
 
 /-!
 # Two intersection numbers of a Cartier divisor with a proper curve agree

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_restricted_center
-public import MMP.Formalized.lem_tzn1_cb_restricted_sections
-public import MMP.Formalized.lem_tzn1_cb_sections_filtration
-import all MMP.Formalized.lem_tzn1_cb_sections_derivations
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_mk_gluing
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealFiltration
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealDerivation
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.Homogenization
 
 /-!
 # Lifting membership in the ideals of sections of a centre from a hypersurface

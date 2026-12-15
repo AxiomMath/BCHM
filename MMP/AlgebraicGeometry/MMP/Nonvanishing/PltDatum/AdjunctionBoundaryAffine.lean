@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_adjunction
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.lem_bnv_plt_model_residue
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionBoundary
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelResidue
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
 
 /-!
 # The adjunction boundary on a model is affine

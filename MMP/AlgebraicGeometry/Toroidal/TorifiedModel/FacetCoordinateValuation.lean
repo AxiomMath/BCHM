@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_facet_rank
-public import MMP.Formalized.lem_tzn1_affine_toric_boundary
+public import MMP.AlgebraicGeometry.Toric.FacetCorankOne
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryDivisor
 
 /-!
 # A coordinate for one facet has valuation zero along the others

@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_stable_base_locus
-public import MMP.Formalized.lem_bsl_free_part
-public import MMP.Formalized.lem_bsl_b_to_c_base_locus_transfer
-public import MMP.Formalized.prop_bpr_mobile
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.FreePart.MobileFreePart
+public import MMP.AlgebraicGeometry.MMP.Induction.StableBaseLocusExceptionalExcess
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.MobileDecomposition
 public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalAntiampleDivisor
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
-import all MMP.Formalized.lem_bsl_b_to_c_smooth_model
-import all MMP.Formalized.lem_bcv_high_i
+import all MMP.AlgebraicGeometry.MMP.Induction.SmoothModelAmpleBoundary
+import all MMP.AlgebraicGeometry.MMP.MinimalModel.KltBigBoundaryLogResolution
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_msp_primes_over_finite
-public import MMP.Formalized.lem_msp_vertical_prime_fibre_component
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOverFinite
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.VerticalPrimeFibreComponent
 
 /-!
 # Pull-backs of prime divisors under weakly semistable morphisms are reduced

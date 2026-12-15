@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_henselization_quotient
+public import MMP.RingTheory.Henselian.HenselizationQuotientResidueField
 
 /-!
 # Henselization commutes with quotients by ideals in the maximal ideal

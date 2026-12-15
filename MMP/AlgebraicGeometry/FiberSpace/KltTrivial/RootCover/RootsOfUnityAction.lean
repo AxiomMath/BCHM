@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_root_cover
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Defs
 
 /-!
 # The root cover carries an action of `μ_b`

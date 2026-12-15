@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_nak_q_effective_representatives
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_pullback_principal
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RationalLinearSystem
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 
 /-!

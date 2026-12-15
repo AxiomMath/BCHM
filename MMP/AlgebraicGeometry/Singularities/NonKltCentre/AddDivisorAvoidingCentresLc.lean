@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_non_klt_centre
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence

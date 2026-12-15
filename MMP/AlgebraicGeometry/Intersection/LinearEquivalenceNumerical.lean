@@ -1,9 +1,9 @@
 module
 
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.lem_nud_curve_degree_bridge
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
 public import MMP.Combinatorics.WeightedGraph.ChainDeterminant
 public import MMP.AlgebraicGeometry.ProjectiveBundle.UniversalProperty
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties

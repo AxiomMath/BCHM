@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Intersection.ProperCurveDegree
 public import MMP.AlgebraicGeometry.MMP.Abundance.Basic
 public import MMP.AlgebraicGeometry.Morphisms.SteinFactorization

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_dual_cone
-public import MMP.Formalized.def_tsr_order_function
+public import MMP.Analysis.Convex.RationalCone.DualCone
+public import MMP.Analysis.Convex.Fan.OrderFunction
 
 /-!
 # Differences of lattice points are nonnegative on linearity cones

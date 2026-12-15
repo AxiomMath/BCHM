@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators_localization
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-public import MMP.Formalized.lem_tzn1_al_chart_dimension_rank
-import all MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-import all MMP.Formalized.lem_tzn1_al_chart_dimension_rank
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeDimensionRank
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeDimensionRank
 
 /-!
 # Logarithmic derivations on a basic open of an arbitrary affine open

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.lem_tsr_face_localization
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.FaceToricMonoid
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
 
 /-!
 # The torus is a principal open subset of an affine toric variety

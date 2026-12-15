@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_cbf_finite_base_change_local_equations
-public import MMP.Formalized.lem_cbf_threshold_local_witness_shrink
-public import MMP.Formalized.lem_cbf_finite_base_change_sub_lc
-import all MMP.Formalized.lem_cbf_finite_base_change_local_equations
-import all MMP.Formalized.lem_cbf_threshold_local_witness_shrink
-import all MMP.Formalized.lem_cbf_finite_base_change_sub_lc
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeLocalEquations
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.WitnessShrink
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeLocalEquations
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.WitnessShrink
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
 
 /-!
 # Threshold sets under a finite base change

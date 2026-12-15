@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
 
 /-!
 # Reduced pullbacks of labelled cobordant sequences compose

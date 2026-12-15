@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_stable_base_locus
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.lem_nak_order_real_representative
-public import MMP.Formalized.lem_nak_order_zero_off_centre
-public import MMP.Formalized.lem_nak_sigma_limit
-public import MMP.Formalized.lem_bfd_r_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RealRepresentativeBound
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderZeroOffSupport
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderLimit
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverPoint
 
 /-!
 # The numerical order vanishes off the stable base loci of small ample twists

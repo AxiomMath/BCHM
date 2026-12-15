@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.lem_bcv_model_klt_dlt
-public import MMP.Formalized.lem_bqp_stacks_projective_embedding
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Singularities.Dlt.KltDlt
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveEmbeddingProductBase
 
 /-!
 # Existence of log terminal models in dimension zero

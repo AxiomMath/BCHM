@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_bcv_dlt_combination
-public import MMP.Formalized.lem_bcv_dlt_combination_floor
-public import MMP.Formalized.lem_bcv_general_ample_dlt
-public import MMP.Formalized.lem_bcv_general_ample_floor
+public import MMP.AlgebraicGeometry.Singularities.Dlt.LcDltCombination
+public import MMP.AlgebraicGeometry.Singularities.Dlt.CombinationRoundDown
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleDlt
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleRoundDown
 public import MMP.AlgebraicGeometry.Singularities.BoundaryComparison
 
 /-!

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-import all MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+import all MMP.AlgebraicGeometry.Normalization.BlowupActionLift
 
 /-!
 # Normalized blow-ups along an equivariant isomorphism

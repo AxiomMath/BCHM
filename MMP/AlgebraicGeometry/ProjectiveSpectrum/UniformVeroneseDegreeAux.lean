@@ -3,7 +3,7 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.RegularEmbedding.ConesBlowups
-public import MMP.Helpers.lem_tzn1_qt_proj_projective_degree_one_local
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.VeroneseDegreeOneLocalAux
 
 /-!
 Helpers of card `lem_tzn1_qt_proj_projective_global_degree`, copied by the card engine from its accepted proof file.

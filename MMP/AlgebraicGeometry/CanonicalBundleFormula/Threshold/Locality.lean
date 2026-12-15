@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_lc_threshold
-public import MMP.Formalized.lem_cbf_threshold_local_witness_shrink
-public import MMP.Formalized.lem_cbf_threshold_local_witness_source
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.WitnessShrink
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.WitnessSourceRestrict
 
 /-!
 # The log canonical threshold over a prime divisor is local over the base

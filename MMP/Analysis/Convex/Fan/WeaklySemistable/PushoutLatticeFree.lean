@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ws_pushout_lattice
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutLattice
 
 /-!
 # Freeness and rank of the pushout lattice

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
 
 /-!
 # Cobordant sequences pull back along strict smooth morphisms

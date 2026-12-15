@@ -3,8 +3,8 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bfd_klt_crepant_coefficients
-public import MMP.Formalized.lem_bfd_real_klt_one_resolution
+public import MMP.AlgebraicGeometry.Singularities.KltCrepantCoefficients
+public import MMP.AlgebraicGeometry.Singularities.KltOneResolution
 public import MMP.AlgebraicGeometry.Divisor.SmallAffineMovingDivisors
 public import MMP.AlgebraicGeometry.MMP.Fourfold.ElementaryAlgebra
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution

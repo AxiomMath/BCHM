@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_or_etale_base_change
-public import MMP.Formalized.lem_tzn1_or_etale_base_modification_base
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.BaseModification
 
 /-!
 # Étale base change commutes with base modifications

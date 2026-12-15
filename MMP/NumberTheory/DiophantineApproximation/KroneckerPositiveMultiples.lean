@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_conv_kronecker
+public import MMP.NumberTheory.DiophantineApproximation.Kronecker
 
 /-!
 # Kronecker's theorem with positive multiples

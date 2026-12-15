@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_basis
+public import MMP.AlgebraicGeometry.GoodQuotient.Basis
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.AlgebraSheaf
 public import StacksFrontier.AlgebraicGeometry.RelativeSpec.Representability
 

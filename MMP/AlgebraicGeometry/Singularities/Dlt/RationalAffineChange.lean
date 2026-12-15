@@ -1,18 +1,18 @@
 module
-public import MMP.Formalized.def_bcv_general_ample_divisor
-public import MMP.Formalized.lem_bcv_add_divisor_avoiding_centres_dlt
-public import MMP.Formalized.lem_bcv_bounded_in_rational_simplex
-public import MMP.Formalized.lem_bcv_dlt_combination
-public import MMP.Formalized.lem_bcv_dlt_rational_approximation
-public import MMP.Formalized.lem_bcv_general_ample_dlt
-public import MMP.Formalized.lem_bcv_general_ample_exists
-public import MMP.Formalized.lem_bcv_general_ample_floor
-public import MMP.Formalized.lem_bcv_lc_lower
-public import MMP.Formalized.lem_bcv_polytopal_translate
-public import MMP.Formalized.lem_bfm_rational_polytope_vertices
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleDivisor
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresDlt
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.BoundedInRationalSimplex
+public import MMP.AlgebraicGeometry.Singularities.Dlt.LcDltCombination
+public import MMP.AlgebraicGeometry.Singularities.Dlt.RationalApproximation
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleDlt
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamilyExists
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleRoundDown
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LcBoundaryLowering
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalPolytopeTranslate
+public import MMP.Analysis.Convex.Polyhedron.Vertices
 public import MMP.AlgebraicGeometry.Singularities.BoundaryComparison
 public import MMP.AlgebraicGeometry.Singularities.SurfaceNodalBoundary
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 
 /-!
 # Changing a dlt family by a rational affine map

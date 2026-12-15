@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_negative
-public import MMP.Formalized.lem_bnv_negative_perturbation
-public import MMP.Formalized.lem_mov_pullback_ample_nef
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.Contraction.NegativeContraction
+public import MMP.AlgebraicGeometry.Divisor.Negativity.NefPerturbation
+public import MMP.AlgebraicGeometry.Positivity.Ample.PullbackNef
 
 /-!
 # Log terminal models are negative for smaller boundaries

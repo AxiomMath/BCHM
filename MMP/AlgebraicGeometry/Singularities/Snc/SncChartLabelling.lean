@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafIso
 public import MMP.AlgebraicGeometry.IdealSheafBasicOpen
 

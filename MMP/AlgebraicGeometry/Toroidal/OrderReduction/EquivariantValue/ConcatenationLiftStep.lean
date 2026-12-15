@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_sections_only
-public import MMP.Formalized.lem_tzn1_cb_torus_lifts
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DependsOnlyOnSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TorusActionLift
 public import MMP.AlgebraicGeometry.Resolution.BlowupChartClosedImmersion
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
 
 /-!
 # One lifting step of commuting torus actions to a cobordant blow-up

@@ -3,7 +3,7 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-public import MMP.Formalized.lem_iit_section_product
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.SectionProduct
 
 /-!
 # Non-zero section spaces of round-downs of multiples add

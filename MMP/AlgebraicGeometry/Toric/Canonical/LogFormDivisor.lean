@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_form_divisor
-public import MMP.Formalized.def_tsr_log_form
-public import MMP.Formalized.def_tsr_toric_divisor
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.lem_tsr_toric_form_stalks
-public import MMP.Formalized.lem_tsr_log_form_basis_change
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.TopFormDivisor
+public import MMP.AlgebraicGeometry.Toric.LogForm
+public import MMP.AlgebraicGeometry.Toric.Divisor.Defs
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.SmoothLocusStalks
+public import MMP.AlgebraicGeometry.Toric.LogFormBasisChange
 public import MMP.AlgebraicGeometry.Divisor.PrimeDivisorValuationSubring
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_toric_divisor_complete
-public import MMP.Formalized.lem_tsr_toric_divisor_valuation
-public import MMP.Formalized.lem_tsr_toric_divisor_distinct
-public import MMP.Formalized.lem_tsr_cone_ray_basis
-public import MMP.Formalized.lem_tsr_cone_ray_generator
-public import MMP.Formalized.lem_tsr_toric_variety_function_field
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_monomial_valuation_monomial
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeDivisorOutsideTorus
+public import MMP.AlgebraicGeometry.Toric.Divisor.Valuation
+public import MMP.AlgebraicGeometry.Toric.Divisor.Distinct
+public import MMP.Analysis.Convex.RationalCone.RayGeneratorBasis
+public import MMP.Analysis.Convex.RationalCone.PrimitiveRayGenerator
+public import MMP.AlgebraicGeometry.Toric.FunctionField
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationSingle
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
 
 /-!
 # The divisor of the logarithmic volume form on an affine toric variety

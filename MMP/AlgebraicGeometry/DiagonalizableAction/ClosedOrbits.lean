@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_stabilizer
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativeNumericalFlopsLemmas
 public import MMP.Topology.KrullDimensionProperClosed
 public import StacksFrontier.AlgebraicGeometry.Cohomology.Coherent.AffineDiagonal

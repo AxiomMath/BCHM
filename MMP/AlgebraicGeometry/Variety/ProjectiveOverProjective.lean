@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 
 /-!
 # Varieties projective over a projective variety

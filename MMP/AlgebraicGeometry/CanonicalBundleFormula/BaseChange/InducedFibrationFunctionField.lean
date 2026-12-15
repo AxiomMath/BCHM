@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_cbf_induced_fibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
 public import StacksFrontier.AlgebraicGeometry.Chow.Degrees.ZeroCycleDegree
 public import StacksFrontier.AlgebraicGeometry.Morphisms.ConstructibleAssociatedPointsLocusSpreadOut
 

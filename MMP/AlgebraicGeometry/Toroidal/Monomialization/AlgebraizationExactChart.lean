@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_or_exact_chart
-public import MMP.Formalized.def_tzn1_or_etale_base_change
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.lem_tzn1_base_change_chart
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_or_unit_absorption
-public import MMP.Formalized.lem_tzn1_or_etale_base
-public import MMP.Helpers.lem_tzn1_al_submanifold_base_change_codim
-import all MMP.Formalized.lem_tzn1_or_exact_criterion
-import all MMP.Formalized.lem_tzn1_or_exact_cone
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactSharpChart
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.Defs
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Chart
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.UnitRootAbsorption
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.ToroidalCharts
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.BaseChangeAux
+import all MMP.AlgebraicGeometry.Toroidal.Exactification.ExactConeCriterion
+import all MMP.AlgebraicGeometry.Toroidal.Exactification.ExactHomCone
 
 /-!
 # An exact sharp chart after a base modification and an étale base change

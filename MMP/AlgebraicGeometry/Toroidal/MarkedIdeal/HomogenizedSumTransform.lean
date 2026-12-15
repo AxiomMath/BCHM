@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_homogenized_sum
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.def_tzn1_mk_marked_transform
-public import MMP.Formalized.lem_tzn1_cb_exceptional
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSum
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Transform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
 public import MMP.AlgebraicGeometry.Resolution.TransformRestriction
 
 /-!

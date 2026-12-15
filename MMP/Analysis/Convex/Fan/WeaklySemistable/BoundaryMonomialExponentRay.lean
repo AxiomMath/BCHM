@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ws_boundary_monomial
-public import MMP.Formalized.def_tsr_ws_cone
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponent
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
 
 /-!
 # Values of `boundaryMonomialExponent` on primitive ray generators

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_localized_monoid
-public import MMP.Formalized.lem_tzn1_cb_face_quotient
+public import MMP.AlgebraicGeometry.Toric.LocalizationAtPoint
+public import MMP.AlgebraicGeometry.Toric.FaceIdealQuotient
 public import Mathlib.Order.CompletePartialOrder
 
 /-!

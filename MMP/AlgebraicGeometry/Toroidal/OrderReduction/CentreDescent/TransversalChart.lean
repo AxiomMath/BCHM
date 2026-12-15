@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_centred_chart
-public import MMP.Formalized.lem_tzn1_al_centre_descends_euler
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-import all MMP.Formalized.lem_tzn1_parameter_criterion
-import all MMP.Formalized.lem_tzn1_cb_submanifold_chart
-import all MMP.Formalized.lem_tzn1_cb_submanifold_chart_jacobian
-import all MMP.Formalized.lem_tzn1_centred_chart_vanishing
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Centred
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivation
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeParameterCriterion
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SubmanifoldAdaptedChart
+import all MMP.AlgebraicGeometry.Toroidal.Chart.RelativeParametersJacobian
+import all MMP.AlgebraicGeometry.Toroidal.Chart.LogDerivationVanishing
 
 /-!
 # An adapted chart with the transversal coordinate `t - 1`

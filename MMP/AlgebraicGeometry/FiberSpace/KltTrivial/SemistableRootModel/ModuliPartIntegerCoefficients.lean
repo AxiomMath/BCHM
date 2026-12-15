@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_msp_lct_on_model
-public import MMP.Formalized.lem_msp_model_adjunction
-public import MMP.Formalized.lem_msp_model_dominant
-public import MMP.Formalized.lem_msp_power_extremal_component
-import all MMP.Formalized.lem_msp_horizontal_boundary
-import all MMP.Formalized.lem_msp_model_adjunction
-import all MMP.Formalized.lem_msp_power_extremal_component
-import all MMP.Formalized.lem_msp_power_boundary_bound
-import all MMP.Formalized.lem_msp_power_adjunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Discriminant
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatesTotalSpace
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.ExtremalComponent
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.ExtremalComponent
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.BoundaryLeDiscriminant
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
 
 /-!
 # The moduli part on a semistable root model has integer coefficients

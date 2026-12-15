@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_weak_lc_model
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.lem_bcv_model_numerically_trivial_pullbacks
-public import MMP.Formalized.lem_bcv_model_pushforward_numerically_trivial
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.Birational.NumericallyTrivialPullbacks
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardNumericallyTrivial
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Positivity.NumericallyTrivialNef
 import MMP.AlgebraicGeometry.Positivity.RelativeNefSum
 

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_cb_rees_algebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebra
 public import Mathlib.Algebra.Order.Ring.Star
 public import Mathlib.Algebra.Order.Star.Int
 public import Mathlib.RingTheory.Ideal.BigOperators

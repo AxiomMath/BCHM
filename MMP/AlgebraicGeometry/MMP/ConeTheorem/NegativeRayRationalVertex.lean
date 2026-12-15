@@ -2,8 +2,8 @@ module
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.MMP.Fourfold.RelativeCurveFormDegree
-public import MMP.Formalized.lem_bfd_lc_klt_interpolation
-public import MMP.Formalized.lem_bfd_real_klt_rational_simplex
+public import MMP.AlgebraicGeometry.Singularities.LcKltInterpolation
+public import MMP.AlgebraicGeometry.Singularities.RealKltRationalSimplex
 
 /-!
 # A negative extremal ray is negative for a rational klt boundary

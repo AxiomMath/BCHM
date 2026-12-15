@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_res2_coaction
-public import MMP.Formalized.def_tsr_res2_resolution_functor
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.RingTheory.MonoidAlgebra.Coaction
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
 public import MMP.AlgebraicGeometry.Resolution.BlowupSequence.FlatPullback
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
 public import MMP.AlgebraicGeometry.Toric.Torus
 
 /-!

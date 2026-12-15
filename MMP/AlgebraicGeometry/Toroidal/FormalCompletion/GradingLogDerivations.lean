@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_or_graded_model
-public import MMP.Formalized.lem_tzn1_or_formal_derivations_t
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_existence
-import all MMP.Formalized.lem_tzn1_or_formal_derivations_t
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradedLocalModel
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.CoordinateDerivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartCoordWeightAux
+import all MMP.AlgebraicGeometry.Toroidal.FormalCompletion.CoordinateDerivations
 
 /-!
 # The logarithmic derivations on the formal grading

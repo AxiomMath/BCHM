@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_or_nonmonomial_locus
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.NonmonomialLocus
 
 /-!
 # An ideal sheaf is monomial off its non-monomial locus

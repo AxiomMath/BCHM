@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bqp_thm_e
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.def_bcv_general_ample
-public import MMP.Formalized.def_bcv_general_ample_divisor
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.lem_bsl_general_member
-public import MMP.Formalized.lem_bsl_general_transfer
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.Induction.FinitenessOfModels
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.LogResolutionTriple
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleDivisor
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.GeneralAmpleMember
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.GeneralAmpleTransfer
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 
 /-!

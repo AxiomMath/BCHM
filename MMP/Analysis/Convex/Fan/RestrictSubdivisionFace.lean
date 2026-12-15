@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_linearity_pullback
-public import MMP.Formalized.lem_tsr_linearity_subdivision_fan
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionPullback
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionIsFan
 
 /-!
 # Restricting a linearity subdivision to a coordinate face

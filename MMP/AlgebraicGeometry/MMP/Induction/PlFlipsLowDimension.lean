@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_a
-public import MMP.Formalized.lem_bqp_finite_birational_normal
-public import MMP.Formalized.lem_bqp_stacks_proper_finite_fibres
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfPlFlips
+public import MMP.AlgebraicGeometry.Morphisms.Birational.IsoOfIntegralOntoNormal
+public import MMP.AlgebraicGeometry.Morphisms.FiniteOfProperFiniteFibres
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 public import MMP.AlgebraicGeometry.ChowForm.FibreDegreeRank
 

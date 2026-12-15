@@ -1,7 +1,7 @@
 module
 public import StacksFrontier.AlgebraicGeometry.Divisors.FittingIdeals.Basic
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Branches of an ideal sheaf at a point

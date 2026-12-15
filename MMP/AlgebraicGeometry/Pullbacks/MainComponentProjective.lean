@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_main_component
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Pullbacks.MainComponent
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 
 /-!

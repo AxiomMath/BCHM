@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_maximal_order_construction
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_clause_one
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_contact
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_cover
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_descended
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_other_datum
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_pushforward_exists
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_unique
-public import MMP.Formalized.lem_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.Construction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.ContactValueIndependence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductCover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.DescendedPushforward
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.DatumIndependence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceExists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.DescendedUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceLabelled
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
 
 /-!
 # The value of the maximal order construction

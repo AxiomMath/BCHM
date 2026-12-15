@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_points
-public import MMP.Helpers.lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.DiagonalizablePoints
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ActionFromAutomorphismsAux
 
 /-!
 # Homogeneous sections are eigenvectors of the points

@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_identifications
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Identifications
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
 
 /-!
 # An appended block may be replaced by an equal block

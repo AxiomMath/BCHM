@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bpr_cartier_dominating_field
+public import MMP.AlgebraicGeometry.Positivity.Big.EffectiveCartierDominating
 public import MMP.AlgebraicGeometry.Intersection.PairingSeparation
 public import MMP.AlgebraicGeometry.Positivity.BigNefCartier
 

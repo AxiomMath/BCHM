@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_real_linear_system
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap

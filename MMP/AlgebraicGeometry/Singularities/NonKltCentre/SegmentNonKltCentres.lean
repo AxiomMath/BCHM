@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.def_voc_pair
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bcv_log_discrepancy_segment
-public import MMP.Formalized.lem_bcv_log_discrepancy_segment_r_cartier
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancySegment
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.SegmentRCartier
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 
 /-!

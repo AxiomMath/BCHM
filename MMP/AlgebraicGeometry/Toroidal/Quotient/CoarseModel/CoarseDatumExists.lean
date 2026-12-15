@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_datum
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tzn1_cb_simple_stabilizers
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_qt_closed_quotient
-public import MMP.Formalized.lem_tzn1_qt_torific_action
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient
-public import MMP.Formalized.lem_tzn1_qt_torific_set_exists
-public import MMP.Formalized.lem_tzn1_qt_tower
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-import all MMP.Formalized.lem_tzn1_qt_submanifold_simple
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.CoarseDatum
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.GoodQuotient.ClosedInvariant
+public import MMP.AlgebraicGeometry.Toroidal.Torification.ActionLift
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.GoodQuotientExists
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificFamilyExists
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.Tower
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+import all MMP.AlgebraicGeometry.Toroidal.Action.StableSubmanifoldSimple
 
 /-!
 # Existence of coarse data for a cobordant sequence

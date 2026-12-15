@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_q_effective_representatives
-public import MMP.Formalized.lem_nak_q_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Divisor.RationalLinearSystemOver
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalenceOverPoint
 public import MMP.AlgebraicGeometry.Divisor.Principal
 public import MMP.AlgebraicGeometry.Divisor.Cycles
 

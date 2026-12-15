@@ -2,11 +2,11 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bfd_klt_crepant_coefficients
-public import MMP.Formalized.lem_bfd_real_klt_one_resolution
+public import MMP.AlgebraicGeometry.Singularities.KltCrepantCoefficients
+public import MMP.AlgebraicGeometry.Singularities.KltOneResolution
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible

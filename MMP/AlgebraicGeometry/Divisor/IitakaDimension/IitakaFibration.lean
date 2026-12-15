@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_iitaka_dimension
+public import MMP.AlgebraicGeometry.Positivity.Big.IitakaDimension
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 
 /-!

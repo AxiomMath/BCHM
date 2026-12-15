@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_general_construction
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.prop_tzn1_al_general_case_block_descends
-public import MMP.Formalized.prop_tzn1_al_general_case_run_exists
-public import MMP.Formalized.prop_tzn1_al_general_case_log_clean_descends
-public import MMP.Formalized.prop_tzn1_al_general_case_number_descends
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlockDescends
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunExists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.LogCleanDescends
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.MaxLogOrderDescends
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # The general construction along étale covers

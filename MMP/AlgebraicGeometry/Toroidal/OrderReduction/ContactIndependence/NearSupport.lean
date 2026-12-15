@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_gluing_neighbourhood
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.lem_tzn1_al_contact_independence_restricted_contact
-public import MMP.Formalized.lem_tzn1_al_contact_independence_pushforward_pullback
-public import MMP.Formalized.lem_tzn1_al_contact_independence_pushforward_unique
-public import MMP.Formalized.lem_tzn1_al_contact_independence_gluing_step
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-public import MMP.Formalized.lem_tzn1_al_pushforward_order_reduction
-public import MMP.Formalized.lem_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_sections_only
-public import MMP.Formalized.lem_tzn1_al_contact_independence_pushforward_equal
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_pullback_labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.GluingNeighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.RestrictedContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.PushforwardPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.PushforwardUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.GluingStep
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceLabelled
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DependsOnlyOnSections
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.PushforwardEqual
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Labelling
 
 /-!
 # Near the support the two pushforwards have equal reduced pullbacks

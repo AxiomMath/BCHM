@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # The image of the log smooth coarse model

@@ -1,15 +1,15 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_mmp_step
-public import MMP.Formalized.def_voc_common_resolution
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
-public import MMP.Formalized.lem_bcv_scaling_step_projective
-public import MMP.Formalized.lem_bcv_scaling_step_base_projective
-public import MMP.Formalized.lem_bcv_scaling_step_birational_contraction
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bcv_scaling_fibre_curve
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepTargetProjective
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepTargetNormalProjective
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepBirationalContraction
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NoContractedCurveIso
 public import MMP.AlgebraicGeometry.Divisor.Negativity.NegativityLemma
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.NefWeakModelStep
@@ -20,7 +20,7 @@ public import MMP.AlgebraicGeometry.Intersection.CurveProjectionFormula
 public import MMP.AlgebraicGeometry.Intersection.OneCyclePushforward
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 public import MMP.AlgebraicGeometry.Intersection.RIntersectionNumber
 

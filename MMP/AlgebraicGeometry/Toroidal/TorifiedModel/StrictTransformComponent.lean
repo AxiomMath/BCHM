@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import Mathlib.Order.CompletePartialOrder
 public import Mathlib.RingTheory.OrderOfVanishing.Basic

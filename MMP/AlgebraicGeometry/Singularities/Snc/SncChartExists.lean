@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.lem_tsr_tor_snc_local_equation
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Singularities.Snc.ComponentLocalEquation
 public import MMP.AlgebraicGeometry.Resolution.MaximalOrderAttained
 
 /-!

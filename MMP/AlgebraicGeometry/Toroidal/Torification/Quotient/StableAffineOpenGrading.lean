@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
-import all MMP.Formalized.lem_tzn1_qt_torific_free
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealTrivialFreeLocus
 
 /-!
 # Gradings of the sections of a stable affine open

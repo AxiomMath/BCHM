@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Base change of a log smooth scheme along a base modification

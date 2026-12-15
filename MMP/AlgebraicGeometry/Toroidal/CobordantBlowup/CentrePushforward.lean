@@ -1,9 +1,9 @@
 module
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 
 /-!
 # Pushforwards of centres from a `B`-submanifold

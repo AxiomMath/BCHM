@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Divisor.AmpleSectionDivisor
 public import MMP.AlgebraicGeometry.MMP.Abundance.NumericalDimensionOnePencil
 

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_divisorial_contraction
-public import MMP.Formalized.def_voc_extremal_contraction
-public import MMP.Formalized.def_voc_flip
+public import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.ExtremalRayContraction
+public import MMP.AlgebraicGeometry.MMP.Flip.FlipOfPair
 public import MMP.AlgebraicGeometry.MMP.Fourfold.DltProgram
 
 /-!

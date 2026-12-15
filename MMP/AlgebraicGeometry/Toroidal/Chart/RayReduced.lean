@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_wsc_ray_fibre
-public import MMP.Formalized.lem_tsr_cone_ray_basis
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RayFibre
+public import MMP.Analysis.Convex.RationalCone.RayGeneratorBasis
 public import MMP.AlgebraicGeometry.Morphisms.Etale.OverField
 
 /-!

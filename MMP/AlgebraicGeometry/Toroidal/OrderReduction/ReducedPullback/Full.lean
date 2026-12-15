@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_full_pullback_keep
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.FullKeptIndex
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
 
 /-!
 # Reduced and full pullbacks along smooth morphisms

@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_toric_prime_contains_divisor
-public import MMP.Formalized.lem_tsr_toric_divisor_valuation
-public import MMP.Formalized.lem_tsr_toric_divisor_distinct
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeContainsToricDivisor
+public import MMP.AlgebraicGeometry.Toric.Divisor.Valuation
+public import MMP.AlgebraicGeometry.Toric.Divisor.Distinct
 
 /-!
 # The divisor of a character on an affine toric variety

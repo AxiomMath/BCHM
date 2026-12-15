@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bcv_model_curve_lift
-public import MMP.Formalized.lem_bcv_model_numerically_trivial_pullbacks
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
+public import MMP.AlgebraicGeometry.Intersection.CurveLiftProperSurjection
+public import MMP.AlgebraicGeometry.Divisor.Birational.NumericallyTrivialPullbacks
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
 
 /-!
 # Push-forward of a numerically trivial divisor along a birational contraction

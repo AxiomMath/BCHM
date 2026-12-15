@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.MMP.Basic
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
 public import MMP.AlgebraicGeometry.Resolution.BirationalTransformTriple
 
 /-!

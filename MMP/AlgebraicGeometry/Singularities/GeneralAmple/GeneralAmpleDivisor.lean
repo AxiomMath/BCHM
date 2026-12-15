@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_general_ample
-public import MMP.Formalized.def_bcv_general_ample_family
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.LogResolutionTriple
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
 
 /-!
 # General ample `ℚ`-divisors

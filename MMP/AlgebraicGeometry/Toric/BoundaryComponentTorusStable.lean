@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-public import MMP.Formalized.lem_tzn1_cb_face_quotient
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+public import MMP.AlgebraicGeometry.Toric.FaceIdealQuotient
 
 /-!
 # Irreducible components of the toric boundary are torus-stable

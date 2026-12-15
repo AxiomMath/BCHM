@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_general_ample_lc
-public import MMP.Formalized.lem_bcv_general_ample_lc_centres
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleLc
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleNonKltCentres
 
 /-!
 # Adding general ample divisors keeps a pair klt

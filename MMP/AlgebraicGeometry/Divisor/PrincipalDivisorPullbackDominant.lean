@@ -1,5 +1,5 @@
 module
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # The pull-back of a principal divisor along a dominant morphism

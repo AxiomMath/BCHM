@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.Arithmetic
-public import MMP.Formalized.def_bfd_divisor_restriction
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
 
 /-!
 # Restriction of divisors commutes with round-down

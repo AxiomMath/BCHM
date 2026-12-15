@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.thm_bmn_all_dimensions
-public import MMP.Formalized.lem_bmn_big_adjoint_boundary
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bcv_model_big_pseff
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_equiv_models_ii
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.TheoremsAToFAllDimensions
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.BigAdjointKltBoundary
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.BigOverPseudoEffective
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModelNumericalEquivalence
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 
 /-!
 # Log terminal models over a projective base

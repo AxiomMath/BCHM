@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_qt_model_torific_model_bridge
-public import MMP.Formalized.lem_tzn1_qt_model_torific_reduction
-public import MMP.Formalized.lem_tzn1_qt_model_torific_direct_sum_case
-public import MMP.Formalized.lem_tzn1_qt_model_torific_conclusion_transport
-public import MMP.Helpers.prop_tsr_reduced_fibres
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FreeCoordinatesFibreProduct
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.DirectSumReduction
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.DirectSum
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.EquivariantOpenImmersionTransport
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.AbelianGaloisCoverAux
 
 /-!
 # The torified model

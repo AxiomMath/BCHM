@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.lem_msp_stacks_smooth_top_differentials
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.TopDifferentialsFibreProduct
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
-public import MMP.Formalized.lem_msp_codim_one_smooth
-import all MMP.Formalized.lem_msp_power_canonical_relative_form
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.SmoothInCodimOne
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.RelativeCanonicalLocalForm
 public import MMP.AlgebraicGeometry.Vanishing.CoveringTrick
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_msp_vertical
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalDivisor
 
 /-!
 # A top form on a fibre power and its local expression

@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_or_d_saturated
-public import MMP.Formalized.def_tzn1_or_exact_chart
-public import MMP.Formalized.def_tzn1_or_nonmonomial_locus
-public import MMP.Formalized.def_tzn1_or_tame
-public import MMP.Formalized.def_tzn1_or_base_type
-public import MMP.Formalized.lem_tzn1_or_base_type_zero_locus
-public import MMP.Formalized.lem_tzn1_or_algebraization_general_chart
-public import MMP.Formalized.lem_tzn1_or_algebraization_general_etale_descent
-public import MMP.Formalized.lem_tzn1_or_algebraization_general_generators
-public import MMP.Helpers.lem_tzn1_mk_gluing
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.lem_tzn1_or_algebraization_general_etale_descent
-import all MMP.Formalized.lem_tzn1_or_formal_descent_general
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DSaturated
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactSharpChart
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.NonmonomialLocus
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.TameIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.BaseType
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.BaseTypeZeroLocus
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.AlgebraizationExactChart
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.TameEtaleDescent
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.AlgebraizationGenerators
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.HomogenizationAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.Monomialization.TameEtaleDescent
+import all MMP.AlgebraicGeometry.Toroidal.FormalCompletion.DSaturatedDescent
 
 /-!
 # Algebraization after a base modification

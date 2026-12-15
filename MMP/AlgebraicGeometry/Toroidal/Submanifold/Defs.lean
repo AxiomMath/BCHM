@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_relative_parameters
+public import MMP.AlgebraicGeometry.Toroidal.RelativeParameters
 
 /-!
 # $B$-submanifolds of a scheme over a base $B$

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_msp_model_generic_fibre
-public import MMP.Formalized.lem_tzn2_fibre_power
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.GenericFibreGeometricallyIntegral
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePower
 
 /-!
 # Fibre powers of a semistable root model are weakly semistable

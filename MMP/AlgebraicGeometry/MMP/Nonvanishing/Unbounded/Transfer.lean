@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_unbounded_datum
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_bnv_unbounded_linear
-public import MMP.Formalized.lem_bnv_unbounded_r
-public import MMP.Formalized.lem_bnv_nonvanishing_pushforward
-public import MMP.Formalized.lem_bpr_crepant_boundary_strict_transform
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.Defs
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.PhiAdjoint
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.REffective
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.DescentFromModel
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.StrictTransform
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties

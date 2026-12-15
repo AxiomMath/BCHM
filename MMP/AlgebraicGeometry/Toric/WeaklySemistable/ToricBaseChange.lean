@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_ws_pushout_domain
-public import MMP.Formalized.lem_tsr_ws_pushout_saturated
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.PushoutAlgebra
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutMonoidSaturated
 
 /-!
 # Toric base change of a weakly semistable cone

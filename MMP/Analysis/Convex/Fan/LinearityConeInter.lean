@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_order_function
+public import MMP.Analysis.Convex.Fan.OrderFunction
 public import Mathlib.Geometry.Convex.Cone.Pointed
 
 /-!

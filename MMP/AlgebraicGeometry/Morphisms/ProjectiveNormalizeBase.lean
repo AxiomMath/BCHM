@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.lem_bmn_stacks_projective_over_qp
-public import MMP.Formalized.lem_bqp_stacks_normalization
-public import MMP.Formalized.lem_bsl_stacks_normalization_factor
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverQuasiProjective
+public import MMP.AlgebraicGeometry.Normalization.NormalizationOfVariety
+public import MMP.AlgebraicGeometry.Normalization.DominantFactorsThroughNormalization
 
 /-!
 # Factoring a projective morphism through the normalization of the base

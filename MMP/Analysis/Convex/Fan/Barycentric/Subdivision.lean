@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_res2_barycentric_set
-public import MMP.Formalized.lem_tsr_res2_barycentric_in_monoid
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.lem_tsr_res2_barycentric_cover
-public import MMP.Formalized.lem_tsr_res2_barycentric_chambers
-public import MMP.Formalized.lem_tsr_linearity_subdivision_fan
-public import MMP.Formalized.lem_tsr_sub_face_generators
-public import MMP.Formalized.lem_tsr_sub_face_transitive
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.Analysis.Convex.Fan.Barycentric.Defs
+public import MMP.Analysis.Convex.Fan.Barycentric.DualConeMembership
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.Analysis.Convex.Fan.Barycentric.Cover
+public import MMP.Analysis.Convex.Fan.Barycentric.Chambers
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionIsFan
+public import MMP.Analysis.Convex.RationalCone.FaceGenerators
+public import MMP.Analysis.Convex.RationalCone.FaceTrans
+public import MMP.Analysis.Convex.Fan.LinearityCone
 
 /-!
 # The barycentric subdivision

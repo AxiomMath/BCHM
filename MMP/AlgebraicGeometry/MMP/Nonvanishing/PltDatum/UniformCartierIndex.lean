@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.lem_bfd_uniform_cartier_index
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.Divisor.UniformCartierIndex
 
 /-!
 # A uniform Cartier index on a `ℚ`-factorial model

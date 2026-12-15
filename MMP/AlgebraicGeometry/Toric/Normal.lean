@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
-public import MMP.Formalized.def_tsr_monomial_valuation
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Formalized.lem_tsr_monomial_valuation_is_valuation
-public import MMP.Formalized.lem_tsr_monomial_valuation_multiplicative
-public import MMP.Formalized.lem_tsr_monomial_valuation_ultrametric
-public import MMP.Formalized.lem_tsr_toric_algebra_intersection
-public import MMP.Formalized.lem_tsr_toric_variety_function_field
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuation
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationHom
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationMul
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationUltrametric
+public import MMP.AlgebraicGeometry.Toric.ToricAlgebraRays
+public import MMP.AlgebraicGeometry.Toric.FunctionField
 
 /-!
 # Affine toric varieties are normal

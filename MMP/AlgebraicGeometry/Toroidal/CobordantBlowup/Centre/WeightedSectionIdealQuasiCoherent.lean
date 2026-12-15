@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_rees_integral_closure
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraIntegralClosure
 
 /-!
 # The sections of weight `e` of `K^{1/d}` form a quasi-coherent ideal sheaf

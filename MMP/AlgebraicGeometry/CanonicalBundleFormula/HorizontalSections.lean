@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bpr_horizontal
+public import MMP.AlgebraicGeometry.FiberSpace.HorizontalPrimeDivisor
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 
 /-!

@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.def_tsr_cone
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.Analysis.Convex.RationalCone.Defs
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_normalized_blowup_charts
-public import MMP.Formalized.lem_tsr_toric_divisor_complete
-public import MMP.Formalized.lem_tsr_cone_rays_finite
-public import MMP.Formalized.lem_tsr_saturation_normalization
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeDivisorOutsideTorus
+public import MMP.Analysis.Convex.RationalCone.FiniteRays
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraIntegralClosure
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 public import MMP.AlgebraicGeometry.Singularities.Basic
-import all MMP.Formalized.lem_tsr_normalized_blowup_charts
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
 
 /-!
 # The boundary prime divisors of a toric normalized blow-up

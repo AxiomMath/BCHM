@@ -1,7 +1,7 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyCrepantPullback
-public import MMP.Formalized.lem_bcv_scaling_centre_transport
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreTransport
 
 /-!
 # Discrepancies agree on a common open isomorphism

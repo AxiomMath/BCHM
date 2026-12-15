@@ -1,8 +1,8 @@
 module
 
-public import MMP.Formalized.def_bpr_restriction
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
 public import MMP.AlgebraicGeometry.MMP.Basic
-public import MMP.Formalized.lem_voc_rational_solutions
+public import MMP.LinearAlgebra.Matrix.RationalApproximation
 public import MMP.AlgebraicGeometry.Singularities.LocalGenerator
 
 /-!

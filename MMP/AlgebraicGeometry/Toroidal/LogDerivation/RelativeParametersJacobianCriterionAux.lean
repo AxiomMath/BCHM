@@ -2,9 +2,9 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_uniqueness
-public import MMP.Helpers.lem_tzn1_al_local_desingularization_parameters
-public import MMP.Helpers.lem_tzn1_al_local_desingularization_coordinates_independent
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExtAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.ParametersAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.CoordinatesIndependentAux
 
 /-!
 Helpers of card `lem_tzn1_parameters_criterion_several`, copied by the card engine from its accepted proof file.

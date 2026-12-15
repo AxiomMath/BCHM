@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_asymptotic_multiplier_ideal
-public import MMP.Formalized.def_ami_asymptotic_order
-public import MMP.Formalized.def_ami_divisor_over
-public import MMP.Formalized.def_ami_order_ideal
-public import MMP.Formalized.lem_ami_valuative_bound
-public import MMP.Formalized.lem_ami_multiplier_ideal_generic_prime
-public import MMP.Formalized.lem_nak_order_nonneg
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Defs
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.AsymptoticOrder
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.SmoothProperDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IdealSheafOrder
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.ValuativeBound
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.GenericPrimeOrder
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderNonneg
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.Divisor.RegularWeilCartier
 public import MMP.AlgebraicGeometry.Divisor.PullbackOrder

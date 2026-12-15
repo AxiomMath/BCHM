@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-public import MMP.Helpers.lem_tzn1_cb_henselization_etale
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijectiveAux
 
 /-!
 Helpers of card `lem_tzn1_qt_submanifold_branches`, copied by the card engine from its accepted proof file.

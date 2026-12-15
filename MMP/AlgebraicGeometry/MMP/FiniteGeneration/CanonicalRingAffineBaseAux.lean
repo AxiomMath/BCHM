@@ -3,8 +3,8 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FiniteGeneration
-public import MMP.Helpers.lem_voc_section_algebra_non_positive
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebraAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 

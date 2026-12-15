@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.lem_tzn1_cb_strict_transform_blowup
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformBlowup
 
 /-!
 # Strict transforms of submanifolds under pushforwards of centres

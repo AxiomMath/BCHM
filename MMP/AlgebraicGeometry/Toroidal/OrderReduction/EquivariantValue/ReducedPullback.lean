@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.def_tzn1_relative_log_dimension
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_smooth
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_base_change
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.RelativeLogDimension
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackSmooth
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackBaseChange
 
 /-!
 # Equivariant values along reduced pullbacks

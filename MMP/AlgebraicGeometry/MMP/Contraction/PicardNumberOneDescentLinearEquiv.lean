@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.thm_bfd_real_ray_line_bundle_descent
-public import MMP.Formalized.lem_bcv_scaling_rho_one_descent
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.MMP.Contraction.RealRayLineBundleDescent
+public import MMP.AlgebraicGeometry.MMP.Contraction.PicardNumberOneDescent
 
 /-!
 # Divisors numerically trivial over the base of a contraction with `ρ(X/Z) = 1` are pull-backs

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_orbit_ideal
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-!

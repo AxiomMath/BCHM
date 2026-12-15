@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
+public import MMP.Analysis.Convex.RationalCone.Ray
 
 /-!
 # The preimage of a span of `1 ⊗ₜ v` in `𝕜 ⊗[ℤ] N`

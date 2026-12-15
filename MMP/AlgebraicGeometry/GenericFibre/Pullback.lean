@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_cartier
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricCartier
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 
 /-!
 # Restriction to the geometric generic fibre commutes with pull-back

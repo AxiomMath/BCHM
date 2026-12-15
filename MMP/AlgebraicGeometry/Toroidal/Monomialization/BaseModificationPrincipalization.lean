@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_base_modification
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
 import MMP.AlgebraicGeometry.Resolution.Principalization.ResolutionPrincipalization
-import MMP.Formalized.lem_bmn_stacks_projective_over_qp
+import MMP.AlgebraicGeometry.Variety.ProjectiveOverQuasiProjective
 
 /-!
 # Base modifications swallowing a closed subset and principalizing ideals

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.lem_tzn1_model_normal
-public import MMP.Helpers.lem_tzn1_submanifold_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.Normal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
 
 /-!
 # A centre near the generic point of an irreducible closed subset

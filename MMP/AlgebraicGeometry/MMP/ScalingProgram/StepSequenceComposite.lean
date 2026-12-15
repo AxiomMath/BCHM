@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_scaling_mmp_sequence
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequence
 
 /-!
 # Composite maps of a finite sequence of steps of the minimal model program

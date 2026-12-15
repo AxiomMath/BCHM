@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_local_equality
-import all MMP.Formalized.lem_tzn1_al_local_equality
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
 
 /-!
 # Reduced pullbacks equal on a cover have the same labels

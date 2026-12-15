@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 # Group-stable reduced ideals of open and closed parts of a zero set

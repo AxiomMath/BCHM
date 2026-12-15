@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_al_base_change_pullback
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
-public import MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.ReducedPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.Basic
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!

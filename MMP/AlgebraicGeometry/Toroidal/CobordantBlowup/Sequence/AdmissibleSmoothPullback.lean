@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible_sequence
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
-public import MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Formalized.lem_tzn1_cb_sequence_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SmoothPullback
 
 /-!
 # Admissibility of cobordant sequences pulls back along smooth morphisms

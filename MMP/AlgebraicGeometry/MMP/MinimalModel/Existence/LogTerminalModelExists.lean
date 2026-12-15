@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bmn_normalize_base
-public import MMP.Formalized.lem_bmn_normal_base_big
-public import MMP.Formalized.lem_bmn_normal_base_pseff
-public import MMP.Formalized.lem_bmn_normal_base_ltm
-public import MMP.Formalized.lem_bmn_qp_ltm
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveNormalizeBase
+public import MMP.AlgebraicGeometry.Positivity.Big.FiniteBaseModification
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.FiniteBaseModification
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.LogTerminalModelFiniteBase
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.LogTerminalModelQuasiProjectiveBase
 
 /-!
 # Existence of log terminal models

@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ak_normalization_in_field
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tsr_kawamata_cover_global_data
-public import MMP.Formalized.lem_tsr_kawamata_cover_local_model
-public import MMP.Formalized.lem_tsr_kawamata_cover_snc
-public import MMP.Formalized.lem_tsr_kawamata_cover_charts
-public import MMP.Formalized.lem_tsr_snc_chart_exists
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_normalization_in_field
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Normalization.InField
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataGlobalData
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataLocalModel
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataSnc
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataSncCharts
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExists
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Normalization.InFieldFinite
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
 public import MMP.AlgebraicGeometry.Positivity.RelativeBigDecomposition
 public import MMP.AlgebraicGeometry.Positivity.RelativeNefBigSurface
-import all MMP.Formalized.lem_tsr_kawamata_cover_charts
+import all MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataSncCharts
 
 /-!
 # Kawamata's covering trick, with local monomial form

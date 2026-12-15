@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
 
 /-!
 # The sequence of an appended block may be replaced by an equal sequence

@@ -1,10 +1,10 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
-public import MMP.Formalized.lem_tsr_lib_monic_etale
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_normal_components
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
+public import MMP.RingTheory.Etale.MonicUnitDerivative
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
 public import StacksFrontier.AlgebraicGeometry.Descent.EtaleLocal.Normal
 
 /-!

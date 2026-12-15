@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.ReducedSncBoundary
-public import MMP.Formalized.lem_ami_multiplier_ideal_upper_stability
-public import MMP.Formalized.lem_ami_multiplier_ideal_adjoint_bridge
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.UpperStability
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.AdjointIdealComparison
 public import MMP.AlgebraicGeometry.Divisor.RegularWeilCartier
 public import MMP.AlgebraicGeometry.Resolution.Surface.CastelnuovoContraction
 

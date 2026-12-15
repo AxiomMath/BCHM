@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toric_divisor
-public import MMP.Formalized.lem_tsr_cone_face_lattice
-public import MMP.Formalized.lem_tsr_orbit_projection_hom
-public import MMP.Formalized.lem_tsr_orbit_projection_kernel
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Toric.Divisor.Defs
+public import MMP.Analysis.Convex.RationalCone.FaceLatticeFunctionals
+public import MMP.RingTheory.MonoidAlgebra.OrbitProjectionRingHom
+public import MMP.RingTheory.MonoidAlgebra.OrbitProjectionKernel
 
 /-!
 # Distinct rays give distinct toric divisors

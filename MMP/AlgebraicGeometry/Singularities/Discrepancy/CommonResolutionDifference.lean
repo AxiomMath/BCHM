@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_scaling_common_resolution_log_discrepancy
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionLogDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
 
 /-!
 # Discrepancies on a common resolution

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
 
 /-!
 # Pulling back a pushforward of a centre and restricting it to `H_Y`

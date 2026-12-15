@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bcv_enough_iv
-public import MMP.Formalized.lem_bcv_model_composition_contraction
-public import MMP.Formalized.lem_bcv_model_composition_pushforward
-public import MMP.Formalized.lem_bcv_model_dlt_lc
-public import MMP.Formalized.lem_bcv_model_nonpositive_discrepancy
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NegativeOfLogDiscrepancy
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionComp
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardComp
+public import MMP.AlgebraicGeometry.Singularities.Dlt.DltLogCanonical
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveContractionDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp

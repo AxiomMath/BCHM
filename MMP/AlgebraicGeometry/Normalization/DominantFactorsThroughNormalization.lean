@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_bqp_stacks_normalization
+public import MMP.AlgebraicGeometry.Normalization.NormalizationOfVariety
 public import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding

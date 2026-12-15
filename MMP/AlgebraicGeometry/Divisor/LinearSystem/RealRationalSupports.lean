@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_rational_linear_system
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.lem_bpr_rational_configuration
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalConfiguration
 
 /-!
 # Supports of members of real and rational linear systems

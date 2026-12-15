@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_bcv_enough_ii
-public import MMP.Formalized.lem_bcv_model_discrepancy_difference
-public import MMP.Formalized.lem_bcv_model_nonexceptional_discrepancy
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NegativeOfPullbackDifference
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionDifference
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.NonExceptionalLogDiscrepancy
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackDifference
 

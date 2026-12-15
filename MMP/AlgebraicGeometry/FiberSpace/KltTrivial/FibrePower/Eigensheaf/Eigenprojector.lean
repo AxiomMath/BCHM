@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_power_eigensheaf
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Defs
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Formalized.lem_msp_power_generation_twisted_sections
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_twisted
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_base_pullback
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_power_pullback
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_averaging
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_divisorial_transport
-public import MMP.Formalized.def_msp_semistable_root_model
+public import MMP.AlgebraicGeometry.Divisor.CartierTwistedSections
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Twisted
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.BasePullbackInvariance
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.DivisorPullbackInvariance
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.CharacterAveraging
+public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafTransport
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
 
 /-!
 # The eigen-projector on the twisted canonical sheaves of a fibre power

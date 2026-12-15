@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_ami_asymptotic_multiplier_ideal
-public import MMP.Formalized.lem_ami_asymptotic_directed
-public import MMP.Formalized.lem_ami_noetherian_finite_sum
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Defs
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Directed
+public import MMP.AlgebraicGeometry.Modules.IdealSheafFiniteSum
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Locality
 
 /-!

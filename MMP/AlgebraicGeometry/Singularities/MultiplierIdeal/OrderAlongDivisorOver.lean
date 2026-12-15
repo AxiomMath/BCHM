@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_ami_divisor_over
-public import MMP.Formalized.def_nak_order
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.SmoothProperDivisorOver
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
 
 /-!
 # The order of a divisor along a divisor over a smooth variety

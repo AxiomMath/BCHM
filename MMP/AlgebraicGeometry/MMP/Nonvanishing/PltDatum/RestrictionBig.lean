@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bnv_restriction_effective
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
-public import MMP.Formalized.lem_bpr_restriction_cartier
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bnv_absolute_linear_equivalence
-public import MMP.Formalized.lem_bcv_scaling_pushforward_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bcv_model_ample_cartier_avoiding_point
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.RestrictionNonneg
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Cartier
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverSpec
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardRelativeLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierAvoidingPoint
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
-public import MMP.Formalized.lem_nak_pullback_principal
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
 
 /-!
 # The ample divisor of a plt datum restricts to a big divisor

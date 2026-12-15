@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_good_chart
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_action
-import all MMP.Formalized.lem_tzn1_qt_good_chart
-import all MMP.Formalized.lem_tzn1_qt_drop_units_model_action
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.RationalBaseFace
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.RationalBaseFace
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
 
 /-!
 # Reindexing a chart model along a bijection

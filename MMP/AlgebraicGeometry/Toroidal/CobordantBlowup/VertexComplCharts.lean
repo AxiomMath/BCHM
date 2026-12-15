@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
 
 /-!
 # Charts of the cobordant blow-up

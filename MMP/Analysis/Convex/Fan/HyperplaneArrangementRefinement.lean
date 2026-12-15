@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_res_projective_criterion
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionExposedFaces
 
 /-!
 # Refining a hyperplane arrangement by a linearity subdivision

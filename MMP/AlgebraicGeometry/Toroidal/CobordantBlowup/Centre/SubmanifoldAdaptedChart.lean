@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_monomial_sections_toric
-public import MMP.Formalized.lem_tzn1_cb_submanifold_chart_adapted
-public import MMP.Formalized.lem_tzn1_cb_submanifold_chart_coordinates
-public import MMP.Formalized.lem_tzn1_cb_submanifold_chart_jacobian
-public import MMP.Helpers.lem_tzn1_al_local_desingularization_parameters
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealToric
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.AdaptedChangeOfParameters
+public import MMP.AlgebraicGeometry.Toroidal.Chart.JacobianChangeOfCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RelativeParametersJacobian
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.ParametersAux
 
 /-!
 # Charts adapted to a centre and a submanifold

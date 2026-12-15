@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.lem_tsr_cone_dual_finite
-public import MMP.Formalized.lem_tsr_cone_dual_full
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
+public import MMP.Analysis.Convex.RationalCone.DualFullDimensional
 
 /-!
 # A lattice point of the dual cone positive on every ray generator

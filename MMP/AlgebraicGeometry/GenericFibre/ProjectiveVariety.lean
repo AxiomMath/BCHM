@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_bfd_generic_fibre_projective_stein
-public import MMP.Formalized.lem_bfd_stacks_geometrically_integral
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
+public import MMP.AlgebraicGeometry.GenericFibre.GenericFibreProjectiveStein
+public import MMP.AlgebraicGeometry.Geometrically.IntegralProperNormal
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Proper.LocallyProjective
 
 /-!

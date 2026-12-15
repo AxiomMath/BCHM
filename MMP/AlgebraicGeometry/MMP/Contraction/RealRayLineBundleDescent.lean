@@ -3,7 +3,7 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
 public import MMP.AlgebraicGeometry.MMP.Contraction.RelativeLineBundleDescent
-public import MMP.Formalized.lem_bfd_negative_ray_vertex
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.NegativeRayRationalVertex
 public import MMP.AlgebraicGeometry.MMP.ConeTheorem.DltNegativeFace
 
 /-!

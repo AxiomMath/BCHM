@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_cones_weak
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.lem_bcv_big_to_ample
-public import MMP.Formalized.lem_bcv_equiv_models_i
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.lem_bcv_scaling_pushforward_linear_equivalence
-public import MMP.Formalized.lem_bcv_weak_big
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
-public import MMP.Formalized.lem_bcv_poly_cone_package
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bcv_pseff_dominant
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmple
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakModelLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardRelativeLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.ConeDecompositionNearAdjoint
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffectiveDominant
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 
 /-!

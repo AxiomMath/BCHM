@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_lattice
+public import MMP.LinearAlgebra.LatticePairing
 
 /-!
 # The order function of a finite set of lattice points

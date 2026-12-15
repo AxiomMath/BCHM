@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
 
 /-!
 # The strict transform of a submanifold along a cobordant blow-up

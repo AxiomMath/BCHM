@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_voc_section_algebra_non_positive
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebra
 public import MMP.AlgebraicGeometry.Divisor.PushforwardDivisorialSheafIso
 public import StacksFrontier.AlgebraicGeometry.Divisors.Reflexive.FiberRankIsomorphismInvariant
 public import StacksFrontier.AlgebraicGeometry.MoreMorphisms.PseudoCoherentThree.DerivedChowFourierMukai

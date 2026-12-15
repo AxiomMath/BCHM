@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_or_flatten_labelling
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_or_minkowski_weyl
-public import MMP.Helpers.lem_tzn1_al_submanifold_base_change_codim
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabelling
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.Analysis.Convex.Polyhedron.MinkowskiWeylCone
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.BaseChangeAux
 
 /-!
 # Finitely many chart cones

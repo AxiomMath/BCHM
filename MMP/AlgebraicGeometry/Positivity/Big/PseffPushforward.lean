@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bcv_pseff_dominant
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_weak_big
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective_given
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffectiveDominant
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigGivenAmplePlusEffective
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 
 /-!

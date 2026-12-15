@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
-import all MMP.Formalized.lem_tzn1_qt_invariants_fg
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+import all MMP.AlgebraicGeometry.DiagonalizableAction.InvariantsFG
 
 /-!
 # The torific ideal of a graded chart model is monomial

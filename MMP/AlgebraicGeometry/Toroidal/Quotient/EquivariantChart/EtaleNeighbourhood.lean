@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_chart_transport
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_permutation
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_stable_affine
-public import MMP.Helpers.lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ChartTransport
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.TranslatePermutation
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.StableAffineNeighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ActionFromAutomorphismsAux
 
 /-!
 # Equivariant étale neighbourhoods carrying a toroidal chart

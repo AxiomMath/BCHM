@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bmn_all_theorems
-public import MMP.Formalized.lem_bsl_a_to_b
-public import MMP.Formalized.lem_bsl_b_to_c
-public import MMP.Formalized.lem_bnv_c_to_d
-public import MMP.Formalized.lem_bfm_d_to_e
-public import MMP.Formalized.lem_bfm_e_to_f
-public import MMP.Formalized.thm_bqp_a_of_c
-public import MMP.Formalized.thm_bqp_a_low
-public import MMP.Formalized.lem_bmn_b_zero
-public import MMP.Formalized.lem_bmn_c_zero
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.TheoremsAToF
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFinitenessOfFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.LogTerminalModelsOfSpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.InductionStep
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FinitenessFromExistence
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FiniteGenerationFromExistence
+public import MMP.AlgebraicGeometry.MMP.Induction.PlFlipsOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.PlFlipsLowDimension
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.SpecialFinitenessDimZero
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.LogTerminalModelDimZero
 
 /-!
 # Induction on dimension for the existence of minimal models

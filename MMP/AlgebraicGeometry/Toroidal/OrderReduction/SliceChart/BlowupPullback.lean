@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
 # Pulling a cobordant blow-up back along a slice chart

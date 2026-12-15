@@ -2,10 +2,10 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 public import MMP.AlgebraicGeometry.Singularities.Basic
-public import MMP.Formalized.lem_bqp_restrict_big
+public import MMP.AlgebraicGeometry.Positivity.BigRestrictOpenBase
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Positivity.AmpleOpenImmersion

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.lem_bfm_fourier_motzkin
-public import MMP.Formalized.lem_bfm_rational_polytope_vertices
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineImage
+public import MMP.Analysis.Convex.Polyhedron.Vertices
 
 /-!
 # Images of rational polytopes of divisors under rational affine maps

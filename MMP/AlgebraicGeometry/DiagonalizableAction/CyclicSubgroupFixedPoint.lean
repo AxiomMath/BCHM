@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_cyclic_subgroup
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_points
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_point_action
+public import MMP.AlgebraicGeometry.DiagonalizableAction.CyclicSubgroupOfPoint
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.DiagonalizablePoints
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.PointAction
 
 /-!
 # A point fixed by an element is fixed by the cyclic subgroup it generates

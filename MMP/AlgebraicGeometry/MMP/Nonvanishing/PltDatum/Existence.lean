@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.lem_bpr_residue_exists
-public import MMP.Formalized.lem_bpr_residue_pole_order
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidueExists
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoleOrder
 public import MMP.AlgebraicGeometry.SpreadingOut.CoefficientModelProperties
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
-public import MMP.Formalized.lem_bnv_log_smooth_plt
-public import MMP.Formalized.lem_bnv_plt_dlt
+public import MMP.AlgebraicGeometry.Singularities.LogSmoothPlt
+public import MMP.AlgebraicGeometry.Singularities.PltDlt
 public import MMP.AlgebraicGeometry.Morphisms.HProjective
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
-public import MMP.Formalized.lem_nak_sigma_finitely_many
-public import MMP.Formalized.lem_bnv_snc_member
-public import MMP.Formalized.lem_bnv_member_exists
-public import MMP.Formalized.lem_bnv_member_intersection
-public import MMP.Formalized.lem_bnv_general_ample_member
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderFinitelyMany
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralSncMember
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralMemberExists
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralMemberInter
+public import MMP.AlgebraicGeometry.Bertini.GeneralAmpleVeryGeneral
 
 /-!
 # Existence of plt data

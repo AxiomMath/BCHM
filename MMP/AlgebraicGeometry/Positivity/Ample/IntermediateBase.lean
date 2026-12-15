@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bfm_stacks_ample_factor
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierIntermediateBase
 
 /-!
 # Relative ampleness of `ℝ`-divisors over an intermediate base

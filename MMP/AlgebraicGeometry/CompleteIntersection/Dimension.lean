@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_nud_ci_sequence
-public import MMP.Formalized.lem_nud_principal_divisor_dimension
+public import MMP.AlgebraicGeometry.CompleteIntersection.Defs
+public import MMP.AlgebraicGeometry.CompleteIntersection.ZeroSchemeCodimOne
 
 /-!
 # Dimension of a complete intersection

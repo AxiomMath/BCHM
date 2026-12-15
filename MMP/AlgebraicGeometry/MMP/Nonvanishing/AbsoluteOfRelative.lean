@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_absolute_nonvanishing
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.lem_bnv_absolute_linear_equivalence
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.AbsoluteDefs
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverSpec
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 
 /-!

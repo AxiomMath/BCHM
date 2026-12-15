@@ -1,17 +1,17 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_non_klt_centre
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bcv_divisor_lifts
-public import MMP.Formalized.lem_bcv_divisor_lifts_centre
-public import MMP.Formalized.lem_bcv_mult_snc
-public import MMP.Formalized.lem_bcv_snc_lc_place
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CrepantPullbackInvariance
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreLift
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.MultiplicityAvoidingCentre
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlace
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
-public import MMP.Formalized.lem_bcv_model_pullback_avoids
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackAvoidsComponents
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor

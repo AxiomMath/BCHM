@@ -7,7 +7,7 @@ public import MMP.AlgebraicGeometry.Variety.SmoothVarietyConstructions
 public import MMP.AlgebraicGeometry.MMP.Flip.LogFlipSequenceQFactorial
 public import MMP.AlgebraicGeometry.Singularities.TerminalThreefoldEchoFinite
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
-public import MMP.Formalized.lem_bfd_klt_smaller_boundary
+public import MMP.AlgebraicGeometry.Singularities.KltSmallerBoundary
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParameters
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction

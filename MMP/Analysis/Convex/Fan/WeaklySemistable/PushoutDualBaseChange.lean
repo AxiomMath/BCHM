@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_ws_pushout_dual
-public import MMP.Formalized.def_tsr_ws_pushout_lattice
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutDual
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutLattice
 
 /-!
 # Duality for the pushout lattice

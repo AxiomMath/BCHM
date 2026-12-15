@@ -1,27 +1,27 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.def_bsl_xi
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bsl_terminal_negative_nonexceptional
-public import MMP.Formalized.lem_bsl_terminal_negative_resolution
-public import MMP.Formalized.lem_bcv_high_ii
-public import MMP.Formalized.lem_bnv_different_linear
-public import MMP.Formalized.lem_bsl_restriction_effective
-public import MMP.Formalized.lem_bpr_restriction_pullback
-public import MMP.Formalized.lem_bpr_restriction_unique
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
-public import MMP.Formalized.lem_bpr_different_is_choice_free
-public import MMP.Formalized.lem_bpr_different_effective
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.MMP.Termination.LiftDivisor
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolutionNonExceptional
+public import MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolutionExists
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModelFromLogResolution
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentAdditive
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.RestrictionEffective
+public import MMP.AlgebraicGeometry.Divisor.Restriction.StrictTransformPullback
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentChoiceFree
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentEffective
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
 
 /-!
 # Bounds on the divisor `Ξ` of a restriction setting

@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_log_form
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_blow_birational
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Toric.LogForm
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Birational
 public import MMP.AlgebraicGeometry.Singularities.Basic
-public import MMP.Formalized.lem_tsr_normalized_blowup_charts
-public import MMP.Formalized.lem_tsr_normalized_blowup_boundary_finite
-public import MMP.Formalized.lem_tsr_toric_divisor_complete
-public import MMP.Formalized.lem_tsr_toric_log_form_order
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_toric_variety_is_variety
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.BoundaryPrimeDivisors
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeDivisorOutsideTorus
+public import MMP.AlgebraicGeometry.Toric.Canonical.LogFormOrder
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.AlgebraicGeometry.Toric.IsVariety
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormLocalRing
-import all MMP.Formalized.lem_tsr_normalized_blowup_charts
-import all MMP.Formalized.lem_tsr_normalized_blowup_boundary_finite
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.BoundaryPrimeDivisors
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Resolution.CurveOnSurface.WeakSequenceLengthBound
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.lem_tsr_toric_boundary_union
-public import MMP.Formalized.lem_tsr_torus_complement
+public import MMP.AlgebraicGeometry.Toric.Boundary.UnionToricDivisors
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
 
 /-!
 # The logarithmic form along boundary divisors of a toric normalized blow-up

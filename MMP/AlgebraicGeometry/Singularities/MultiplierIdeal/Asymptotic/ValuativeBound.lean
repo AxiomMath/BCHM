@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_ami_asymptotic_order
-public import MMP.Formalized.lem_ami_asymptotic_computed_by_divisor
-public import MMP.Formalized.lem_ami_valuative_bound
-public import MMP.Formalized.lem_nak_order_nonneg
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.AsymptoticOrder
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.ComputedByDivisor
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.ValuativeBound
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderNonneg
 
 /-!
 # A valuative lower bound for asymptotic multiplier ideals

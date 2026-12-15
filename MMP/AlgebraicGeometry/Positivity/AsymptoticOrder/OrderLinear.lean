@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!

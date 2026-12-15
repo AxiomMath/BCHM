@@ -1,5 +1,5 @@
 module
-public import MMP.Helpers.lem_tzn1_qt_proj_projective_degree_one_local
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.VeroneseDegreeOneLocalAux
 
 /-!
 # A uniform Veronese degree for locally finitely generated graded algebras

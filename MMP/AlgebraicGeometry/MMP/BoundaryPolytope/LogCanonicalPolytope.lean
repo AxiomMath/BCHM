@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.lem_bcv_cartier_locus_rational
-public import MMP.Formalized.lem_bcv_poly_pullback_coefficient_affine
-public import MMP.Formalized.lem_bfm_fourier_motzkin
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RCartierLocusRational
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PullbackCoefficientAffine
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineImage
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
@@ -16,7 +16,7 @@ public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
-public import MMP.Formalized.lem_bfd_klt_crepant_coefficients
+public import MMP.AlgebraicGeometry.Singularities.KltCrepantCoefficients
 
 /-!
 # The log canonical boundaries in a rational affine subspace form a rational polytope

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_basis
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Basis
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 
 /-!
 # Good quotients restrict to closed invariant subschemes

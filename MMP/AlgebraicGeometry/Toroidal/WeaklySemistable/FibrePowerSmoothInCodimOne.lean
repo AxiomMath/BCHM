@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_msp_codim_one_smooth
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.SmoothInCodimOne
 
 /-!
 # Fibre powers are smooth over the base in codimension one

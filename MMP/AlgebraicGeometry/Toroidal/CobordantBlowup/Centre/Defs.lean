@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Centres of cobordant blow-ups on log smooth schemes

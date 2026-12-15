@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_form_stalk_image
-public import MMP.Formalized.lem_tsr_toric_form_injective
-public import MMP.Formalized.lem_tsr_form_germ_restriction
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.PrimeDivisorStalk
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.SmoothLocusGermInjective
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.GermRestriction
 public import MMP.AlgebraicGeometry.Resolution.Surface.PointBlowupCurvePullback
 public import MMP.AlgebraicGeometry.DeRham.RationalForms.Hartogs
 public import MMP.AlgebraicGeometry.DeRham.RationalForms.OpenSubscheme

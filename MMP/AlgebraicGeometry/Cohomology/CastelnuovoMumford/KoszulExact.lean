@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_wpos_koszul_complex
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.KoszulComplex
 
 /-!
 # Exactness of the Koszul complex of a surjection

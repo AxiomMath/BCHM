@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bcv_model_klt_dlt
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.lem_bcv_model_pushforward_numerically_trivial
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Dlt.KltDlt
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardNumericallyTrivial
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Intersection.RCartierPresentation
 public import MMP.AlgebraicGeometry.Singularities.KawamataLogTerminalLogCanonical
 

@@ -2,7 +2,7 @@ module
 public import Mathlib.Geometry.Convex.Cone.Simplicial
 public import Mathlib.LinearAlgebra.TensorProduct.Defs
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_res_simplicial_cone
+public import MMP.Analysis.Convex.RationalCone.SimplicialCone
 
 /-!
 # Cones on linearly independent vectors are simplicial

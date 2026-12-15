@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_weak
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelBoundaries
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bcv_enough_iii
-public import MMP.Formalized.lem_bcv_model_pseff_closed
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveOfLogDiscrepancy
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffectiveClosed
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 public import MMP.Combinatorics.WeightedGraph.ChainDeterminant
 

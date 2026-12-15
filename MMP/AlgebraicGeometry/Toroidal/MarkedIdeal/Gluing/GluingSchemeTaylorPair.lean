@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_mk_gluing_scheme
-public import MMP.Formalized.def_tzn1_mk_taylor_pair
-import all MMP.Formalized.def_tzn1_mk_gluing_scheme
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GluingScheme
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TaylorPair
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GluingScheme
 public import StacksFrontier.AlgebraicGeometry.Morphisms.WeaklyEtale.Characterization
 
 /-!

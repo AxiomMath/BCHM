@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.lem_tsr_saturation_dual
-public import MMP.Formalized.lem_tsr_saturation_dual_cone
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_lib_normal_domain
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_saturation_algebra_fraction_field
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.Analysis.Convex.RationalCone.SaturationEqToricMonoid
+public import MMP.Analysis.Convex.RationalCone.SubmonoidDualCone
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.AlgebraicGeometry.Normalization.IntegrallyClosedOfNormalSpec
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraFractionRing
 
 /-!
 # The normalization of a monoid algebra

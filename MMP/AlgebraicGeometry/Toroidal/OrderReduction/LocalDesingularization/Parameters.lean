@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tzn1_relative_parameters
-public import MMP.Formalized.lem_tzn1_or_lib_completion
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-import all MMP.Formalized.def_tzn1_relative_parameters
-import all MMP.Formalized.lem_tzn1_etale_cotangent_criterion
-import all MMP.Formalized.lem_tzn1_al_local_desingularization_coordinates_independent
+public import MMP.AlgebraicGeometry.Toroidal.RelativeParameters
+public import MMP.RingTheory.LocalRing.FlatExtendedIdealContraction
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+import all MMP.AlgebraicGeometry.Toroidal.RelativeParameters
+import all MMP.AlgebraicGeometry.Morphisms.Etale.CotangentCriterion
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.CoordinatesIndependent
 
 /-!
 # Chart coordinates cutting out a closed subscheme give relative parameters

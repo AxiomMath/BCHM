@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_pushforward_unique
-public import MMP.Formalized.lem_tzn1_parameter_criterion
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreUnique
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeParameterCriterion
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 
 /-!
 # Two pushforwards of one centre have the same ideals of sections

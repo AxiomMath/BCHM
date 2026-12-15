@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_bcv_dlt_generic_log_smooth
-public import MMP.Formalized.lem_bcv_general_ample_lc
-public import MMP.Formalized.lem_bcv_general_ample_lc_centres
-public import MMP.Formalized.lem_bcv_model_dlt_lc
+public import MMP.AlgebraicGeometry.Singularities.Dlt.GenericLogSmoothCriterion
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleLc
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleNonKltCentres
+public import MMP.AlgebraicGeometry.Singularities.Dlt.DltLogCanonical
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion
 
 /-!

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_or_log_order_smooth_pullback
-public import MMP.Formalized.lem_tzn1_or_log_order_base_change
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderBaseChange
 
 /-!
 # Supports of marked ideals pull back along test morphisms

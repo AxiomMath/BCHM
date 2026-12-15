@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.lem_bcv_dlt_generic_log_smooth
-public import MMP.Formalized.lem_bcv_dlt_klt_perturbation
-public import MMP.Formalized.lem_bcv_scaling_step_q_factorial
-public import MMP.Formalized.lem_bcv_scaling_step_prime_divisors
-public import MMP.Formalized.lem_bcv_scaling_step_discrepancy_le
-public import MMP.Formalized.lem_bcv_scaling_one_step_centres
-public import MMP.Formalized.lem_bcv_scaling_centre_transport
-public import MMP.Formalized.lem_mmp_foundation_variety_dimension_trdeg
+public import MMP.AlgebraicGeometry.Singularities.Dlt.GenericLogSmoothCriterion
+public import MMP.AlgebraicGeometry.Singularities.Dlt.QFactorialKltPerturbation
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepQFactorial
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPrimeDivisors
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDiscrepancyMonotone
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepIsoNearNonKltCentres
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreTransport
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionTrdeg
 
 /-!
 # A step of the minimal model program preserves dlt pairs

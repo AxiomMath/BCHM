@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
 
 /-!
 # Étale descent of centres

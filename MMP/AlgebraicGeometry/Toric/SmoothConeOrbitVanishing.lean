@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_orbit_ideal
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
 
 /-!
 # Coordinates of a smooth cone vanish on its closed orbit

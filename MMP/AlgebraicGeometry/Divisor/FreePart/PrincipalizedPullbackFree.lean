@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_wpos_relative_base_ideal
+public import MMP.AlgebraicGeometry.Positivity.RelativeBaseIdeal
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-public import MMP.Formalized.lem_bsl_free_part_free_local_generator
-public import MMP.Formalized.lem_bsl_free_part_free_counit_criterion
+public import MMP.AlgebraicGeometry.Divisor.FreePart.PullbackLocalGenerator
+public import MMP.AlgebraicGeometry.Divisor.FreePart.CounitSurjectiveStalks
 
 /-!
 # Principalizing the relative base ideal makes the pull-back relatively free

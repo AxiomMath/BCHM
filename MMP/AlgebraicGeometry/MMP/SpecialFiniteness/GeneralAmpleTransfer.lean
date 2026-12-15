@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_bcv_general_ample_divisor
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.lem_bcv_equiv_models_i
-public import MMP.Formalized.lem_bcv_general_ample_lc
-public import MMP.Formalized.lem_bcv_lc_lower
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleDivisor
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakModelLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleLc
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LcBoundaryLowering
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 
 /-!
 # Weak log canonical models transfer to a general ample divisor

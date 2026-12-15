@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_model_torific_free_valuation
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FacetCoordinateValuation
 
 /-!
 # Valuations of the free coordinates of the localized model

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.lem_bnv_plt_ltm
-public import MMP.Formalized.lem_bnv_plt_family_pair
-public import MMP.Formalized.lem_bnv_plt_family_big
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyLogSmoothPair
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyBig
 
 /-!
 # Existence of log terminal models for nonvanishing plt data

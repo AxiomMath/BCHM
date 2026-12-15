@@ -2,9 +2,9 @@ module
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.BlowupSequence
 public import StacksFrontier.AlgebraicGeometry.Blowup.ReesAlgebra.Proper
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tzn1_qt_slice_pullback_finite_type
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.AffineFiniteType
 
 /-!
 # Finiteness of normalized blow-ups, log smooth schemes and toroidal models

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_residue
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bnv_model_local_ring
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.Contraction.LocalRingNonContractedDivisor
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 
 /-!

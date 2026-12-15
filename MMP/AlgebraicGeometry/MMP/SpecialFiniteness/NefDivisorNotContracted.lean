@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.def_voc_common_resolution
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_bcv_model_resolve_maps
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ResolveFinitelyManyMaps
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.Negativity.ProperBirational
 
 /-!

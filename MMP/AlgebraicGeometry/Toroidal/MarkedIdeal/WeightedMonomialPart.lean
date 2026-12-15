@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_marked_ideal
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
 
 /-!
 # The weighted monomial part of a marked ideal

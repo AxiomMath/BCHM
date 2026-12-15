@@ -4,7 +4,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
-public import MMP.Helpers.lem_bcv_linear_ample
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmpleLinearAux
 public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor
 

@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 
 /-!
 # Invariants of a graded slice

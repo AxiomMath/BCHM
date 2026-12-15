@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_restricted_center
-public import MMP.Formalized.lem_tzn1_cb_restricted_adapted_chart
-public import MMP.Formalized.lem_tzn1_cb_sections_chart
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
-import all MMP.Formalized.lem_tzn1_cb_sections_derivations
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealDerivation
 
 /-!
 # Ideals of sections of a centre restricted to a submanifold

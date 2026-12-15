@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 
 /-!
 # Families of birational maps covering a set of boundaries by log terminal models

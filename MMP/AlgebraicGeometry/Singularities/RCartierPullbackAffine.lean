@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 
 /-!
 # Affine families of `ℝ`-Cartier pull-backs and rational points of open conditions

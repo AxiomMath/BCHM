@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.def_tzn1_qt_face_ideal
-public import MMP.Formalized.lem_tzn1_cb_henselization_normal
-public import MMP.Formalized.lem_tzn1_cb_henselization_quotient
-public import MMP.Formalized.lem_tzn1_cb_boundary_faces
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.Toric.FaceIdeal
+public import MMP.RingTheory.Henselian.HenselizationNormalDomain
+public import MMP.RingTheory.Henselian.HenselizationQuotientResidueField
+public import MMP.AlgebraicGeometry.Toric.BoundaryPointFace
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
 # Branches of the model of a toroidal chart lie in the ideal of the face

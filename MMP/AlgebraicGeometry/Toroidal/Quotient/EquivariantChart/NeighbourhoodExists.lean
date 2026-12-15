@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_qt_chart_neighbourhood
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Helpers.lem_tzn1_log_smooth_boundary_codim_one
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Neighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.EtaleNeighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.BoundaryCodimOneAux
 
 /-!
 # Existence of equivariant chart neighbourhoods

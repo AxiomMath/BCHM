@@ -3,8 +3,8 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Negativity.ProperBirational
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Helpers.lem_bcv_linear_ample
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmpleLinearAux
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

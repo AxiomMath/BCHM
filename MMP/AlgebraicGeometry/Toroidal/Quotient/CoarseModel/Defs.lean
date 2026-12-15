@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_coarse_datum
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.CoarseDatum
 
 /-!
 # The log smooth coarse model of a coarse datum

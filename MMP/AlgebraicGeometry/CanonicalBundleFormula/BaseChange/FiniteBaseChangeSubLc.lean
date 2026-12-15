@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_cbf_generically_finite_log_discrepancy
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.GenericallyFiniteCrepantPullback
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

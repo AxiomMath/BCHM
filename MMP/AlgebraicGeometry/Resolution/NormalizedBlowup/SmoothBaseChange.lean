@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_lib_blowup_flat_base_change
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.Blowup.FlatBaseChangeCanonicalLift
 public import StacksFrontier.AlgebraicGeometry.Descent.EtaleLocal.Normal
 public import StacksFrontier.AlgebraicGeometry.Morphisms.SingularLocus.IrreducibleComponents
 

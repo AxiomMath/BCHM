@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tsr_tor_snc_product
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPairProdAux
 
 /-!
 Helpers of card `lem_tzn1_al_base_change_surjective`, copied by the card engine from its accepted proof file.

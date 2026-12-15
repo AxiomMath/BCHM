@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_bcv_scaling_rho_one_descent
-public import MMP.Formalized.lem_bcv_scaling_small_transport
-public import MMP.Formalized.lem_bcv_scaling_step_base_projective
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bcv_scaling_ray_contraction_extremal
+public import MMP.AlgebraicGeometry.MMP.Contraction.PicardNumberOneDescent
+public import MMP.AlgebraicGeometry.Divisor.Birational.SmallContractionTransport
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepTargetNormalProjective
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.MMP.Contraction.RayContractionExtremal
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.NefWeakModelStep
 
 /-!

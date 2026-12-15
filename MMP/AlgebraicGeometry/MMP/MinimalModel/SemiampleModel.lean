@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.def_voc_semiample
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
 
 /-!
 # Semiample models

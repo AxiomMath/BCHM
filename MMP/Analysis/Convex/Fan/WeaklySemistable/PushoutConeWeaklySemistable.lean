@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_ws_fibre_polytope
-public import MMP.Formalized.lem_tsr_ws_pushout_cone_is_cone
-public import MMP.Formalized.lem_tsr_ws_rays_among_generators
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Slices
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutConeSalient
+public import MMP.Analysis.Convex.RationalCone.RaysAmongGenerators
 
 /-!
 # The pushout cone of a weakly semistable cone is weakly semistable

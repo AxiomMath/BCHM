@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_plt
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.Singularities.Basic
-public import MMP.Formalized.lem_bqp_plt_on_resolution
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_poly_pullback_coefficient_affine
+public import MMP.AlgebraicGeometry.Singularities.Plt.TestedOnOneResolution
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PullbackCoefficientAffine
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy

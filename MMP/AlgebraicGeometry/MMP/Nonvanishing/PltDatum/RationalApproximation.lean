@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.def_bnv_plt_adjunction
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_bnv_plt_recurrent
-public import MMP.Formalized.lem_bnv_plt_family_ltm
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionBoundary
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Recurrent
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyLogTerminalModel
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_bpr_form_divisor
-public import MMP.Formalized.lem_bnv_agree_transitive
-public import MMP.Formalized.lem_bnv_plt_model_floor
-public import MMP.Formalized.lem_bnv_plt_transport_cartier
-public import MMP.Formalized.lem_bnv_plt_section_cartier
-public import MMP.Formalized.lem_bnv_plt_section_lift
-public import MMP.Formalized.lem_bnv_plt_section_restricted_section
-public import MMP.Formalized.lem_bnv_plt_section_transport_section
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearTransitive
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelFloorNormal
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.TransportCartier
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.CartierMultiples
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.SectionLift
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.RestrictedSection
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.TransportSection
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 
 /-!

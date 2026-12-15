@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_base_change_derivations
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.def_tzn1_or_differential_saturation
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialSaturation
 
 /-!
 # Differential saturation under smooth pullback and base change

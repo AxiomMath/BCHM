@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
 
 /-!
 Helpers of card `lem_tzn1_or_algebraization_general_etale_descent`, copied by the card engine from its accepted proof file.

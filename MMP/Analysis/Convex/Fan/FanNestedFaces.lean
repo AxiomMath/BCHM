@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_fan
+public import MMP.Analysis.Convex.Fan.Defs
 
 /-!
 # Nested cones of a fan

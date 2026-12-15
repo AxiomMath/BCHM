@@ -3,7 +3,7 @@ public import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 public import Mathlib.AlgebraicGeometry.PullbackCarrier
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_induced_fibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
 
 /-!
 # Dominance of the projection from the closure of the generic fibre

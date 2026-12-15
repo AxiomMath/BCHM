@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
 
 /-!
 # Reduced pullbacks of labelled sequences are labelled

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_lattice
-public import MMP.Formalized.def_tsr_ws_cone
-public import MMP.Formalized.def_tsr_ws_pushout_dual
+public import MMP.LinearAlgebra.LatticePairing
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutDual
 
 /-!
 # The pushout cone of a weakly semistable cone

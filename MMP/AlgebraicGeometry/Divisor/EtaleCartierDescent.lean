@@ -1,8 +1,8 @@
 module
 public import MMP.AlgebraicGeometry.Resolution.SmoothCentreBlowup
-public import MMP.Formalized.lem_tsr_lib_reflexive_normal
-public import MMP.Formalized.lem_tsr_etale_image_prime_divisor
-public import MMP.Formalized.lem_tsr_lib_flat_local_faithful
+public import MMP.RingTheory.ReflexiveNormalDomain
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PrimeDivisorImage
+public import MMP.RingTheory.LocalRing.FlatLocalFaithfullyFlat
 
 /-!
 # Étale descent of the Cartier property

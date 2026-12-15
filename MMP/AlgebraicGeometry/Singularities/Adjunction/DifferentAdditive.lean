@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
 
 /-!
 # Additivity of the different along `ℝ`-Cartier divisors

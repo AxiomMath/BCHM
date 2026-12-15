@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_qt_etale_local_rings
-public import MMP.Formalized.lem_tzn1_qt_model_branch_components
-public import MMP.Helpers.lem_tzn1_cb_henselization_etale
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationIso
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.BranchComponents
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijectiveAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
 # Branches along a strict smooth morphism

@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_cb_blowup_chart
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
-public import MMP.Formalized.lem_tzn1_or_monomial_chart_form
-public import MMP.Formalized.lem_tzn1_or_monomial_smooth_pullback
-import all MMP.Formalized.lem_tzn1_cb_log_smooth
-import all MMP.Formalized.lem_tzn1_or_monomial_chart_form
-import all MMP.Formalized.lem_tzn1_or_monomial_criterion
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.StalkValuationRing
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
 
 /-!
 # Monomial ideals along cobordant blow-ups

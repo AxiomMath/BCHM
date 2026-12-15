@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.def_voc_non_klt_centre
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
-public import MMP.Formalized.lem_bcv_divisor_lifts
-public import MMP.Formalized.lem_bcv_divisor_lifts_centre_image
-public import MMP.Formalized.lem_bcv_snc_lc_place
-public import MMP.Formalized.lem_bcv_snc_lc_place_nonempty
-public import MMP.Formalized.lem_bcv_snc_lc_place_stratum
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CrepantPullbackInvariance
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreImage
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlace
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlaceComponent
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlaceStratum
 
 /-!
 # Non-klt centres are images of strata

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_ak_normalization_in_field
+public import MMP.AlgebraicGeometry.Normalization.InField
 public import MMP.AlgebraicGeometry.Resolution.Surface.SncPointsCompletions
 import all MMP.AlgebraicGeometry.Resolution.Surface.SncPointsCompletions
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Normalization.RelativeNormal

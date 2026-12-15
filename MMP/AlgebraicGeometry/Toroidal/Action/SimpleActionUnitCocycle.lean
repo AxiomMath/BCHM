@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_good_chart
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_neighbourhood
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_unit_cocycle
-public import MMP.Formalized.lem_tzn1_qt_toroidal_etale
-import all MMP.Formalized.def_tzn1_qt_simple
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_neighbourhood
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_unit_cocycle
-import all MMP.Formalized.lem_tzn1_qt_toroidal_etale
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.RationalBaseFace
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.NeighbourhoodExists
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.UnitCocycle
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
+import all MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.NeighbourhoodExists
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.UnitCocycle
+import all MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
 
 /-!
 # A chart of a simple action with its unit cocycle

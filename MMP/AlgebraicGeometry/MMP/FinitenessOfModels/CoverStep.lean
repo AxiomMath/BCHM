@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfm_cover_property
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_bfm_trivial_cover_property
-public import MMP.Formalized.lem_bfm_cover_trivial
-public import MMP.Formalized.lem_bfm_cover_local
-public import MMP.Formalized.lem_bfm_polytope_compact
-public import MMP.Formalized.lem_bfm_rational_polytope_vertices
-public import MMP.Formalized.lem_bcv_model_pseff_closed
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.CoveringProperty
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.TrivialAdjointCoverProperty
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.TrivialAdjointCover
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LocalCover
+public import MMP.Analysis.Convex.Polyhedron.Compact
+public import MMP.Analysis.Convex.Polyhedron.Vertices
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffectiveClosed
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

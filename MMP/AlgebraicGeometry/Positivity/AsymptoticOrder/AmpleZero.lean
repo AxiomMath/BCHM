@@ -1,12 +1,12 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_nak_order_zero_off_centre
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderZeroOffSupport
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
-public import MMP.Formalized.lem_nak_effective_ample_avoiding
-public import MMP.Formalized.lem_nak_order_linear
+public import MMP.AlgebraicGeometry.Positivity.EffectiveAmpleAvoidingPoints
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderLinear
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 
 /-!

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nak_big_pullback
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_order_pullback_exceptional
-public import MMP.Formalized.lem_nak_pseff_pullback
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_sigma_big_perturbation
-public import MMP.Formalized.lem_nak_sigma_limit
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPullback
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.BirationalPullback
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Pullback
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderBigPerturbation
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderLimit
 
 /-!
 # Numerical orders under a birational pull-back

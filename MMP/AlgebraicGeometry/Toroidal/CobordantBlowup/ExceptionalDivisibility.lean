@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_admissible
-public import MMP.Formalized.def_tzn1_cb_blowup
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.AdmissibleCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
 
 /-!
 # Admissible ideals become divisible by the exceptional coordinate

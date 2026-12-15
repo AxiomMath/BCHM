@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_mk_marked_ideal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Defs
 
 /-!
 # Homogenization of marked ideals

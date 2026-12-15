@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_mmp_step
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_small_birational_map
-public import MMP.Formalized.lem_bcv_scaling_iso_codim_one_small
-public import MMP.Formalized.lem_bcv_scaling_morphism_birational_contraction
-public import MMP.Formalized.lem_bcv_scaling_small_iso_codim_one
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallBirationalMap
+public import MMP.AlgebraicGeometry.Morphisms.Birational.IsoInCodimOneSmall
+public import MMP.AlgebraicGeometry.MMP.Contraction.ProperBirationalContraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionsIsoInCodimOne
 
 /-!
 # A step of the minimal model program is a birational contraction

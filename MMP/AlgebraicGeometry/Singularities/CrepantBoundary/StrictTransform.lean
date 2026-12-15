@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.lem_bpr_pullback_coefficient_strict_transform
-public import MMP.Formalized.lem_bpr_strict_transform_local
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackStrictTransform
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformLocalRing
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 
 /-!

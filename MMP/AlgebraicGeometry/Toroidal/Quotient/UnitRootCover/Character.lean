@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_toric_monoid
+public import MMP.Algebra.Monoid.ToricMonoid
 public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!

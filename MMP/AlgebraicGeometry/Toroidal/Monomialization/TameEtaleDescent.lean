@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_or_etale_base_change
-public import MMP.Formalized.def_tzn1_or_tame
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.TameIdeal
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
 
 /-!
 # Tameness descends along étale base changes

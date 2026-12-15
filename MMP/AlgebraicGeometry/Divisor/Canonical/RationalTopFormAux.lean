@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 Helpers of card `lem_iit_canonical_divisor_form`, copied by the card engine from its accepted proof file.

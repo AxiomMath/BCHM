@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_model_torific_localization
-public import MMP.Formalized.lem_tzn1_qt_model_torific_components
-public import MMP.Formalized.lem_tzn1_qt_model_torific_coordinate_valuations
-public import MMP.Formalized.lem_tzn1_qt_model_torific_iterated_split
-public import MMP.Formalized.lem_tzn1_qt_model_torific_model_bridge
-import all MMP.Formalized.lem_tzn1_qt_model_torific_localization
-import all MMP.Formalized.lem_tzn1_qt_model_torific_components
-import all MMP.Formalized.lem_tzn1_qt_model_torific_model_bridge
-import all MMP.Formalized.lem_tzn1_qt_model_torific_strict_types
-import all MMP.Helpers.lem_tzn1_log_derivations_chart_rank
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.Localization
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ComponentsOffZeroLocus
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.CoordinateValuations
+public import MMP.AlgebraicGeometry.Toric.SplitFreeCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FreeCoordinatesFibreProduct
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.Localization
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ComponentsOffZeroLocus
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FreeCoordinatesFibreProduct
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.BiregularBoundaryComponents
+import all MMP.AlgebraicGeometry.Toroidal.Chart.RankAux
 
 /-!
 # Local toric models of the schemes `V ×_{𝔸^r} Spec k[P_μ]`

@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_stacks_normalization_in_extension
+public import MMP.AlgebraicGeometry.Normalization.FiniteFieldExtension
 
 /-!
 # Automorphisms of a field extension act on the normalization

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_cones_ample
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.AmpleModelBoundaries
 
 /-!
 # The closure of the set of boundaries with a given ample model

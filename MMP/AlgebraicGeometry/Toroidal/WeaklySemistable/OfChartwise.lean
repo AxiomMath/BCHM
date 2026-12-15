@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.lem_tsr_ws_equidimensional
-public import MMP.Formalized.lem_tsr_ws_reduced_fibres
-public import MMP.Formalized.lem_tzn2_stacks_reduced_fibres_open
-public import MMP.Formalized.lem_tzn2_ws_toroidal_embedding
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Equidimensional
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.ReducedFibres
+public import MMP.AlgebraicGeometry.Geometrically.ReducedFibresOpen
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.ToroidalEmbedding
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParametersCharZero
 
 /-!

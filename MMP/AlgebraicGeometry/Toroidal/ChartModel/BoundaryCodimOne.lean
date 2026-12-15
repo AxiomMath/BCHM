@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_affine_toric_boundary
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryDivisor
 public import Mathlib.AlgebraicGeometry.AffineSpace
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 

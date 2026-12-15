@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bpr_different_is_choice_free
-public import MMP.Formalized.lem_bpr_residue_exists
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentChoiceFree
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidueExists
 
 /-!
 # The different of a birational model pushes forward to the different

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bnv_kv_klt
-public import MMP.Formalized.lem_bnv_restriction_sequence
-public import MMP.Formalized.lem_nud_cohomology_dimension_bound
-public import MMP.Formalized.lem_bfd_big_ample_plus_effective_absolute
-public import MMP.Formalized.lem_bfd_ample_plus_effective_big_absolute
+public import MMP.AlgebraicGeometry.Vanishing.KawamataViehwegKltWeil
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.RestrictionCartierNear
+public import MMP.AlgebraicGeometry.Cohomology.LongExactDimensionBound
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffectiveAbsolute
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigAbsolute
 public import MMP.AlgebraicGeometry.Singularities.LocalGenerator
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforwardSections

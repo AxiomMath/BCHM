@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bfd_field_extension_orders
-public import MMP.Formalized.lem_bfd_norm_principal
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.Geometrically.BaseFieldExtensionOrders
+public import MMP.AlgebraicGeometry.GenericFibre.NormPrincipalDivisor
 
 /-!
 # Descent of an effective representative by norms

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_stein_field
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.GenericFibre.SteinField
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Projective.BaseChange
 
 /-!

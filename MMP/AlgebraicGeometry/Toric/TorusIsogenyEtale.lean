@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_lattice
-public import MMP.Formalized.def_tsr_toric_morphism
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.LinearAlgebra.LatticePairing
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
 import MMP.RingTheory.Etale.AddMonoidAlgebra
 
 /-!

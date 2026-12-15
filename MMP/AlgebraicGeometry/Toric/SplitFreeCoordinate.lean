@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_boundary_components
-public import MMP.Formalized.lem_tzn1_qt_toric_valuations
-public import MMP.Formalized.lem_tzn1_affine_toric_boundary
-public import MMP.Helpers.lem_tzn1_qt_toric_valuations
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponents
+public import MMP.AlgebraicGeometry.Toric.BoundaryValuations
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryDivisor
+public import MMP.AlgebraicGeometry.Toric.BoundaryValuationsAux
 
 /-!
 # Splitting off a free coordinate of a toric monoid

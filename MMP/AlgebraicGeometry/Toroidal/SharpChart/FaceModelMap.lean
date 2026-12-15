@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_or_sharp_chart_face_localization
-public import MMP.Formalized.lem_tzn1_or_sharp_chart_torus_absorption
-public import MMP.Formalized.lem_tzn1_or_sharp_chart_root_cover
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceLocalization
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.TorusAbsorption
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.UnitRootCover
 public import MMP.RingTheory.Etale.AddMonoidAlgebra
 
 /-!

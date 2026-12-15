@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.lem_tsr_tor_snc_local_equation
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Singularities.Snc.ComponentLocalEquation
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 public import MMP.AlgebraicGeometry.Resolution.MaximalOrderAttained
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParametersCharZero
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Formalized.def_tzn1_snc_base
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
 
 /-!
 # Existence of base charts

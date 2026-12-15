@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_bcv_rational_polytope_euclidean
-public import MMP.Formalized.lem_bcv_conv_orthant_hull
-public import MMP.Formalized.lem_bcv_conv_subspace_in_hyperplane
-public import MMP.Formalized.lem_bcv_dense
+public import MMP.Analysis.Convex.Polyhedron.RationalPolytope
+public import MMP.Analysis.Convex.Polyhedron.OrthantHull
+public import MMP.Analysis.Convex.Polyhedron.SubspaceInRationalHyperplane
+public import MMP.NumberTheory.DiophantineApproximation.DensePositiveMultiples
 
 /-!
 # Diophantine approximation by rational points of a rational polytope

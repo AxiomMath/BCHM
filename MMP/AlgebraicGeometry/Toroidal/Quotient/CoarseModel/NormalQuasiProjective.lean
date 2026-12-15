@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.lem_tzn1_qt_coarse_model_log_smooth
-public import MMP.Formalized.lem_tzn1_qt_coarse_model_projective
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_bmn_stacks_projective_over_qp
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Projective
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverQuasiProjective
 
 /-!
 # The log smooth coarse model is a normal quasi-projective variety

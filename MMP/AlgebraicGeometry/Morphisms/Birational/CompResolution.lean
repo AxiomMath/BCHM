@@ -1,7 +1,7 @@
 module
 
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Rational maps composed with dominant morphisms, and their resolutions

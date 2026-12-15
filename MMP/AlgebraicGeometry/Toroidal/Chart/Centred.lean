@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-public import MMP.Formalized.lem_tzn1_centred_chart_new_model
-public import MMP.Formalized.lem_tzn1_centred_chart_root_section
-public import MMP.Formalized.lem_tzn1_centred_chart_face_monoid
-public import MMP.Formalized.lem_tzn1_centred_chart_model_change
-public import MMP.Formalized.lem_tzn1_centred_chart_vanishing
-public import MMP.Helpers.lem_tzn1_or_sharp_chart_face_localization
-public import MMP.Helpers.lem_tzn1_qt_boundary_components
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_base_chart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+public import MMP.AlgebraicGeometry.Toroidal.Chart.FaceModel
+public import MMP.Algebra.Group.QuotientRootSection
+public import MMP.AlgebraicGeometry.Toric.FaceLocalization
+public import MMP.AlgebraicGeometry.Toroidal.Chart.EtaleModelChange
+public import MMP.AlgebraicGeometry.Toroidal.Chart.LogDerivationVanishing
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceLocalizationAux
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentsAux
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestriction
 
 /-!
 # Centred toroidal charts

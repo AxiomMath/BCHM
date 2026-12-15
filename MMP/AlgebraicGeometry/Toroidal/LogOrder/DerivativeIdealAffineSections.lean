@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
 
 /-!
 # Sections of derivative ideals over affine opens lying over an affine base

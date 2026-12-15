@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.lem_bpr_residue_library
-public import MMP.Formalized.lem_bpr_residue_pole_order
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoincare
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoleOrder
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
 public import MMP.AlgebraicGeometry.Singularities.PltDifferentCoefficients
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion

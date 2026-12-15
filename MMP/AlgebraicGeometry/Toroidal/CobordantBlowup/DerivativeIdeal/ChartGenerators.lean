@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_generation
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealGenerators
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartGeneration
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 # Generators of derivative ideals in a toroidal chart

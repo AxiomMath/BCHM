@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_toric_valuations
-public import MMP.Formalized.lem_tzn1_affine_toric_boundary
-public import MMP.Helpers.lem_tzn1_qt_monoid_split
-public import MMP.Helpers.lem_tzn1_qt_boundary_components
+public import MMP.AlgebraicGeometry.Toric.BoundaryValuations
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryDivisor
+public import MMP.AlgebraicGeometry.Toric.SplitFreeCoordinateAux
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentsAux
 
 /-!
 # Splitting off several free coordinates of a toric monoid

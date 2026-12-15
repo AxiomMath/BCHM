@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_toric_monoid_halfspaces
-public import MMP.Formalized.lem_tzn1_or_minkowski_weyl_polyhedra
-public import MMP.Helpers.lem_tzn1_or_face_splitting
+public import MMP.Algebra.Monoid.ToricMonoidHalfspaces
+public import MMP.Analysis.Convex.Polyhedron.MinkowskiWeylPolyhedron
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceGroupSplittingAux
 
 /-!
 # Fibres of an exact homomorphism over the saturated base lattice

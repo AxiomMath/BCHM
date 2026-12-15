@@ -1,7 +1,7 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
-public import MMP.Formalized.lem_bcv_model_nonpositive_discrepancy
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveContractionDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 

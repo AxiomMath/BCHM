@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_pushforward_step
-public import MMP.Formalized.lem_tzn1_al_pushforward_sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceStep
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceLabelled
 
 /-!
 # Pushforwards of cobordant sequences exist

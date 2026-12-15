@@ -2,9 +2,9 @@ module
 public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.def_tsr_ray
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.Analysis.Convex.RationalCone.Ray
 
 /-!
 # Multiplicity of a cone

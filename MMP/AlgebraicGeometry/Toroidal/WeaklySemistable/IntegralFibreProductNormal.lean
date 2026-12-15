@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.lem_tsr_weakly_semistable_fibre_product
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.IntegralFibreProduct
 
 /-!
 # Integral fibre products of weakly semistable morphisms are normal

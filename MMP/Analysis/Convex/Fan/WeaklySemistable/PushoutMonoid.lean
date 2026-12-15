@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.def_tsr_ws_pushout_lattice
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutLattice
 
 /-!
 # The pushout monoid of a weakly semistable cone

@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bpr_form_divisor
-public import MMP.Formalized.def_bpr_residue
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.def_voc_common_resolution
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 
 /-!

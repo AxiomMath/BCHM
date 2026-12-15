@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
 public import MMP.AlgebraicGeometry.Intersection.QCartierCurveProjection
 public import MMP.AlgebraicGeometry.Intersection.RCartierPresentation
 public import MMP.Algebra.BigOperators.EquivFin

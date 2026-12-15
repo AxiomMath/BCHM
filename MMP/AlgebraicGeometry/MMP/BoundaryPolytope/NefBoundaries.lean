@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_cones_lc
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 
 /-!

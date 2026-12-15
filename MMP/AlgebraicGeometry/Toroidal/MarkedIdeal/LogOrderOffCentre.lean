@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.lem_tzn1_or_log_order_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
 
 /-!
 # Logarithmic order on a cobordant blow-up away from its centre

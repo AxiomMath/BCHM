@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.def_msp_root_cover
-public import MMP.Formalized.def_tzn2_weakly_semistable
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
 
 /-!
 # Semistable root models of a klt-trivial fibration

@@ -1,17 +1,17 @@
 module
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.lem_bcv_model_resolve_maps
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_fixed_part_minimal
-public import MMP.Formalized.lem_bcv_model_numerically_trivial_pullbacks
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ResolveFinitelyManyMaps
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.AmpleModelFixedPartMinimal
+public import MMP.AlgebraicGeometry.Divisor.Birational.NumericallyTrivialPullbacks
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleContractedCurve
 public import MMP.AlgebraicGeometry.MMP.Contraction.CurveFactorization
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
-public import MMP.Formalized.lem_bcv_model_pullback_avoids
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
-public import MMP.Formalized.lem_bcv_stacks_proper_curve_projective
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackAvoidsComponents
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
+public import MMP.AlgebraicGeometry.Curves.ProperCurveProjective
 
 /-!
 # Uniqueness of ample models

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bpr_generic_fibre_dimension
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.GenericFibre.Dimension
 public import MMP.AlgebraicGeometry.Geometrically.NumericalDivisorClassesBaseChange
 
 /-!

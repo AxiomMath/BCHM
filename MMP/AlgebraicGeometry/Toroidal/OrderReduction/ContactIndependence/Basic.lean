@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.lem_tzn1_al_contact_independence_near_support
-public import MMP.Formalized.lem_tzn1_al_contact_independence_off_support
-public import MMP.Formalized.lem_tzn1_al_gluing_neighbourhood
-public import MMP.Formalized.lem_tzn1_al_contact_independence_local_equality
-public import MMP.Formalized.lem_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.NearSupport
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.OffSupport
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.GluingNeighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.LocalEquality
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceLabelled
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
 
 /-!
 # Independence of the maximal contact

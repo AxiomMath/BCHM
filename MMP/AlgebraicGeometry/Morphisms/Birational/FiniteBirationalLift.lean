@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_bsl_stacks_normalization_factor
+public import MMP.AlgebraicGeometry.Normalization.DominantFactorsThroughNormalization
 
 /-!
 # Lifting dominant morphisms from normal schemes through a finite birational morphism

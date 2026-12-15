@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.lem_cbf_generic_snc
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.Singularities.Snc.GenericRelativeSnc
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
-public import MMP.Formalized.lem_cbf_klt_trivial_sub_lc
-public import MMP.Formalized.lem_cbf_discriminant_q_divisor
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialSubLcGeneric
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.QDivisor
 public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
-import all MMP.Formalized.lem_cbf_klt_trivial_sub_lc
-import all MMP.Formalized.lem_cbf_discriminant_q_divisor
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialSubLcGeneric
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.QDivisor
 
 /-!
 # The log resolution and the generic locus of a klt-trivial fibration

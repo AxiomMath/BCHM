@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_model_boundary_contains_base
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.BoundaryContainsBase
 
 /-!
 # The boundary of a log smooth scheme contains the preimage of the base boundary

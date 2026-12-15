@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_horizontal_sections
-public import MMP.Formalized.def_cbf_vertical_minimum
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.HorizontalSections
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimum
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
-public import MMP.Formalized.lem_cbf_vertical_minimum_effective
-public import MMP.Formalized.lem_cbf_vertical_minimum_zero
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimumEffective
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimumCoeffZero
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
 

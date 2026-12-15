@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_msp_stacks_normalization_in_extension
+public import MMP.AlgebraicGeometry.Normalization.FiniteFieldExtension
 
 /-!
 # The root cover is finite

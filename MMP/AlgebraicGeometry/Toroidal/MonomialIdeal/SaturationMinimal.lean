@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
 
 /-!
 # The monomial saturation is the least monomial ideal containing an ideal

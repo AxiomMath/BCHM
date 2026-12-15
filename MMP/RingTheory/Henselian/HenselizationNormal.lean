@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_henselization_normal
+public import MMP.RingTheory.Henselian.HenselizationNormalDomain
 
 /-!
 # The henselization of a noetherian normal local domain

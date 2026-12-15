@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_mmp_step
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
-public import MMP.Formalized.lem_bcv_scaling_pushforward_linear_equivalence
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_scaling_step_birational_contraction
-public import MMP.Formalized.lem_bcv_scaling_step_prime_divisors
-public import MMP.Formalized.lem_bcv_scaling_step_projective
-public import MMP.Formalized.lem_bpr_augmented_base_locus_decomposition
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardRelativeLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepBirationalContraction
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPrimeDivisors
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepTargetProjective
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedDecomposition
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 

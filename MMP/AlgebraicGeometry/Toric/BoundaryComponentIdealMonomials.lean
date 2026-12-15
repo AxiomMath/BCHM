@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_affine_toric
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
 public import Mathlib.Order.CompletePartialOrder
 public import Mathlib.RingTheory.OrderOfVanishing.Basic
 

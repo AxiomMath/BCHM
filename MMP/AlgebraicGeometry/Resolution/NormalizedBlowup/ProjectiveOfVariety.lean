@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tsr_blow_projective_morphism
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Projective
 
 /-!
 # Normalized blow-ups of varieties are projective

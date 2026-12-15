@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_sections_compare
-public import MMP.Formalized.lem_tzn1_cb_sections_filtration
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealCompare
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealFiltration
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # Ideals of sections of a centre in polynomial variables

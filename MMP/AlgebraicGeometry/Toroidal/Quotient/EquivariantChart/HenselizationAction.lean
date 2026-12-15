@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_tzn1_qt_chart_neighbourhood
-public import MMP.Formalized.lem_tzn1_qt_toroidal_via_automorphisms
-public import MMP.Formalized.lem_tzn1_qt_model_branches
-public import MMP.Formalized.lem_tzn1_qt_henselization_cotangent
-public import MMP.Formalized.lem_tzn1_cb_monomial_nonzerodivisor
-public import MMP.Formalized.lem_tzn1_qt_toroidal_etale
-public import MMP.Helpers.lem_tzn1_cb_henselization_etale
-public import MMP.Helpers.lem_tzn1_qt_toroidal_etale
-import all MMP.Formalized.lem_tzn1_qt_toroidal_etale
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Neighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalActionIffAutomorphisms
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.BranchesInFaceIdeal
+public import MMP.RingTheory.Henselian.HenselizationCotangent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.HenselizationMonomialNeZero
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijectiveAux
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocalAux
+import all MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
 
 /-!
 # The action on the henselization at a fixed point of an equivariant chart neighbourhood

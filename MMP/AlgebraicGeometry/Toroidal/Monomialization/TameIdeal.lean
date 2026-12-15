@@ -3,7 +3,7 @@ public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Tame ideals on a log smooth scheme

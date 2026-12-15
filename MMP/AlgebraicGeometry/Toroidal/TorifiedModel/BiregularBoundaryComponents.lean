@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_strict_transform_component
-public import MMP.Formalized.lem_tzn1_cb_face_quotient
-public import MMP.Helpers.lem_tzn1_qt_monoid_split
-public import MMP.Helpers.lem_tzn1_qt_boundary_components
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.StrictTransformComponent
+public import MMP.AlgebraicGeometry.Toric.FaceIdealQuotient
+public import MMP.AlgebraicGeometry.Toric.SplitFreeCoordinateAux
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentsAux
 public import StacksCore.LinearAlgebra.Matrix.CommSemiring
 
 /-!

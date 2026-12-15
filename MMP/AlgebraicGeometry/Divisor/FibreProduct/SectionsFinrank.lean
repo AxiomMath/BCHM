@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_rank_one_product_mem
-public import MMP.Formalized.lem_msp_power_rank_one_product_pushforward_free
-public import MMP.Formalized.lem_msp_power_rank_one_product_sheaf_iso
-public import MMP.Formalized.lem_wpos_relative_kunneth
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.SectionsProduct
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.PushforwardLocallyFree
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.DivisorialSheafPullbackSum
+public import MMP.AlgebraicGeometry.Cohomology.RelativeKunnethDegreeZero
 
 /-!
 # The dimension of the sections on a fibre power

@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_nud_ci_dimension
-public import MMP.Formalized.lem_nud_ci_intersection
-public import MMP.Formalized.lem_nak_degree_integral
-public import MMP.Formalized.lem_km1b_intersection_number_curve_agrees
+public import MMP.AlgebraicGeometry.CompleteIntersection.Dimension
+public import MMP.AlgebraicGeometry.CompleteIntersection.IntersectionNumbers
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreeIntegral
+public import MMP.AlgebraicGeometry.Intersection.CurveIntersectionNumberDegree
 
 /-!
 # The degree on a complete-intersection curve is the hyperplane degree

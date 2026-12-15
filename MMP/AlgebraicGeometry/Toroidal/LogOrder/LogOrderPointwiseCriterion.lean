@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.lem_tzn1_mk_log_order_sum_affine_sections
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.DerivativeIdealAffineSections
 
 /-!
 # A pointwise criterion for the logarithmic order

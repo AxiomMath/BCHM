@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_eigensheaf
-public import MMP.Formalized.def_msp_power_root
-public import MMP.Formalized.lem_msp_eigen_rank_one
-public import MMP.Formalized.lem_msp_eigen_rank_one_stalk
-public import MMP.Formalized.lem_msp_power_rank_one_stalk
-public import MMP.Formalized.lem_msp_power_rank_one_generic_fibre
-public import MMP.Formalized.lem_msp_power_rank_one_eigenspaces
-public import MMP.Formalized.lem_msp_power_projective
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_relative_canonical
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RootFunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EigensheafRankOne
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EigensheafStalk
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Stalk
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.HorizontalEffectivityGenericFibre
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.SectionEigenspaces
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.NormalProjective
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalInvariance
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
 public import MMP.AlgebraicGeometry.Morphisms.NoetherianFibres
 
 /-!

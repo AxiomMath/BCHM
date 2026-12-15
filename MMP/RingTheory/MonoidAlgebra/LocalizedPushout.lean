@@ -5,7 +5,7 @@ public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change_chart_saturated_pushout
+public import MMP.Algebra.Monoid.SaturatedPushout
 
 /-!
 # The localized pushout algebra embeds in the group algebra

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.def_tzn1_relative_log_dimension
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback
-public import MMP.Formalized.lem_tzn1_al_slice_class
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.RelativeLogDimension
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.MarkedIdealRestriction
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
 
 /-!
 # Equivariant values on the stages of a smooth pullback

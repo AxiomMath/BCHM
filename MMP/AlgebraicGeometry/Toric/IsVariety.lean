@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 
 /-!
 # Affine toric varieties are varieties

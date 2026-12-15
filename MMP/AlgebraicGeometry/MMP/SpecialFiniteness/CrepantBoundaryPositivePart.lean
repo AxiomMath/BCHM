@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.lem_bpr_crepant_boundary_strict_transform
-public import MMP.Formalized.lem_bpr_noncontracted_strict_transform
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.StrictTransform
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NoncontractedStrictTransform
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 

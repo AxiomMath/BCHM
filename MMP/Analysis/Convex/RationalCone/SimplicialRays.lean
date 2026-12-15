@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.lem_tsr_res_simplicial_cone
-public import MMP.Formalized.lem_tsr_sub_face_generators
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.SimplicialCone
+public import MMP.Analysis.Convex.RationalCone.FaceGenerators
 
 /-!
 # Primitive ray generators of a cone on linearly independent lattice points

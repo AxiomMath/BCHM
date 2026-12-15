@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.def_tzn1_mk_weighted_monomial_part
-public import MMP.Formalized.def_tzn1_or_log_clean
-public import MMP.Formalized.lem_tzn1_or_log_clean_pullback_saturation
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPart
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogClean
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogCleanSaturationPullback
 
 /-!
 # Weighted monomial parts pull back along test morphisms

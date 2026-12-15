@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_descent_blowup_iso
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOfEqualSections
 
 /-!
 # Cobordant blow-ups depend only on their weighted ideals of sections

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.lem_tsr_smooth_cone_is_cone
-public import MMP.Formalized.lem_tsr_smooth_cone_ray_set
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.HullBasisSalient
+public import MMP.Analysis.Convex.RationalCone.HullBasisRays
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
 
 /-!
 # Toric divisors of a smooth affine toric variety

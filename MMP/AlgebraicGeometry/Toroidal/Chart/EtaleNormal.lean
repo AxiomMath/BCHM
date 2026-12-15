@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_toric_variety_normal
+public import MMP.AlgebraicGeometry.Toric.Normal
 
 /-!
 # Normality of schemes étale over a fibre product with an affine toric variety

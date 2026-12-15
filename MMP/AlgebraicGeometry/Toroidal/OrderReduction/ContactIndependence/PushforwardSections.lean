@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_sections_agree
-import all MMP.Formalized.lem_tzn1_al_pushforward_exists_sections_agree
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreSectionsAgree
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreSectionsAgree
 
 /-!
 # Equal ideals of sections of pushforwards of pairs

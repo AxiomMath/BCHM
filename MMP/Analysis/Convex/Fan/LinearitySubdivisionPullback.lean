@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_sub_cut_cone_dual
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
-public import MMP.Formalized.lem_tsr_sub_monoid_presentation
+public import MMP.Analysis.Convex.RationalCone.CutConeDual
+public import MMP.Analysis.Convex.Fan.LinearityCone
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidDualPresentation
 
 /-!
 # Pulling back a linearity subdivision along a lattice map

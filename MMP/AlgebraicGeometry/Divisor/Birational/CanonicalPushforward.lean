@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_bpr_form_divisor
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Formalized.lem_bcv_model_valuation_rings
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Morphisms.Birational.DivisorLocalRingImage
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormLocalRing
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 

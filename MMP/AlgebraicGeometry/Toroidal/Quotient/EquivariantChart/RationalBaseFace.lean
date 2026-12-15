@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_face_of_point
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_chart_transport
-public import MMP.Formalized.lem_tzn1_qt_drop_units
-public import MMP.Formalized.lem_tzn1_qt_localized_monoid
-public import MMP.Formalized.lem_tzn1_or_sharp_chart_base_chart
-import all MMP.Formalized.lem_tzn1_or_sharp_chart
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_base_chart
-import all MMP.Formalized.lem_tzn1_qt_localized_monoid
-import all MMP.Formalized.lem_tzn1_qt_drop_units
-import all MMP.Formalized.lem_tzn1_qt_drop_units_root_chart
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_root_cover
-import all MMP.Formalized.lem_tzn1_qt_drop_units_monoid
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_neighbourhood
+public import MMP.AlgebraicGeometry.Toric.FaceOfPoint
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.EtaleNeighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ChartTransport
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.DropUnitBaseCoordinates
+public import MMP.AlgebraicGeometry.Toric.LocalizationAtPoint
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestriction
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestriction
+import all MMP.AlgebraicGeometry.Toric.LocalizationAtPoint
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.DropUnitBaseCoordinates
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.RootChart
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.UnitRootCover
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.MonoidSplitting
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.NeighbourhoodExists
 
 /-!
 # Equivariant charts whose face at the point is rationally a base face

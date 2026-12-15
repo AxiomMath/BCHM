@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_very_general
+public import MMP.Topology.VeryGeneral
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 public import StacksFrontier.AlgebraicGeometry.Intersection.Projections.DualClosedPoints

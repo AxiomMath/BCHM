@@ -4,7 +4,7 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
-import MMP.Helpers.lem_iit_fixed_part_resolution
+import MMP.AlgebraicGeometry.Divisor.IitakaDimension.FixedPartResolutionAux
 import MMP.AlgebraicGeometry.Singularities.LogResolution.MoriComparison
 import MMP.AlgebraicGeometry.MMP.ExceptionalCodimension
 

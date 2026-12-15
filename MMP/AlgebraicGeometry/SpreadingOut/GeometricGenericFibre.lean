@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.AlgebraicGeometry.Resolution.CommonNormalModel
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
 
 /-!
 # Restriction of divisors to the geometric generic fibre

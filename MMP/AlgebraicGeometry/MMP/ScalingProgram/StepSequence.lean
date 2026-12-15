@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_scaling_mmp_step
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
 public import MMP.AlgebraicGeometry.MMP.Fourfold.DltProgram
 
 /-!

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_toric_face_boundary_preimage
-public import MMP.Formalized.lem_tsr_toric_point_face
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toric.Boundary.FacePreimage
+public import MMP.AlgebraicGeometry.Toric.PointClosedOrbit
 
 /-!
 # Toroidal charts centred on the closed orbit

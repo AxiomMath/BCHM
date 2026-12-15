@@ -1,27 +1,27 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_general_construction
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_or_balanced
-public import MMP.Formalized.def_tzn1_or_log_clean
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_al_clean_part_stable
-public import MMP.Formalized.lem_tzn1_al_equivariant_order_reduction
-public import MMP.Formalized.lem_tzn1_mk_balanced_transform
-public import MMP.Formalized.lem_tzn1_mk_balanced_admissible
-public import MMP.Formalized.lem_tzn1_mk_cleaning
-public import MMP.Formalized.lem_tzn1_mk_cleaning_admissible
-public import MMP.Formalized.lem_tzn1_or_saturation_inclusion
-public import MMP.Formalized.lem_tzn1_or_log_clean_pullback
-public import MMP.Formalized.lem_tzn1_or_log_clean_pullback_saturation
-public import MMP.Formalized.lem_tzn1_or_monomial_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-import all MMP.Formalized.lem_tzn1_al_order_reduction_descends
-import all MMP.Formalized.lem_tzn1_al_slices_exist
-import all MMP.Formalized.lem_tzn1_al_equivariant_order_reduction
-import all MMP.Formalized.lem_tzn1_mk_functorial_transform
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Balanced
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogClean
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.BalancedTransform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.AdmissibleCleanPart
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CleaningLogClean
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPartAdmissible
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialLeMonomialSaturation
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogCleanPullback
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogCleanSaturationPullback
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.OrderReduction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.OrderReduction
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
 
 /-!
 # Stages of `generalConstruction`

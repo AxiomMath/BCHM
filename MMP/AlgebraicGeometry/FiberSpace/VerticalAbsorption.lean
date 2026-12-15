@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_horizontal
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.FiberSpace.HorizontalPrimeDivisor
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
 public import MMP.AlgebraicGeometry.Divisor.Arithmetic
-public import MMP.Formalized.lem_bpr_stacks_ample_finite_affine
+public import MMP.AlgebraicGeometry.Positivity.Ample.AffineNonvanishingFinitePoints
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.MMP.Abundance.NumericalDimensionOnePencil
 public import MMP.AlgebraicGeometry.Divisor.LocalSectionDivisor

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bnv_agree_divisors
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearPushforward
 
 /-!
 # Agreement of birational contractions carries the strict transform

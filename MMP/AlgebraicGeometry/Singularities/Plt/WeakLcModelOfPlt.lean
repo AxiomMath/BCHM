@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bcv_scaling_centre_projective
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_model_nonpositive_discrepancy
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreExistsProper
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveContractionDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelComparison
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.DivisorOfFunctionFieldTransport

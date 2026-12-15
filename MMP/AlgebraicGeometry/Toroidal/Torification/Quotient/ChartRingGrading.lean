@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_stable_grading
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.StableAffineOpenGrading
 public import MMP.AlgebraicGeometry.Morphisms.VarietyFibreDimension
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Gradings on chart rings of diagonalizable group actions

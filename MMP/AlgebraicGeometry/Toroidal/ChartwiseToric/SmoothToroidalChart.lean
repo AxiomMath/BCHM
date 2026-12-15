@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_chartwise_toric
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Formalized.lem_tsr_res2_chartwise_codim_one
-public import MMP.Formalized.lem_tsr_res2_sub_cone_boundary
+public import MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.Defs
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.PreimageComponents
+public import MMP.AlgebraicGeometry.Toric.Boundary.Subcone
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
-public import MMP.Formalized.lem_tsr_lib_smooth_regular
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularStalk
 
 /-!
 # Chartwise toric morphisms give smooth toroidal charts

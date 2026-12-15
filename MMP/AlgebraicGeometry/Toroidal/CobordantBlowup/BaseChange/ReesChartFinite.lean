@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex
-public import MMP.Formalized.lem_tzn1_cb_rees_finite_type
-public import MMP.Formalized.lem_tzn1_cb_rees_integral_closure
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartVertex
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraFiniteType
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraIntegralClosure
 
 /-!
 # Finiteness of the chart homomorphism of the Rees model of a base change

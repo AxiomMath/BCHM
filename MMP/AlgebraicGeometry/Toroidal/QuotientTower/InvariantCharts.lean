@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.lem_tzn1_cb_simple_stabilizers
-public import MMP.Formalized.lem_tzn1_qt_orbits_closed
-public import MMP.Formalized.lem_tzn1_qt_semi_invariant_unit
-import all MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-import all MMP.Formalized.lem_tzn1_qt_torific_free
-import all MMP.Formalized.lem_tzn1_qt_submanifold_simple
-public import MMP.Formalized.lem_tsr_lib_closed_points
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleAction
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ClosedOrbits
+public import MMP.AlgebraicGeometry.DiagonalizableAction.SemiInvariantUnit
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealTrivialFreeLocus
+import all MMP.AlgebraicGeometry.Toroidal.Action.StableSubmanifoldSimple
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 
 /-!
 # The cobordant blow-up is covered by invariant charts

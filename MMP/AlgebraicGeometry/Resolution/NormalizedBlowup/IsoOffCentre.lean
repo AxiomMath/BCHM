@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_lib_blowup_basic
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyBasic
 public import MMP.AlgebraicGeometry.Morphisms.Birational.NormalizationFinite
 
 /-!

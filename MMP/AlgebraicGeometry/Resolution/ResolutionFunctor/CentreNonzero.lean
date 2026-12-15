@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_res2_resolution_functor
-public import MMP.Formalized.lem_tsr_lib_blowup_exceptional
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
+public import MMP.AlgebraicGeometry.Resolution.Blowup.ExceptionalArbitraryCentre
 
 /-!
 # The centres of a resolution functor have nonzero ideal sheaves

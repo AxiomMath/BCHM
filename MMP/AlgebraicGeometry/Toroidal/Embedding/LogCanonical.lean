@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_sing_boundary
-public import MMP.Formalized.def_tsr_toroidal_embedding
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.BoundaryDivisor
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.Defs
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyComparison
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Formalized.lem_tsr_sing_canonical_form
-public import MMP.Formalized.lem_tsr_sing_log_cartier
-public import MMP.Formalized.lem_tsr_sing_toroidal_form_bound
+public import MMP.AlgebraicGeometry.Divisor.Canonical.ExistsDivisorOfForm
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.LogCanonicalCartier
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.FormOrderBound
 
 /-!
 # Toroidal embeddings give log canonical pairs

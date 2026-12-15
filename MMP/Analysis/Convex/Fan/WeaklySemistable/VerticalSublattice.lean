@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_vertical_cone
-public import MMP.Formalized.def_tsr_ws_cone
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Vertical
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
 
 /-!
 # Vertical cones become weakly semistable on a sublattice

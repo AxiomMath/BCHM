@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bcv_div_ii
-public import MMP.Formalized.lem_bcv_flip_iii
-public import MMP.Formalized.lem_bcv_scaling_step_base_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContractionTargetQFactorial
+public import MMP.AlgebraicGeometry.MMP.Flip.FlipQFactorial
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepTargetNormalProjective
 
 /-!
 # `ℚ`-factoriality of the target of a step of the minimal model program

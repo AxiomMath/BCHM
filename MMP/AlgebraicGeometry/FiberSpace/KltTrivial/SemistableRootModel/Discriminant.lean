@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_model_boundary
-public import MMP.Formalized.def_msp_primes_over
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_cbf_lc_threshold
-public import MMP.Formalized.lem_msp_primes_over_finite
-public import MMP.Formalized.lem_msp_primes_over_nonempty
-public import MMP.Formalized.lem_msp_lct_on_model_discriminant_transfer
-public import MMP.Formalized.lem_msp_lct_on_model_upper_bound
-public import MMP.Formalized.lem_msp_lct_on_model_threshold_attained
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.CrepantBoundary
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOver
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOverFinite
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOverNonempty
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DiscriminantTransfer
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.LcThresholdUpperBound
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.LcThresholdAttained
 
 /-!
 # The discriminant on a semistable root model

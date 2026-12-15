@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_nak_hyperplane_degree
-public import MMP.Formalized.lem_nak_degree_linear_equivalence
-public import MMP.Formalized.lem_nak_degree_prime_positive
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_order_big_finite
-public import MMP.Formalized.lem_nak_order_representative_dominates
-public import MMP.Formalized.lem_nak_sigma_limit
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreeLinearEquivalence
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreePrimePositive
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.BigFinite
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RepresentativeBound
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderLimit
 
 /-!
 # The numerical order along a prime divisor is finite

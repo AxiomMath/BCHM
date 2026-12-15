@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_msp_components_over_prime
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
-public import MMP.Formalized.def_cbf_sub_lc_over
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
 
 /-!
 # Upper bound on log canonical thresholds over a prime divisor

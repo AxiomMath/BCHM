@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.lem_bcv_snc_lc_place_stratum
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlaceStratum
 
 /-!
 # Centres of divisors of non-positive log discrepancy on a log smooth pair

@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_torific_blowup
-public import MMP.Formalized.def_tzn1_qt_torific_set
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_slice
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_ideal
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_base_change
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_equivariance
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_points
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificBlowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificFamily
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceThroughClosedPoint
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceDataIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceDataBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceDataEquivariance
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceDataPoints
 
 /-!
 # Slice data for the torific blow-up at a closed point

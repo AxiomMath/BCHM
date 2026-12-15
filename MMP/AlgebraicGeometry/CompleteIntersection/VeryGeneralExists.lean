@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_nud_ci_dimension
-public import MMP.Formalized.lem_bfd_not_countable_union
-public import MMP.Formalized.lem_nud_stacks_associated_points_finite
+public import MMP.AlgebraicGeometry.CompleteIntersection.Dimension
+public import MMP.AlgebraicGeometry.Variety.NotCountableUnionClosed
+public import MMP.AlgebraicGeometry.Modules.AssociatedPointsFinite
 public import MMP.AlgebraicGeometry.Bertini.GeneralHyperplane
 public import MMP.AlgebraicGeometry.ProjectiveSpace.ProjComparison
 public import StacksFrontier.AlgebraicGeometry.FormalGeometry.CompletionProper.CanonicalTensorProperSupport

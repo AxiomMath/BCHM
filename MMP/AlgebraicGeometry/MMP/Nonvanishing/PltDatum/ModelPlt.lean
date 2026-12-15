@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bnv_log_smooth_plt
-public import MMP.Formalized.lem_bnv_negative_plt
-public import MMP.Formalized.lem_bnv_plt_family_negative
-public import MMP.Formalized.lem_bnv_plt_family_pair
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.LogSmoothPlt
+public import MMP.AlgebraicGeometry.Singularities.PltNegativeContractionImage
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyNegative
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyLogSmoothPair
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 
 /-!
 # Push-forwards of nearby plt boundaries to a log terminal model are plt

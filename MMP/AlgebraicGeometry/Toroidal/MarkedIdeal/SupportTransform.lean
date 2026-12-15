@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_mk_center_in_support
-public import MMP.Formalized.lem_tzn1_mk_log_order_off_center
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.AdmissibleCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SupportSubsetLogSupport
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.LogOrderOffCentre
 public import MMP.AlgebraicGeometry.Resolution.BirationalTransformTriple
 
 /-!

@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 
 /-!

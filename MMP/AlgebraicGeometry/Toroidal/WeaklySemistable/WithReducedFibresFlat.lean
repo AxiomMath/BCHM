@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.lem_tsr_ws_flat
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Flat
 
 /-!
 # Weakly semistable morphisms with reduced fibres are flat

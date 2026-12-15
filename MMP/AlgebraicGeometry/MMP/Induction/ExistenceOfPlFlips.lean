@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_pl_flip
+public import MMP.AlgebraicGeometry.MMP.Flip.PlFlip
 
 /-!
 # Existence of pl-flips

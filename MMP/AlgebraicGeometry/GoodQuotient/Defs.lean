@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
 
 /-!
 # Good quotients by diagonalizable group actions

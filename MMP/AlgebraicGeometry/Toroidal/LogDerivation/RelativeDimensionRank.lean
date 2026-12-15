@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-public import MMP.Formalized.lem_tzn1_log_derivations_etale
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_rank
-import all MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
-import all MMP.Formalized.lem_tzn1_log_derivations_chart
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_rank
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Rank
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+import all MMP.AlgebraicGeometry.Toroidal.Chart.Rank
 
 /-!
 # The relative logarithmic dimension is the fibre rank of the log derivations

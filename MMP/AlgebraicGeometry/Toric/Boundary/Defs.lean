@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toric_divisor
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Toric.Divisor.Defs
 
 /-!
 # The toric boundary of an affine toric variety

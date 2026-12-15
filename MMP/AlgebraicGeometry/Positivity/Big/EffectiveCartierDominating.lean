@@ -1,7 +1,7 @@
 module
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # An effective Cartier divisor dominating an `ℝ`-divisor

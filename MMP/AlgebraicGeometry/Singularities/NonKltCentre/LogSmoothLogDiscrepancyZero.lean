@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_smooth
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 public import MMP.AlgebraicGeometry.Singularities.SncLogDiscrepancyFormula
 

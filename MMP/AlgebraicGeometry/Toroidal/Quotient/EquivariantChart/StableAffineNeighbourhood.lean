@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_point_action
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.PointAction
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra

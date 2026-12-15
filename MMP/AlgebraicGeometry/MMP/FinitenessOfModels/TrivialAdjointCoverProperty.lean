@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_bfm_dimension
-public import MMP.Formalized.def_bfm_klt_polytope_datum
-public import MMP.Formalized.def_bfm_ltm_cover
-public import MMP.Formalized.def_voc_linear_equivalence_over
+public import MMP.Analysis.Convex.Polyhedron.AffineDimension
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.KltPolytopeDatum
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LogTerminalModelCover
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
 
 /-!
 # The covering property for polytopes through a trivial adjoint divisor

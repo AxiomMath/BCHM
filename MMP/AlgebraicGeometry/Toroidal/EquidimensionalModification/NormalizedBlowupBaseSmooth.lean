@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.lem_tsr_ak_base_points
-public import MMP.Formalized.lem_tsr_ak_toric_chart_coordinates
-public import MMP.Formalized.lem_tsr_lib_closed_points
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBasePoints
+public import MMP.AlgebraicGeometry.Toroidal.ToricChartEtaleCoordinates
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!

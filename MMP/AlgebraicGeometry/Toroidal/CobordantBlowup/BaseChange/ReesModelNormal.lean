@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.def_tzn1_cb_rees_algebra
-public import MMP.Formalized.def_tzn1_cb_vertex
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_blowup_exists
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_log_smooth_base_boundary
-public import MMP.Formalized.lem_tzn1_cb_rees_finite_type
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesVertexIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Exists
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.BaseBoundary
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraFiniteType
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
 
 /-!
 # The Rees-algebra model of a base-changed cobordant blow-up is normal and noetherian

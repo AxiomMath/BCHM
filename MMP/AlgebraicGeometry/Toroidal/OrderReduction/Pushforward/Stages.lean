@@ -1,27 +1,27 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_pullback
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_sections_agree
-public import MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
-public import MMP.Formalized.lem_tzn1_cb_strict_transform_blowup
-public import MMP.Formalized.lem_tzn1_cb_restricted_sections
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_torus_lifts
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-public import MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-import all MMP.Formalized.lem_tzn1_al_pushforward_exists_descent
-import all MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
-import all MMP.Formalized.lem_tzn1_cb_strict_transform_blowup
-import all MMP.Formalized.lem_tzn1_cb_torus_lifts
-import all MMP.Formalized.lem_tzn1_cb_center_base_change
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreExists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreSectionsAgree
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformBlowup
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TorusActionLift
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreEtaleDescent
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformBlowup
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TorusActionLift
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # The stages of the pushforward of a cobordant sequence

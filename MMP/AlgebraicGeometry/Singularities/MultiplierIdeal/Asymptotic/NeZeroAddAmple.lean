@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_asymptotic_multiplier_ideal
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_ami_asymptotic_computed
-public import MMP.Formalized.lem_ami_asymptotic_ideal_nonzero
-public import MMP.Formalized.lem_ami_big_q_effective
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nak_big_add_pseff
-public import MMP.Formalized.lem_nak_pseff_scale
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.IsIdealSheaf
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.NeZero
+public import MMP.AlgebraicGeometry.Positivity.BigQEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Smul
 
 /-!
 # Asymptotic multiplier ideals of `t D + A` are nonzero

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bnv_very_general_member
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralMember
 
 /-!
 # Intersections of sets containing a very general member

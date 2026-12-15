@@ -1,12 +1,12 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_voc_common_resolution
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
 public import MMP.AlgebraicGeometry.MMP.Basic
-public import MMP.Formalized.lem_bcv_model_strict_transform
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
-public import MMP.Formalized.lem_bpr_noncontracted_strict_transform
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NoncontractedStrictTransform
 public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Conductor.ExceptionalFamilyTriviality
 public import MMP.AlgebraicGeometry.Resolution.Principalization.ResolutionPrincipalization
@@ -16,7 +16,7 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.Basic
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
 public import MMP.AlgebraicGeometry.Morphisms.Birational.InverseCompHom
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # A smooth common resolution along a non-contracted prime divisor

@@ -3,7 +3,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.ProjectiveBundle.VectorBundles
 public import MMP.AlgebraicGeometry.Cohomology.ProjectionFormulaVectorBundle
-public import MMP.Formalized.lem_wpos_stacks_flat_base_change
+public import MMP.AlgebraicGeometry.Cohomology.FlatBaseChangeHigherDirectImage
 public import MMP.AlgebraicGeometry.Vanishing.KltLogResolutionDirectImage
 
 /-!

@@ -2,7 +2,7 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_lib_normal_components
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
 
 /-!
 # An affine variety neighbourhood on which two étale maps restrict

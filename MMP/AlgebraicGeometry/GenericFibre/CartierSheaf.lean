@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
-public import MMP.Formalized.lem_bpr_generic_fibre_coefficients
+public import MMP.AlgebraicGeometry.GenericFibre.Coefficients
 
 /-!
 # The divisorial sheaf of the restriction of a Cartier divisor to the generic fibre

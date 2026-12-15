@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_ami_nadel_vanishing
-public import MMP.Formalized.lem_nud_ci_sections_bound
+public import MMP.AlgebraicGeometry.Vanishing.NadelAsymptotic
+public import MMP.AlgebraicGeometry.CompleteIntersection.SectionsBound
 public import MMP.AlgebraicGeometry.Positivity.SemiampleSections
 public import MMP.AlgebraicGeometry.Divisor.SmallAffineMovingDivisors
 import all MMP.AlgebraicGeometry.Divisor.DivisorialSheafCoherent
-import all MMP.Formalized.lem_ami_nadel_divisor
-import all MMP.Formalized.lem_ami_nadel_vanishing
+import all MMP.AlgebraicGeometry.Vanishing.NadelRealDivisor
+import all MMP.AlgebraicGeometry.Vanishing.NadelAsymptotic
 
 /-!
 # Nadel vanishing for twists of `𝒥(‖L‖) ⊗ 𝒪_X(K_X + M)`

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_form_divisor
-public import MMP.Formalized.lem_tsr_toric_form_stalks
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.TopFormDivisor
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.SmoothLocusStalks
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.DeRham.RationalForms.OpenSubscheme
 

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_monoid_ray_description
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
-public import MMP.Formalized.lem_tsr_ws_psi_pairing
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidRays
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponentRay
 
 /-!
 # The boundary of a weakly semistable cone is cut out by the boundary monomial

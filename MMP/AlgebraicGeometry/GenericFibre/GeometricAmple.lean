@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Divisor.OrderFieldExtension
-public import MMP.Formalized.lem_bpr_generic_fibre_ample
-public import MMP.Formalized.lem_nak_pullback_principal
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
-public import MMP.Formalized.lem_bfd_stein_field
+public import MMP.AlgebraicGeometry.GenericFibre.Ample
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 
 /-!

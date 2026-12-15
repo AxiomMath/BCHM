@@ -5,13 +5,13 @@ public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 import MMP.AlgebraicGeometry.Divisor.DivisorialSheafQuasicoherent
-import MMP.Helpers.lem_tzn1_cb_branches_monomial
-import MMP.Helpers.lem_voc_sections_non_positive
-import MMP.Formalized.lem_cbf_sections_exceptional
+import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+import MMP.AlgebraicGeometry.CanonicalBundleFormula.SectionsAddExceptional
 import MMP.AlgebraicGeometry.Singularities.Surface.LogDiscrepancyVector
 import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 import MMP.AlgebraicGeometry.Resolution.Principalization.ResolutionPrincipalization
-import MMP.Formalized.lem_bfd_projective_over_projective
+import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 import MMP.AlgebraicGeometry.Positivity.SemiampleDescent
 

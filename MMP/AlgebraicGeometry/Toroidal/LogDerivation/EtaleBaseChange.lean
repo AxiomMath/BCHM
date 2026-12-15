@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
 public import MMP.AlgebraicGeometry.Morphisms.Etale.OverField
-import all MMP.Formalized.lem_tzn1_etale_derivations
+import all MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
 public import StacksFrontier.AlgebraicGeometry.MoreMorphisms.PerfectMorphism.Flat
 
 /-!

@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_crepant_boundary
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!

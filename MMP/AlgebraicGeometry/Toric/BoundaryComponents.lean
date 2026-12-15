@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-public import MMP.Formalized.lem_tzn1_cb_face_quotient
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+public import MMP.AlgebraicGeometry.Toric.FaceIdealQuotient
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import Mathlib.Order.CompletePartialOrder

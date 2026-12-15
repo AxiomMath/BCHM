@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
-import all MMP.Formalized.lem_tzn1_mk_homogenization_equivalent
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizationEquivalent
 
 /-!
 # The coefficient ideal is trivial off the support

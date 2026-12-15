@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.SncLogDiscrepancyFormula
-public import MMP.Formalized.lem_bcv_divisor_lifts
-public import MMP.Formalized.lem_bcv_divisor_lifts_centre_image
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CrepantPullbackInvariance
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreImage
 
 /-!
 # Purely log terminal singularities are tested on one log resolution

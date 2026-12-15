@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_qt_drop_units
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_equivariance
-public import MMP.Formalized.lem_tzn1_qt_model_toroidal
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_base_chart
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_cyclic_fixed
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_cyclic_subgroup
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_finite_type
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_reindex
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_restricted_action
-public import MMP.Formalized.lem_tzn1_qt_toroidal_etale
-public import MMP.Formalized.lem_tzn1_qt_toroidal_via_automorphisms
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.DropUnitBaseCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.EquivarianceOnPoints
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.ToroidalAction
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.BaseChartRestrict
+public import MMP.AlgebraicGeometry.DiagonalizableAction.CyclicSubgroupFixedPoint
+public import MMP.AlgebraicGeometry.DiagonalizableAction.CyclicSubgroupOfPoint
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.FiniteType
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.ChartModelReindex
+public import MMP.AlgebraicGeometry.DiagonalizableAction.RestrictedAction
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalActionIffAutomorphisms
 
 /-!
 # Elements fixing a point of a graded chart model are toroidal there

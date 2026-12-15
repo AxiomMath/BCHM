@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-import all MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
 
 /-!
 # The descended cobordant blow-up pulls back to the next stage

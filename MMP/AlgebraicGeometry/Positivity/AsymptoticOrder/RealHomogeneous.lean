@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_big_scale
-public import MMP.Formalized.lem_nak_order_big_finite
-public import MMP.Formalized.lem_nak_order_linear
-public import MMP.Formalized.lem_nak_order_rational_homogeneous
-public import MMP.Formalized.lem_nak_order_real_representative
-public import MMP.Formalized.lem_nak_order_subadditive
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Positivity.Big.BigSmul
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.BigFinite
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderLinear
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RationalHomogeneous
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RealRepresentativeBound
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Subadditive
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 

@@ -3,7 +3,7 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
-public import MMP.Helpers.lem_wpos_mumford_step_vanishing
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.MumfordStepVanishingAux
 public import MMP.AlgebraicGeometry.Cohomology.ProperCoherentSections
 
 /-!

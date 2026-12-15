@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_cb_simple_action
-public import MMP.Formalized.lem_tzn1_cb_blowup_branches_fixed
-public import MMP.Formalized.lem_tzn1_cb_finite_stabilizers
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BranchesFixed
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.FiniteStabilizers
 
 /-!
 # Cobordant sequences carry simple actions

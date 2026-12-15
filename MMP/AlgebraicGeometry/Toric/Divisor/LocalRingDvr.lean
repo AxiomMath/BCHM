@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tsr_monomial_valuation_is_valuation
-public import MMP.Formalized.lem_tsr_monomial_valuation_monomial
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_toric_divisor_local_ring
-public import MMP.Formalized.lem_tsr_toric_orbit_ideal_prime
-public import MMP.Formalized.lem_tsr_toric_variety_function_field
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationHom
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationSingle
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.AlgebraicGeometry.Toric.Divisor.LocalRing
+public import MMP.AlgebraicGeometry.Toric.OrbitIdealPrime
+public import MMP.AlgebraicGeometry.Toric.FunctionField
 
 /-!
 # The local ring of an affine toric variety at a toric divisor is a DVR

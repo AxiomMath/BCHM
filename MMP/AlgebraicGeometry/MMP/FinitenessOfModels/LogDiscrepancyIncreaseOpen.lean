@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
 public import MMP.AlgebraicGeometry.Morphisms.Birational.Representatives
-public import MMP.Formalized.lem_bcv_log_discrepancy_segment
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancySegment
 
 /-!
 # The strict increase of log discrepancies under a birational contraction is an open condition

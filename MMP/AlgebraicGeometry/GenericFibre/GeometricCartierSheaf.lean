@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.lem_bpr_generic_fibre_cartier
-public import MMP.Formalized.lem_bpr_generic_fibre_cartier_sheaf
-public import MMP.Formalized.lem_bfd_field_extension_orders
-public import MMP.Formalized.lem_bfd_stein_field
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.GenericFibre.Cartier
+public import MMP.AlgebraicGeometry.GenericFibre.CartierSheaf
+public import MMP.AlgebraicGeometry.Geometrically.BaseFieldExtensionOrders
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
 
 /-!
 # The divisorial sheaf of a Cartier divisor restricted to the geometric generic fibre

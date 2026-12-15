@@ -2,7 +2,7 @@ module
 public import Mathlib.Geometry.Convex.Cone.Pointed
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # Product cones

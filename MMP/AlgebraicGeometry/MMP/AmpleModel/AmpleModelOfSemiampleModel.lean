@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_semiample_model
-public import MMP.Formalized.lem_bcv_model_ample_criterion
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_bcv_model_exceptional_fixed
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.SemiampleModel
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.AmpleModelOneResolution
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalEffectiveFixed
 
 /-!
 # Ample models from semiample models

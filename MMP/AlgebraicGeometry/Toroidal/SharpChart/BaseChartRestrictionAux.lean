@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tsr_snc_chart_exists
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
 
 /-!
 Helpers of card `lem_tzn1_or_sharp_chart_base_chart`, copied by the card engine from its accepted proof file.

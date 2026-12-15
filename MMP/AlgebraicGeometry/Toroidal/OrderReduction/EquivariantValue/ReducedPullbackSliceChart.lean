@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_cb_sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
 public import StacksFrontier.AlgebraicGeometry.FunctorsAndMorphisms.IntegralTransformQcoh.SourceChangeComp
 public import StacksFrontier.AlgebraicGeometry.MoreMorphisms.PseudoCoherentThree.DerivedChowFourierMukai
 public import StacksFrontier.AlgebraicGeometry.Topologies.ExtendingFunctorsSheaf.OpenSubobjects

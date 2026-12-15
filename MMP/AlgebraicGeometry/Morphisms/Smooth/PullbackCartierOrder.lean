@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.Pullback
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_uniformizer
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackGenericPointMaximalIdeal
 
 /-!
 # Orders of Cartier divisors under smooth pull-back

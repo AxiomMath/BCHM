@@ -1,15 +1,15 @@
 module
-public import MMP.Formalized.def_bcv_scaling_sequence_composite
-public import MMP.Formalized.def_voc_mmp_with_scaling
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bcv_scaling_one_step_dlt
-public import MMP.Formalized.lem_bsl_scaling_step_nef
-public import MMP.Formalized.lem_bsl_scaling_step_monotone
-public import MMP.Formalized.lem_bcv_model_dlt_lc
-public import MMP.Formalized.lem_bcv_lc_lower
-public import MMP.Formalized.lem_bcv_enough_iii
-public import MMP.Formalized.lem_bcv_model_composition_contraction
-public import MMP.Formalized.lem_bcv_model_composition_pushforward
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceComposite
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.MMPWithScaling
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPreservesDlt
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.ScaledAdjointNef
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.ScaledLogDiscrepancyMonotone
+public import MMP.AlgebraicGeometry.Singularities.Dlt.DltLogCanonical
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LcBoundaryLowering
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveOfLogDiscrepancy
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionComp
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp
 
 /-!

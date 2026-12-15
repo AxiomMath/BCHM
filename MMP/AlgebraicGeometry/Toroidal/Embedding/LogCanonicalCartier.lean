@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tsr_sing_chart_boundary
-public import MMP.Formalized.lem_tsr_etale_canonical
-public import MMP.Formalized.lem_tsr_tor_etale_cartier_descent
-public import MMP.Formalized.lem_tsr_toric_canonical
-public import MMP.Formalized.lem_tsr_etale_pullback_form_nonzero
-public import MMP.Formalized.lem_tsr_torus_complement
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.ChartBoundaryCoefficients
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PluricanonicalFormOrder
+public import MMP.AlgebraicGeometry.Divisor.EtaleCartierDescent
+public import MMP.AlgebraicGeometry.Toric.Canonical.CanonicalDivisor
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PluricanonicalFormPullbackNeZero
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
 public import MMP.AlgebraicGeometry.Toric.ULiftLattice
 
 /-!

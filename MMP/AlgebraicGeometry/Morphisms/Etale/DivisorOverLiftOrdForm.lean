@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_etale_canonical
-public import MMP.Formalized.lem_tsr_lib_etale_open
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PluricanonicalFormOrder
+public import MMP.AlgebraicGeometry.Morphisms.Flat.IsOpenMap
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.LinEquiv
 
 /-!

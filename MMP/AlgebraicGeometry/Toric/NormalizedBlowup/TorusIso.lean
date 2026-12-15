@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_lib_blowup_basic
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyBasic
 public import MMP.AlgebraicGeometry.Morphisms.Birational.NormalizationFinite
 
 /-!

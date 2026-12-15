@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_section_ring
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.SectionRing
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Basic
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-public import MMP.Formalized.lem_iit_smooth_snc_klt
+public import MMP.AlgebraicGeometry.Singularities.Snc.KltOfCoeffLtOne
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
-public import MMP.Formalized.thm_iit_klt_ring_fg
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.KltLogCanonicalRingFG
 
 /-!
 # Finite generation of the canonical ring

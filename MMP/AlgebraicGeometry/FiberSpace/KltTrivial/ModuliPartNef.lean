@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_msp_root_model_over_model
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModelExists
 
 /-!
 # The moduli part is nef on a smooth model of the base

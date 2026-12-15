@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Morphisms.DominantMorphismRestrict
 

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_general_construction
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_mk_functorial_monomial
-public import MMP.Formalized.lem_tzn1_or_log_clean_pullback_saturation
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPartTestPullback
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogCleanSaturationPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
 
 /-!
 # Pullback of the first step of `generalConstruction` along test morphisms

@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_descent_centre
-public import MMP.Formalized.lem_tzn1_al_descent_equal_through
-public import MMP.Formalized.lem_tzn1_al_descent_extend
-public import MMP.Formalized.lem_tzn1_al_descent_next_stage
-public import MMP.Formalized.lem_tzn1_al_descent_no_delete
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.StableCentre
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.EqualThrough
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.KeptStep
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.NextStage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothSurjective
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # Étale descent of a labelled cobordant sequence together with its overlaps

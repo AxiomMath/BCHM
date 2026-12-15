@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_multiplicity
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
+public import MMP.Analysis.Convex.RationalCone.Multiplicity
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
 public import Mathlib.Algebra.Order.Ring.Star
 public import Mathlib.Algebra.Order.Star.Int
 public import Mathlib.Geometry.Convex.Cone.Simplicial

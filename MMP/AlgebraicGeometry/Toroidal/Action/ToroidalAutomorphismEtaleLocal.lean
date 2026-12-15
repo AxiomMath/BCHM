@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-public import MMP.Formalized.lem_tzn1_qt_etale_local_rings
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-import all MMP.Formalized.def_tzn1_qt_toroidal_automorphism
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationIso
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+import all MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
 
 /-!
 # Toroidality of automorphisms is étale local

@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_qt_drop_units_boundary
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.BoundaryAux
 
 /-!
 Helpers of card `lem_tzn1_qt_torific_slice_data_equivariance`, copied by the card engine from its accepted proof file.

@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_cover
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_relative_log_dimension
-public import MMP.Formalized.lem_tzn1_al_etale_class
-public import MMP.Formalized.lem_tzn1_al_coefficient_class
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
-import all MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductCover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.RelativeLogDimension
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.EtalePullbackClass
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
 
 /-!
 # The coproduct of a maximal contact datum is a maximal contact

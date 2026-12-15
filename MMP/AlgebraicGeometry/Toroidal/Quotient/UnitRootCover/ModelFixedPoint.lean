@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
 
 /-!
 # Fixed points of diagonalizable group actions on toroidal models

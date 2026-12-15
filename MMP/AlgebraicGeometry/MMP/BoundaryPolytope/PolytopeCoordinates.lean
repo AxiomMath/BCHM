@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_poly_enlarge
-public import MMP.Formalized.lem_bcv_polytopal_translate
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.EnlargeCoordinates
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalPolytopeTranslate
 
 /-!
 # Coordinates for the polytope of log canonical boundaries

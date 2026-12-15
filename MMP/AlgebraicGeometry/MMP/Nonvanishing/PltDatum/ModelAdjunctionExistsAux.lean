@@ -4,7 +4,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FunctionFieldBijection
 
 /-!

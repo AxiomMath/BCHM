@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.lem_bcv_model_resolve_maps
-public import MMP.Formalized.lem_bcv_model_exceptional_trivial
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_pushforward_linear_equivalence
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ResolveFinitelyManyMaps
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalNumericallyTrivial
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 
 /-!
 # One resolution suffices for an ample model

@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Helpers.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 
 /-!
 Helpers of card `lem_bmn_qp_ltm`, copied by the card engine from its accepted proof file.

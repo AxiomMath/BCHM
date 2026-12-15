@@ -4,8 +4,8 @@ public import MMP.AlgebraicGeometry.Singularities.PltTerminalRestriction
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.DivisorialValuationFiniteRestriction
-public import MMP.Formalized.lem_cbf_divisorial_valuation_model
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
+public import MMP.AlgebraicGeometry.FunctionField.DivisorialValuationModel
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
 
 /-!
 # Log discrepancies along generically finite crepant pull-backs

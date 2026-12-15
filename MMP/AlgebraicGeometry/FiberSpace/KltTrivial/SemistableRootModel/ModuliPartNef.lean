@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_moduli_integral
-public import MMP.Formalized.lem_msp_power_eigensheaf
-public import MMP.Formalized.lem_msp_power_generation
-public import MMP.Formalized.lem_msp_nef_of_generated_powers
-public import MMP.Formalized.lem_bqp_stacks_serre_generation
-public import MMP.Helpers.thm_bfd_real_basepoint_free
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.ModuliPartCartier
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.ModuliPartPowers
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.GlobalGeneration
+public import MMP.AlgebraicGeometry.Positivity.Ample.NefOfGloballyGeneratedMultiples
+public import MMP.AlgebraicGeometry.Positivity.SerreGlobalGeneration
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.RealBasepointFreeAux
 public import MMP.AlgebraicGeometry.MMP.Fourfold.AffineBaseRegularGeneration
-public import MMP.Formalized.lem_msp_model_dominant
-public import MMP.Formalized.lem_msp_model_dominant_root_cover
-public import MMP.Formalized.lem_msp_root_cover_finite
-public import MMP.Formalized.lem_msp_power_projective
-public import MMP.Formalized.lem_msp_eigen_rank_one_regular_form
-import all MMP.Formalized.lem_msp_horizontal_boundary
-import all MMP.Formalized.lem_msp_eigen_rank_one_regular_form
-import all MMP.Formalized.lem_msp_power_eigensheaf
-import all MMP.Formalized.lem_msp_power_rank_one
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatesTotalSpace
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatesRootCover
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Finite
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.NormalProjective
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EffectiveFunctionRegularForm
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EffectiveFunctionRegularForm
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.ModuliPartPowers
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.RankOne
 
 /-!
 # The moduli part on a semistable root model is nef

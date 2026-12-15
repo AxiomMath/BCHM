@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.def_msp_power_pullback
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.DivisorPullback
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
-public import MMP.Formalized.lem_msp_power_canonical_relative_form
-public import MMP.Formalized.lem_msp_power_canonical_local_form
-public import MMP.Formalized.lem_msp_power_canonical_local_coefficients
-public import MMP.Formalized.lem_msp_power_codim_one
-import all MMP.Formalized.lem_msp_power_canonical_relative_form
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.RelativeCanonicalLocalForm
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerLocalTopForm
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerCanonicalCoefficients
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerSmoothInCodimOne
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.RelativeCanonicalLocalForm
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.SurfaceContractionNullFace
 public import MMP.AlgebraicGeometry.Vanishing.CoveringTrick
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding

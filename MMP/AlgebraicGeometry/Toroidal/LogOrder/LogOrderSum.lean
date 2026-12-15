@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_or_log_order
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
 
 /-!
 # The logarithmic order of a sum of ideal sheaves

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_ws_flat
-public import MMP.Formalized.lem_tsr_lib_variety_dimension_formula
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Flat
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionFormula
 
 /-!
 # Weakly semistable morphisms are equidimensional

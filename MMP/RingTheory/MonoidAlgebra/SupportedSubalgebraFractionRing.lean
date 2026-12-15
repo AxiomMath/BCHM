@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 
 /-!
 # The fraction field of a semigroup algebra

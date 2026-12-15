@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.lem_tzn1_cb_flem
-public import MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Formalized.lem_tzn1_mk_log_derivations_coherent
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-public import MMP.Helpers.lem_tzn1_etale_derivations
-public import MMP.Helpers.lem_tzn1_mk_derivative_ideal_coherent
-import all MMP.Formalized.lem_tzn1_cb_flem
-import all MMP.Formalized.lem_tzn1_mk_derivative_ideal_coherent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.AdmissibleCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Coherent
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionAux
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealCoherentAux
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ControlledTransform
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealCoherent
 
 /-!
 # Maximal contact is preserved by cobordant blow-ups

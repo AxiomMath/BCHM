@@ -3,7 +3,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Twisting subsheaves of rational functions by Cartier divisors

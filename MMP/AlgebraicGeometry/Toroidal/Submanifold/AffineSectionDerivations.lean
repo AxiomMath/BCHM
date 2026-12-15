@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_log_derivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
 
 /-!
 # Derivations of the structure sheaf of an affine scheme

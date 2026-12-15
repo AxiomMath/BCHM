@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.lem_tsr_toric_prime_contains_divisor
-public import MMP.Formalized.lem_tsr_cone_ray_generator
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeContainsToricDivisor
+public import MMP.Analysis.Convex.RationalCone.PrimitiveRayGenerator
 
 /-!
 # The toric boundary is cut out by an interior monomial

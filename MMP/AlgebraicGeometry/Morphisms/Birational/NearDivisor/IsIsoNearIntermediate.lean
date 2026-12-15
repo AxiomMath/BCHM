@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_valuation
-public import MMP.Formalized.lem_bsl_iso_near_compose
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.NonIsoNearPersists
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.IsIsoNearComp
 
 /-!
 # A composite which is an isomorphism near a divisor has isomorphic steps near it

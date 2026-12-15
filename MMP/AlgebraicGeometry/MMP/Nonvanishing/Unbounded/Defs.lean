@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_r_linear_equivalence
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 

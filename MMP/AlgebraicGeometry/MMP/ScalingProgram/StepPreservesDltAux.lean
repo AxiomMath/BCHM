@@ -5,7 +5,7 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.DivisorOfFunctionFieldTransport
 public import MMP.AlgebraicGeometry.Singularities.Snc.RestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelComparison
 
 /-!

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_cb_pushforward_restricts
-public import MMP.Formalized.lem_tzn1_al_descent_blowup_iso
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Helpers.lem_tzn1_qt_model_torific_reduction
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforwardStrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOfEqualSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.DirectSumReductionAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
 
 /-!
 # The strict transform in the blow-up along a pushforward

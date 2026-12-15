@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
 public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary
 import all MMP.AlgebraicGeometry.Singularities.CrepantBoundary
-public import MMP.Formalized.lem_nak_order_linear
-public import MMP.Formalized.lem_nak_order_nonneg
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_representatives_pullback
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderLinear
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderNonneg
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RationalLinearSystemPullback
 
 /-!
 # Asymptotic orders under a birational pull-back

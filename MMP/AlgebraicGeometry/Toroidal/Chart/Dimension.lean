@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_etale_dominant_same_dimension
-public import MMP.Formalized.lem_tsr_toric_variety_dimension
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DominantSameDimension
+public import MMP.AlgebraicGeometry.Toric.Dimension
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Smooth.DifferentialsRank
 public import StacksFrontier.AlgebraicGeometry.Picard.HilbertSchemeSmoothness
 

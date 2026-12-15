@@ -2,14 +2,14 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.lem_bnv_plt_dlt
-public import MMP.Formalized.lem_bcv_add_divisor_avoiding_centres
-public import MMP.Formalized.lem_bcv_add_divisor_avoiding_centres_same
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Singularities.PltDlt
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLc
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.NonKltCentresCartierPerturbation
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverBirationalModel
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

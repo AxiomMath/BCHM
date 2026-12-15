@@ -1,5 +1,5 @@
 module
-public import MMP.Helpers.prop_c01_pushforward_div_norm
+public import MMP.AlgebraicGeometry.Chow.PushforwardDivCycleNormAux
 
 /-!
 # Finiteness of integral closure for algebras of finite type over a field

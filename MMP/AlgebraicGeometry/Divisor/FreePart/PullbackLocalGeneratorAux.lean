@@ -4,7 +4,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
 Helpers of card `lem_bsl_free_part_free_local_generator`, copied by the card engine from its accepted proof file.

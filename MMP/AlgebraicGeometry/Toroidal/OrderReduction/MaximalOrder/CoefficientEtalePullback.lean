@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_mk_functorial_maximal_contact
-public import MMP.Formalized.lem_tzn1_mk_homogenization_pullback
-public import MMP.Formalized.lem_tzn1_mk_functorial_coefficient
-import all MMP.Formalized.lem_tzn1_mk_homogenization_pullback
-import all MMP.Formalized.lem_tzn1_mk_functorial_coefficient
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContactTestPullback
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizationTestPullback
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdealTestPullback
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizationTestPullback
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdealTestPullback
 
 /-!
 # Restricted coefficient ideals along étale morphisms

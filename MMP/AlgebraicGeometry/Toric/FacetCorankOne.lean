@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_toric_valuations
-public import MMP.Formalized.lem_tzn1_qt_valuation_ideal
-public import MMP.Formalized.lem_tzn1_qt_boundary_components
+public import MMP.AlgebraicGeometry.Toric.BoundaryValuations
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentIdealMonomials
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponents
 
 /-!
 # Facets of a toric monoid have corank one

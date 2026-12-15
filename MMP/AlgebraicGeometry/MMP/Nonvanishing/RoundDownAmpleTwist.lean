@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_nud_fractional_ample
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.FractionalPartAmple
 
 /-!
 # Ampleness of twists of round-downs of an `ℝ`-divisor by an ample divisor

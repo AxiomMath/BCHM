@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
 
 /-!
 # Cartier multiples of the birational transform of a log canonical divisor

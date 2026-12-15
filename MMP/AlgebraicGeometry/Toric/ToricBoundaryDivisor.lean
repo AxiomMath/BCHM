@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.lem_tzn1_affine_toric_normal
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.RingTheory.MonoidAlgebra.ToricNormal
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 public import Mathlib.Order.CompletePartialOrder
 public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 

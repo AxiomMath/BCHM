@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bpr_residue
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
 public import MMP.RingTheory.Kaehler.PluriformProduct
 
 /-!

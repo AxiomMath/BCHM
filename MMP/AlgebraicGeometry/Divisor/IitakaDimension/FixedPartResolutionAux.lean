@@ -6,8 +6,8 @@ public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafQuasicoherent
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.Surface.LogDiscrepancyVector
 public import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 public import MMP.AlgebraicGeometry.Resolution.Principalization.ResolutionPrincipalization

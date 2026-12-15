@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_root_cover
-public import MMP.Formalized.lem_msp_root_field_is_field
-public import MMP.Formalized.lem_msp_root_cover_algebraically_closed
-public import MMP.Formalized.lem_msp_stacks_geometrically_integral_fibre
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.RootFieldIsField
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.BaseFieldAlgClosed
+public import MMP.AlgebraicGeometry.Geometrically.IntegralGenericFibreAlgClosure
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 import all MMP.AlgebraicGeometry.Resolution.Surface.SncPointsCompletions
 
 /-!

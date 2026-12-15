@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_finitely_generated
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.FiniteType
 
 /-!
 # Finite generation of the section algebra descends along a finite base change of the base

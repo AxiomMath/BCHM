@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn2_fibre_power
-public import MMP.Formalized.lem_msp_stacks_flat_generic_points
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePower
+public import MMP.AlgebraicGeometry.Morphisms.FlatGenericPoints
 public import MMP.AlgebraicGeometry.Morphisms.VarietyFibreDimension
-import all MMP.Formalized.lem_tzn2_fibre_power
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePower
 
 /-!
 # Dimension of a fibre power of a weakly semistable morphism

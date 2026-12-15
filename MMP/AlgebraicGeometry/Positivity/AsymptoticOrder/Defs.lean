@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.def_nak_q_effective_representatives
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RationalLinearSystem
 
 /-!
 # The asymptotic order of an `ℝ`-divisor along a divisor over a variety

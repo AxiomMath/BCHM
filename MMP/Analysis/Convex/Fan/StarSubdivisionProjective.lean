@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tsr_star_subdivision
-public import MMP.Formalized.lem_tsr_linearity_subdivision_fan
-public import MMP.Formalized.lem_tsr_res_projective_criterion
-public import MMP.Formalized.lem_tsr_res_star_apex
-public import MMP.Formalized.lem_tsr_sub_monoid_presentation
+public import MMP.Analysis.Convex.Fan.StarSubdivision
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionIsFan
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionExposedFaces
+public import MMP.Analysis.Convex.Fan.FanNestedFaces
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidDualPresentation
 
 /-!
 # Star subdivisions of projective subdivisions are projective

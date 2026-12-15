@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_rank_one_product
-public import MMP.Formalized.lem_msp_power_rank_one_product_pushforward_free
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.SectionsTensorProduct
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.PushforwardLocallyFree
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Eigenspaces of the sections on a fibre power

@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bcv_enough_iii
-public import MMP.Formalized.lem_bfm_small_lift_pushforward
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bcv_model_composition_contraction
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveOfLogDiscrepancy
+public import MMP.AlgebraicGeometry.Morphisms.Birational.SmallLiftPushforward
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 

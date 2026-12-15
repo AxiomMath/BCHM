@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.def_voc_birational_contraction
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 
 /-!

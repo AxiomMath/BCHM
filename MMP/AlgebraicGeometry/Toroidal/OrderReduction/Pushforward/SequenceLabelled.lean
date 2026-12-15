@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-import all MMP.Formalized.lem_tzn1_cb_center_base_change
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
 
 /-!
 # Pushforwards of labelled sequences are labelled sequences

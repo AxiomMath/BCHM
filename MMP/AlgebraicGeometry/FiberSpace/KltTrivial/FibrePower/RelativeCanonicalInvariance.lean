@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_divisorial_transport
-public import MMP.Formalized.def_msp_model_relative_canonical
+public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafTransport
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverValuationIso

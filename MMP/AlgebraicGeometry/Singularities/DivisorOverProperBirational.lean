@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_bcv_divisor_lifts_centre
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreLift
 
 /-!
 # Divisors over the base are divisors over a proper birational model

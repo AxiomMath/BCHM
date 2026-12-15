@@ -1,9 +1,9 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.lem_tsr_cone_caratheodory
-public import MMP.Formalized.lem_tsr_cone_duality
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.Caratheodory
+public import MMP.Analysis.Convex.RationalCone.Duality
 public import Mathlib.Algebra.Order.Ring.Star
 public import Mathlib.Algebra.Order.Star.Int
 

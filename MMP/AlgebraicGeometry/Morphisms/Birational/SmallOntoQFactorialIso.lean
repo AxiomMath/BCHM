@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
-public import MMP.Formalized.lem_bcv_scaling_fibre_curve
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NoContractedCurveIso
 public import MMP.AlgebraicGeometry.Intersection.ContractedCurveDegree
 
 /-!

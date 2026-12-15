@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_base_change_derivations
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_submanifold_base_change_codim
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.BaseChange
 
 /-!
 # Maximal contacts pull back along test morphisms

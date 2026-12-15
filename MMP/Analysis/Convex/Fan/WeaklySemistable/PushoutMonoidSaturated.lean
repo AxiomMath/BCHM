@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_saturation_dual
-public import MMP.Formalized.lem_tsr_ws_pushout_cone_dual
-public import MMP.Formalized.lem_tsr_ws_pushout_lattice_dual
-public import MMP.Formalized.lem_tsr_ws_pushout_membership
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.Analysis.Convex.RationalCone.SaturationEqToricMonoid
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutConeDual
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutLatticeDual
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutMembership
 
 /-!
 # The pushout monoid is saturated

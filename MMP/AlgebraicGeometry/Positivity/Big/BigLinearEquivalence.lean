@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bnv_absolute_linear_equivalence
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
-public import MMP.Formalized.lem_bfd_ample_plus_effective_big_absolute
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverSpec
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigAbsolute
 
 /-!
 # Bigness is invariant under `ℝ`-linear equivalence

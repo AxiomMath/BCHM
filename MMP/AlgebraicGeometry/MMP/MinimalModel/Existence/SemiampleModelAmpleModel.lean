@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_bcv_model_exceptional_fixed
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_bqp_stacks_normalization
-public import MMP.Formalized.lem_bmn_stacks_projective_over_qp
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalEffectiveFixed
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Normalization.NormalizationOfVariety
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverQuasiProjective
 public import MMP.AlgebraicGeometry.Divisor.Negativity.ProperBirational
 
 /-!

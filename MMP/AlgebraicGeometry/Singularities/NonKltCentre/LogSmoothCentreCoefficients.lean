@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.lem_bcv_snc_lc_place
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlace
 
 /-!
 # Components through the centre of a log canonical place of a log smooth pair

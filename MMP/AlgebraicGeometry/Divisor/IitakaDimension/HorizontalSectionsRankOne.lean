@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_horizontal_sections
-public import MMP.Formalized.def_iit_iitaka_fibration
-public import MMP.Formalized.lem_cbf_sections_exceptional
-public import MMP.Formalized.lem_nak_effective_ample_avoiding
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.HorizontalSections
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.IitakaFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.SectionsAddExceptional
+public import MMP.AlgebraicGeometry.Positivity.EffectiveAmpleAvoidingPoints
 
 /-!
 # Horizontal sections of an Iitaka fibration have rank at most one

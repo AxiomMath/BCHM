@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_bcv_poly_pullback_big
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Positivity.BigPullbackBirational
 
 /-!
 # Big divisors pull back to big divisors

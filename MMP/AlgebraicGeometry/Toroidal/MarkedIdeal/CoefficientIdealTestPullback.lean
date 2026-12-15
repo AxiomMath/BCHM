@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_base_change_derivations
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdeal
 
 /-!
 # Coefficient ideals pull back along test morphisms

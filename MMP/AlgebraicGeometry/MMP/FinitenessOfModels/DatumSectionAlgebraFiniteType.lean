@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfm_f_datum
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_voc_finitely_generated
-public import MMP.Formalized.def_voc_section_algebra
-public import MMP.Formalized.lem_bfm_e_to_f_1
-public import MMP.Formalized.lem_bcv_pseff_dominant
-public import MMP.Formalized.lem_bcv_weak_big
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.lem_voc_fg_non_positive
-public import MMP.Formalized.thm_bcv_base_rational
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FiniteGenerationDatum
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.FiniteType
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.RelativeSectionAlgebra
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.DatumLogTerminalModels
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffectiveDominant
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveFiniteType
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.KltRationalSemiample
 public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 

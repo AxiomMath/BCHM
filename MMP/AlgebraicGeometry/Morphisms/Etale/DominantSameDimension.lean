@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
-public import MMP.Formalized.lem_tsr_lib_variety_dimension_formula
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionFormula
 
 /-!
 # Étale morphisms of varieties are dominant and preserve dimension

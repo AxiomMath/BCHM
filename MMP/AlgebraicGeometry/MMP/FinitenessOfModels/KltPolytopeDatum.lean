@@ -1,9 +1,9 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.def_voc_pair
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 
 /-!

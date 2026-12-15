@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nak_asymptotic_order
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 
 /-!

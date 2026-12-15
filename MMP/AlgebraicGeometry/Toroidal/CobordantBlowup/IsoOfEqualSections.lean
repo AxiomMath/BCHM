@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_induced_map
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.InducedMap
 
 /-!
 # Cobordant blow-ups along centres with the same ideals of sections

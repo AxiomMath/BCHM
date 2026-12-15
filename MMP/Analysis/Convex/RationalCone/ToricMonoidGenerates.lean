@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.lem_tsr_cone_ray_generator
-public import MMP.Formalized.lem_tsr_cone_rays_finite
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_monoid_ray_description
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.PrimitiveRayGenerator
+public import MMP.Analysis.Convex.RationalCone.FiniteRays
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidRays
 
 /-!
 # Toric monoids generate their lattice as a group

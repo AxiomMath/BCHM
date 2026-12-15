@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.lem_cbf_stacks_generic_flatness
-public import MMP.Formalized.lem_cbf_stacks_flattening
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.Morphisms.GenericFlatness
+public import MMP.AlgebraicGeometry.Morphisms.FlatteningByBlowup
 public import MMP.AlgebraicGeometry.Resolution.StrongResolutionCharZero
 public import MMP.AlgebraicGeometry.Dimension.HeightCoheight
 public import MMP.AlgebraicGeometry.Morphisms.FiniteCoheight

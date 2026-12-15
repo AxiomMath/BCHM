@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bfd_klt_smaller_boundary
-public import MMP.Formalized.lem_bfd_lc_klt_interpolation
-public import MMP.Formalized.lem_bfd_rational_perturbation_keeping_ample
+public import MMP.AlgebraicGeometry.Singularities.KltSmallerBoundary
+public import MMP.AlgebraicGeometry.Singularities.LcKltInterpolation
+public import MMP.AlgebraicGeometry.Singularities.RationalKltPerturbationAmple
 
 /-!
 # Absorbing an ample part into a rational klt boundary

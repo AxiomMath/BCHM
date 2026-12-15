@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
-public import MMP.Formalized.lem_tzn1_cb_torus_lifts
-public import MMP.Formalized.lem_tzn1_cb_sections_stable
-public import MMP.Formalized.lem_tzn1_al_full_pullback_stage_equivariant
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-import all MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Basic
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TorusActionLift
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealStable
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Equivariance
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
 
 /-!
 # Cobordant sequences under base change

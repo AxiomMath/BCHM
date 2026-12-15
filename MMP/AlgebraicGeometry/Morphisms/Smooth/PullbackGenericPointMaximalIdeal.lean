@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_generic_point
+public import MMP.AlgebraicGeometry.Morphisms.Flat.PreimageGenericPoint
 public import StacksFrontier.AlgebraicGeometry.Variety.Smooth.RegularStalk
 
 /-!

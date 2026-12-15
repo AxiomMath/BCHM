@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_graded_model
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradedLocalModel
 
 /-!
 # Almost all graded pieces of the graded local model lie in a power of `𝔫`

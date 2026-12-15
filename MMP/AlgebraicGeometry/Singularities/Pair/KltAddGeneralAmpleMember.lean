@@ -4,13 +4,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
-public import MMP.Formalized.lem_bcv_general_ample_klt
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.AddGeneralAmpleKlt
 import all MMP.AlgebraicGeometry.Bertini.FreeLinearSystem
 import all MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
 import all MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
-import all MMP.Formalized.lem_bcv_general_ample_exists
-public import MMP.Formalized.lem_bcv_divisor_lifts_centre
-public import MMP.Formalized.lem_bpr_strict_transform_prime
+import all MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamilyExists
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreLift
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformPrime
 
 /-!
 # Klt pairs absorb general members of ample classes

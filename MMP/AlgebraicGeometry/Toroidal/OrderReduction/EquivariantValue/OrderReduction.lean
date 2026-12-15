@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_mk_order_reduction
-public import MMP.Formalized.lem_tzn1_al_slices_exist
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_descent_equal_through
-public import MMP.Formalized.lem_tzn1_or_log_order_smooth_pullback
-public import MMP.Helpers.lem_tzn1_al_centre_descends_torus_reduction
-public import MMP.Helpers.lem_tzn1_qt_model_torific_reduction
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.lem_tzn1_al_order_reduction_descends
-import all MMP.Formalized.lem_tzn1_al_slice_class
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.EqualThrough
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TorusReductionAux
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.DirectSumReductionAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.OrderReduction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.MarkedIdealRestriction
 public import MMP.AlgebraicGeometry.Morphisms.VarietyFibreDimension
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
 
 /-!
 # Equivariant values are order reductions

@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_submanifold_restricted_chart
-public import MMP.Formalized.lem_tzn1_cb_submanifold_chart
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RestrictToSubmanifold
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SubmanifoldAdaptedChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 
 /-!
 # Adapted charts of the restriction of a centre to a submanifold

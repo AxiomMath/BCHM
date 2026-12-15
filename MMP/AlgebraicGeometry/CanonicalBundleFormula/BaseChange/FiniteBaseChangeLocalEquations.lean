@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_cbf_finite_base_change_prime_image
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.def_cbf_lc_threshold
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteSurjectivePrimeImage
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.IndexOneCover
 public import MMP.AlgebraicGeometry.Singularities.LocalGenerator
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverValuationIso
@@ -10,8 +10,8 @@ public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.Divisor.PullbackComponentOrd
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 
 /-!
 # Local equations of prime divisors under a finite base change

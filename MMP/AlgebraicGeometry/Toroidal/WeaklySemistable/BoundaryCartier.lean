@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_tsr_ws_boundary_monomial
-public import MMP.Formalized.def_tsr_ws_cone
-public import MMP.Formalized.lem_tsr_etale_canonical
-public import MMP.Formalized.lem_tsr_etale_image_prime_divisor
-public import MMP.Formalized.lem_tsr_monomial_divisor
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_ws_psi_pairing
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_open
-public import MMP.Formalized.lem_tsr_ws_absolute_chart
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponent
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PluricanonicalFormOrder
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PrimeDivisorImage
+public import MMP.AlgebraicGeometry.Toric.CharacterDivisor
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponentRay
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Flat.IsOpenMap
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.AbsoluteToricChart
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # The boundary of a weakly semistable morphism is Cartier

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bfd_ample_plus_effective_big_absolute
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigAbsolute
 
 /-!
 # A divisor `ℝ`-linearly equivalent to ample plus effective is big

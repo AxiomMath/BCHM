@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.lem_tzn1_qt_model_torific_model_bridge
-public import MMP.Formalized.lem_tzn1_qt_model_torific_transport
-public import MMP.Formalized.lem_tzn1_qt_model_torific_graded_transport
-public import MMP.Formalized.lem_tzn1_qt_graded_ideal_stable
-public import MMP.Formalized.lem_tzn1_model_normal
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_compare
-public import MMP.Helpers.lem_tzn1_al_centre_descends_torus_reduction
-import all MMP.Formalized.lem_tzn1_qt_model_torific_model_bridge
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FreeCoordinatesFibreProduct
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.NormalizedBlowupTransport
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.GradedPiecesTransport
+public import MMP.AlgebraicGeometry.DiagonalizableAction.GradedPieceIdealStable
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.Normal
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModelAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TorusReductionAux
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.FreeCoordinatesFibreProduct
 
 /-!
 # Reduction of the torified model to the model of a direct sum

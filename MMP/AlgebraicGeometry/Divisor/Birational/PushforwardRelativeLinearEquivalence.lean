@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Morphisms.Birational.Transform
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_model_pushforward_linear_equivalence
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 

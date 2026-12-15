@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bcv_scaling_iso_near
-public import MMP.Formalized.def_bqp_thm_e
-public import MMP.Formalized.def_bsl_special_family
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_bsl_plt_datum
-public import MMP.Formalized.def_bsl_terminal_datum
-public import MMP.Formalized.lem_bsl_bad_contradiction
-public import MMP.Formalized.lem_bsl_bad_plt
-public import MMP.Formalized.lem_bsl_bad_terminal
-public import MMP.Formalized.lem_bcv_scaling_dlt_lower
-public import MMP.Formalized.lem_bsl_dlt_prime_floor_plt
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-import all MMP.Formalized.lem_bsl_bad_terminal
-import all MMP.Formalized.lem_bsl_same_exceptional_small
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.IsoNear
+public import MMP.AlgebraicGeometry.MMP.Induction.FinitenessOfModels
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.SpecialFamily
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.PltDatum
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.TerminalDatum
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.BadSequenceContradiction
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.BadSequencePltDatum
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.BadSequenceTerminalDatum
+public import MMP.AlgebraicGeometry.Singularities.Dlt.BoundaryLowering
+public import MMP.AlgebraicGeometry.Singularities.DltFloor.PrimeFloorPlt
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+import all MMP.AlgebraicGeometry.MMP.SpecialFiniteness.BadSequenceTerminalDatum
+import all MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.SameExceptionalSmall
 
 /-!
 # Special finiteness for one component and one exceptional set

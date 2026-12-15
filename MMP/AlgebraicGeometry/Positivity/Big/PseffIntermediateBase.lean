@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.lem_bfm_ample_intermediate
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
-public import MMP.Formalized.lem_bcv_model_ample_cartier_avoiding_point
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.IntermediateBase
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierAvoidingPoint
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics

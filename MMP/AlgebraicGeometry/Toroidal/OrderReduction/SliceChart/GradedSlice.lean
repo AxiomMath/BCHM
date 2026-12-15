@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_slice_chart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
 public import MMP.RingTheory.Etale.AddMonoidAlgebra
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.lem_tzn1_al_slices_exist_torus_fibre
-import all MMP.Formalized.lem_tzn1_qt_slice_torsor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.TorusFibre
+import all MMP.AlgebraicGeometry.Toroidal.Slice.TorsorQuotient
 
 /-!
 # Graded slices

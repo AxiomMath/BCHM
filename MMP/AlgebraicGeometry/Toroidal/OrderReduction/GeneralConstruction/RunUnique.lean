@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_replace
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.prop_tzn1_al_general_case_transform_equal
-public import MMP.Formalized.lem_tzn1_al_general_stage
-public import MMP.Formalized.lem_tzn1_al_general_admissible
-public import MMP.Formalized.lem_tzn1_al_clean_part_stable
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_stage_iso
-public import MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-public import MMP.Formalized.prop_tzn1_al_general_case_iso_invariants
-public import MMP.Formalized.prop_tzn1_al_general_case_cat_equal
-public import MMP.Formalized.prop_tzn1_al_general_case_blow_equal
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Replace
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.TransformEqual
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.StageIso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.IsoInvariants
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.AppendEqualBlocks
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlowupEqual
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # Runs of the general construction are unique

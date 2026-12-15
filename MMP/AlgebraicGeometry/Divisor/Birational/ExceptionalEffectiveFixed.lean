@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.def_voc_real_linear_system
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
-public import MMP.Formalized.lem_bcv_model_exceptional_trivial
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_pushforward_linear_equivalence
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalNumericallyTrivial
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 
 /-!
 # An exceptional effective divisor is fixed

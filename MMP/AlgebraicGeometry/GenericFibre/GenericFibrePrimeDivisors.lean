@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bpr_generic_fibre_primes
+public import MMP.AlgebraicGeometry.GenericFibre.PrimeDivisors
 
 /-!
 # Prime divisors of the generic fibre dominate the base

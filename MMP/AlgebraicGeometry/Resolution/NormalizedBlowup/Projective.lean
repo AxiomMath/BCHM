@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tsr_lib_blowup_variety
-public import MMP.Formalized.lem_tsr_lib_projective_operations
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyNonzeroIdeal
+public import MMP.AlgebraicGeometry.Morphisms.ProjectivePermanence
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
 public import MMP.AlgebraicGeometry.Curves.NormalizationSmooth
 public import MMP.AlgebraicGeometry.Morphisms.Birational.NormalizationFinite
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # The normalized blow-up is projective

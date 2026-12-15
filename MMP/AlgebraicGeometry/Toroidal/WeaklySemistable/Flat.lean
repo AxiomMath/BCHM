@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.lem_tsr_ws_free
-public import MMP.Formalized.lem_tsr_lib_flat_local_source
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_open
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.MonoidAlgebraFree
+public import MMP.AlgebraicGeometry.Morphisms.Flat.StalkComp
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Flat.IsOpenMap
 
 /-!
 # Weakly semistable morphisms are flat

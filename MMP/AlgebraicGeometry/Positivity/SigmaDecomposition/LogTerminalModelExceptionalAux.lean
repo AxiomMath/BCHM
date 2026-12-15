@@ -6,7 +6,7 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalPushforward
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary

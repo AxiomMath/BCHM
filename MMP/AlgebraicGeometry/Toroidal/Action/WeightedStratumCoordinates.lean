@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_monomials
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_generators
-import all MMP.Formalized.lem_tzn1_qt_finite_grading
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionSemiInvariantMonomials
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCoordinateRing
+import all MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
 
 /-!
 # Weighted stratum coordinates at a fixed point of a toroidal chart

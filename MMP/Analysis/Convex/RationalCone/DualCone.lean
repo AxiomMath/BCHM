@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_lattice
+public import MMP.LinearAlgebra.LatticePairing
 public import Mathlib.Geometry.Convex.Cone.Dual
 
 /-!

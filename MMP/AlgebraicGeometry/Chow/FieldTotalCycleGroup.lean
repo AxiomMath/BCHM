@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_c01_cycle_group
+public import MMP.AlgebraicGeometry.Chow.FieldCycleGroup
 
 /-!
 # The group of cycles on a scheme over a field

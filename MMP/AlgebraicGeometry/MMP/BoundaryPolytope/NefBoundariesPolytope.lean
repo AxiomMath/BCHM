@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_nef
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bcv_rational_polyhedron
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.NefBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bcv_cartier_locus_rational
-public import MMP.Formalized.lem_bcv_poly_coordinates_setup
-public import MMP.Formalized.lem_bcv_poly_intersection_affine
-public import MMP.Formalized.lem_bcv_polytopal_finite_rays
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RCartierLocusRational
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PolytopeCoordinates
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.IntersectionNumberAffine
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.NefTestFiniteRays
 
 /-!
 # Boundaries with nef log canonical divisor in Shokurov's polytope form a rational polytope

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_toroidal_chart
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
 
 /-!
 # Chartwise toric morphisms

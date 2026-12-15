@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_untouched_locus
-public import MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step
-public import MMP.Formalized.lem_tzn1_qt_tower_untouched
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-import all MMP.Formalized.lem_tzn1_qt_tower_quotient_step
-import all MMP.Formalized.lem_tzn1_qt_tower_transfer
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedLocus
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStep
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedLocusProj
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStep
+import all MMP.AlgebraicGeometry.GoodQuotient.TransferAlongGroupIso
 
 /-!
 # The quotient tower of a cobordant sequence

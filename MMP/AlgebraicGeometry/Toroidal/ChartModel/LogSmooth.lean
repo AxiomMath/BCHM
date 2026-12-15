@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 # Local models of toroidal charts are log smooth

@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_log_stratum_germ
-public import MMP.Formalized.def_tzn1_qt_simple
+public import MMP.AlgebraicGeometry.Toroidal.LogStratumGerm
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
 
 /-!
 # Toroidal group actions on log smooth schemes

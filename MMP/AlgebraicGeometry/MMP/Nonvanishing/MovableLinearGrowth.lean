@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_hyperplane_degree
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Curves.Maps.Derivations
-public import MMP.Formalized.lem_nud_movable_ideal_cosupport
-public import MMP.Formalized.lem_nud_growth_movable_nadel_twist
-public import MMP.Formalized.lem_nud_growth_movable_twist_ample
-public import MMP.Formalized.lem_nud_growth_movable_twisted_ideal
-public import MMP.Formalized.lem_nud_growth_movable_curve_restriction
-public import MMP.Formalized.lem_nud_growth_movable_curve_riemann_roch
-public import MMP.Formalized.lem_nud_growth_movable_curve_degree
-public import MMP.Formalized.lem_nud_growth_movable_degree_lower_bound
-public import MMP.Formalized.lem_nud_ci_sequence_exists
-public import MMP.Formalized.lem_nud_ci_sections_bound
-public import MMP.Formalized.lem_nak_hyperplane_divisor
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.MovableNoDivisorialZeros
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.NadelTwist
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.RoundDownAmpleTwist
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.TwistedIdealSheaf
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.RestrictionAwayFromCosupport
+public import MMP.AlgebraicGeometry.Curves.RiemannRochInequality
+public import MMP.AlgebraicGeometry.CompleteIntersection.CurveHyperplaneDegree
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.RoundDownDegreeGrowth
+public import MMP.AlgebraicGeometry.CompleteIntersection.VeryGeneralExists
+public import MMP.AlgebraicGeometry.CompleteIntersection.SectionsBound
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
 import all MMP.AlgebraicGeometry.Divisor.DivisorialSheafCoherent
-import all MMP.Formalized.lem_ami_nadel_divisor
-import all MMP.Formalized.lem_ami_nadel_vanishing
-import all MMP.Formalized.lem_nud_growth_movable_nadel_twist
+import all MMP.AlgebraicGeometry.Vanishing.NadelRealDivisor
+import all MMP.AlgebraicGeometry.Vanishing.NadelAsymptotic
+import all MMP.AlgebraicGeometry.MMP.Nonvanishing.NadelTwist
 import all MMP.AlgebraicGeometry.Singularities.PltFloorNormalProjective
 
 /-!

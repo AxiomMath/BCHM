@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
 public import MMP.AlgebraicGeometry.Divisor.Principal
-public import MMP.Formalized.lem_bnv_log_smooth_reduction
-public import MMP.Formalized.lem_bcv_high_i
-public import MMP.Formalized.lem_bcv_high_ii
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
-public import MMP.Formalized.lem_bpr_log_pullback_pushforward
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.LogSmoothReduction
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.KltBigBoundaryLogResolution
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModelFromLogResolution
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.LogPullbackPushforward
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
-public import MMP.Formalized.lem_bsl_antiample_support
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.AntiAmpleContainsExceptional
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOperations
 import all MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalAntiampleDivisor
 

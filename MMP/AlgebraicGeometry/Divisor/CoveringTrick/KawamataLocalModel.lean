@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_ak_kummer_local
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataLocalForm
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_lib_normalization_in_field
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.AlgebraicGeometry.Normalization.InFieldFinite
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
 # The local model of the Kawamata cover at a point

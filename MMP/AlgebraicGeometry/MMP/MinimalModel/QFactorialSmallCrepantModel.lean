@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.lem_bfd_klt_crepant_coefficients
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bfd_real_klt_one_resolution
-public import MMP.Formalized.lem_bqp_big_over_birational
-public import MMP.Formalized.lem_bqp_crepant_over_open
-public import MMP.Formalized.lem_bqp_effective_over_birational
-public import MMP.Formalized.lem_bqp_klt_non_positive
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Singularities.KltCrepantCoefficients
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Singularities.KltOneResolution
+public import MMP.AlgebraicGeometry.Positivity.BigOverBirational
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelCrepantOverOpen
+public import MMP.AlgebraicGeometry.Positivity.EffectiveOverBirational
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.KltCompactification
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion

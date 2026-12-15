@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_drop_units_root_torus
-public import MMP.Helpers.lem_tzn1_base_chart_exists
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.TorusRootEtale
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExistsAux
 
 /-!
 # Extracting roots of the unit base coordinates

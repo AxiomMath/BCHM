@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.lem_tsr_cone_face_is_cone
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.Analysis.Convex.RationalCone.SupportingFace
 
 /-!
 # Faces of cones are cones

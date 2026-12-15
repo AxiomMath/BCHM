@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_lift_step
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_stable_step
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ConcatenationLiftStep
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ConcatenationStableStep
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # The actions on the stages of an equivariant value

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_ws_cone
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
-public import MMP.Formalized.lem_tsr_cone_rays_finite
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
+public import MMP.Analysis.Convex.RationalCone.FiniteRays
 public import Mathlib.Algebra.BigOperators.Field
 public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Analysis.Normed.Ring.Lemmas

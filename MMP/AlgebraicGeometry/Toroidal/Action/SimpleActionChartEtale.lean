@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_coordinates
-public import MMP.Helpers.lem_tzn1_qt_simple_chart_coordinates
-public import MMP.Helpers.lem_tzn1_qt_etale_completions
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_etale
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-import all MMP.Formalized.lem_tzn1_cb_monomial_nonzerodivisor
-import all MMP.Formalized.lem_tzn1_qt_finite_grading
+public import MMP.AlgebraicGeometry.Toroidal.Action.WeightedStratumCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.Action.WeightedStratumCoordinatesAux
+public import MMP.AlgebraicGeometry.Morphisms.Etale.CompletedLocalRingIsoAux
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.CorrectedEtale
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.HenselizationMonomialNeZero
+import all MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
 
 /-!
 # The equivariant map of a simple action is étale at the point

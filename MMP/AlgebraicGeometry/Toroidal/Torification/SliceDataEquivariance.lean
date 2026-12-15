@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_base_change
-public import MMP.Formalized.lem_tzn1_qt_graded_ideal_stable
-public import MMP.Formalized.lem_tsr_normalized_blowup_base_change
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_qt_drop_units_boundary
-import all MMP.Formalized.lem_tzn1_qt_torific_action_boundary
-import all MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-import all MMP.Formalized.lem_tzn1_qt_torific_slice_data_slice
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceDataBaseChange
+public import MMP.AlgebraicGeometry.DiagonalizableAction.GradedPieceIdealStable
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.BoundaryAux
+import all MMP.AlgebraicGeometry.Toroidal.Torification.ActionBoundary
+import all MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+import all MMP.AlgebraicGeometry.Toroidal.Torification.SliceThroughClosedPoint
 
 /-!
 # The base change of the torific blow-up to the slice is equivariant

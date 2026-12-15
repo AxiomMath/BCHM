@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Singularities.LocalGenerator
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 
 /-!
 # Log discrepancies of non-exceptional divisors under a birational contraction

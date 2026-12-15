@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_compare
-public import MMP.Helpers.lem_tzn1_qt_drop_units_graded_equivariant
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModelAux
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.GradedEquivariantAux
 public import MMP.AlgebraicGeometry.IdealSheafComap
 public import StacksFrontier.AlgebraicGeometry.MoreMorphisms.PseudoCoherentThree.DerivedChowFourierMukai
 public import StacksFrontier.AlgebraicGeometry.NormalizationBaseChangeBirational.Basic

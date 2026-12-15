@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.lem_tzn1_cb_branches_monomial
-public import MMP.Formalized.lem_tzn1_cb_monomial_nonzerodivisor
-public import MMP.Formalized.lem_tzn1_or_lib_height_one_dvr
-public import MMP.Formalized.lem_tzn1_or_lib_hartogs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranches
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.HenselizationMonomialNeZero
+public import MMP.RingTheory.DiscreteValuationRing.HeightOneLocalization
+public import MMP.RingTheory.DiscreteValuationRing.NormalDomainHeightOneIntersection
 
 /-!
 # Automorphisms fixing the branches fix the monomials up to units

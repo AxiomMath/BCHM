@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_model_torific_monomial_ideal
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.MonomialTorificIdeal
 public import StacksFrontier.AlgebraicGeometry.Blowup.ExceptionalCartier
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Normalization.Scheme
 

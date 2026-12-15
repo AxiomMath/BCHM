@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_pullback_principal
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 
 /-!

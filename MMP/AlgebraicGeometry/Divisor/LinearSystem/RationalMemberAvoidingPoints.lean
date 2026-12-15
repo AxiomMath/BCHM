@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.lem_bpr_invertible_divisor_avoiding_points
-public import MMP.Formalized.lem_bpr_ample_section_divisor
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.InvertibleCartierAvoidingPoints
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierThroughClosedAvoidingPoints
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.CyclicQuotientDifferent
 
 /-!

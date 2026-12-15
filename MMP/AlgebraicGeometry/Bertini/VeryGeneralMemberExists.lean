@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_bnv_very_general_member
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.lem_bfd_not_countable_union
-public import MMP.Formalized.lem_ami_rational_ample_multiple
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralMember
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Variety.NotCountableUnionClosed
+public import MMP.AlgebraicGeometry.Positivity.RationalRelativeAmpleAffine
 public import MMP.AlgebraicGeometry.Positivity.AmpleCartierMultiples
 public import StacksFrontier.AlgebraicGeometry.IncidenceDistinctPairs.FibreDimension
 public import StacksFrontier.AlgebraicGeometry.Intersection.Projections.GeneralLineProperIntersectionOfCodimension

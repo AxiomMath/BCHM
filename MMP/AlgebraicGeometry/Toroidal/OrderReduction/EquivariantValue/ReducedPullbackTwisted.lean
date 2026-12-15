@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_stage_actions
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_toroidal_roof
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageActions
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.EquivariantRoofAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
 
 /-!
 # The twisted pullback of a stable sequence

@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.def_tsr_smooth_cone
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.lem_tsr_lib_regular_flat_descent
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Formalized.lem_tsr_lib_dimension_trdeg
-public import MMP.Formalized.lem_tsr_lib_smooth_regular
-public import MMP.Formalized.lem_tsr_cone_duality
-public import MMP.Formalized.lem_tsr_cone_dual_finite
-public import MMP.Formalized.lem_tsr_monoid_generates
-public import MMP.Formalized.lem_tsr_monoid_fg
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.RingTheory.RegularLocalRing.FlatDescent
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.RingTheory.KrullDimension.FiniteTypeTrdeg
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularStalk
+public import MMP.Analysis.Convex.RationalCone.Duality
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidGenerates
+public import MMP.Analysis.Convex.RationalCone.Gordan
 
 /-!
 # A smoothness criterion for affine toric varieties

@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tsr_cone_face_lattice
-public import MMP.Formalized.lem_tsr_toric_face_open
-public import MMP.Formalized.lem_tsr_toric_orbit_ideal_prime
-public import MMP.Formalized.lem_tsr_wsc_chart_image_open
-public import MMP.Formalized.lem_tsr_wsc_fibre_etale
+public import MMP.Analysis.Convex.RationalCone.FaceLatticeFunctionals
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
+public import MMP.AlgebraicGeometry.Toric.OrbitIdealPrime
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ImageOpen
+public import MMP.AlgebraicGeometry.Toroidal.Chart.FibreEtale
 
 /-!
 # The fibre through a general point of a toric divisor

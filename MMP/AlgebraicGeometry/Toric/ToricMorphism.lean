@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_affine_toric_variety
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 
 /-!

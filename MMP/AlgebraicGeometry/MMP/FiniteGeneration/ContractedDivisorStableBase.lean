@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_common_resolution
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
 public import MMP.AlgebraicGeometry.MMP.Fourfold.StableBase
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
 
 /-!
 # Divisors contracted by a birational contraction and the relative stable base locus

@@ -1,7 +1,7 @@
 module
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_lattice
+public import MMP.LinearAlgebra.LatticePairing
 
 /-!
 # The boundary monomial exponent of a homomorphism to `ℤ^k`

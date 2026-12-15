@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_slice
-public import MMP.Formalized.def_tzn1_qt_torific_ideal
-public import MMP.Formalized.lem_tzn1_qt_kernel_characters
-public import MMP.Formalized.lem_tzn1_qt_torific_invariant
-public import MMP.Formalized.lem_tzn1_qt_finite_grading
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
-import all MMP.Formalized.lem_tzn1_qt_torific_slice_data_slice
-import all MMP.Formalized.lem_tzn1_qt_torific_invariant
-import all MMP.Formalized.lem_tzn1_qt_kernel_characters
-import all MMP.Formalized.lem_tzn1_qt_restricted_grading
-import all MMP.Formalized.lem_tzn1_qt_torific_action
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceThroughClosedPoint
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificIdeal
+public import MMP.AlgebraicGeometry.Toric.FiniteKernelCharacters
+public import MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
+public import MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
+import all MMP.AlgebraicGeometry.Toroidal.Torification.SliceThroughClosedPoint
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
+import all MMP.AlgebraicGeometry.Toric.FiniteKernelCharacters
+import all MMP.AlgebraicGeometry.DiagonalizableAction.RestrictedGrading
+import all MMP.AlgebraicGeometry.Toroidal.Torification.ActionLift
 
 /-!
 # The torific ideal on the slice through a closed point

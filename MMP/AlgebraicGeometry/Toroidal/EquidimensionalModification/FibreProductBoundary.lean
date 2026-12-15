@@ -2,12 +2,12 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_ak_boundary_preimage
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryPreimage
 
 /-!
 # Pulled-back boundaries on a fibre product over an affine toric chart

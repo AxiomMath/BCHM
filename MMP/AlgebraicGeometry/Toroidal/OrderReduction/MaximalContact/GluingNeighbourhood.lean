@@ -1,31 +1,31 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_lifted_action
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_cb_sequence_pullback
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.lem_tzn1_mk_gluing_sequences
-public import MMP.Formalized.lem_tzn1_mk_gluing_pair
-public import MMP.Formalized.lem_tzn1_mk_gluing
-public import MMP.Formalized.lem_tzn1_mk_gluing_parameters
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_induced_map
-public import MMP.Formalized.lem_tzn1_al_full_pullback_stage_equivariant
-public import MMP.Formalized.lem_tzn1_mk_maximal_contact_support
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.def_tzn1_submanifold
-import all MMP.Formalized.lem_tzn1_parameter_criterion
-import all MMP.Formalized.lem_tzn1_parameters_criterion_several
-import all MMP.Formalized.lem_tzn1_mk_gluing_lift
-import all MMP.Formalized.lem_tzn1_mk_gluing_sequence_sections
-import all MMP.Formalized.lem_tzn1_cb_sequence_admissible_pullback
-import all MMP.Formalized.def_tzn1_mk_gluing_scheme
-import all MMP.Formalized.lem_tzn1_mk_gluing_pair
-import all MMP.Formalized.lem_tzn1_mk_homogenization_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LiftedCoaction
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.AdmissibleSequencePullback
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GluingSchemeTaylorPair
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GlobalFunctionPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.InducedMap
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Equivariance
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContactSupport
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeParameterCriterion
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeParametersJacobianCriterion
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.LiftCobordantBlowup
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.AdmissibleSequenceSections
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.AdmissibleSmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GluingScheme
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GluingSchemeTaylorPair
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizationTestPullback
 
 /-!
 # Gluing neighbourhoods of two maximal contacts

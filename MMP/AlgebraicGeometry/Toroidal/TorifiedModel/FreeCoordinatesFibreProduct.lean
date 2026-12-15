@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Helpers.lem_tzn1_qt_boundary_components
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentsAux
 
 /-!
 # Adjoining free coordinates to a fibre product over `𝔸^E` with `𝔸_Q`

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bcv_klt_open
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bfd_klt_smaller_boundary
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.KltOpen
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Singularities.KltSmallerBoundary
 
 /-!
 # Kawamata log terminality is open among boundaries with a given finite support

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toric_divisor
+public import MMP.AlgebraicGeometry.Toric.Divisor.Defs
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_toric_divisor_local_dvr
+public import MMP.AlgebraicGeometry.Toric.Divisor.LocalRingDvr
 public import StacksFrontier.AlgebraicGeometry.Divisors.WeilDivisorClass.GenericPoint
 
 /-!

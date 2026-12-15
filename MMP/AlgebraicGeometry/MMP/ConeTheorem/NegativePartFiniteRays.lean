@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.thm_bfd_real_cone_with_ample_part
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RealConeAmplePart
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.RelativeDivisorDegree
 public import MMP.AlgebraicGeometry.Intersection.CartierCurveDegree
 

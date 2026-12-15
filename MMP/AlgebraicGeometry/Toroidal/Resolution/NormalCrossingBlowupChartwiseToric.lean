@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_res2_chartwise_toric
-public import MMP.Formalized.def_tsr_res2_snc_ideal
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_basic
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_normalized_blowup_charts
-public import MMP.Formalized.lem_tsr_res2_barycentric_basis
-public import MMP.Formalized.lem_tsr_res2_barycentric_fan
-public import MMP.Formalized.lem_tsr_res2_barycentric_in_monoid
-public import MMP.Formalized.lem_tsr_res2_chart_point_rational
-public import MMP.Formalized.lem_tsr_res2_snc_blowup_chart
-public import MMP.Formalized.lem_tsr_res2_snc_ideal_off_boundary
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdeal
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.VarietyAndNormal
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+public import MMP.Analysis.Convex.Fan.Barycentric.Unimodular
+public import MMP.Analysis.Convex.Fan.Barycentric.Subdivision
+public import MMP.Analysis.Convex.Fan.Barycentric.DualConeMembership
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BasePointRational
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingBlowupChart
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdealOffBoundary
+public import MMP.Analysis.Convex.Fan.LinearityCone
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.Basic
 
 /-!

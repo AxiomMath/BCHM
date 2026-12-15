@@ -1,9 +1,9 @@
 module
 
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
-public import MMP.Formalized.lem_bcv_log_smooth_centre
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentre
 
 /-!
 # A dlt pair with zero round-down is klt

@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_order_numerical
-public import MMP.Formalized.lem_nak_principal_numerically_trivial
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Numerical
+public import MMP.AlgebraicGeometry.Intersection.RLinearEquivalenceNumerical
 
 /-!
 # Real representatives bound the asymptotic order

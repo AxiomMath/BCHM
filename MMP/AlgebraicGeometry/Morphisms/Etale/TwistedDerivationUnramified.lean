@@ -1,5 +1,5 @@
 module
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_base_change
+public import MMP.AlgebraicGeometry.Morphisms.DerivationBaseChangeAux
 
 /-!
 # Twisted derivations are determined along unramified maps

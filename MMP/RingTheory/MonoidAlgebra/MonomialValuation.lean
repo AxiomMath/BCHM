@@ -2,8 +2,8 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Degree
 public import Mathlib.RingTheory.Localization.FractionRing
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_ray
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.Ray
 
 /-!
 # The monomial valuation of a lattice point

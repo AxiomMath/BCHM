@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_or_sharp_chart
-public import MMP.Formalized.lem_tzn1_or_lib_etale_completion
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.Defs
+public import MMP.RingTheory.Etale.CompletionTrivialResidueExtension
 
 /-!
 # The completed local ring at a point of a sharp chart with trivial residue extension

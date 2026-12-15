@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.Vanishing.SncDirectImageCohomology
-public import MMP.Formalized.def_wpos_castelnuovo_mumford_regular
-public import MMP.Formalized.thm_wpos_mumford_global_generation
-public import MMP.Formalized.lem_wpos_stacks_grothendieck_vanishing
-public import MMP.Formalized.lem_wpos_stacks_proper_coherent
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.Regularity
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.GlobalGeneration
+public import MMP.AlgebraicGeometry.Cohomology.GrothendieckVanishing
+public import MMP.AlgebraicGeometry.Cohomology.ProperHigherDirectImageCoherent
 public import MMP.AlgebraicGeometry.Cohomology.ProjectionFormulaVectorBundle
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.AlgebraicGeometry.Vanishing.KodairaCharZero

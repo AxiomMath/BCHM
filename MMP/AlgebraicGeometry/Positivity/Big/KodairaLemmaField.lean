@@ -2,7 +2,7 @@ module
 
 public import MMP.AlgebraicGeometry.Positivity.BigAmplePlusEffective
 public import MMP.AlgebraicGeometry.Intersection.PairingSeparation
-public import MMP.Formalized.lem_bpr_cartier_dominating_field
+public import MMP.AlgebraicGeometry.Positivity.Big.EffectiveCartierDominating
 
 /-!
 # Kodaira's lemma for `ℝ`-divisors over an arbitrary field

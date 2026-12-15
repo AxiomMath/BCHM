@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_qt_model_torific_chart_atlas
-public import MMP.Formalized.lem_tzn1_qt_model_torific_finite_generators
-public import MMP.Formalized.lem_tzn1_qt_model_torific_reduced_boundary
-public import MMP.Formalized.lem_tzn1_qt_model_torific_local_model
-public import MMP.Formalized.lem_tzn1_qt_model_torific_target
-import all MMP.Formalized.lem_tzn1_qt_model_torific_local_model
-import all MMP.Formalized.lem_tzn1_qt_drop_units_model_action
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.EquivariantChartAtlas
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.MonomialGenerators
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.OpenSubschemeBoundary
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.LocalToricModel
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.TargetModel
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.LocalToricModel
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
 
 /-!
 # The torified model of a direct sum

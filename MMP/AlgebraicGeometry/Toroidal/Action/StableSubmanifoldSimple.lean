@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_cb_simple_stabilizers
-public import MMP.Formalized.lem_tzn1_qt_submanifold_branches
-import all MMP.Formalized.def_tzn1_qt_simple
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Branches
+import all MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
 
 /-!
 # Stable submanifolds of a cobordant sequence carry simple actions

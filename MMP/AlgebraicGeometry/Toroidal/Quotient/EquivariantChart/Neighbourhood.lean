@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.def_tzn1_qt_face_of_point
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tzn1_torus_action
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.Toric.FaceOfPoint
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
 
 /-!
 # Equivariant chart neighbourhoods

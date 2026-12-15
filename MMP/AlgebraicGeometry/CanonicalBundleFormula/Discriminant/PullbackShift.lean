@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_lc_threshold
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_cbf_threshold_value
-public import MMP.Formalized.lem_cbf_threshold_local_witness_shrink
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Attained
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.WitnessShrink
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Positivity.RestrictOpenBase
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 
 /-!
 # Shifting the boundary by a pull-back shifts the discriminant

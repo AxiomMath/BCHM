@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_dual_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.DualCone
 public import Mathlib.Algebra.Module.StablyFree.Basic
 public import Mathlib.Geometry.Convex.Cone.DualFinite
 public import Mathlib.LinearAlgebra.FreeModule.PID

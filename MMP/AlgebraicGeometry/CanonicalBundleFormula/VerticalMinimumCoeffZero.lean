@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_vertical_minimum
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimum
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus

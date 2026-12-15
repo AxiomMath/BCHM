@@ -3,7 +3,7 @@ module
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 import MMP.AlgebraicGeometry.Singularities.DivisorOfFunctionFieldTransport
-import MMP.Helpers.lem_bcv_scaling_centre_projective
+import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreExistsProperAux
 
 /-!
 # Identifications of function fields

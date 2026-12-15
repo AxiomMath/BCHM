@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfm_cover_property
-public import MMP.Formalized.def_bfm_trivial_cover_property
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_bfm_klt_polytope_datum
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.lem_bfm_polytope_star
-public import MMP.Formalized.lem_bfm_ltm_exists
-public import MMP.Formalized.lem_bfm_pseff_linear
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_equiv_models_ii
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.CoveringProperty
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.TrivialAdjointCoverProperty
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.KltPolytopeDatum
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.Analysis.Convex.Polyhedron.Rays
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LogTerminalModelExistence
+public import MMP.AlgebraicGeometry.Positivity.Big.PseffLinearEquivalence
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModelNumericalEquivalence
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
 
 /-!
 # Polytopes through a trivial adjoint divisor are covered by log terminal models

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Formalized.def_tzn1_mk_marked_transform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Transform
 
 /-!
 # Transforms of marked ideals pull back

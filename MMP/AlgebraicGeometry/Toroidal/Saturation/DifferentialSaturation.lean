@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # The differential saturation of an ideal sheaf

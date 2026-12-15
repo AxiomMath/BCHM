@@ -1,16 +1,16 @@
 module
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.NefWeakModelStep
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bcv_poly_pushforward_prime
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPrimeDivisor
 public import MMP.AlgebraicGeometry.MMP.Abundance.LogElliptic.GenericFibreDegree
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 public import MMP.AlgebraicGeometry.Positivity.RestrictOpenBase
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
 public import MMP.AlgebraicGeometry.Singularities.BoundaryComparison
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 

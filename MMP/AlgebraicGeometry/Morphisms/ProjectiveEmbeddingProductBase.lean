@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Divisor.Basic
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 

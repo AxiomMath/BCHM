@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bcv_dlt_generic_log_smooth
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Dlt.GenericLogSmoothCriterion
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

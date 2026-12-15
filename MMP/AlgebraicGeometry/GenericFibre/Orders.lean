@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_bpr_generic_fibre_primes
-public import MMP.Formalized.lem_bpr_generic_fibre_local_rings
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.GenericFibre.PrimeDivisors
+public import MMP.AlgebraicGeometry.GenericFibre.LocalRings
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 
 /-!

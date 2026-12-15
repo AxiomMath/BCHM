@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_adjunction
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_bpr_form_divisor
-public import MMP.Formalized.def_voc_log_terminal_model
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionBoundary
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
-public import MMP.Formalized.lem_bnv_plt_adjunction
-public import MMP.Formalized.lem_bnv_plt_section_adjunction_exists
-public import MMP.Formalized.lem_bnv_plt_section_cartier
-public import MMP.Formalized.lem_bpr_restriction_cartier
-public import MMP.Formalized.lem_bpr_restriction_unique
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionRestriction
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelAdjunctionExists
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.CartierMultiples
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Cartier
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
 
 /-!
 # Nonvanishing of sections restricted to a divisor on a log terminal model

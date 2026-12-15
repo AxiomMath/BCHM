@@ -4,7 +4,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.MMP.Fourfold.StableBase
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 Helpers of card `lem_bqp_mmp_f_persistence`, copied by the card engine from its accepted proof file.

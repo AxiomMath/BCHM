@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_mobile
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.def_voc_stable_base_locus
-public import MMP.Formalized.lem_bpr_one
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.MobileOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.MobileCombination
 
 /-!
 # Mobile decomposition of a member of a real linear system

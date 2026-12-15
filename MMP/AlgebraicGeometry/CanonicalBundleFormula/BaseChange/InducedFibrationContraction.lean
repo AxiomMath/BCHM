@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.lem_cbf_stacks_generic_fibre_integral
-public import MMP.Formalized.lem_cbf_stacks_generic_fibre_global_functions
-public import MMP.Formalized.lem_cbf_stacks_generic_fibre_normal
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.Geometrically.GenericFibreIntegral
+public import MMP.AlgebraicGeometry.FiberSpace.GenericFibreGlobalFunctions
+public import MMP.AlgebraicGeometry.Geometrically.GenericFibreNormal
 public import MMP.AlgebraicGeometry.Normalization.IntegralScheme
 
 /-!

@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.lem_bpr_generic_fibre_ample
-public import MMP.Formalized.lem_bpr_generic_fibre_coefficients
-public import MMP.Formalized.lem_bpr_generic_fibre_dimension
-public import MMP.Formalized.lem_bpr_generic_fibre_function_field
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
-public import MMP.Formalized.lem_bpr_generic_fibre_noetherian
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
-public import MMP.Formalized.lem_bpr_generic_fibre_primes
-public import MMP.Formalized.lem_bpr_generic_fibre_principal
-public import MMP.Formalized.lem_bpr_generic_fibre_projective
-public import MMP.Formalized.lem_bpr_generic_fibre_round_down
-public import MMP.Formalized.lem_bpr_generic_fibre_sections
-public import MMP.Formalized.lem_bpr_kodaira_field
-public import MMP.Formalized.lem_bpr_vertical_absorption
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.Ample
+public import MMP.AlgebraicGeometry.GenericFibre.Coefficients
+public import MMP.AlgebraicGeometry.GenericFibre.Dimension
+public import MMP.AlgebraicGeometry.GenericFibre.FunctionField
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
+public import MMP.AlgebraicGeometry.GenericFibre.Noetherian
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
+public import MMP.AlgebraicGeometry.GenericFibre.PrimeDivisors
+public import MMP.AlgebraicGeometry.GenericFibre.Principal
+public import MMP.AlgebraicGeometry.GenericFibre.Projective
+public import MMP.AlgebraicGeometry.GenericFibre.RoundDown
+public import MMP.AlgebraicGeometry.GenericFibre.Sections
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemmaField
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalAbsorption
 
 /-!
 # A divisor big over the base is a given ample divisor plus an effective one

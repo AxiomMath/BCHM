@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_chartwise_toric
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_dimension
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_res2_sub_cone_boundary
-public import MMP.Formalized.lem_tsr_tor_etale_pure_codim_one
-public import MMP.Formalized.lem_tsr_toric_boundary_union
-public import MMP.Formalized.lem_tsr_toric_divisor_prime
+public import MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.Defs
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackGenericPointDimension
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.AlgebraicGeometry.Toric.Boundary.Subcone
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PureCodimOneDescent
+public import MMP.AlgebraicGeometry.Toric.Boundary.UnionToricDivisors
+public import MMP.AlgebraicGeometry.Toric.Divisor.IsPrimeDivisor
 
 /-!
 # Components of the preimage of a divisor under a chartwise toric morphism

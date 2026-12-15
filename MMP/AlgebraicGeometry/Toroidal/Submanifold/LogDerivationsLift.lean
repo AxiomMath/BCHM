@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_submanifold_derivations
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Formalized.lem_tzn1_submanifold_derivations_lift_local_surjective
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogDerivations
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogDerivationsLiftPrincipalOpen
 
 /-!
 # Lifting logarithmic derivations from a `B`-submanifold

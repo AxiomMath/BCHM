@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-public import MMP.Formalized.lem_nud_linear_growth
-public import MMP.Formalized.lem_nak_big_kodaira
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PseffLinearGrowth
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
 
 /-!
 # Linear growth of sections twisted by a big divisor

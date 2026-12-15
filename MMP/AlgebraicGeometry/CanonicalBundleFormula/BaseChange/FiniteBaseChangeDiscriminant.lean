@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_finite_pullback
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_cbf_finite_base_change_prime_image
-public import MMP.Formalized.lem_cbf_finite_base_change_sub_lc
-public import MMP.Formalized.lem_cbf_finite_base_change_threshold_mul_subset
-public import MMP.Formalized.lem_cbf_finite_base_change_threshold_subset_mul
-public import MMP.Formalized.lem_cbf_threshold_value
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FormalSumPullback
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteSurjectivePrimeImage
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeThresholdMulSubset
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeThresholdSubsetMul
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Attained
 public import MMP.AlgebraicGeometry.Divisor.QCartierFiniteDescent
-import all MMP.Formalized.lem_cbf_finite_base_change_local_equations
-import all MMP.Formalized.lem_cbf_finite_base_change_sub_lc
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeLocalEquations
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
 
 /-!
 # Finite base change of the discriminant

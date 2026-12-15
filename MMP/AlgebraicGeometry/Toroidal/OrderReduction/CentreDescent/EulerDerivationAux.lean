@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_base_change
+public import MMP.AlgebraicGeometry.Morphisms.DerivationBaseChangeAux
 
 /-!
 Helpers of card `lem_tzn1_al_centre_descends_euler`, copied by the card engine from its accepted proof file.

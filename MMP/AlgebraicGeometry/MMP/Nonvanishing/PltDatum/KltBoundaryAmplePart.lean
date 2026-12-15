@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.def_voc_log_terminal_model
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_bnv_plt_section_klt_image
-public import MMP.Formalized.lem_bnv_snc_member
-public import MMP.Formalized.lem_bnv_member_exists
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.KltImage
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralSncMember
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralMemberExists
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 public import MMP.AlgebraicGeometry.MMP.Flip.FlippedCurveDiscrepancy
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBaseTwist
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativePicardNumberOne

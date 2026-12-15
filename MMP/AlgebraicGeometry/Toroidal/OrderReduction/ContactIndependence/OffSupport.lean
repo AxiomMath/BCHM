@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_al_descent_equal_through
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_coefficient_class
-public import MMP.Formalized.lem_tzn1_al_contact_independence_coefficient_off_support
-public import MMP.Formalized.lem_tzn1_al_contact_independence_pushforward_pullback
-public import MMP.Formalized.lem_tzn1_al_contact_independence_restricted_contact
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-import all MMP.Formalized.lem_tzn1_al_contact_independence_coefficient_off_support
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.EqualThrough
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.CoefficientOffSupport
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.PushforwardPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.RestrictedContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.CoefficientOffSupport
 
 /-!
 # The pushforward from a maximal contact is empty off the support

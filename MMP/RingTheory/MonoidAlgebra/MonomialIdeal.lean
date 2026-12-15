@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 
 /-!
 # Monomial ideals of semigroup algebras

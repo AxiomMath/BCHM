@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bqp_effective_over_birational
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Positivity.EffectiveOverBirational
 public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 public import MMP.AlgebraicGeometry.MMP.Abundance.ComplementedNefThreefold
 public import MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
-import all MMP.Formalized.lem_bsl_general_member
+import all MMP.AlgebraicGeometry.MMP.SpecialFiniteness.GeneralAmpleMember
 
 /-!
 # General members of a relatively free linear system

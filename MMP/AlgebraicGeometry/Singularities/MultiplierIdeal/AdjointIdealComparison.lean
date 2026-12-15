@@ -2,9 +2,9 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.ReducedSncBoundary
-public import MMP.Formalized.lem_ami_log_discrepancy_relative_canonical
-public import MMP.Formalized.lem_ami_relative_canonical_forms
-public import MMP.Formalized.lem_ami_log_discrepancy_formula
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.LogDiscrepancyPositiveInteger
+public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.TopFormDivisors
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.LogDiscrepancySmooth
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.MoriComparison
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
 

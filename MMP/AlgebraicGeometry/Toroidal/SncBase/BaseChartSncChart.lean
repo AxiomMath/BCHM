@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.lem_tzn1_or_flatten_labelling
-public import MMP.Formalized.lem_tsr_tor_snc_local_equation
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-public import MMP.Helpers.lem_tzn1_base_chart_exists
-import all MMP.Formalized.lem_tzn1_base_change_chart_base_units
-import all MMP.Formalized.lem_tzn1_base_chart_exists
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabelling
+public import MMP.AlgebraicGeometry.Singularities.Snc.ComponentLocalEquation
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExistsAux
+import all MMP.AlgebraicGeometry.Toroidal.BaseChange.BaseChartPullback
+import all MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExists
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 
 /-!

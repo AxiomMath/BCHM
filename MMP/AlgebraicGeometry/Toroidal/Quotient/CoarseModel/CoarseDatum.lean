@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_torific_blowup
-public import MMP.Formalized.def_tzn1_qt_torific_set
-public import MMP.Formalized.def_tzn1_qt_untouched_locus
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificBlowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificFamily
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedLocus
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # Coarse data of a cobordant sequence

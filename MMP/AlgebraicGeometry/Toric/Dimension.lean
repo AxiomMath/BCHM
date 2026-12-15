@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Formalized.lem_tsr_lib_dimension_trdeg
-public import MMP.Formalized.lem_tsr_toric_variety_function_field
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.RingTheory.KrullDimension.FiniteTypeTrdeg
+public import MMP.AlgebraicGeometry.Toric.FunctionField
 
 /-!
 # Dimension of an affine toric variety

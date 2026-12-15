@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_stable_base_locus
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 
 /-!

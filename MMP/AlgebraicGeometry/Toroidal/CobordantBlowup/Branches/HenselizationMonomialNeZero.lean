@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_henselization_flat
-public import MMP.Formalized.lem_tzn1_model_normal
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_cb_henselization_normal
+public import MMP.RingTheory.Henselian.FaithfullyFlatOfIsHenselization
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.Normal
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.RingTheory.Henselian.HenselizationNormalDomain
 
 /-!
 # Monomials are nonzero in the henselization of a toroidal chart

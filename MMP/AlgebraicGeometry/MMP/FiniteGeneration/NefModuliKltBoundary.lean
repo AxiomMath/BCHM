@@ -6,8 +6,8 @@ public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Divisor.Principal
 public import MMP.AlgebraicGeometry.Intersection.Nef
 public import MMP.AlgebraicGeometry.MMP.Basic
-public import MMP.Formalized.lem_iit_smooth_snc_klt
-public import MMP.Formalized.lem_msp_klt_ample_member
+public import MMP.AlgebraicGeometry.Singularities.Snc.KltOfCoeffLtOne
+public import MMP.AlgebraicGeometry.Singularities.Pair.KltAddGeneralAmpleMember
 public import MMP.AlgebraicGeometry.Positivity.AmpleNumerical
 public import MMP.AlgebraicGeometry.Positivity.NakaiMoishezonKleiman
 public import MMP.AlgebraicGeometry.Intersection.PairingSeparation

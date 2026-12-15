@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_absolute_nonvanishing
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.lem_bnv_bounded
-public import MMP.Formalized.lem_bnv_unbounded
-public import MMP.Formalized.lem_bnv_log_smooth_reduction
-public import MMP.Formalized.prop_bnv_plt_case
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.AbsoluteDefs
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.BoundedSections
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltReduction
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.LogSmoothReduction
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltCase
 public import MMP.AlgebraicGeometry.Variety.SmoothTopForms
 
 /-!

@@ -2,14 +2,14 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_vertical_toroidal
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Toroidal.Vertical
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyComparison
-public import MMP.Formalized.lem_tsr_ak_face_chart
-public import MMP.Formalized.lem_tsr_ak_multiplicity_divides
-public import MMP.Formalized.lem_tsr_tor_snc_labelling
-public import MMP.Formalized.lem_tsr_tor_chart_rebase
-public import MMP.Formalized.lem_tsr_sub_face_transitive
+public import MMP.AlgebraicGeometry.Toroidal.ChartShrinkFace
+public import MMP.AlgebraicGeometry.Toroidal.VerticalChartRayMultiplicity
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartLabelling
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Rebase
+public import MMP.Analysis.Convex.RationalCone.FaceTrans
 
 /-!
 # Vertical toroidal charts refining an snc chart of the base

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_msp_model_relative_canonical
-public import MMP.Formalized.def_msp_vertical
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalDivisor
 
 /-!
 # Horizontal prime divisors and effectivity on a semistable root model

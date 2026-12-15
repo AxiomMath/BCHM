@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_bpr_integral_linear_system
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.IntegralOver
 
 /-!
 # Mobile divisors over a base

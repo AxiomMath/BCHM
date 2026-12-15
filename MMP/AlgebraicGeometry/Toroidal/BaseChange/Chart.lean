@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tzn1_base_change_chart_saturated_pushout
-import all MMP.Formalized.lem_tzn1_base_change_chart_base_units
-import MMP.Helpers.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_base_change_chart_model
-public import MMP.Formalized.lem_tzn1_base_change_chart_saturated_pushout_toric
-public import MMP.Formalized.lem_tzn1_base_change_chart_unit_character
-public import MMP.Helpers.lem_tzn1_base_change_chart_integral_closure
-public import MMP.Helpers.lem_tzn1_base_chart_exists
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.Algebra.Monoid.SaturatedPushout
+import all MMP.AlgebraicGeometry.Toroidal.BaseChange.BaseChartPullback
+import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionAux
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.NormalizedModel
+public import MMP.Algebra.Monoid.SaturatedPushoutToric
+public import MMP.RingTheory.Etale.UnitCharacter
+public import MMP.RingTheory.MonoidAlgebra.PushoutNormalizationAux
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExistsAux
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 
 /-!
 # Toroidal charts of a base change

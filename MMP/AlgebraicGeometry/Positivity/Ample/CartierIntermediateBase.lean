@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bsl_stacks_relative_ample_factor
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOfComp
 
 /-!
 # Relative ampleness over an intermediate base

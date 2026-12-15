@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_ami_order_function
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.OrderFunction
 public import StacksFrontier.AlgebraicGeometry.Divisors.FittingIdeals.Basic
 
 /-!

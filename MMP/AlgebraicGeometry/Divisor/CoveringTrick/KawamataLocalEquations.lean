@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.lem_tsr_ak_snc_chart_unlabelled
-public import MMP.Formalized.lem_tsr_etale_image_prime_divisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.ChartUnlabelledComponents
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PrimeDivisorImage
 public import MMP.AlgebraicGeometry.Divisor.AlgebraicHartogsUnits
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.IdealSheafComap
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Local equations of the Kawamata data in an snc chart

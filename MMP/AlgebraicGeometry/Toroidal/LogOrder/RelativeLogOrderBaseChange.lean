@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.lem_tzn1_base_change_derivations
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdeal
 
 /-!
 # Logarithmic order under base change

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_pushforward_pullback
-public import MMP.Formalized.lem_tzn1_al_contact_independence_stage_sections
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_sections_only
-import all MMP.Formalized.lem_tzn1_al_pushforward_pullback
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequencePullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.StageSections
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DependsOnlyOnSections
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequencePullback
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
 
 /-!
 # Smooth reduced pullbacks of pushforwards are pushforwards

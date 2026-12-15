@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_henselization_etale
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijective
 
 /-!
 # Étale morphisms induce isomorphisms of henselized local rings

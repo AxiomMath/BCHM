@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_log_derivations_etale
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
 
 /-!
 # Logarithmic derivations on a basic open

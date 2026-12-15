@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackValuation
 
 /-!

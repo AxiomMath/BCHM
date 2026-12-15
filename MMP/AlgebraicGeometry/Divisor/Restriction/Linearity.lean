@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bpr_restriction
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
 
 /-!
 # Linearity of the restriction of `ℝ`-divisors to a prime divisor

@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_voc_negative
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_nak_pullback_principal
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_bcv_model_effective_exceptional
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
+public import MMP.AlgebraicGeometry.MMP.Contraction.NegativeContraction
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.Birational.EffectiveZeroPushforwardExceptional
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
 public import MMP.AlgebraicGeometry.Divisor.Negativity.ProperBirational
 public import MMP.AlgebraicGeometry.Positivity.RelativeNefSum
 

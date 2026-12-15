@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change_chart_saturated_pushout
+public import MMP.Algebra.Monoid.SaturatedPushout
 
 /-!
 # Linear forms on a saturated pushout

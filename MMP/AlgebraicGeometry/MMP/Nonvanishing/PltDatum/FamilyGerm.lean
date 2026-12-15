@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bnv_plt_family_exceptional
-public import MMP.Formalized.lem_bnv_plt_family_s_survives
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyExceptional
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyDivisorSurvives
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 
 /-!

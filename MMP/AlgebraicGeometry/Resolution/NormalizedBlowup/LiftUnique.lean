@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_iso_off_centre
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.IsoOffCentre
 
 /-!
 # Lifts to a normalized blow-up are unique

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_root_field
-public import MMP.Formalized.lem_msp_root_field_is_field
-public import MMP.Formalized.lem_msp_contraction_algebraically_closed
-public import MMP.Formalized.lem_msp_root_field_basis
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.RootFieldAction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.RootFieldIsField
+public import MMP.AlgebraicGeometry.FiberSpace.ContractionFunctionFieldAlgClosed
+public import MMP.RingTheory.AdjoinRootBinomialBasis
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.GeneralMember

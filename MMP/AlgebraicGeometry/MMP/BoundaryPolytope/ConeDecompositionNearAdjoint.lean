@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.thm_bfd_real_cone_with_ample_part
-public import MMP.Formalized.lem_bcv_lc_lower
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RealConeAmplePart
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LcBoundaryLowering
 public import MMP.AlgebraicGeometry.Intersection.RCartierPresentation
 
 /-!

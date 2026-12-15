@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_descended
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_contact
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_cover
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_pullback_labelling
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_two_contacts
-public import MMP.Formalized.lem_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_descent
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.DescendedPushforward
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductCover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.TwoContacts
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceLabelled
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackDescent
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
 
 /-!
 # Independence of the maximal contact datum for the value of a marked ideal

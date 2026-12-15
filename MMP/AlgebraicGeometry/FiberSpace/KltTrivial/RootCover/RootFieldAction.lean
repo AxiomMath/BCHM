@@ -1,8 +1,8 @@
 module
 public import Mathlib.FieldTheory.KummerExtension
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.def_msp_normalized_data
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.NormalizedData
 
 /-!
 # Roots of unity acting on $K[t]/(t^b - a)$

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_etale_base_change
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Formalized.lem_tzn1_or_etale_base_snc
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Formalized.lem_tsr_lib_etale_open
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Helpers.lem_tzn1_submanifold_chart
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.SncBaseNeighbourhood
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Morphisms.Flat.IsOpenMap
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
 
 /-!
 # Toroidal charts of an étale base change

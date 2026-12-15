@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_toric_valuations
-public import MMP.Helpers.lem_tzn1_qt_monoid_split
+public import MMP.AlgebraicGeometry.Toric.BoundaryValuationsAux
+public import MMP.AlgebraicGeometry.Toric.SplitFreeCoordinateAux
 
 /-!
 Helpers of card `lem_tzn1_qt_model_torific_components`, copied by the card engine from its accepted proof file.

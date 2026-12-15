@@ -1,7 +1,7 @@
 module
 public import StacksFrontier.AlgebraicGeometry.Blowup.ReesAlgebra.BlowUp
 public import MMP.Attr
-public import MMP.Formalized.def_kr2a_blowup_closed_subscheme
+public import MMP.AlgebraicGeometry.Resolution.Blowup.BlowUpOver
 
 /-!
 # The exceptional divisor of a blow-up

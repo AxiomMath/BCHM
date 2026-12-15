@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.lem_tzn1_al_slice_class
-public import MMP.Formalized.lem_tzn1_al_equivariant_value
-public import MMP.Formalized.lem_tzn1_al_slice_overlap
-public import MMP.Formalized.lem_tzn1_al_slices_exist
-public import MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_equivariant_value
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.MarkedIdealRestriction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Overlap
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # One slice chart with sequences gives all

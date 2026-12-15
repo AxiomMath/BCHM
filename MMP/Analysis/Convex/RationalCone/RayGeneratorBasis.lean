@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_ray
+public import MMP.Analysis.Convex.RationalCone.Ray
 public import Mathlib.Algebra.Module.StablyFree.Basic
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.RingTheory.Flat.TorsionFree

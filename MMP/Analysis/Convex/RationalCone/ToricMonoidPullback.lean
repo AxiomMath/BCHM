@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 
 /-!
 # Pulling back lattice points of dual cones along a lattice map

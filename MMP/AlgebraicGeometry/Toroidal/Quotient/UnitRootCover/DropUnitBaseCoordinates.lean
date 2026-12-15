@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_drop_units_monoid
-public import MMP.Formalized.lem_tzn1_qt_drop_units_character
-public import MMP.Formalized.lem_tzn1_qt_drop_units_root_chart
-public import MMP.Formalized.lem_tzn1_qt_drop_units_unit_roots
-public import MMP.Formalized.lem_tzn1_qt_drop_units_boundary
-public import MMP.Formalized.lem_tzn1_qt_drop_units_lift_point
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_action
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_base_change
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_equivariant
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_fixed_point
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.MonoidSplitting
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.Character
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.RootChart
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.MonoidUnitRootsEtale
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.Boundary
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.LiftFixedPoint
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelFibreProductEquivariant
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelFixedPoint
 
 /-!
 # Removing base coordinates that are units of the chart monoid

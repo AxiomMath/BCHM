@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step_glue
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_basis
-import all MMP.Formalized.lem_tzn1_qt_tower_quotient_step_chart
-import all MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepGlue
+public import MMP.AlgebraicGeometry.GoodQuotient.Basis
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepChart
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
 
 /-!
 # Good quotients of cobordant blow-ups

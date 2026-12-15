@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_general_construction
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.prop_tzn1_al_general_case_or_zero
-public import MMP.Formalized.prop_tzn1_al_general_case_or_one
-public import MMP.Formalized.prop_tzn1_al_general_case_or_two
-public import MMP.Formalized.prop_tzn1_al_general_case_or_three
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.EmptySupport
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunsEndInOrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.EtaleCover
 
 /-!
 # The general case of order reduction

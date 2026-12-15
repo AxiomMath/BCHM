@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_derivation_extension
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Formalized.lem_tzn1_cb_sections_derivations
-import all MMP.Formalized.lem_tzn1_cb_derivation_extension
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivationTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealDerivation
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivationTransform
 
 /-!
 # Iterated transformed derivations of `g s^{-e}`

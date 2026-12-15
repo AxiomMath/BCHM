@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_submanifold_derivations_lift_chart_lift
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.CoordinateSubschemeLiftAux
 
 /-!
 Helpers of card `lem_tzn1_base_change_derivations_chart_equality`, copied by the card engine from its accepted proof file.

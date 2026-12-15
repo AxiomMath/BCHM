@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bcv_poly_big_comparison
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.BigSectionsComparison
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 
 /-!

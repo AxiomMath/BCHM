@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bnv_ltm_exceptional_n_sigma
-public import MMP.Formalized.lem_bnv_plt_family_big
-public import MMP.Formalized.lem_bnv_plt_family_ample
-public import MMP.Formalized.lem_nak_big_pseff
-public import MMP.Formalized.lem_nak_sigma_ample_decrease
-public import MMP.Formalized.lem_nak_sigma_numerical
-public import MMP.Formalized.lem_nak_principal_numerically_trivial
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.LogTerminalModelExceptional
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyBig
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyAmple
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderAmpleDecrease
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderNumerical
+public import MMP.AlgebraicGeometry.Intersection.RLinearEquivalenceNumerical
 
 /-!
 # Exceptional divisors of log terminal models of perturbed plt pairs

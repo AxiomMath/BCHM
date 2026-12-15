@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 
 /-!

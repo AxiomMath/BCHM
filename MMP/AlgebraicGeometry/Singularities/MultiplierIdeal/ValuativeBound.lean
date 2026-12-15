@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_divisor_over
-public import MMP.Formalized.def_ami_order_divisor
-public import MMP.Formalized.def_ami_order_ideal
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.SmoothProperDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.OrderAlongDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IdealSheafOrder
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancy
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Basic
-public import MMP.Formalized.lem_ami_log_discrepancy_formula
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.LogDiscrepancySmooth
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyComparison
 public import MMP.AlgebraicGeometry.Resolution.SncComplementResolution
 public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalImagePushforward

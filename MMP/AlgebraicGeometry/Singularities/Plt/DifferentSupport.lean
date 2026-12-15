@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_plt
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
-public import MMP.Formalized.lem_bpr_different_effective
-public import MMP.Formalized.lem_bsl_restriction_effective
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentEffective
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.RestrictionEffective
 
 /-!
 # Supports of the differents of a plt pair

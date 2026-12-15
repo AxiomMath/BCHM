@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.lem_tsr_lib_normal_domain
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_saturation_algebra_fraction_field
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.AlgebraicGeometry.Normalization.IntegrallyClosedOfNormalSpec
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraFractionRing
 
 /-!
 # Normal semigroup algebras have saturated monoids

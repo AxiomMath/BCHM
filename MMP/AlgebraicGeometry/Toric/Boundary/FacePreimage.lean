@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_face_cone
-public import MMP.Formalized.lem_tsr_toric_face_open
-public import MMP.Formalized.lem_tsr_torus_complement
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.Analysis.Convex.RationalCone.ExposedFaceRationalPolyhedral
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
 
 /-!
 # Face charts respect the toric boundary

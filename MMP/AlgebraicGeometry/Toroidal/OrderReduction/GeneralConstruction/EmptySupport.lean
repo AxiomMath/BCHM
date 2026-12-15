@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
-public import MMP.Formalized.lem_tzn1_or_saturation_inclusion
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialLeMonomialSaturation
 
 /-!
 # The general construction on a marked ideal with empty support

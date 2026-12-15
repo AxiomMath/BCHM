@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_al_equivariant_splitting
-public import MMP.Helpers.lem_tzn1_al_centre_descends_torus_reduction
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_qt_drop_units_boundary
-public import MMP.Helpers.lem_tzn1_base_change_chart_base_units
-import all MMP.Formalized.lem_tzn1_qt_slice_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.TorusSplitting
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TorusReductionAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.BoundaryAux
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.BaseChartPullbackAux
+import all MMP.AlgebraicGeometry.Toroidal.Slice.Submanifold
 
 /-!
 # The fibre over `1` of a torus-equivariant map to the torus

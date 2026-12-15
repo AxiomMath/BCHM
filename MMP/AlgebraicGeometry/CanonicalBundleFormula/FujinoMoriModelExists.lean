@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_fm_model
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModel
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_cbf_fm_klt_trivial
-public import MMP.Formalized.lem_cbf_equidimensional_model
-public import MMP.Formalized.lem_cbf_induced_klt_trivial
-public import MMP.Formalized.lem_cbf_induced_fibration_exists
-public import MMP.Formalized.lem_cbf_induced_fibration_dominates
-public import MMP.Formalized.lem_cbf_induced_fibration_contraction
-public import MMP.Formalized.lem_cbf_induced_fibration_nu_generically_finite
-public import MMP.Formalized.lem_cbf_induced_fibration_function_field
-public import MMP.Formalized.lem_nak_pullback_principal
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriKltTrivial
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.EquidimensionalSmoothModel
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationVariety
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationDominant
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationContraction
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationGenericallyFinite
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
 public import MMP.AlgebraicGeometry.Morphisms.Birational.NormalizationFinite
 public import MMP.AlgebraicGeometry.Morphisms.HProjective
 public import MMP.AlgebraicGeometry.Resolution.SmoothBlowupCanonical

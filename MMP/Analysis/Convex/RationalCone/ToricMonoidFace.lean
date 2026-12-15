@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.Defs
 public import Mathlib.Algebra.Order.Ring.Star
 public import Mathlib.Algebra.Order.Star.Int
 

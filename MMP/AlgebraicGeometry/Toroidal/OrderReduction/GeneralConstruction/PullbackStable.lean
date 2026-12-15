@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_full_pullback_stage_equivariant
-public import MMP.Formalized.lem_tzn1_cb_sections_stable
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Equivariance
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealStable
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
 
 /-!
 # Stable ideals along reduced pullbacks

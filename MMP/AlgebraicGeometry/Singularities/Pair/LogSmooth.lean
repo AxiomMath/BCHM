@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_pair
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 
 /-!

@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_ample
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_linear_equivalence
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_normal
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_variety
-public import MMP.Formalized.lem_bfd_ample_plus_effective_big_absolute
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricAmple
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricLinearEquivalence
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricNormal
+public import MMP.AlgebraicGeometry.GenericFibre.ProjectiveVariety
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigAbsolute
 
 /-!
 # Bigness restricts to the geometric generic fibre

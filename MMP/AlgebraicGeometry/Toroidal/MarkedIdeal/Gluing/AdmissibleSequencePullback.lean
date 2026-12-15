@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_mk_gluing_sequence_sections
-import all MMP.Formalized.lem_tzn1_mk_gluing_lift
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.AdmissibleSequenceSections
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.LiftCobordantBlowup
 
 /-!
 # Taylor pairs and the pullbacks of an admissible sequence

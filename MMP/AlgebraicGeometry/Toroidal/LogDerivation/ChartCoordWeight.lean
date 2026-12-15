@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_base_change
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_derivation_radical
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Morphisms.DerivationBaseChange
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.RingTheory.Derivation.Radical
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 
 /-!
 # The coordinate and weight derivations of a toroidal chart

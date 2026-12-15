@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_toroidal
-public import MMP.Formalized.lem_tzn1_qt_henselization_cotangent
-public import MMP.Formalized.lem_tzn1_qt_model_branch_components
-public import MMP.Formalized.lem_tzn1_qt_boundary_components
-public import MMP.Helpers.lem_tzn1_qt_stabilizer_degrees
-public import MMP.Helpers.lem_tzn1_cb_monomial_nonzerodivisor
-import all MMP.Formalized.def_tzn1_qt_simple
-import all MMP.Formalized.def_tzn1_qt_toroidal
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAction
+public import MMP.RingTheory.Henselian.HenselizationCotangent
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.BranchComponents
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponents
+public import MMP.AlgebraicGeometry.DiagonalizableAction.StabilizerDegreesAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.HenselizationMonomialNeZeroAux
+import all MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+import all MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAction
 
 /-!
 # Graded chart models carry toroidal actions

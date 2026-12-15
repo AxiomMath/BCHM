@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_labels
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.def_tzn1_mk_marked_transform
-public import MMP.Formalized.def_tzn1_mk_weighted_monomial_part
-public import MMP.Formalized.def_tzn1_or_balanced
-public import MMP.Formalized.def_tzn1_or_clean_part
-public import MMP.Formalized.def_tzn1_or_log_clean
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Label
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Transform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPart
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Balanced
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogClean
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
 
 /-!
 # The general construction

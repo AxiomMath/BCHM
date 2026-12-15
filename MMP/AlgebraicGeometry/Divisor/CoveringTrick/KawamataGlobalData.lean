@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_ak_kawamata_package
-public import MMP.Formalized.def_tsr_ak_normalization_in_field
-public import MMP.Formalized.lem_tsr_kawamata_cover_root_field
-public import MMP.Formalized.lem_tsr_lib_normalization_in_field
-public import MMP.Formalized.lem_tsr_lib_projective_operations
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataSncSections
+public import MMP.AlgebraicGeometry.Normalization.InField
+public import MMP.FieldTheory.AdjoinRootsFinite
+public import MMP.AlgebraicGeometry.Normalization.InFieldFinite
+public import MMP.AlgebraicGeometry.Morphisms.ProjectivePermanence
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 
 /-!

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
-public import MMP.Formalized.lem_tsr_lib_monic_etale
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Formalized.lem_tsr_toric_variety_normal
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
+public import MMP.RingTheory.Etale.MonicUnitDerivative
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Toric.Normal
 
 /-!
 # Re-basing a toroidal chart

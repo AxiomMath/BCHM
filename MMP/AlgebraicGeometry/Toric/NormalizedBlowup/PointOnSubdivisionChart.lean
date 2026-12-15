@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.lem_tsr_normalized_blowup_charts
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
-public import MMP.Formalized.lem_tsr_toric_point_face
-public import MMP.Formalized.lem_tsr_toric_face_open
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+public import MMP.Analysis.Convex.Fan.LinearityCone
+public import MMP.AlgebraicGeometry.Toric.PointClosedOrbit
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
 
 /-!
 # Every point of a toric normalized blow-up lies on the closed orbit of a subdivision chart

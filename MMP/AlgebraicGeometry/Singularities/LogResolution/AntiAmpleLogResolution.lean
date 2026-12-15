@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-public import MMP.Formalized.lem_bpr_antiample_over_resolution
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleOverResolution
 public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.Resolution.SNCWeight.Subtraction
 public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalAntiampleDivisor
-public import MMP.Formalized.lem_mov_pullback_divisorial_sheaf
+public import MMP.AlgebraicGeometry.Divisor.DominantCartierPullbackSheaf
 public import MMP.AlgebraicGeometry.MMP.Fourfold.AffineBaseRegularGeneration
 
 /-!

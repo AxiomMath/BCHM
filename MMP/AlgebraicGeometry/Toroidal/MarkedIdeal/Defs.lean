@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 public import MMP.AlgebraicGeometry.Resolution.MarkedIdeal.Basic
 
 /-!

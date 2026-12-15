@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_descended_ideal
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_torific_ideal
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
-public import MMP.Formalized.lem_tzn1_qt_torific_free
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.DescendedIdeal
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificIdeal
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
+public import MMP.AlgebraicGeometry.Toroidal.Torification.IdealTrivialFreeLocus
 
 /-!
 # The descended torific centre is nonzero

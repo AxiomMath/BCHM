@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_voc_flip
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_scaling_r_cartier_weil_q_cartier
-public import MMP.Formalized.lem_bcv_scaling_rho_one_descent
-public import MMP.Formalized.lem_bcv_scaling_small_transport
+public import MMP.AlgebraicGeometry.MMP.Flip.FlipOfPair
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Divisor.RCartierWeilQCartier
+public import MMP.AlgebraicGeometry.MMP.Contraction.PicardNumberOneDescent
+public import MMP.AlgebraicGeometry.Divisor.Birational.SmallContractionTransport
 
 /-!
 # `ℚ`-factoriality of flips

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_finite_grading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
 
 /-!
 # Degree ideals along an equivariant morphism

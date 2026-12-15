@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bfd_finite_function_field_extension
-public import MMP.Formalized.prop_c01_pushforward_div_norm
+public import MMP.AlgebraicGeometry.FunctionField.FiniteMorphismExtension
+public import MMP.AlgebraicGeometry.Chow.PushforwardDivCycleNorm
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.GeneralMember
 public import StacksFrontier.AlgebraicGeometry.Spaces.SteinFactorizationFiniteFibres
 

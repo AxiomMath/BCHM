@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # Pushforwards of centres pull back along smooth morphisms

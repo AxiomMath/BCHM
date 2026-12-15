@@ -3,7 +3,7 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.SNC
-public import MMP.Formalized.lem_tsr_lib_dimension_formula
+public import MMP.RingTheory.KrullDimension.LocalizationQuotient
 
 /-!
 # Coordinate functions form part of a regular system of parameters

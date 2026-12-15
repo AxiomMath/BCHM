@@ -1,16 +1,16 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_general_ample
-public import MMP.Formalized.def_bcv_general_ample_divisor
-public import MMP.Formalized.def_bqp_general_ample
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.def_bcv_general_ample_family
-public import MMP.Formalized.def_voc_very_general
-public import MMP.Formalized.lem_bfd_not_countable_union
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bcv_model_ample_relatively_ample
-public import MMP.Formalized.lem_bcv_model_ample_cartier_avoiding_point
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.LogResolutionTriple
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleDivisor
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.ContainsGeneralAmple
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
+public import MMP.Topology.VeryGeneral
+public import MMP.AlgebraicGeometry.Variety.NotCountableUnionClosed
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierRelativelyAmple
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierAvoidingPoint
 public import MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Positivity.RationalAmpleCombination

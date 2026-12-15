@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_normalization
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
-public import MMP.Formalized.def_tzn1_cb_vertex
-public import MMP.Formalized.lem_tzn1_al_vertex_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.NormalizedPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesVertexIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.VertexPullback
 
 /-!
 # The chart homomorphism of the Rees model of a base change

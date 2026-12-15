@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bcv_ample_iii
-public import MMP.Formalized.lem_bcv_model_semiample_contraction
-public import MMP.Formalized.lem_bcv_weak_i
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.AmpleModelOfSemiampleModel
+public import MMP.AlgebraicGeometry.MMP.Contraction.SemiampleContraction
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.WeakModelSemiampleModel
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 
 /-!
 # The ample model factors through a weak log canonical model

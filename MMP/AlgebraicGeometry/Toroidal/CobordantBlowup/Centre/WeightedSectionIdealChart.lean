@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_sections_chart_model
-public import MMP.Formalized.lem_tzn1_cb_sections_polynomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealChartModel
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealMvPolynomial
 
 /-!
 # Sections of a centre in an adapted chart

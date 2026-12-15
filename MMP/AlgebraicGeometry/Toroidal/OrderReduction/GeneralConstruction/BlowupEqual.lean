@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-import all MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
 
 /-!
 # Blow-ups with the same sections give equal sequences

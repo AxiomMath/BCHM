@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
 public import MMP.AlgebraicGeometry.Positivity.RestrictOpenBase
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen

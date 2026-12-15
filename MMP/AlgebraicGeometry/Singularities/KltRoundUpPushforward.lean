@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bfd_klt_crepant_coefficients
-public import MMP.Formalized.lem_bnv_divisorial_pushforward
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Singularities.KltCrepantCoefficients
+public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafProperPushforward
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 
 /-!
 # Push-forward of a round-up divisor on a birational model of a klt pair

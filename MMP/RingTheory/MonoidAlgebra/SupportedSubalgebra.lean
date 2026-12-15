@@ -4,7 +4,7 @@ public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Algebra.MonoidAlgebra.Support
 public import Mathlib.Order.CompletePartialOrder
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_lattice
+public import MMP.LinearAlgebra.LatticePairing
 
 /-!
 # Semigroup subalgebras of monoid algebras

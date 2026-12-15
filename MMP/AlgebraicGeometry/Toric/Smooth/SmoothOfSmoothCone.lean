@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_smooth_cone
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
 public import MMP.RingTheory.MvPolynomial.MonoidAlgebra
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic

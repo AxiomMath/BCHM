@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_big_kodaira
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree

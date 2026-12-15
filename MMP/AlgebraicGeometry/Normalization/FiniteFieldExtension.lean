@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_lib_normalization_in_field
+public import MMP.AlgebraicGeometry.Normalization.InFieldFinite
 
 /-!
 # The normalization of a variety in a finite field extension

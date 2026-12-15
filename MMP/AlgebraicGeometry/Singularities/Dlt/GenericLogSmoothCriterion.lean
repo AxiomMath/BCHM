@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_non_klt_centre
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.Snc.RestrictOpen
 public import MMP.AlgebraicGeometry.Divisor.QCartierFiniteDescent

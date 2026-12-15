@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_rational_polyhedron_euclidean
+public import MMP.Analysis.Convex.Polyhedron.RationalPolyhedron
 public import MMP.AlgebraicGeometry.Divisor.Basic
 
 /-!

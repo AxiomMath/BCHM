@@ -1,30 +1,30 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_sing_boundary
-public import MMP.Formalized.def_tsr_toroidal_embedding
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.BoundaryDivisor
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.Defs
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Basic
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Valuation
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.def_tsr_log_form
-public import MMP.Formalized.lem_tsr_sing_chart_boundary
-public import MMP.Formalized.lem_tsr_sing_etale_log_discrepancy
-public import MMP.Formalized.lem_tsr_sing_etale_toric_lc
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_etale_canonical
-public import MMP.Formalized.lem_tsr_etale_image_prime_divisor
-public import MMP.Formalized.lem_tsr_etale_pullback_form_nonzero
-public import MMP.Formalized.lem_tsr_etale_dominant_same_dimension
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_tor_chart_normal
-public import MMP.Formalized.lem_tsr_toric_variety_is_variety
-public import MMP.Formalized.lem_tsr_toric_variety_dimension
-public import MMP.Formalized.lem_tsr_toric_variety_function_field
-public import MMP.Formalized.lem_tsr_toric_log_form_divisor
-public import MMP.Formalized.lem_tsr_toric_canonical
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toric.LogForm
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.ChartBoundaryCoefficients
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorOverLiftOrdForm
+public import MMP.AlgebraicGeometry.Toric.Canonical.EtaleLogCanonical
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PluricanonicalFormOrder
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PrimeDivisorImage
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PluricanonicalFormPullbackNeZero
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DominantSameDimension
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.EtaleNormal
+public import MMP.AlgebraicGeometry.Toric.IsVariety
+public import MMP.AlgebraicGeometry.Toric.Dimension
+public import MMP.AlgebraicGeometry.Toric.FunctionField
+public import MMP.AlgebraicGeometry.Toric.Canonical.LogFormDivisor
+public import MMP.AlgebraicGeometry.Toric.Canonical.CanonicalDivisor
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
 
 /-!
 # Orders of local generators of `K_X + D_U` on a toroidal embedding

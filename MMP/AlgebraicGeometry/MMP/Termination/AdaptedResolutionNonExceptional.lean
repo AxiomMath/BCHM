@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_bsl_adapted_resolution
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.def_voc_terminal
-public import MMP.Formalized.lem_bpr_different_effective
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_strict_transform_local
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Formalized.lem_tsr_tor_form_divisor_canonical
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolution
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentEffective
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformLocalRing
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfFormIsCanonical
 public import MMP.AlgebraicGeometry.Divisor.Canonical.CrepantPullback
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 public import MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints

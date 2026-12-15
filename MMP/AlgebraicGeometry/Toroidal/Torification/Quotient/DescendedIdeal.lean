@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_grading
-import all MMP.Formalized.lem_tzn1_qt_torific_invariant
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
 
 /-!
 # The torific ideal descends to the quotient

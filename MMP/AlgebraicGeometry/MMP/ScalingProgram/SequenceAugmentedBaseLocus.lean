@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_mmp_sequence
-public import MMP.Formalized.def_bcv_scaling_sequence_transform
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bcv_scaling_one_step_augmented
-public import MMP.Formalized.lem_bcv_scaling_one_step_ample_decomposition
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequence
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceTransform
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepAugmentedBaseLocus
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepAmpleDecomposition
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
 
 /-!
 # The augmented base locus along a sequence of steps of the minimal model program

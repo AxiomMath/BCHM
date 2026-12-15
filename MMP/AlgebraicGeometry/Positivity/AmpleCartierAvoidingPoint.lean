@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.lem_bpr_ample_section_divisor
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierThroughClosedAvoidingPoints
 
 /-!
 # An ample Cartier divisor avoiding a point

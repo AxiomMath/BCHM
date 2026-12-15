@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_bcv_big_to_ample
-public import MMP.Formalized.lem_bcv_poly_cone_package
-public import MMP.Formalized.lem_bcv_poly_nef_test
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_model_pushforward_numerically_trivial
-public import MMP.Formalized.lem_bcv_model_numerically_trivial_pullbacks
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_weak_big
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmple
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.ConeDecompositionNearAdjoint
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.NefTestConeDecomposition
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardNumericallyTrivial
+public import MMP.AlgebraicGeometry.Divisor.Birational.NumericallyTrivialPullbacks
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 
 /-!

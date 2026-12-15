@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 
 /-!
 # Pull-backs do not acquire avoided components

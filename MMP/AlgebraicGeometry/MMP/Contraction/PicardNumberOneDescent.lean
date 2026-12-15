@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_pair
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.MMP.Flip.Defs
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.Relative
 public import MMP.AlgebraicGeometry.Divisor.Principal
-public import MMP.Formalized.lem_bcv_scaling_line_bundle_divisor
-public import MMP.Formalized.lem_bcv_scaling_rho_one_ray
-public import MMP.Formalized.thm_bfd_real_lc_ray_length
-public import MMP.Formalized.thm_bfd_real_ray_line_bundle_descent
+public import MMP.AlgebraicGeometry.Divisor.Birational.PulledBackSheafDivisor
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.PicardNumberOneRay
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RealLcRayLength
+public import MMP.AlgebraicGeometry.MMP.Contraction.RealRayLineBundleDescent
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalNullDivisor
 public import MMP.AlgebraicGeometry.FiberSpace.NumericallyTrivialDescent
 

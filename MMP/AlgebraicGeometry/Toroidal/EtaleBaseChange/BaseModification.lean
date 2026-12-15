@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.lem_tzn1_or_etale_base_snc
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.SncBaseNeighbourhood
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 public import StacksFrontier.AlgebraicGeometry.FiniteMorphismProjective.Projective
 
 /-!

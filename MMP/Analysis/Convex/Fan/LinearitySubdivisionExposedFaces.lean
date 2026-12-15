@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tsr_cone_rays_finite
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_monoid_ray_description
-public import MMP.Formalized.lem_tsr_sub_linearity_cone_description
+public import MMP.Analysis.Convex.RationalCone.FiniteRays
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidRays
+public import MMP.Analysis.Convex.Fan.LinearityConeInequalities
 
 /-!
 # Linearity subdivisions cut out by rational linear forms

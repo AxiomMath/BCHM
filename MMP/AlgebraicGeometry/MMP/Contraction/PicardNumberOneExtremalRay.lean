@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 public import MMP.AlgebraicGeometry.MMP.Flip.Defs
-public import MMP.Formalized.lem_bcv_scaling_rho_one_ray
-public import MMP.Formalized.lem_bcv_model_ample_relatively_ample
-public import MMP.Formalized.lem_bcv_model_ample_cartier_avoiding_point
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.PicardNumberOneRay
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierRelativelyAmple
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierAvoidingPoint
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.RelativeRayAbsolute
 public import MMP.AlgebraicGeometry.MMP.ConeTheorem.SupportingDivisorStein
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.Basic

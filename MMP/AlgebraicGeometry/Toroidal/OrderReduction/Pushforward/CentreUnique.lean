@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_cb_restricted_sections
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
-import all MMP.Formalized.lem_tzn1_mk_lifting
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.HypersurfaceLifting
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
 
 /-!
 # Sections of a pushforward of a centre

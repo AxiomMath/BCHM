@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_msp_model_root
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RootFunction
 public import MMP.AlgebraicGeometry.Singularities.Basic
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Basic
-public import MMP.Formalized.lem_msp_eigen_rank_one_centre
-public import MMP.Formalized.lem_msp_regular_form_order
-public import MMP.Formalized.lem_msp_stacks_prime_over_prime
-public import MMP.Formalized.lem_msp_stacks_normalization_in_extension
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatingDivisorCentre
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.RegularFormOrder
+public import MMP.AlgebraicGeometry.Divisor.PrimeDivisorFiniteImage
+public import MMP.AlgebraicGeometry.Normalization.FiniteFieldExtension
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FunctionFieldBijection
 public import MMP.AlgebraicGeometry.MMP.Threefold.DiscrepancyComparison
-import all MMP.Formalized.lem_msp_eigen_rank_one_function_field_finite
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.FunctionFieldFinite
 import all MMP.AlgebraicGeometry.Divisor.QCartierFiniteDescent
-import all MMP.Formalized.lem_msp_model_adjunction
-import all MMP.Formalized.lem_cbf_vertical_minimum_zero
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimumCoeffZero
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.SurfaceContractionNullFace
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.lem_cbf_induced_fibration_dominates
-public import MMP.Formalized.lem_cbf_induced_fibration_exists
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationDominant
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationVariety
 
 /-!
 # Orders along divisors dominating the base of a semistable root model

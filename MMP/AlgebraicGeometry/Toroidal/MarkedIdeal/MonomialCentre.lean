@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_monomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
 
 /-!
 # Monomial ideals give monomial centres

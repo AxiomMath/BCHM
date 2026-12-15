@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tsr_ws_fibre_product_normal
-public import MMP.Formalized.lem_tzn1_qt_projective_composite
-public import MMP.Formalized.lem_tzn2_stacks_flat_integral
-public import MMP.Formalized.lem_tzn2_stacks_geometrically_integral_product
-public import MMP.Formalized.lem_tzn2_weakly_semistable_flat
-public import MMP.Formalized.lem_tzn2_weakly_semistable_of_tsr
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.IntegralFibreProductNormal
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjectiveComp
+public import MMP.AlgebraicGeometry.Morphisms.FlatIntegralGenericFibre
+public import MMP.AlgebraicGeometry.Geometrically.IntegralProduct
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibresFlat
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.OfChartwise
 
 /-!
 # Fibre powers of weakly semistable morphisms

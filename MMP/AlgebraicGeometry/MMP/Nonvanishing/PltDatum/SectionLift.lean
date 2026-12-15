@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bnv_pseudo
-public import MMP.Formalized.lem_bnv_plt_transport_cartier
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltFloorSectionLift
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.TransportCartier
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
-public import MMP.Formalized.lem_bnv_plt_model_plt
-public import MMP.Formalized.lem_bnv_plt_family_negative
-public import MMP.Formalized.lem_bnv_plt_family_big
-public import MMP.Formalized.lem_bnv_plt_section_klt_boundary
-public import MMP.Formalized.lem_voc_sections_non_positive
-public import MMP.Formalized.lem_bcv_model_big_transfer
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelPlt
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyNegative
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyBig
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.KltBoundaryAmplePart
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSections
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveContractionBig
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 
 /-!

@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_euler
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.EulerDerivation
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
 public import MMP.AlgebraicGeometry.IdealSheafComap
-public import MMP.Helpers.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionAux
 
 /-!
 # The Euler derivation of a cobordant blow-up is logarithmic

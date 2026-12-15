@@ -1,5 +1,5 @@
 import Mathlib
-import MMP.Formalized.thm_iit_canonical_ring_fg
+import MMP.AlgebraicGeometry.MMP.FiniteGeneration.CanonicalRingFG
 import MMP.AlgebraicGeometry.Divisor.Canonical.PluricanonicalForms
 import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfForm
 import MMP.AlgebraicGeometry.Singularities.LocalGenerator
@@ -13,7 +13,7 @@ import MMP.AlgebraicGeometry.DeRham.RationalForms.Hartogs
 import MMP.AlgebraicGeometry.Divisor.AlgebraicHartogs
 import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 import MMP.AlgebraicGeometry.Intersection.ProperCurveDegree
-import MMP.Helpers.lem_voc_sections_non_positive
+import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 import MMP.AlgebraicGeometry.Divisor.DivisorialSheafIso
 import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParameters
 import MMP.AlgebraicGeometry.Divisor.Canonical.TopFormGenerator

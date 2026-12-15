@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ws_pushout_cone
-public import MMP.Formalized.def_tsr_ws_pushout_dual
-public import MMP.Formalized.def_tsr_ws_pushout_lattice
-public import MMP.Formalized.lem_tsr_ws_pushout_duality
-public import MMP.Formalized.lem_tsr_ws_pushout_lattice
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutCone
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutDual
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutLattice
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutDualBaseChange
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutLatticeFree
 
 /-!
 # Duality between the pushout lattice and the pushout dual

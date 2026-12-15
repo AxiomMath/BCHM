@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
 
 /-!
 # The fibration induced by a base change

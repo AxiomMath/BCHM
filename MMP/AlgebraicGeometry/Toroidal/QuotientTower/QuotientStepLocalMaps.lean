@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step_chart
-import all MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepChart
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
 
 /-!
 # The local quotient maps of the relative `Proj` agree on overlaps

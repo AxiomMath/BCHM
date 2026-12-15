@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_or_fm_projection
+public import MMP.Analysis.Convex.Polyhedron.FourierMotzkin
 public import Mathlib.Algebra.BigOperators.Pi
 public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 public import Mathlib.Tactic.LinearCombination

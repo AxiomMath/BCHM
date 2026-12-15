@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.def_cbf_sub_lc_over
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Divisor.Canonical.PluricanonicalForms
-public import MMP.Formalized.lem_tsr_toroidal_pair_lc
-public import MMP.Formalized.lem_tsr_tor_form_divisor_canonical
-public import MMP.Formalized.lem_msp_components_over_prime
-public import MMP.Formalized.lem_msp_primes_over_components
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.LogCanonical
+public import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfFormIsCanonical
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOverComponents
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.RingTheory.Valuation.Comap
 

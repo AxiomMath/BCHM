@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Divisor.Basic
 public import StacksFrontier.AlgebraicGeometry.Chow.ProjectiveBundleFormula.FreeTower.IntegralModel
 public import StacksFrontier.AlgebraicGeometry.FiniteMorphismProjective.Projective

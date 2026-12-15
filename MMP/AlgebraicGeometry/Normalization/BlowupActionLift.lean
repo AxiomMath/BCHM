@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_blowup_universal
-public import MMP.Formalized.lem_tzn1_qt_normalization_universal
-public import MMP.Formalized.lem_tzn1_qt_blowup_flat_base_change
-public import MMP.Formalized.lem_tzn1_qt_normalization_smooth_base_change
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_unique
+public import MMP.AlgebraicGeometry.Resolution.Blowup.UniversalProperty
+public import MMP.AlgebraicGeometry.Normalization.UniversalProperty
+public import MMP.AlgebraicGeometry.Resolution.Blowup.FlatBaseChange
+public import MMP.AlgebraicGeometry.Normalization.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.LiftUnique
 
 /-!
 # Group actions lift uniquely to normalized blow-ups of stable ideals

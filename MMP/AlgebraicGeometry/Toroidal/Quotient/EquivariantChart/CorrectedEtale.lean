@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_generators
-public import MMP.Helpers.lem_tzn1_qt_etale_completions
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-import all MMP.Formalized.lem_tzn1_cb_monomial_nonzerodivisor
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCoordinateRing
+public import MMP.AlgebraicGeometry.Morphisms.Etale.CompletedLocalRingIsoAux
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.HenselizationMonomialNeZero
 
 /-!
 # The corrected chart map is étale at the fixed point

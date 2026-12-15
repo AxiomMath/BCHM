@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_or_exact_chart
-public import MMP.Formalized.def_tzn1_or_graded_model
-public import MMP.Formalized.lem_tzn1_or_exact_fibres
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactSharpChart
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradedLocalModel
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactHomFibres
 
 /-!
 # Completed graded pieces of graded local models

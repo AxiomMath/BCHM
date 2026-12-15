@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nak_big_pullback
-public import MMP.Formalized.lem_nak_effective_pseff
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_order_pullback_exceptional
-public import MMP.Formalized.lem_nak_pseff_add
-public import MMP.Formalized.lem_nak_pseff_pullback
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_sigma_big_perturbation
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPullback
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.EffectivePseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.BirationalPullback
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Add
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Pullback
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderBigPerturbation
 
 /-!
 # Numerical orders and exceptional divisors

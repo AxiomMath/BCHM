@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_voc_negative
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.NegativeContraction
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas
-public import MMP.Formalized.lem_nud_curve_degree_bridge
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_model_effective_exceptional
-public import MMP.Formalized.lem_bcv_model_strict_transform
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.EffectiveZeroPushforwardExceptional
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
 public import MMP.AlgebraicGeometry.Intersection.PullbackCurveDegree
 
 /-!

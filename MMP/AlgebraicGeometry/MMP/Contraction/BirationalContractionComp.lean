@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bcv_model_codim_one
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Morphisms.Birational.MorphismInCodimOne
 
 /-!
 # Composition of birational contractions

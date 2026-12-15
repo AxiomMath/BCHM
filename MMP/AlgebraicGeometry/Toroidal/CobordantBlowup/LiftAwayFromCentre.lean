@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
 
 /-!
 # Morphisms into a cobordant blow-up away from the centre

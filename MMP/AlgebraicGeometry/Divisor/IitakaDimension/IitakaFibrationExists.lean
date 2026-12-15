@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_iit_iitaka_fibration
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.IitakaFibration
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
-public import MMP.Formalized.lem_iit_fixed_part_resolution
-public import MMP.Formalized.lem_iit_stacks_projective_morphism
-public import MMP.Formalized.lem_iit_ratio_field_algebraic
-public import MMP.Formalized.lem_msp_contraction_algebraically_closed
-public import MMP.Formalized.lem_mmp_foundation_variety_dimension_trdeg
-public import MMP.Formalized.lem_iit_mathlib_trdeg_mono
-public import MMP.Formalized.lem_iit_mathlib_trdeg_algebraic_ext
-public import MMP.Formalized.lem_bcv_scaling_line_bundle_divisor
-public import MMP.Formalized.lem_tzn1_graph_embedding
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.FixedPartResolution
+public import MMP.AlgebraicGeometry.ProjectiveSpace.MorphismOfGeneratingSections
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.RatioFieldAlgebraic
+public import MMP.AlgebraicGeometry.FiberSpace.ContractionFunctionFieldAlgClosed
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionTrdeg
+public import MMP.FieldTheory.Transcendental.TrdegTower
+public import MMP.FieldTheory.Transcendental.TrdegAlgebraicExtension
+public import MMP.AlgebraicGeometry.Divisor.Birational.PulledBackSheafDivisor
+public import MMP.AlgebraicGeometry.ProjectiveSpace.GraphEmbedding
 public import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 public import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 public import MMP.AlgebraicGeometry.Analytic.PluriformIntegrableGauge

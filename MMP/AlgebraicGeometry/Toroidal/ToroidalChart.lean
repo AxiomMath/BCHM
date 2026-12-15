@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.def_tzn1_toric_monoid
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.Algebra.Monoid.ToricMonoid
 
 /-!
 # Toroidal charts over an SNC base

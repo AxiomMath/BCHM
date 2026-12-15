@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_qt_model_torific_toric_charts
-import all MMP.Formalized.lem_tzn1_qt_model_torific_toric_charts
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.MonomialBlowupCharts
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.MonomialBlowupCharts
 
 /-!
 # Charts of the normalized blow-up of a chart model along a monomial ideal

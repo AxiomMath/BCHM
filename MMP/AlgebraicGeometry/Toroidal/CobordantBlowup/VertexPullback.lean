@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_cb_vertex
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesVertexIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
 
 /-!
 # Vertices pull back

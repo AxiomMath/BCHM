@@ -1,15 +1,15 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_ami_asymptotic_multiplier_ideal
-public import MMP.Formalized.def_ami_q_effective_representatives
-public import MMP.Formalized.lem_ami_multiplier_ideal_monotone
-public import MMP.Formalized.lem_ami_multiplier_ideal_integral
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Defs
+public import MMP.AlgebraicGeometry.Divisor.RationalLinearSystemOver
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Monotone
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IntegralDivisor
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.WellDefined
 public import MMP.AlgebraicGeometry.Divisor.RegularWeilCartier
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 public import MMP.AlgebraicGeometry.MMP.Threefold.DiscrepancyComparison
 import all MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.EffectiveIdealSheaf
-import all MMP.Formalized.lem_ami_asymptotic_directed
+import all MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Directed
 
 /-!
 # The asymptotic multiplier ideal is nonzero

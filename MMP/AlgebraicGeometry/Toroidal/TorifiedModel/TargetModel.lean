@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_drop_units_graded_equivariant
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_action
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.GradedEquivariant
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
 
 /-!
 # The target model of the torified model and its action

@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_pl_flip
-public import MMP.Formalized.def_voc_pl_flipping_contraction
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bcv_flip_iii
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bcv_scaling_small_transport
-public import MMP.Formalized.lem_bcv_scaling_rho_one_descent
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.MMP.Flip.PlFlip
+public import MMP.AlgebraicGeometry.MMP.Flip.PlFlippingContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.MMP.Flip.FlipQFactorial
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Divisor.Birational.SmallContractionTransport
+public import MMP.AlgebraicGeometry.MMP.Contraction.PicardNumberOneDescent
 public import MMP.AlgebraicGeometry.MMP.Flip.SmallAmpleModel
 public import MMP.AlgebraicGeometry.MMP.Flip.DltPreservedKltPerturbation
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bcv_poly_pullback_big
-public import MMP.Formalized.lem_bnv_big_add_ample
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.BigPullbackBirational
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddAmple
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 

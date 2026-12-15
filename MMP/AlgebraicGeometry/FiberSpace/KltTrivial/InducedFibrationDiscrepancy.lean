@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_pullback_principal
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_bcv_model_pullback_avoids
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackAvoidsComponents
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.MMP.Threefold.Canonical
 
 /-!

@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_or_flatten_labelling
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabellingAux
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
 
 /-!
 Helpers of card `lem_tzn1_or_flatten_divisibility`, copied by the card engine from its accepted proof file.

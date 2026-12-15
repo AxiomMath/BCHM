@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_hyperplane_degree
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nud_cycle_through_curve
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_degree_integral
-public import MMP.Formalized.lem_nud_curve_degree_effective
-public import MMP.Formalized.lem_km1b_intersection_number_curve_agrees
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.CompleteIntersection.CycleThroughCurve
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreeIntegral
+public import MMP.AlgebraicGeometry.Intersection.EffectiveCurveDegreeNonneg
+public import MMP.AlgebraicGeometry.Intersection.CurveIntersectionNumberDegree
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalNullDivisor
 
 /-!

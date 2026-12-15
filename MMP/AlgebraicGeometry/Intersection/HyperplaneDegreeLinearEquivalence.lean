@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_nak_degree_integral
-public import MMP.Formalized.lem_mmp_foundation_cohomological_intersection_multilinear
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreeIntegral
+public import MMP.AlgebraicGeometry.Intersection.SheafIntersectionNumber.Multilinear
 
 /-!
 # Invariance of hyperplane degree under `ℝ`-linear equivalence

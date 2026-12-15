@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_horizontal_sections
-public import MMP.Formalized.lem_iit_horizontal_rank_one
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.HorizontalSections
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.HorizontalSectionsRankOne
 
 /-!
 # An Iitaka fibration has nonzero horizontal sections

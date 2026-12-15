@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_rational_polyhedron_euclidean
+public import MMP.Analysis.Convex.Polyhedron.RationalPolyhedron
 
 /-!
 # Rational polytopes in $\mathbb{R}^r$

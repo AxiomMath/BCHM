@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.lem_tzn1_cb_branches_monomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranches
 
 /-!
 # Automorphisms fixing monomials up to units fix the branches

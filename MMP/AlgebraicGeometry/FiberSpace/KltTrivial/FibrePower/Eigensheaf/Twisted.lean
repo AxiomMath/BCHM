@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_power_eigensheaf
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Defs
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Formalized.lem_msp_power_generation_twisted_sections
+public import MMP.AlgebraicGeometry.Divisor.CartierTwistedSections
 
 /-!
 # The twisted eigensheaf of a fibre power

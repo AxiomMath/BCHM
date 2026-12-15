@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
 
 /-!
 # Derivations in a toroidal chart are determined by coordinates and monomials

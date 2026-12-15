@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.lem_cbf_threshold_set_crepant
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.CrepantInvariance
 
 /-!
 # Crepant birational invariance of the discriminant

@@ -1,9 +1,9 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_msp_root_cover_finite
-public import MMP.Formalized.lem_msp_root_field_is_field
-import all MMP.Formalized.lem_msp_model_dominant_root_cover
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Finite
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.RootFieldIsField
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatesRootCover
 
 /-!
 # A semistable root model of a contraction dominates its total space

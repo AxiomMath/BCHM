@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_drop_units_graded_equivariant
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_generators
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.GradedEquivariant
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCoordinateRing
 
 /-!
 # Equivariance of morphisms between fibre products over affine spaces

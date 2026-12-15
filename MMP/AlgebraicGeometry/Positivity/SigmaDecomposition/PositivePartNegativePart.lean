@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_nak_p_sigma
-public import MMP.Formalized.lem_nak_n_sigma_subtract
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.PositivePart
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartSub
 
 /-!
 # The positive part of Nakayama's σ-decomposition has no negative part

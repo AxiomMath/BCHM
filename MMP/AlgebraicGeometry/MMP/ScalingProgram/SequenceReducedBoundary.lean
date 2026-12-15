@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bcv_scaling_sequence_transform
-public import MMP.Formalized.lem_bcv_scaling_step_prime_divisors
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceTransform
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPrimeDivisors
 
 /-!
 # The reduced boundary along a sequence of steps of the minimal model program

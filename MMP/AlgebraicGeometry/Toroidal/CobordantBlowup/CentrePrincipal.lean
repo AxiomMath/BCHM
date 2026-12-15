@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
 
 /-!
 # A centre becomes principal on its cobordant blow-up

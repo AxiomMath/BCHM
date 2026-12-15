@@ -5,7 +5,7 @@ public import Mathlib.Algebra.MonoidAlgebra.Degree
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 public import Mathlib.RingTheory.Localization.BaseChange
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monomial_valuation
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuation
 
 /-!
 # Multiplicativity of the monomial valuation on the group algebra

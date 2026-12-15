@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_fm_model
-public import MMP.Formalized.def_cbf_vertical_minimum
-public import MMP.Formalized.def_voc_section_ring
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModel
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimum
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.SectionRing
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-public import MMP.Formalized.lem_cbf_fm_sections
-public import MMP.Formalized.lem_cbf_sections_exceptional
-public import MMP.Formalized.lem_cbf_vertical_minimum_effective
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriSections
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.SectionsAddExceptional
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimumEffective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
 public import MMP.AlgebraicGeometry.Divisor.Pullback

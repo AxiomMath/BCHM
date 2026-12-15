@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_differential_saturation
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialSaturation
 
 /-!
 # Clean ideal sheaves

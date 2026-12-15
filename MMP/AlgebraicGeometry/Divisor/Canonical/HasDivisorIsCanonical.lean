@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tsr_form_divisor
-public import MMP.Formalized.lem_tsr_form_germ_linear
-public import MMP.Formalized.lem_tsr_form_germ_restriction
-public import MMP.Formalized.lem_tsr_toric_form_injective
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.TopFormDivisor
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.GermLinear
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.GermRestriction
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.SmoothLocusGermInjective
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # The divisor of a rational top form is canonical

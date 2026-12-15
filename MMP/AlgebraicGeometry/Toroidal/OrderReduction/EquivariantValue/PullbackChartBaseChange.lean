@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_base_change_smooth
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_fibre_product
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.SmoothPullbackCommute
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackFibreProduct
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 # Pulled-back slice charts: the base change case

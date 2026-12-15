@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bpr_generic_fibre_stalk_sections
-public import MMP.Formalized.lem_bpr_generic_fibre_global_sections
-public import MMP.Formalized.lem_bpr_generic_fibre_function_field
+public import MMP.AlgebraicGeometry.GenericFibre.StalkSections
+public import MMP.AlgebraicGeometry.GenericFibre.GlobalSections
+public import MMP.AlgebraicGeometry.GenericFibre.FunctionField
 
 /-!
 # Sections of a divisorial sheaf on the generic fibre

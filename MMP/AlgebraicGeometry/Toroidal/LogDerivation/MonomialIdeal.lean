@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
-import all MMP.Formalized.lem_tzn1_or_monomial_criterion
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
 
 /-!
 # Logarithmic derivations preserve monomial ideals

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_msp_moduli_integer_coefficients
-public import MMP.Formalized.lem_cbf_induced_klt_trivial
-public import MMP.Formalized.lem_cbf_klt_trivial_discriminant_q_divisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.ModuliPartIntegerCoefficients
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.KltTrivialQDivisor
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
-import all MMP.Formalized.lem_msp_eigen_rank_one
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EigensheafRankOne
 
 /-!
 # The moduli part on a semistable root model is Cartier

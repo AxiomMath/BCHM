@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_cb_blowup
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
 
 /-!
 # Morphisms into a cobordant blow-up

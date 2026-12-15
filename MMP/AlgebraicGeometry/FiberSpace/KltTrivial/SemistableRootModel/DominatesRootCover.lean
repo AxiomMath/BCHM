@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_msp_root_cover_geometrically_integral
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.GenericFibreGeometricallyIntegral
 import all MMP.AlgebraicGeometry.Resolution.Surface.SncPointsCompletions
 
 /-!

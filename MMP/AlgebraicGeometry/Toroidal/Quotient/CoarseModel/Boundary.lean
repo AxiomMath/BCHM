@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.lem_tzn1_qt_coarse_model_factorization
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Factorization
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
 
 /-!
 # The log smooth coarse model maps boundary preimages into the boundary

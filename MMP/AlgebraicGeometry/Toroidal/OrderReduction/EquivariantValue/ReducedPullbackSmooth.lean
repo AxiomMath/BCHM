@@ -1,35 +1,35 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.def_tzn1_relative_log_dimension
-public import MMP.Formalized.lem_tzn1_cb_sequence_pullback
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_equivariant_value
-public import MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_pullback_stage
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_slice_chart
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_lift_step
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_faithfully_flat
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_toroidal_roof
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-import all MMP.Formalized.lem_tzn1_al_equivariant_value
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.RelativeLogDimension
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackStage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackSliceChart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ConcatenationLiftStep
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+public import MMP.AlgebraicGeometry.IdealSheafFlatSurjective
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.EquivariantRoofAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # Equivariant values along reduced pullbacks: the smooth case

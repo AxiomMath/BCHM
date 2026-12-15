@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_face_of_point
+public import MMP.AlgebraicGeometry.Toric.FaceOfPoint
 
 /-!
 # The ideal of the face of a point of an affine toric variety

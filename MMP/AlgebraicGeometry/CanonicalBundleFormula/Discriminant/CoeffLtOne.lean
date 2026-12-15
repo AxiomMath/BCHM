@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.lem_cbf_induced_fibration_contraction
-public import MMP.Formalized.lem_cbf_induced_fibration_function_field
-public import MMP.Formalized.lem_cbf_induced_fibration_nu_generically_finite
-public import MMP.Formalized.lem_cbf_threshold_resolution
-public import MMP.Formalized.lem_cbf_threshold_resolution_exists
-public import MMP.Formalized.lem_cbf_threshold_value
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationContraction
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationGenericallyFinite
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.ComputingResolutionExists
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Attained
 public import MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen

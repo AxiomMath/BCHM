@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_bfd_field_extension_prime_image
+public import MMP.AlgebraicGeometry.Geometrically.BaseFieldExtensionPrimeImage
 public import MMP.AlgebraicGeometry.Divisor.OrderFieldExtension
 
 /-!

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Helpers.lem_tzn1_qt_model_torific_reduction
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.DirectSumReductionAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
 
 /-!
 # The identifications of a sequence followed by a block

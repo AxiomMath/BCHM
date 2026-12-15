@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bfd_big_ample_plus_effective_absolute
-public import MMP.Formalized.lem_nak_effective_ample_avoiding
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffectiveAbsolute
+public import MMP.AlgebraicGeometry.Positivity.EffectiveAmpleAvoidingPoints
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 

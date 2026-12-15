@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Transporting a toroidal chart along an étale map and a smaller base chart

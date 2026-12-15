@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_monomial_valuation_multiplicative
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationMul
 
 /-!
 # Monomial valuations are homomorphisms

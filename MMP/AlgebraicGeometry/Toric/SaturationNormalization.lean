@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_affine_toric_normal
-public import MMP.Formalized.lem_tzn1_qt_integral_closure_finite
-public import MMP.Helpers.lem_tzn1_or_face_splitting
+public import MMP.RingTheory.MonoidAlgebra.ToricNormal
+public import MMP.RingTheory.NoetherNormalization.IntegralClosureFinite
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceGroupSplittingAux
 
 /-!
 # The saturation of an affine monoid and the normalization of its toric variety

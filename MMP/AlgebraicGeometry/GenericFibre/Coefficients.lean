@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_bfd_divisor_restriction
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
 public import MMP.AlgebraicGeometry.Divisor.Principal
 
 /-!

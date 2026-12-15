@@ -2,11 +2,11 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_mobile
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.def_bpr_integral_linear_system
-public import MMP.Formalized.lem_bpr_rational_configuration
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.MobileOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.IntegralOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalConfiguration
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafTensor
 public import MMP.AlgebraicGeometry.Divisor.Principal
 public import MMP.AlgebraicGeometry.ProjectiveBundle.VectorBundles

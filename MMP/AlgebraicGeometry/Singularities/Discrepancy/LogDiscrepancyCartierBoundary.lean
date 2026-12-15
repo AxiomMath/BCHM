@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_ami_order_function
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.OrderFunction
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Log discrepancies and a Cartier boundary

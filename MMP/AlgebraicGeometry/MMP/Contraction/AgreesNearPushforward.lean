@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_poly_pushforward_prime
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPrimeDivisor
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapComp
 
 /-!

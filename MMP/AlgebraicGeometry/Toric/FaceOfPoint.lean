@@ -1,7 +1,7 @@
 module
 public import Mathlib.AlgebraicGeometry.Scheme
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
 
 /-!
 # The face of a point of the spectrum of a monoid algebra

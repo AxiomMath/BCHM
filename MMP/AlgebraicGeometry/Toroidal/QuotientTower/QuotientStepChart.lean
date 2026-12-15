@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-import all MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-import all MMP.Formalized.lem_tzn1_qt_torific_free
-import all MMP.Formalized.lem_tzn1_qt_stable_homogeneous
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealTrivialFreeLocus
+import all MMP.AlgebraicGeometry.DiagonalizableAction.StableIdealHomogeneous
 
 /-!
 # The invariant chart of a homogeneous invariant

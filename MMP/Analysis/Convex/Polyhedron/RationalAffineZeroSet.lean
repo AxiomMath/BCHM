@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bcv_rational_affine_subspace_euclidean
-public import MMP.Formalized.lem_voc_rational_solutions
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineSubspace
+public import MMP.LinearAlgebra.Matrix.RationalApproximation
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 public import Mathlib.Analysis.RCLike.Lemmas

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_chartwise_toric
-public import MMP.Formalized.def_tsr_res2_resolution_functor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.lem_tsr_res2_toric_br_charts
-public import MMP.Formalized.lem_tsr_res2_br_base_change
-public import MMP.Formalized.lem_tsr_toric_variety_is_variety
-public import MMP.Formalized.lem_tsr_res2_br_projective
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
-public import MMP.Formalized.lem_tsr_res2_smooth_constant_dimension
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.Defs
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.ToricSmoothCharts
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Toric.IsVariety
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Projective
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
+public import MMP.AlgebraicGeometry.Dimension.SmoothConstantRelativeDimension
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
 # The resolution of a toroidal morphism is chartwise toric

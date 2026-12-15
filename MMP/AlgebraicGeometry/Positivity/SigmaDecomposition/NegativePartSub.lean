@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.lem_nak_order_prime
-public import MMP.Formalized.lem_nak_sigma_subtract
-public import MMP.Formalized.lem_nak_sigma_subtract_pseff
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderPrimeDivisor
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderSub
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderSubPseudoEffective
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 
 /-!

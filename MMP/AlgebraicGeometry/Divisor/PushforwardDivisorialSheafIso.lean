@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_voc_fg_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveFiniteTypeAux
 
 /-!
 # Push-forwards of divisorial sheaves identified through the function fields

@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_ak_nonzero_ideal_cosupport
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_basic
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_iso_off_centre
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_unique
-public import MMP.Formalized.lem_tsr_ak_pullback_ideal_nonzero
-public import MMP.Formalized.lem_tsr_lib_blowup_basic
-public import MMP.Formalized.lem_tsr_lib_blowup_universal
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.IdealSheafCosupportNonempty
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.VarietyAndNormal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.LiftUnique
+public import MMP.AlgebraicGeometry.IdealSheafComapNeBot
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyBasic
+public import MMP.AlgebraicGeometry.Resolution.Blowup.UniversalPropertyCanonicalLift
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
 public import MMP.AlgebraicGeometry.Curves.NormalizationSmooth
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Resolution.Blowup.CoherentIdealBlowup
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # Lifting a dominant morphism to normalized blow-ups

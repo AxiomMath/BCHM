@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_face
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
 
 /-!
 # Rays of a cone

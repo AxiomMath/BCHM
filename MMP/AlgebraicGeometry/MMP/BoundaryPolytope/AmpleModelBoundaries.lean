@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_pseff
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PseudoEffectiveBoundaries
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # Log canonical boundaries with a given ample model

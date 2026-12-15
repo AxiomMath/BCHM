@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_mk_homogenized_sum
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_mk_log_order_power
-public import MMP.Formalized.lem_tzn1_mk_log_order_sum
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSum
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.LogOrderPow
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.LogOrderSum
 
 /-!
 # The support of a homogenized sum of marked ideals

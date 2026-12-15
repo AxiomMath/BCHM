@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
 
 /-!
 # Equivariance of morphisms between cobordant blow-ups

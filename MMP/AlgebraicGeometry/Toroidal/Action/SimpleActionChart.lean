@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_monomials
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_coordinates
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_etale
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_boundary
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionSemiInvariantMonomials
+public import MMP.AlgebraicGeometry.Toroidal.Action.WeightedStratumCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionChartEtale
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionChartBoundary
 
 /-!
 # Equivariant combinatorial charts of simple actions

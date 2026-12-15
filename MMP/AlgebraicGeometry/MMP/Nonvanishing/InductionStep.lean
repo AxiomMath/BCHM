@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.prop_bnv_absolute
-public import MMP.Formalized.lem_bnv_absolute_of_thm_d
-public import MMP.Formalized.thm_bfd_generic_fibre_nonvanishing
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bpr_ridiculous
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
-public import MMP.Formalized.lem_bpr_generic_fibre_noetherian
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Absolute
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.AbsoluteOfRelative
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.GenericFibreReduction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.GenericFibre.EffectivityLift
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
+public import MMP.AlgebraicGeometry.GenericFibre.Noetherian
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
 
 /-!
 # Non-vanishing in dimension `n` from special finiteness and lower-dimensional non-vanishing

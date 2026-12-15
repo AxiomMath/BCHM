@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_msp_root_cover_finite
-public import MMP.Formalized.lem_bfd_finite_function_field_extension
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Finite
+public import MMP.AlgebraicGeometry.FunctionField.FiniteMorphismExtension
 public import MMP.AlgebraicGeometry.Morphisms.GenericallyFinite
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
-import all MMP.Formalized.lem_msp_model_dominant_root_cover
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
-import all MMP.Formalized.lem_cbf_induced_fibration_nu_generically_finite
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatesRootCover
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationGenericallyFinite
 
 /-!
 # Function fields of a semistable root model are finite over `k(X)` and `k(X_T)`

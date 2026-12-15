@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 
 /-!

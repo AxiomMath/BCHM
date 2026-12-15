@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_base_change_chart_roots
+public import MMP.RingTheory.Etale.AdjoinRootsOfUnits
 public import Mathlib.Algebra.AffineMonoid.Basic
 public import Mathlib.Algebra.Order.Star.Basic
 public import Mathlib.GroupTheory.MonoidLocalization.Finite

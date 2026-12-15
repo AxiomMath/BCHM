@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.lem_nud_curve_degree_bridge
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.RelativeDivisorDegree
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.AlgebraicGeometry.Morphisms.HProjective

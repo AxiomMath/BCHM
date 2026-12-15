@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.lem_tsr_sub_face_is_cone
-public import MMP.Formalized.lem_tsr_sub_face_transitive
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
-public import MMP.Formalized.lem_tsr_sub_linearity_cones_meet
-public import MMP.Formalized.lem_tsr_sub_linearity_difference_dual
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.Analysis.Convex.RationalCone.FacePerpSalient
+public import MMP.Analysis.Convex.RationalCone.FaceTrans
+public import MMP.Analysis.Convex.Fan.LinearityCone
+public import MMP.Analysis.Convex.Fan.LinearityConeInter
+public import MMP.Analysis.Convex.Fan.LinearityConeDifferenceDual
 
 /-!
 # The linearity subdivision is a subdivision

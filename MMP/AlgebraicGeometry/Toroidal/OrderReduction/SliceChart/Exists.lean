@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_al_slices_exist_compose
-public import MMP.Formalized.lem_tzn1_al_slices_exist_graded_slice
-public import MMP.Formalized.lem_tzn1_al_slices_exist_homogeneous_units
-public import MMP.Formalized.lem_tzn1_al_slices_exist_pullback
-public import MMP.Formalized.lem_tzn1_al_slices_exist_torus_fibre
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-import all MMP.Formalized.lem_tzn1_al_slices_exist_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.ComposeGlue
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.GradedSlice
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.HomogeneousUnits
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.BlowupPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.TorusFibre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.BlowupPullback
 
 /-!
 # Stages of cobordant sequences have surjective slice charts

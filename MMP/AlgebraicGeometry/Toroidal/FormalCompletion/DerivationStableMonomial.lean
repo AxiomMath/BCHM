@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_or_sharp_monoid
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_or_lib_completion_flat
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.SharpMonoid
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.RingTheory.AdicCompletion.NoetherianLocalFlat
 
 /-!
 # Derivation-stable ideals of a formal monoid ring are monomial

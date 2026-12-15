@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.lem_bcv_scaling_step_resolution
-public import MMP.Formalized.lem_bcv_scaling_step_descent
-public import MMP.Formalized.lem_bcv_scaling_step_q_factorial
-public import MMP.Formalized.lem_bcv_dlt_klt_perturbation
-public import MMP.Formalized.lem_bcv_scaling_common_resolution_log_discrepancy
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepCommonResolution
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDescent
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepQFactorial
+public import MMP.AlgebraicGeometry.Singularities.Dlt.QFactorialKltPerturbation
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionLogDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Log discrepancies of the scaled pair do not decrease along a minimal model program step

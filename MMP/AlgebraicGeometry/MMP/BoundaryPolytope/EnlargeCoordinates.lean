@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.def_bcv_rational_polytope_euclidean
+public import MMP.Analysis.Convex.Polyhedron.RationalPolytope
 
 /-!
 # Enlarging the coordinates of a rational polytope of divisors

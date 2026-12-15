@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdeal
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
 public import MMP.AlgebraicGeometry.Resolution.MarkedIdeal.ConstructionFunctorial
-public import MMP.Formalized.lem_tsr_smooth_cone_is_cone
+public import MMP.Analysis.Convex.RationalCone.HullBasisSalient
 
 /-!
 # The boundary ideal of a smooth toroidal morphism is invertible

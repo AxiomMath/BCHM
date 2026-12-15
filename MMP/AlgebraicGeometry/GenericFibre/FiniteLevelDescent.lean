@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
 public import MMP.AlgebraicGeometry.Divisor.OrderFieldExtension
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
-public import MMP.Formalized.lem_bfd_stacks_geometrically_integral
-public import MMP.Formalized.lem_bfd_stacks_geometrically_normal
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
+public import MMP.AlgebraicGeometry.Geometrically.IntegralProperNormal
+public import MMP.AlgebraicGeometry.Geometrically.NormalPerfectField
 
 /-!
 # A real linear relation on the geometric generic fibre is defined over a finite extension

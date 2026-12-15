@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompHomIso
 
 /-!

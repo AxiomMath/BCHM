@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_descent
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_local
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_tubular_chart
-public import MMP.Formalized.lem_tzn1_al_ideal_descent
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_faithfully_flat
-import all MMP.Formalized.lem_tzn1_al_pushforward_exists_descent
-import all MMP.Formalized.lem_tzn1_cb_center_base_change
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreEtaleDescent
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreLocal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.TubularChart
+public import MMP.AlgebraicGeometry.IdealSheafFppfDescent
+public import MMP.AlgebraicGeometry.IdealSheafFlatSurjective
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreEtaleDescent
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
 
 /-!
 # Existence of pushforwards of centres from a codimension-one submanifold

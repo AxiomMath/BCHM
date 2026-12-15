@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_semiample
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_mov_pullback_divisorial_sheaf
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.DominantCartierPullbackSheaf
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOperations
 
 /-!

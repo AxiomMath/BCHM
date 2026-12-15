@@ -4,7 +4,7 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Divisor.OrderFieldExtension
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Adding an effective exceptional divisor to a pulled-back `ℚ`-divisor

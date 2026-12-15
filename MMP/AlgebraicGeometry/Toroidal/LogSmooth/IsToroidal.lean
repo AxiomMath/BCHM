@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_qt_good_chart
-public import MMP.Formalized.lem_tzn1_log_smooth_toroidal_translation
-public import MMP.Formalized.lem_tzn1_log_smooth_toroidal_snc_chart
-public import MMP.Formalized.lem_tzn1_log_smooth_toroidal_cone
-public import MMP.Formalized.lem_tzn1_toric_monoid_halfspaces
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
-public import MMP.Helpers.lem_tzn1_base_chart_exists
-import all MMP.Formalized.lem_tzn1_or_flatten_labelling
-import all MMP.Formalized.lem_tzn1_log_smooth_toroidal_snc_chart
-import all MMP.Formalized.lem_tzn1_log_smooth_toroidal_cone
-import all MMP.Formalized.lem_tzn1_base_change_chart_base_units
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.RationalBaseFace
+public import MMP.AlgebraicGeometry.Toroidal.Chart.TranslateCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartSncChart
+public import MMP.AlgebraicGeometry.Toric.MonoidCone
+public import MMP.Algebra.Monoid.ToricMonoidHalfspaces
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExistsAux
+import all MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabelling
+import all MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartSncChart
+import all MMP.AlgebraicGeometry.Toric.MonoidCone
+import all MMP.AlgebraicGeometry.Toroidal.BaseChange.BaseChartPullback
 
 /-!
 # Log smooth schemes are toroidal morphisms

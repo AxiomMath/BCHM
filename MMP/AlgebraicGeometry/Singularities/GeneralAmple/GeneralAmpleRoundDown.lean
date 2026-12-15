@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_general_ample_family
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
 
 /-!
 # General ample divisors do not change the round-down

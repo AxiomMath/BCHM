@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bmn_all_theorems
-public import MMP.Formalized.lem_bmn_step
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.TheoremsAToF
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.InductionStep
 
 /-!
 # Theorems A–F in every dimension

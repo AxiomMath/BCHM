@@ -1,11 +1,11 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverRealization
-public import MMP.Formalized.def_voc_negative
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bcv_scaling_common_resolution_log_discrepancy
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.MMP.Contraction.NegativeContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionLogDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.MultiplicityLinearForm
 

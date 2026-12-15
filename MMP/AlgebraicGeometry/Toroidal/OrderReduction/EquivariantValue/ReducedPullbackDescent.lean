@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_descent_no_delete
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_faithfully_flat
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothSurjective
+public import MMP.AlgebraicGeometry.IdealSheafFlatSurjective
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
 
 /-!
 # Equality of labelled sequences descends along smooth surjections

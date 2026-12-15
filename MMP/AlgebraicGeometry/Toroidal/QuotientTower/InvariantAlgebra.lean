@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.lem_tzn1_qt_proj_projective
-public import MMP.Formalized.lem_tzn1_cb_sections_filtration
-public import MMP.Formalized.def_tzn1_cb_vertex
-import all MMP.Formalized.lem_tzn1_qt_torific_free
-import all MMP.Formalized.lem_tzn1_qt_stable_homogeneous
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.RelativeProjProjective
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealFiltration
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesVertexIdeal
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealTrivialFreeLocus
+import all MMP.AlgebraicGeometry.DiagonalizableAction.StableIdealHomogeneous
 public import MMP.AlgebraicGeometry.Morphisms.VarietyFibreDimension
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # The graded algebra of invariants of a cobordant blow-up over a good quotient

@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_or_face_splitting
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceGroupSplittingAux
 
 /-!
 Helpers of card `lem_tzn1_or_exact_fibres`, copied by the card engine from its accepted proof file.

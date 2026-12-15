@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_centre
-public import MMP.Formalized.lem_bcv_log_smooth_centre
-public import MMP.Formalized.lem_bcv_log_smooth_centre_coefficients
-public import MMP.Formalized.lem_bcv_log_smooth_centre_stratum
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenCentre
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentre
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentreCoefficients
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentreStratum
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 
 /-!

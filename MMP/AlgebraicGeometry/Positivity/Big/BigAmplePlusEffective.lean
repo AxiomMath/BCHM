@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective_given
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigGivenAmplePlusEffective
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Resolution.MaximalOrderAttained
 public import MMP.AlgebraicGeometry.Positivity.FreeDivisorSteinFactorization

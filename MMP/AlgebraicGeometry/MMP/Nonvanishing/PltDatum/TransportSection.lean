@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.lem_bnv_agree_strict_transform
-public import MMP.Formalized.lem_bnv_plt_transport_restriction
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearStrictTransform
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.TransportRestriction
 public import MMP.AlgebraicGeometry.Cohomology.LongExactDimensionBounds
 
 /-!

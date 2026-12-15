@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_pl_flipping_contraction
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bqp_plt_on_resolution
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.MMP.Flip.PlFlippingContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Plt.TestedOnOneResolution
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.PairClasses

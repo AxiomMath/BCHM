@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_common_resolution
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
 public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 
 /-!

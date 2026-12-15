@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
 
 /-!
 # The toric boundary of a subcone

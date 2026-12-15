@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_main_component
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
+public import MMP.AlgebraicGeometry.Toroidal.SemistableReduction.BaseChangeMainComponent
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
-public import MMP.Formalized.def_tsr_vertical_toroidal
-public import MMP.Formalized.lem_tzn2_main_component_action
+public import MMP.AlgebraicGeometry.Toroidal.Vertical
+public import MMP.AlgebraicGeometry.Toroidal.SemistableReduction.MainComponentAction
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
-public import MMP.Formalized.thm_tzn2_toroidalization
-public import MMP.Formalized.prop_tsr_equidimensional_modification
-public import MMP.Formalized.lem_tzn2_exceptional_composite
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_lift
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_basic
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Formalized.lem_tsr_ak_pullback_ideal_nonzero
-public import MMP.Formalized.lem_tzn2_geometric_integrality_birational
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
-public import MMP.Formalized.prop_tsr_reduced_fibres
-public import MMP.Formalized.lem_tzn2_weakly_semistable_of_tsr
-public import MMP.Formalized.lem_tzn2_main_component_dominant
+public import MMP.AlgebraicGeometry.Toroidal.SemistableReduction.EquivariantToroidalization
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.ExistsVerticalModification
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalSetComposite
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.LiftDominant
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.VarietyAndNormal
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.IdealSheafComapNeBot
+public import MMP.AlgebraicGeometry.Geometrically.IntegralBirational
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.AbelianGaloisCover
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.OfChartwise
+public import MMP.AlgebraicGeometry.Toroidal.SemistableReduction.MainComponentDominant
 
 /-!
 # Equivariant weak semistable reduction

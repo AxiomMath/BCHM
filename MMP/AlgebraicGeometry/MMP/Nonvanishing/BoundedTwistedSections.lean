@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_n_sigma_exists
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartExistsUnique
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-public import MMP.Formalized.lem_nud_p_linear
-public import MMP.Formalized.lem_nak_ample_big
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.BigTwistLinearGrowth
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
 
 /-!
 # Pseudo-effective divisors with bounded twisted sections

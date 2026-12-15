@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.def_msp_normalized_data
-public import MMP.Formalized.lem_msp_vertical_principal
-public import MMP.Formalized.lem_nak_pullback_principal
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.NormalizedData
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalPrincipalDivisor
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.SmoothDivisorResidueRestriction
 
 /-!

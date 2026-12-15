@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.lem_cbf_discriminant_birational_pushforward
-public import MMP.Formalized.lem_cbf_klt_trivial_discriminant_q_divisor
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.BirationalPushforward
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.KltTrivialQDivisor
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 
 /-!

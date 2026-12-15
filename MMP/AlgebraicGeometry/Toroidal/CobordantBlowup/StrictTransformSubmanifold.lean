@@ -1,14 +1,14 @@
 module
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_cb_submanifold_chart
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_al_local_desingularization_parameters
-public import MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-import all MMP.Formalized.def_tzn1_submanifold
-import all MMP.Formalized.def_tzn1_relative_parameters
-import all MMP.Formalized.lem_tzn1_mk_functorial_transform
-import all MMP.Formalized.lem_tzn1_cb_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SubmanifoldAdaptedChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.Parameters
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+import all MMP.AlgebraicGeometry.Toroidal.RelativeParameters
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
 
 /-!
 # The strict transform of a submanifold is a submanifold

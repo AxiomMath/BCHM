@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bnv_unbounded_datum
-public import MMP.Formalized.lem_bpr_crepant_boundary_strict_transform
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.Defs
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.StrictTransform
 
 /-!
 # The support of the boundaries `R_t` of an unbounded datum

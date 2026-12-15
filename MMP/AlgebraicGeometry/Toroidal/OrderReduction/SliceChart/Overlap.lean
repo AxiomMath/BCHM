@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Overlaps of slice charts

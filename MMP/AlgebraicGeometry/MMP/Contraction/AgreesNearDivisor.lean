@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
 
 /-!
 # Agreement of birational contractions near a divisor

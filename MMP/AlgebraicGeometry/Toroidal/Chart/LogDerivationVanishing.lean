@@ -1,8 +1,8 @@
 module
 public import Mathlib.Algebra.Field.Defs
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toroidal_chart
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_uniqueness
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExt
 
 /-!
 # Logarithmic derivations vanishing at a point of a toroidal chart

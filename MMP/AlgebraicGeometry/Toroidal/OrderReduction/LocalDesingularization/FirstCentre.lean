@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_untouched_open
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_mk_order_reduction
-public import MMP.Formalized.lem_tzn1_al_local_desingularization_untouched_product
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.UntouchedOpen
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.UntouchedProduct
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
 
 /-!
 # Some centre contains the generic point of the untouched preimage

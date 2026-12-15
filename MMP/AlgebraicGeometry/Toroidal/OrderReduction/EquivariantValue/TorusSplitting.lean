@@ -3,7 +3,7 @@ public import Mathlib.CategoryTheory.Monoidal.Grp
 public import Mathlib.CategoryTheory.Monoidal.Mod
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_torus_action
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
 
 /-!
 # Splitting off a torus along an equivariant map

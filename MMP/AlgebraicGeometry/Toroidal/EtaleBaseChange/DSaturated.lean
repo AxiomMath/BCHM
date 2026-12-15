@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_d_saturated
-public import MMP.Formalized.def_tzn1_or_etale_base_change
-public import MMP.Formalized.lem_tzn1_or_etale_base_log_smooth
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-import all MMP.Formalized.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DSaturated
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+import all MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
 
 /-!
 # Étale base change preserves `𝒟`-saturation

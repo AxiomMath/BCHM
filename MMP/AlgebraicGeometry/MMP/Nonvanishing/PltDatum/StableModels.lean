@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_bnv_plt_recurrent
-public import MMP.Formalized.lem_bnv_plt_family_germ
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Recurrent
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyGerm
 
 /-!
 # Stability of log terminal models of a plt datum

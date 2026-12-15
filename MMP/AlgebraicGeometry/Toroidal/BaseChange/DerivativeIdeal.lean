@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_base_change_derivations_chart_equality
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdealChart
 public import MMP.AlgebraicGeometry.IdealSheafFlat
 
 /-!

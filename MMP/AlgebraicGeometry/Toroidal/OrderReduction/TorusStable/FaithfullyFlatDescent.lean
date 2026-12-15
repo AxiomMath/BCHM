@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 public import MMP.AlgebraicGeometry.IdealSheafFlat
 
 /-!

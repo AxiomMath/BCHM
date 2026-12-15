@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_toric_valuations
+public import MMP.AlgebraicGeometry.Toric.BoundaryValuationsAux
 
 /-!
 Helpers of card `lem_tzn1_qt_monoid_split`, copied by the card engine from its accepted proof file.

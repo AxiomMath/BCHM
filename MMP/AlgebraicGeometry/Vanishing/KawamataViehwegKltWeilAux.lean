@@ -9,8 +9,8 @@ public import MMP.AlgebraicGeometry.Vanishing.KawamataViehwegRoundUp
 public import MMP.AlgebraicGeometry.Vanishing.KawamataViehwegBirational
 public import MMP.AlgebraicGeometry.Divisor.PushforwardDivisorialSheafIso
 public import MMP.AlgebraicGeometry.Intersection.RIntersectionNumber
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Helpers.lem_voc_section_algebra_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebraAux
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform

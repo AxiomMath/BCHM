@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
 
 /-!
 # The rational linear system of a `ℚ`-divisor over a base

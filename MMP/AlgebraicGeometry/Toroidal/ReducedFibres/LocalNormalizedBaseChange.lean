@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-public import MMP.Formalized.lem_tsr_ak_reduced_fibres_given_cover_toric_normalization
-public import MMP.Formalized.lem_tzn1_qt_normalization_smooth_base_change
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_fibre_product_points
-import all MMP.Formalized.thm_tsr_ws_base_change
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.ToricChartNormalization
+public import MMP.AlgebraicGeometry.Normalization.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Pullbacks.FiberPoints
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.BaseChange
 
 /-!
 # The normalized base change over a toroidal chart and a Kummer chart

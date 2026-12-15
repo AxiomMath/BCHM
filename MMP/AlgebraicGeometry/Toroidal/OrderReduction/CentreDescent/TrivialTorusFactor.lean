@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_centre_descends_transversal_chart
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
-import all MMP.Formalized.lem_tzn1_al_centre_descends_slice_chart
-import all MMP.Formalized.lem_tzn1_al_centre_descends_torus_reduction
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TransversalChart
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.SliceChartRestriction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TorusReduction
 
 /-!
 # Centres descend from trivial torus factors

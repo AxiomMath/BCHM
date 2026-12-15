@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
-public import MMP.Formalized.lem_bcv_enough_i
-public import MMP.Formalized.lem_bcv_model_nonpositive_discrepancy
-public import MMP.Formalized.lem_bcv_model_nonexceptional_discrepancy
-public import MMP.Formalized.lem_bcv_model_strict_transform
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveOfEffectivePushforward
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NonPositiveContractionDiscrepancy
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.NonExceptionalLogDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
 public import MMP.AlgebraicGeometry.Singularities.BoundaryComparison
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
-public import MMP.Helpers.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 
 /-!

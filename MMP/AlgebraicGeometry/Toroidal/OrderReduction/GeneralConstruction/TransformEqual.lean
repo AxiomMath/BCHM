@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_identifications
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.def_tzn1_mk_marked_transform
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-import all MMP.Formalized.lem_tzn1_mk_functorial_transform
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Identifications
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Transform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
 
 /-!
 # Transforms along equal sequences and appended steps

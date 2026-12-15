@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_mk_taylor_pair
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TaylorPair
 
 /-!
 # Taylor-stable ideals pull back equally along a Taylor pair

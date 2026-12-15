@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.lem_bpr_pullback_coefficient_strict_transform
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackStrictTransform
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms
 import MMP.AlgebraicGeometry.SpreadingOut.GeometricGenericFibre

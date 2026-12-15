@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_bpr_different_choice_free
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bnv_plt_family_ample
-public import MMP.Formalized.lem_bnv_plt_model_plt
-public import MMP.Formalized.lem_bpr_adjunction_klt
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyAmple
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelPlt
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.PltAdjunctionKlt
 
 /-!
 # Klt adjunction boundaries on log terminal models of a plt datum

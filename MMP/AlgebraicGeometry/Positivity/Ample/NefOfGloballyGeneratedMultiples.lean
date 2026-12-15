@@ -5,7 +5,7 @@ public import MMP.AlgebraicGeometry.Intersection.Nef
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafTensor
 public import MMP.AlgebraicGeometry.Intersection.AmpleDegreePositive
-public import MMP.Formalized.lem_wpos_finite_generating_subspace
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.FiniteGeneratingSubspace
 
 /-!
 # Nefness from globally generated twisted multiples

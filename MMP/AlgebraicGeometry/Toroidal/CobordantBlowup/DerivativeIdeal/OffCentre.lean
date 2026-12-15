@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
 
 /-!
 # Derivative ideals on the cobordant blow-up away from the centre

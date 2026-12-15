@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_qt_torific_invariant
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
 
 /-!
 # The torus action lifts to the torific blow-up

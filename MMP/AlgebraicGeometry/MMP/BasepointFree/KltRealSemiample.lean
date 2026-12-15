@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_semiample
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bcv_ample_numerical_invariance
-public import MMP.Formalized.lem_bcv_klt_open
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_nef_plus_ample
-public import MMP.Formalized.lem_bfd_rational_perturbation_keeping_ample
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
-public import MMP.Formalized.thm_bfd_real_basepoint_free
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleNumericalInvariance
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.KltOpen
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Positivity.RelativeNefPlusAmple
+public import MMP.AlgebraicGeometry.Singularities.RationalKltPerturbationAmple
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.RealBasepointFree
 public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RelativeConeTheoremFinite
 public import MMP.AlgebraicGeometry.Positivity.Kleiman.RelativeReal
 public import MMP.AlgebraicGeometry.Positivity.FreeDivisorSteinFactorization

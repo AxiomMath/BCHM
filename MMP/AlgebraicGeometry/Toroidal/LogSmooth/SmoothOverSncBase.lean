@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.lem_tzn1_base_chart_exists
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExists
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Smooth schemes over an SNC base are log smooth

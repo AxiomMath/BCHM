@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.lem_tsr_ws_height_shift
-public import MMP.Formalized.lem_tsr_ws_monoid_height
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.HeightAdd
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.ToricMonoidHeight
 
 /-!
 # The closed fibres of a weakly semistable toric morphism are reduced

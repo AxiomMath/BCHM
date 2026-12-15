@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_wpos_relative_base_ideal
+public import MMP.AlgebraicGeometry.Positivity.RelativeBaseIdeal
 public import StacksFrontier.AlgebraicGeometry.Modules.QcqsLocalization
 
 /-!

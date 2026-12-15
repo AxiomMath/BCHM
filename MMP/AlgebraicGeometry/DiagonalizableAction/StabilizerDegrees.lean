@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_stabilizer
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
 
 /-!
 # Stabilizers of points of an affine scheme with a diagonalizable group action

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 
 /-!
 # The projection of a toric algebra onto a face

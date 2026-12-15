@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.lem_bcv_model_ample_cartier_avoiding_point
-public import MMP.Formalized.lem_nak_effective_ample_avoiding
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierAvoidingPoint
+public import MMP.AlgebraicGeometry.Positivity.EffectiveAmpleAvoidingPoints
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmplePullbackTwist

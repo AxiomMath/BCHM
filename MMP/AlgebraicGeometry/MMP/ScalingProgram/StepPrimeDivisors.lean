@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_bcv_scaling_mmp_step
-public import MMP.Formalized.lem_bcv_model_strict_transform
-public import MMP.Formalized.lem_bcv_scaling_iso_codim_one_pushforward
-public import MMP.Formalized.lem_bcv_scaling_small_iso_codim_one
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
+public import MMP.AlgebraicGeometry.Divisor.Birational.IsoInCodimOnePushforward
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionsIsoInCodimOne
 
 /-!
 # Prime divisors on the target of a step of the minimal model program

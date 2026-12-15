@@ -1,9 +1,9 @@
 module
 
 public import MMP.Attr
-public import MMP.Formalized.def_voc_q_semiample
-public import MMP.Formalized.def_voc_semiample
-public import MMP.Formalized.lem_voc_divisor_coefficient_system
+public import MMP.AlgebraicGeometry.Positivity.Ample.QSemiampleOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalCoefficientSystem
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleEmbedding
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 public import MMP.AlgebraicGeometry.MMP.Abundance.ComplementedNefThreefold

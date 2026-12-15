@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfm_f_datum
-public import MMP.Formalized.def_bqp_rational_hull
-public import MMP.Formalized.def_bqp_relative_fixed_divisor
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_voc_stable_fixed_divisor
-public import MMP.Formalized.lem_bfm_e_to_f_1
-public import MMP.Formalized.lem_bfm_positive_coefficient_fixed
-public import MMP.Helpers.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FiniteGenerationDatum
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.SmallestRationalAffineHull
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.FixedDivisorOver
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableFixedDivisor
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.DatumLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.PositiveCoefficientStablyFixed
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 public import MMP.AlgebraicGeometry.MMP.Termination.FlipSequenceStabilizedTail
 import all MMP.AlgebraicGeometry.MMP.MinimalModel.FixedPartUniformity
 import all MMP.AlgebraicGeometry.MMP.BasepointFree.UniformRelativeFreeness
 import all MMP.AlgebraicGeometry.MMP.Threefold.BigBoundaryModelFixedParts
-import all MMP.Formalized.lem_bfm_e_to_f_2
+import all MMP.AlgebraicGeometry.MMP.FinitenessOfModels.StableFixedDivisorPersistence
 
 /-!
 # Fixed divisors of divisible multiples for finite-generation data

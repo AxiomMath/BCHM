@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.lem_tsr_ws_criterion
-public import MMP.Formalized.thm_tsr_ws_fibre_product
-public import MMP.Formalized.lem_tsr_ws_prechart_criterion
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_product_variety
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibreCriterion
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibreProduct
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrechartCriterion
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Variety.ProductAlgClosed
 
 /-!
 # Integral fibre products of weakly semistable morphisms

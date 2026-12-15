@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bsl_plt_datum
-public import MMP.Formalized.def_bsl_special_family
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bpr_sup_norm
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_log_canonical_model
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.lem_bcv_poly_coordinates_setup
-public import MMP.Formalized.lem_bsl_bad_plt_ample_approx
-public import MMP.Formalized.lem_bsl_bad_plt_canonical_choice
-public import MMP.Formalized.lem_bsl_bad_plt_construction
-public import MMP.Formalized.lem_bsl_plt_open
-public import MMP.Formalized.lem_bsl_dlt_prime_floor_plt
-public import MMP.Formalized.lem_bcv_model_dlt_lc
-public import MMP.Formalized.lem_bsl_weak_numerical_transfer
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.PltDatum
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.SpecialFamily
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.SupNorm
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogCanonicalModel
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PolytopeCoordinates
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.DltBoundaryLcModelApprox
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.WeakLcModelCanonicalChoice
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.DltBoundaryConstruction
+public import MMP.AlgebraicGeometry.Singularities.Plt.OpenInCoefficients
+public import MMP.AlgebraicGeometry.Singularities.DltFloor.PrimeFloorPlt
+public import MMP.AlgebraicGeometry.Singularities.Dlt.DltLogCanonical
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.WeakLcModelNumericalInvariance
 public import MMP.AlgebraicGeometry.Positivity.RelativelyAmpleSmul
 
 /-!

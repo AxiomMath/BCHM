@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_existence
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_generation
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Formalized.lem_tzn1_submanifold_chart
-public import MMP.Formalized.lem_tzn1_submanifold_derivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartCoordWeight
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartGeneration
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Chart
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogDerivations
 
 /-!
 # Lifting logarithmic derivations from a coordinate subscheme of a chart

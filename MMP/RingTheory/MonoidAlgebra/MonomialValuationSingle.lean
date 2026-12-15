@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monomial_valuation
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuation
 
 /-!
 # The monomial valuation of a monomial

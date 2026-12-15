@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_iitaka_dimension
-public import MMP.Formalized.lem_iit_sections_nonzero_add
+public import MMP.AlgebraicGeometry.Positivity.Big.IitakaDimension
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.SectionsNonzeroAdd
 
 /-!
 # Monotonicity of the ratio fields of an `ℝ`-divisor

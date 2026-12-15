@@ -1,13 +1,13 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_pair
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Singularities.Basic
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 public import MMP.AlgebraicGeometry.Singularities.SncStrata.ZeroPlaceExtraction
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyBirationalTransform
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity

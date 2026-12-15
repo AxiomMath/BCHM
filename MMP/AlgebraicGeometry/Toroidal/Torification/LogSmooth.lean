@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_qt_torific_blowup
-public import MMP.Formalized.def_tzn1_qt_torific_set
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data
-public import MMP.Formalized.lem_tzn1_qt_torific_action
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_charts
-public import MMP.Formalized.lem_tzn1_strict_smooth_chart
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_finite_type
-import all MMP.Formalized.lem_tzn1_qt_torific_slice_data_slice
-import all MMP.Formalized.lem_tzn1_qt_slice_torified_charts
-import all MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood
-import all MMP.Formalized.lem_tzn1_or_monomial_off_nonmonomial_locus
-import all MMP.Formalized.lem_tzn1_qt_torific_action
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificBlowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificFamily
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceData
+public import MMP.AlgebraicGeometry.Toroidal.Torification.ActionLift
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.Charts
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothChart
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.FiniteType
+import all MMP.AlgebraicGeometry.Toroidal.Torification.SliceThroughClosedPoint
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.Charts
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.EtaleNeighbourhood
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.OffNonmonomialLocus
+import all MMP.AlgebraicGeometry.Toroidal.Torification.ActionLift
 
 /-!
 # Torific blow-ups are log smooth

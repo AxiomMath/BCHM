@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
-public import MMP.Formalized.def_msp_normalized_data
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.NormalizedData
 
 /-!
 # The root field of a klt-trivial fibration is a field

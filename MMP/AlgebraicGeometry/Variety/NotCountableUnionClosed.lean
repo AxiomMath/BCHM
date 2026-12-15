@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_bfd_stacks_countable_nullstellensatz
+public import MMP.RingTheory.CountableNullstellensatz
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 

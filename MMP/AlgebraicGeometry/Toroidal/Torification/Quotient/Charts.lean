@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_descended_ideal
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_chart_ring
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_overlaps
-import all MMP.Formalized.lem_tzn1_qt_torific_invariant
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.DescendedIdeal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.ChartRingGrading
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.ChartOverlaps
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
 
 /-!
 # Charts of the normalized torific blow-up

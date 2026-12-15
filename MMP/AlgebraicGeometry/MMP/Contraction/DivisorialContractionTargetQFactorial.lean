@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_voc_divisorial_contraction
-public import MMP.Formalized.lem_bcv_model_exceptional_trivial
-public import MMP.Formalized.lem_bcv_model_strict_transform
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_scaling_r_cartier_weil_q_cartier
-public import MMP.Formalized.lem_bcv_scaling_rho_one_descent
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContraction
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalNumericallyTrivial
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Divisor.RCartierWeilQCartier
+public import MMP.AlgebraicGeometry.MMP.Contraction.PicardNumberOneDescent
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Intersection.RCartierPresentation
 
 /-!

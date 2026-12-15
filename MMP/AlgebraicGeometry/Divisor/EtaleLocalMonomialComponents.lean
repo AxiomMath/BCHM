@@ -1,9 +1,9 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.SmoothRDivisors
-public import MMP.Formalized.lem_tsr_lib_etale_local_parameters
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_dimension
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_order
+public import MMP.AlgebraicGeometry.Morphisms.Etale.RegularParameters
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackGenericPointDimension
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackCartierOrder
 
 /-!
 # Local components of a divisor with monomial étale-local data

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
 
 /-!
 # The support of a marked ideal lies in a maximal contact

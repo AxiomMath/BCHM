@@ -3,7 +3,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Intersection.CartierRestriction
 public import MMP.AlgebraicGeometry.Intersection.DegreeZeroCurveVanishing
-public import MMP.Formalized.def_nak_hyperplane_degree
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
 
 /-!
 # The hyperplane degree of an integral divisor is an intersection number

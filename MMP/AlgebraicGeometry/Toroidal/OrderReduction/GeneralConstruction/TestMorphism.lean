@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.def_tzn1_al_general_construction
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.prop_tzn1_al_general_case_run_pullback
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
 
 /-!
 # The general construction along test morphisms

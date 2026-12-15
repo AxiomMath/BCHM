@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_mk_derivative_composition
-public import MMP.Formalized.lem_tzn1_mk_maximal_order_criterion
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrderCriterion
 
 /-!
 # Derivatives of a marked ideal of maximal order

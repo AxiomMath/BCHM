@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Monomial ideals along smooth morphisms

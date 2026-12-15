@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_or_weyl
+public import MMP.Analysis.Convex.Polyhedron.WeylIntegralInequalities
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!

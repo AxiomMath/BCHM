@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_identifications
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_block_keep
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Identifications
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlockKeptStep
 
 /-!
 # The reduced pullback of an appended block

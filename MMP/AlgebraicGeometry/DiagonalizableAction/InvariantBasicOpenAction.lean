@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
 
 /-!
 # Diagonalizable group actions on invariant basic opens

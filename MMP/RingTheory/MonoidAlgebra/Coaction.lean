@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra

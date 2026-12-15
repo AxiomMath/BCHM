@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.def_tzn1_qt_coarse_datum
-public import MMP.Formalized.lem_tzn1_qt_coarse_model_factorization
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
-public import MMP.Formalized.lem_tzn1_cb_simple_stabilizers
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.lem_tzn1_qt_torific_log_smooth
-public import MMP.Formalized.lem_tzn1_qt_torific_toroidal
-public import MMP.Formalized.lem_tzn1_qt_toroidal_quotient
-import all MMP.Formalized.lem_tzn1_qt_submanifold_simple
-import all MMP.Formalized.thm_tzn1_qt_coarse_model
-import all MMP.Formalized.lem_tzn1_qt_torific_action_boundary
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.CoarseDatum
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Factorization
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.Torification.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.Torification.ToroidalAction
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalQuotientLogSmooth
+import all MMP.AlgebraicGeometry.Toroidal.Action.StableSubmanifoldSimple
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.CoarseDatumExists
+import all MMP.AlgebraicGeometry.Toroidal.Torification.ActionBoundary
 
 /-!
 # The log smooth coarse model is log smooth

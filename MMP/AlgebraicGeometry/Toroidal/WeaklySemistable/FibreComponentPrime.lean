@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_msp_primes_over
-public import MMP.Formalized.lem_tzn2_weakly_semistable_flat
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOver
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibresFlat
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Proper.LocallyProjective
 
 /-!

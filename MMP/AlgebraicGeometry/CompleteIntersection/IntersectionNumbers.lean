@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_nud_ci_sequence
-public import MMP.Formalized.lem_mmp_foundation_nonzero_section_effective_cartier
-public import MMP.Formalized.lem_mmp_foundation_cohomological_intersection_cartier_cut
+public import MMP.AlgebraicGeometry.CompleteIntersection.Defs
+public import MMP.AlgebraicGeometry.Divisor.NonzeroSectionEffectiveCartier
+public import MMP.AlgebraicGeometry.Intersection.SheafIntersectionNumber.CartierCut
 
 /-!
 # Intersection numbers against a smooth complete intersection

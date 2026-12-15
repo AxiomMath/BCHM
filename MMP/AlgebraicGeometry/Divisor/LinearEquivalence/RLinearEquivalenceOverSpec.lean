@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bfd_r_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverPoint
 
 /-!
 # Absolute and relative `ℝ`-linear equivalence over a point

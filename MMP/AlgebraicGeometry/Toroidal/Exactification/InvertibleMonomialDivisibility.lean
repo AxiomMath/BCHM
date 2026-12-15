@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-import all MMP.Formalized.lem_tzn1_base_change_chart_base_units
-public import MMP.Formalized.lem_tzn1_or_flatten_labelling
-public import MMP.Helpers.lem_tzn1_or_flatten_labelling
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
+import all MMP.AlgebraicGeometry.Toroidal.BaseChange.BaseChartPullback
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabelling
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabellingAux
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
 
 /-!
 # An invertible monomial ideal orders the exponents of a base chart

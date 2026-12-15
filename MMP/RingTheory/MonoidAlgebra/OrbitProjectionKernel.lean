@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.def_tsr_orbit_projection
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.RingTheory.MonoidAlgebra.OrbitProjection
 
 /-!
 # The kernel of the projection onto a face

@@ -4,8 +4,8 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.MaximalOrderAttained
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParametersCharZero
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 Helpers of card `lem_tzn1_base_chart_exists`, copied by the card engine from its accepted proof file.

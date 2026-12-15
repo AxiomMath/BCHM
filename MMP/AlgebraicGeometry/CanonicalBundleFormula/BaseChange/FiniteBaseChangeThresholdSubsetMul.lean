@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_cbf_finite_base_change_valuation_lift
-public import MMP.Formalized.lem_cbf_finite_base_change_threshold_mul_subset
-public import MMP.Formalized.lem_cbf_threshold_resolution
-public import MMP.Formalized.lem_cbf_threshold_resolution_exists
-import all MMP.Formalized.lem_cbf_finite_base_change_threshold_mul_subset
-import all MMP.Formalized.lem_cbf_threshold_resolution
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeValuationLift
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeThresholdMulSubset
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.ComputingResolutionExists
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeThresholdMulSubset
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
 
 /-!
 # Threshold sets under a finite base change

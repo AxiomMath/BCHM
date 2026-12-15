@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Dimension.EffectiveCartierPureDimension
-public import MMP.Formalized.lem_tsr_lib_variety_dimension_formula
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionFormula
 
 /-!
 # Local dimension of an equidimensional scheme at a closed point

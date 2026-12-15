@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
 public import MMP.AlgebraicGeometry.IdealSheafComap
 
 /-!

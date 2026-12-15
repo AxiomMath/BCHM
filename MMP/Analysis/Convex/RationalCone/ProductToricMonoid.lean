@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_product_cone
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.Analysis.Convex.RationalCone.ProductCone
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 
 /-!
 # The monoid of a product cone

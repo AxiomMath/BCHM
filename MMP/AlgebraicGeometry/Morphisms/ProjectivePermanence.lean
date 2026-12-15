@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import StacksFrontier.AlgebraicGeometry.FiniteMorphismProjective.Projective
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Projective.Composition
 

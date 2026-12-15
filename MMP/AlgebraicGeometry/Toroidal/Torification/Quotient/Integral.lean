@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_finite
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.FiniteOverQuotientBlowup
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
 
 /-!
 # Good quotients of normalized blow-ups of integral schemes are integral

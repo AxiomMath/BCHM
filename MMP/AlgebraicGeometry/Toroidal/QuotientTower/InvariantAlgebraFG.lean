@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-import all MMP.Formalized.lem_tzn1_qt_tower_invariant_algebra
-import all MMP.Formalized.lem_tzn1_cb_rees_integral_closure
-import all MMP.Formalized.lem_tzn1_cb_sections_filtration
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantAlgebra
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraIntegralClosure
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealFiltration
 
 /-!
 # The graded algebra of invariants of a cobordant blow-up is finitely generated

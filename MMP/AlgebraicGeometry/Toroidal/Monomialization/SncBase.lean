@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.def_tzn1_or_d_saturated
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.lem_tzn1_or_flatten
-public import MMP.Formalized.lem_tzn1_or_local_step
-public import MMP.Formalized.lem_tzn1_or_resolve_closed
-public import MMP.Formalized.lem_tzn1_base_change_composite
-public import MMP.Formalized.lem_tzn1_base_modification_composite
-public import MMP.Formalized.lem_tzn1_base_change_derivations
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_or_monomial_off_nonmonomial_locus
-public import MMP.Formalized.lem_tzn1_or_monomial_open_pullback
-public import MMP.Formalized.lem_tzn1_or_monomial_smooth_pullback
-import all MMP.Formalized.lem_tzn1_or_local_step
-import all MMP.Formalized.lem_tzn1_or_monomial_off_nonmonomial_locus
-import all MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DSaturated
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.Exactification
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.LocalStep
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.BaseModificationPrincipalization
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Composite
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModificationComp
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.OffNonmonomialLocus
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.OpenBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.Monomialization.LocalStep
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.OffNonmonomialLocus
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
 
 /-!
 # Monomialization of `𝒟`-saturated ideals over an SNC base

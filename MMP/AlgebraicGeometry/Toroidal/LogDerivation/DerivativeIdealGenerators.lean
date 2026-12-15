@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Helpers.lem_tzn1_mk_derivative_ideal_coherent
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-import all MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_sections
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealCoherentAux
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealAffineSections
 
 /-!
 # Generators of derivative ideals

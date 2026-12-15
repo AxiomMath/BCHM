@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nak_n_sigma
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
 
 /-!
 # The negative part `N_σ(D)` is effective

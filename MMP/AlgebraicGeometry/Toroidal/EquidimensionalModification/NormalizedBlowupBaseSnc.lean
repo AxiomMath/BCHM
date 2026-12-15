@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.lem_tsr_ak_base_smooth
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.lem_tsr_ak_base_points
-public import MMP.Formalized.lem_tsr_ak_toric_chart_coordinates
-public import MMP.Formalized.lem_tsr_ak_toric_chart_divisors
-public import MMP.Formalized.lem_tsr_ak_toric_chart_point_vanishing
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_basic
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_iso_off_centre
-public import MMP.Formalized.lem_tsr_ak_nonzero_ideal_cosupport
-public import MMP.Formalized.lem_tsr_ak_snc_criterion
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBaseSmooth
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBasePoints
+public import MMP.AlgebraicGeometry.Toroidal.ToricChartEtaleCoordinates
+public import MMP.AlgebraicGeometry.Toroidal.ToricChartBoundaryPullback
+public import MMP.AlgebraicGeometry.Toric.SmoothConeOrbitVanishing
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.VarietyAndNormal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.IdealSheafCosupportNonempty
+public import MMP.AlgebraicGeometry.Singularities.Snc.EtaleLocalCriterion
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
 public import MMP.AlgebraicGeometry.Vanishing.CoveringTrick
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativeNumericalFlopsLemmas
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction
-import all MMP.Formalized.lem_tsr_ak_toric_chart_divisors
+import all MMP.AlgebraicGeometry.Toroidal.ToricChartBoundaryPullback
 
 /-!
 # The boundary of the base stays snc

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.lem_msp_power_canonical_form_divisor
-public import MMP.Formalized.lem_msp_power_canonical_relative_form
-public import MMP.Formalized.lem_msp_power_canonical_dimension
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerCanonicalFormDivisor
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.RelativeCanonicalLocalForm
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerDimension
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.MMP.Threefold.DiscrepancyComparison
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # The canonical divisor of a fibre power

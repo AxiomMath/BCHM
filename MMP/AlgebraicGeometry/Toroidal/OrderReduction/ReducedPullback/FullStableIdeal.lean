@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_pullback_comparison
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.PullbackComparison
 
 /-!
 # Stable ideals under a comparison of pullbacks

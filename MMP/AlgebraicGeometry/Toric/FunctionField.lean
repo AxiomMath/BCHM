@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.lem_tsr_monoid_generates
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidGenerates
 
 /-!
 # The function field of an affine toric variety

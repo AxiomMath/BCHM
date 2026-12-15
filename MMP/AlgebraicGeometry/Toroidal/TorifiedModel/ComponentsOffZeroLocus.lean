@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_model_torific_strict_types
-public import MMP.Formalized.lem_tzn1_qt_model_torific_zero_locus
-public import MMP.Formalized.lem_tzn1_qt_boundary_components
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.BiregularBoundaryComponents
+public import MMP.AlgebraicGeometry.Toric.MonomialZeroLocus
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponents
 
 /-!
 # The components off the zero locus of the localized boundary monomial

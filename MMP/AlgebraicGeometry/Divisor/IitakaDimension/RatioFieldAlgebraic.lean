@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_iitaka_dimension
-public import MMP.Formalized.lem_iit_sections_nonzero_add
-public import MMP.Formalized.lem_iit_ratio_field_monotone
-public import MMP.Formalized.lem_iit_mathlib_trdeg_algebraic
-public import MMP.Formalized.lem_iit_mathlib_trdeg_mono
+public import MMP.AlgebraicGeometry.Positivity.Big.IitakaDimension
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.SectionsNonzeroAdd
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.RatioFieldMonotone
+public import MMP.FieldTheory.Transcendental.AlgebraicOfTrdegEq
+public import MMP.FieldTheory.Transcendental.TrdegTower
 
 /-!
 # Ratio fields are algebraic over a ratio field of maximal transcendence degree

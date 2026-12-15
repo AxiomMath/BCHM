@@ -2,16 +2,16 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.def_bpr_sup_norm
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_log_canonical_model
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.def_bcv_cones_weak
-public import MMP.Formalized.def_bcv_cones_ample_closure
-public import MMP.Formalized.lem_bcv_ample_trick
-public import MMP.Formalized.lem_bcv_poly_weak_model_pseff
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.SupNorm
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogCanonicalModel
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.AmpleModelBoundariesClosure
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.WeakModelLimitOfAmpleModels
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelPseudoEffective
 
 /-!
 # Approximating a dlt boundary by boundaries with a given log canonical model

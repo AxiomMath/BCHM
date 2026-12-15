@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_finite_grading
-public import MMP.Formalized.lem_tzn1_qt_slice_pullback_finite_type
-public import MMP.Formalized.lem_tzn1_qt_slice_pullback_invariant_basic_open
-public import MMP.Formalized.lem_tzn1_qt_slice_pullback_localized_degrees
-public import MMP.Formalized.lem_tzn1_qt_strongly_equivariant
+public import MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.AffineFiniteType
+public import MMP.AlgebraicGeometry.Toroidal.Slice.InvariantBasicOpen
+public import MMP.AlgebraicGeometry.Toroidal.Slice.LocalizedDegrees
+public import MMP.AlgebraicGeometry.Toroidal.Action.StronglyEquivariantEtale
 
 /-!
 # Shrinking an equivariant combinatorial chart to a strongly equivariant one

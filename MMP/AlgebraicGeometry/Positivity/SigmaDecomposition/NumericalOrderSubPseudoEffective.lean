@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nak_big_add_pseff
-public import MMP.Formalized.lem_nak_big_pseff
-public import MMP.Formalized.lem_nak_big_subtract_fixed
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_pseff_one_ample
-public import MMP.Formalized.lem_nak_sigma_subtract_approximation
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigSubFixedPart
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.OneAmpleTest
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderSubApproximation
 
 /-!
 # Removing part of the negative part keeps pseudo-effectivity

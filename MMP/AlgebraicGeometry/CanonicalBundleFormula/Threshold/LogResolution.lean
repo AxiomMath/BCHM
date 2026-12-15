@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.lem_cbf_divisor_transfer
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
+public import MMP.AlgebraicGeometry.FunctionField.ProperModelDivisorTransfer
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
-public import MMP.Formalized.lem_nak_pullback_composition
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
 public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackAffine
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
-public import MMP.Formalized.def_cbf_sub_lc_over
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
 
 /-!
 # The threshold over a prime divisor on a log resolution

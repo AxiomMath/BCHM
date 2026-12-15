@@ -2,10 +2,10 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_smooth
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
-public import MMP.Formalized.lem_bcv_snc_lc_place
-public import MMP.Formalized.lem_bcv_snc_lc_place_nonempty
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlace
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlaceComponent
 
 /-!
 # Centers of non-positive log discrepancy on a log smooth pair

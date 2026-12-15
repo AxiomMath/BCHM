@@ -2,7 +2,7 @@ module
 public import Mathlib.Algebra.Order.Ring.Nat
 public import Mathlib.Algebra.Order.Star.Basic
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_dual_cone
+public import MMP.Analysis.Convex.RationalCone.DualCone
 
 /-!
 # The saturation of a submonoid of a lattice

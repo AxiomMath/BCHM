@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
 # Composing and gluing slice charts

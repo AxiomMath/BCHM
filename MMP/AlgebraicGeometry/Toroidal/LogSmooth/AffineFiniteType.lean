@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-import all MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
 
 /-!
 # Affine log smooth schemes are of finite type

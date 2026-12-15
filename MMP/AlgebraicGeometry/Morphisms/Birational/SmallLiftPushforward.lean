@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bqp_iso_in_codim_one
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ProperBirationalNormalIsoCodimOne
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 import MMP.AlgebraicGeometry.Morphisms.Separated
 import MMP.AlgebraicGeometry.MMP.Flip.FlipLocus

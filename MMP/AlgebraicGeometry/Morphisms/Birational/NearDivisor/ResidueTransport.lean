@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_residue
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_small_birational_map
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallBirationalMap
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bpr_residue_exists
-public import MMP.Formalized.lem_bpr_residue_pullback
-public import MMP.Formalized.lem_bsl_resolution_smooth_transform
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidueExists
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePullback
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.SmoothCommonResolution
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
-public import MMP.Helpers.lem_voc_sections_non_positive
-import all MMP.Formalized.lem_bsl_terminal_negative_resolution
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+import all MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolutionExists
 import MMP.AlgebraicGeometry.Morphisms.Birational.FunctionFieldBijection
 
 /-!

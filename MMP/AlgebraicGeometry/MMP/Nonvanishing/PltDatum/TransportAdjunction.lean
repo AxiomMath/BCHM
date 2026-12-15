@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.def_bnv_plt_adjunction
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.lem_bnv_agree_divisors
-public import MMP.Formalized.lem_bnv_agree_strict_transform
-public import MMP.Formalized.lem_bnv_plt_adjunction
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionBoundary
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearPushforward
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearStrictTransform
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionRestriction
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction
 public import MMP.AlgebraicGeometry.Intersection.QCartierCurveProjection
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen

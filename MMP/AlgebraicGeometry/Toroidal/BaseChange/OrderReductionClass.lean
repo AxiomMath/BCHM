@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.lem_tzn1_al_chart_dimension_rank
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_base_change_derivations
-public import MMP.Formalized.lem_tzn1_base_change_derivations_compatibility
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_rank
-public import MMP.Formalized.lem_tzn1_mk_maximal_order_criterion
-public import MMP.Helpers.lem_tzn1_base_change_derivations_chart_equality
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeDimensionRank
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.BasisDerivations
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Rank
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrderCriterion
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.DerivativeIdealChartAux
 
 /-!
 # Base change preserves the classes `𝒞_n` and `𝒞_n^max`

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_msp_model_algebraically_closed
-public import MMP.Formalized.lem_msp_stacks_geometrically_integral_fibre
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.FunctionFieldAlgClosed
+public import MMP.AlgebraicGeometry.Geometrically.IntegralGenericFibreAlgClosure
 
 /-!
 # The generic fibre of a semistable root model is geometrically integral

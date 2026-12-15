@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nak_q_linear_equivalence
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
 
 /-!
 # The `ℚ`-linear system of an `ℝ`-divisor

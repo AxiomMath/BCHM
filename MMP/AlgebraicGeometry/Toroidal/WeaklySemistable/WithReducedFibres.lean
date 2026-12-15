@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_embedding
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # Weakly semistable morphisms with all fibres reduced

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change_chart_saturated_pushout
-public import MMP.Formalized.lem_tzn1_base_change_chart_localized_pushout
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_base_change_chart_torsion_split
-public import MMP.Formalized.lem_tzn1_base_change_chart_saturated_pushout_toric
-public import MMP.Formalized.lem_tzn1_affine_toric_normal
+public import MMP.Algebra.Monoid.SaturatedPushout
+public import MMP.RingTheory.MonoidAlgebra.LocalizedPushout
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.GroupAlgebraTorsionSplit
+public import MMP.Algebra.Monoid.SaturatedPushoutToric
+public import MMP.RingTheory.MonoidAlgebra.ToricNormal
 
 /-!
 # The normalization of the pushout algebra

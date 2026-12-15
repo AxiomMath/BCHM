@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_d_saturated
-public import MMP.Formalized.def_tzn1_or_graded_model
-public import MMP.Formalized.lem_tzn1_or_formal_completion
-public import MMP.Formalized.lem_tzn1_or_formal_derivations
-public import MMP.Formalized.lem_tzn1_or_formal_derivations_t
-public import MMP.Formalized.lem_tzn1_or_formal_grading
-public import MMP.Formalized.lem_tzn1_or_formal_grading_pieces
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_existence
-public import MMP.Formalized.lem_tzn1_or_lib_completion_flat
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DSaturated
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradedLocalModel
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.SharpChartCompletion
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradingLogDerivations
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.CoordinateDerivations
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.Grading
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradedPieces
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartCoordWeight
+public import MMP.RingTheory.AdicCompletion.NoetherianLocalFlat
 public import MMP.AlgebraicGeometry.IdealSheafComap
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_or_monomial_chart_form
-import all MMP.Formalized.lem_tzn1_cb_monomial_center_derivations_chart_generators
-import all MMP.Formalized.lem_tzn1_or_formal_derivations_t
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGenerators
+import all MMP.AlgebraicGeometry.Toroidal.FormalCompletion.CoordinateDerivations
 public import MMP.AlgebraicGeometry.Normalization.Completion
-public import MMP.Formalized.def_tzn1_or_base_type
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.BaseType
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
 
 /-!
 # Formal descent of `𝒟`-saturated ideals at points with trivial residue extension

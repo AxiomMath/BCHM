@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_lib_blowup_variety
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyNonzeroIdeal
 public import MMP.AlgebraicGeometry.Morphisms.Birational.NormalizationFinite
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # Normalized blow-ups of varieties are normal varieties

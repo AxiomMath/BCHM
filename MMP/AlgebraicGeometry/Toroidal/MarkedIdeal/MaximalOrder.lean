@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_marked_ideal
-public import MMP.Formalized.def_tzn1_or_log_order
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
 
 /-!
 # Marked ideals of maximal logarithmic order

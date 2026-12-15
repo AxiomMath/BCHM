@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_or_exact_chart
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_or_sharp_chart
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_nonzerodivisor
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactSharpChart
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.Exists
+public import MMP.AlgebraicGeometry.Toroidal.Chart.MonomialNonZeroDivisor
 
 /-!
 # A cone criterion for exactness after base change

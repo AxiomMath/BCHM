@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_sing_boundary
-public import MMP.Formalized.def_tsr_toroidal_morphism
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.BoundaryDivisor
+public import MMP.AlgebraicGeometry.Toroidal.Defs
 
 /-!
 # Toroidal embeddings

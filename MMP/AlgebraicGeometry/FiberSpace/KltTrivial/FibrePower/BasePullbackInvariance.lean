@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_power_pullback
-import all MMP.Formalized.lem_msp_power_generation_eigenprojector_power_pullback
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.DivisorPullbackInvariance
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.DivisorPullbackInvariance
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Formalized.def_msp_semistable_root_model
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
 
 /-!
 # Pull-backs from the base are invariant under the automorphisms of a fibre power

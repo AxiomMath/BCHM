@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn2_weakly_semistable_flat
-public import MMP.Formalized.def_bpr_horizontal
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibresFlat
+public import MMP.AlgebraicGeometry.FiberSpace.HorizontalPrimeDivisor
 
 /-!
 # Vertical prime divisors give components of fibres

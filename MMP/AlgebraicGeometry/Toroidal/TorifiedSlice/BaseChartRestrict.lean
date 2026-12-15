@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Helpers.lem_tzn1_qt_drop_units
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_base_chart
-import all MMP.Formalized.lem_tzn1_base_chart_exists
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.DropUnitBaseCoordinatesAux
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestriction
+import all MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExists
 
 /-!
 # Restricting a base chart to the complement of some coordinate hyperplanes

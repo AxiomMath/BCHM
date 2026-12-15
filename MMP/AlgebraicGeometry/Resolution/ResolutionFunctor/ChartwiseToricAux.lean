@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
 Helpers of card `lem_tsr_res2_br_chartwise`, copied by the card engine from its accepted proof file.

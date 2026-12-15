@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_order_subtract
-public import MMP.Formalized.lem_nak_sigma_effective_bound
-public import MMP.Formalized.lem_nak_sigma_subadditive
-public import MMP.Formalized.lem_nak_sigma_subtract_approximation
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.SubFixedPart
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderEffectiveBound
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderSubadditive
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderSubApproximation
 
 /-!
 # Subtracting an effective divisor bounded by the numerical orders

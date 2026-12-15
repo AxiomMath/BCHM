@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.lem_bfd_trivial_cartier_principal
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Divisor.TrivialSheafPrincipal
 public import MMP.AlgebraicGeometry.Modules.InvertibleSubsingleton
 
 /-!

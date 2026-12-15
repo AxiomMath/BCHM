@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_embedding
-public import MMP.Formalized.lem_tsr_ws_flat
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Formalized.lem_tsr_ws_absolute_chart
-public import MMP.Formalized.lem_tsr_ws_boundary_zero_locus
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Flat
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.AbsoluteToricChart
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.BoundaryZeroLocus
 
 /-!
 # Weakly semistable morphisms give toroidal embeddings

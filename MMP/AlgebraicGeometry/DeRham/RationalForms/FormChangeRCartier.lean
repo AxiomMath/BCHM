@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bpr_form_divisor
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 
 /-!

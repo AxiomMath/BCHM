@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nak_hyperplane_degree
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
 
 /-!
 # The degree of a round-down grows linearly

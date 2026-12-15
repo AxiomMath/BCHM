@@ -2,24 +2,24 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_vertical_toroidal
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tsr_normalized_base_change_components_projective
-public import MMP.Formalized.lem_tsr_ak_reduced_fibres_given_cover_adapted_chart
-public import MMP.Formalized.lem_tsr_ak_reduced_fibres_given_cover_chart_boundary
-public import MMP.Formalized.lem_tsr_ak_reduced_fibres_given_cover_cover_chart
-public import MMP.Formalized.lem_tsr_ak_reduced_fibres_given_cover_local_normalization
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-import all MMP.Formalized.lem_tsr_vertical_cone_reduced
-import all MMP.Formalized.lem_tsr_ws_flat
-import all MMP.Formalized.lem_tsr_wsc_ray_on_axis
-import all MMP.Formalized.prop_tsr_remove_horizontal
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Toroidal.Vertical
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Normalization.BaseChangeComponentsProjective
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.AdaptedVerticalChart
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.ChartToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.EtaleCoverCharts
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.LocalNormalizedBaseChange
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+import all MMP.Analysis.Convex.Fan.WeaklySemistable.VerticalSublattice
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Flat
+import all MMP.AlgebraicGeometry.Toroidal.Chart.RayOnAxis
+import all MMP.AlgebraicGeometry.Toroidal.RemoveHorizontalDivisors
 
 /-!
 # Reduced fibres after a Kummer cover of the base

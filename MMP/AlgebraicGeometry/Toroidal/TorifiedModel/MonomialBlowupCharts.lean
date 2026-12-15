@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tzn1_qt_saturation_normalization
-import all MMP.Formalized.lem_tsr_blowup_chart
-import all MMP.Formalized.lem_tsr_normalized_blowup_charts
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toric.SaturationNormalization
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.BlowupCharts
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Resolution.CurveOnSurface.WeakSequenceLengthBound
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tzn1_affine_toric
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
 
 /-!
 # Charts of the normalized blow-up of a monomial ideal

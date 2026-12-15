@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_res2_barycentric_in_monoid
-public import MMP.Formalized.def_tsr_order_function
+public import MMP.Analysis.Convex.Fan.Barycentric.DualConeMembership
+public import MMP.Analysis.Convex.Fan.OrderFunction
 public import Mathlib.Data.Fin.Tuple.Sort
 
 /-!

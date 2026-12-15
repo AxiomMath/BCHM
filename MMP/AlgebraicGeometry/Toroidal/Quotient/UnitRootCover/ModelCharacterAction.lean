@@ -1,9 +1,9 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.lem_tzn1_qt_drop_units_grading_action
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_generators
-import all MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.GradingDiagonalizableAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCoordinateRing
+import all MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 
 /-!
 # Actions of a diagonalizable group on a model through a character

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bcv_model_canonical_pushforward
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.CanonicalPushforward
 
 /-!
 # The canonical divisor on a model of a plt datum

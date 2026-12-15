@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_boundary
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.def_msp_power_root
-public import MMP.Formalized.lem_msp_model_adjunction
-public import MMP.Formalized.lem_msp_power_codim_one
-public import MMP.Formalized.lem_msp_model_generic_fibre
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Boundary
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RootFunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerSmoothInCodimOne
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.GenericFibreGeometricallyIntegral
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.SurfaceContractionNullFace

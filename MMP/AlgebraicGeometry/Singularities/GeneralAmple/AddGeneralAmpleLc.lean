@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_general_ample_family
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 
 /-!

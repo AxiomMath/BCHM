@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_q_semiample
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_voc_semiample_rational
-public import MMP.Formalized.thm_bcv_base
+public import MMP.AlgebraicGeometry.Positivity.Ample.QSemiampleOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleRational
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.NefAdjointBigBoundarySemiample
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 

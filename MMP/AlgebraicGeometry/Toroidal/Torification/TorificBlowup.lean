@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_qt_torific_ideal
-public import MMP.Formalized.def_tsr_normalized_blowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificIdeal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
 
 /-!
 # The torific blow-up

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 
 /-!
 # Monoid gradings of an algebra are actions of a diagonalizable group scheme

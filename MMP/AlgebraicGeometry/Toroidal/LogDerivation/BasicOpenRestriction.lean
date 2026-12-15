@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators_localization
-public import MMP.Helpers.lem_tzn1_mk_derivative_ideal_coherent
-public import MMP.Helpers.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealCoherentAux
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionAux
 
 /-!
 # Logarithmic derivations on a basic open of an affine open

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_or_etale_base_change
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.lem_tzn1_or_etale_base
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.Defs
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.ToroidalCharts
 
 /-!
 # An étale base change of a log smooth scheme is log smooth

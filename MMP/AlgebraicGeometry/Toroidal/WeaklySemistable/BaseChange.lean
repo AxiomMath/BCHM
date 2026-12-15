@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_tsr_ws_prechart
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_fibre_product_points
-public import MMP.Formalized.lem_tsr_lib_normal_components
-public import MMP.Formalized.lem_tsr_snc_chart_exists
-public import MMP.Formalized.lem_tsr_snc_pullback_monomial
-public import MMP.Formalized.lem_tsr_torus_twist
-public import MMP.Formalized.lem_tsr_ws_prechart_criterion
-public import MMP.Formalized.lem_tsr_ws_pushout_ws
-public import MMP.Formalized.lem_tsr_ws_toric_base_change
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Prechart
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Pullbacks.FiberPoints
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExists
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartPullbackMonomial
+public import MMP.AlgebraicGeometry.Toric.UnitTwist
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrechartCriterion
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutConeWeaklySemistable
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.ToricBaseChange
 
 /-!
 # Base change of weakly semistable morphisms

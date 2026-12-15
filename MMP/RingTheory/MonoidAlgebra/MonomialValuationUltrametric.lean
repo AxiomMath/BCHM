@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monomial_valuation
-public import MMP.Formalized.lem_tsr_monomial_valuation_multiplicative
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuation
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationMul
 
 /-!
 # The monomial valuation satisfies the ultrametric inequality

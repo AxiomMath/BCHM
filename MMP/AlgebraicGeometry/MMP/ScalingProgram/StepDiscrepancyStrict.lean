@@ -1,15 +1,15 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_iso_near
-public import MMP.Formalized.def_bcv_scaling_mmp_step
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.IsoNear
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
-public import MMP.Formalized.lem_bcv_scaling_step_resolution
-public import MMP.Formalized.lem_bcv_scaling_step_birational_contraction
-public import MMP.Formalized.lem_bcv_scaling_common_resolution_log_discrepancy
-public import MMP.Formalized.lem_bcv_scaling_positive_multiplicity
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepCommonResolution
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepBirationalContraction
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionLogDiscrepancy
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.PositiveMultiplicityCentre
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfForm
@@ -18,7 +18,7 @@ public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Morphisms.Birational.TransformBasics
 public import MMP.AlgebraicGeometry.Divisor.Canonical.CrepantPullback
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Strict increase of log discrepancies off the isomorphism locus of a step

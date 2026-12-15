@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_rational_polytope_euclidean
+public import MMP.Analysis.Convex.Polyhedron.RationalPolytope
 public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.Analysis.Convex.KreinMilman
 public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen

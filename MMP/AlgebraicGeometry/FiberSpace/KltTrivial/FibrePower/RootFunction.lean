@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_msp_model_root
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RootFunction
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativeNumericalFlops
 
 /-!

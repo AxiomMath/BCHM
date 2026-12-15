@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_or_lib_height_one_dvr
+public import MMP.RingTheory.DiscreteValuationRing.HeightOneLocalization
 
 /-!
 # Localizations of a noetherian integrally closed domain at height-one primes

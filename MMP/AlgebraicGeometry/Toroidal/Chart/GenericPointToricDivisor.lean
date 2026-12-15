@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_toric_orbit_ideal_prime
-public import MMP.Formalized.lem_tsr_wsc_chart_image_open
+public import MMP.AlgebraicGeometry.Toric.OrbitIdealPrime
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ImageOpen
 
 /-!
 # The image of a face chart contains the generic points of the toric divisors

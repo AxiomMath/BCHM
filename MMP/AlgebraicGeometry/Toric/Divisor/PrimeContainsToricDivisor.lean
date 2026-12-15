@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.lem_tsr_cone_monoid_face
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidFace
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
 
 /-!
 # Primes containing an interior monomial contain a toric divisor ideal

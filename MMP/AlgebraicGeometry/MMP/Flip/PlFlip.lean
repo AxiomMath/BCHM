@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_pl_flipping_contraction
+public import MMP.AlgebraicGeometry.MMP.Flip.PlFlippingContraction
 
 /-!
 # pl-flips

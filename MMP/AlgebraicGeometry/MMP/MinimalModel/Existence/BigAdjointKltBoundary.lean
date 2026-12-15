@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.lem_bcv_klt_open
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.KltOpen
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
 
 /-!
 # A big adjoint divisor gives a big klt boundary

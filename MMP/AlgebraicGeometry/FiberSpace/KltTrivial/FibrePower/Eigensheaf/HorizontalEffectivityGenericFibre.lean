@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_model_relative_canonical
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.def_msp_vertical
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.lem_msp_model_generic_fibre
-public import MMP.Formalized.lem_msp_power_projective
-public import MMP.Formalized.lem_tzn2_weakly_semistable_smooth_open
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalDivisor
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.GenericFibreGeometricallyIntegral
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.NormalProjective
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.SmoothOffDivisor
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativeNumericalFlopsLemmas
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.FiberSpace.NumericallyTrivialDescent
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction

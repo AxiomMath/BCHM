@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Canonical ideals are torus-stable

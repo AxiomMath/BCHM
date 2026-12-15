@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_cone_ray_generator
-public import MMP.Formalized.lem_tsr_cone_dual_finite
-public import MMP.Formalized.lem_tsr_cone_duality
+public import MMP.Analysis.Convex.RationalCone.PrimitiveRayGenerator
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
+public import MMP.Analysis.Convex.RationalCone.Duality
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!

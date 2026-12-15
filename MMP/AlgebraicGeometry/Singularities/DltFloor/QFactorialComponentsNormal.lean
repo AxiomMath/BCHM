@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_dlt
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
 public import MMP.AlgebraicGeometry.Singularities.DltFloorComponentsNormal
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
 public import MMP.AlgebraicGeometry.Singularities.KollarMoriDiscrepancyReal

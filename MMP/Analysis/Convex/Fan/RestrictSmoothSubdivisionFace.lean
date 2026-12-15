@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.lem_tsr_ak_restricted_subdivision
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.Analysis.Convex.Fan.RestrictSubdivisionFace
 
 /-!
 # Restricting a smooth linearity subdivision to a coordinate face

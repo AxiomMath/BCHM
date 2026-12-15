@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.thm_tsr_toroidal_resolution
-public import MMP.Formalized.prop_tsr_remove_horizontal
-public import MMP.Formalized.thm_tzn1_toroidalization_equivariant
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.EquivariantSncResolution
+public import MMP.AlgebraicGeometry.Toroidal.RemoveHorizontalDivisors
+public import MMP.AlgebraicGeometry.Toroidal.EquivariantToroidalization
 
 /-!
 # Equivariant toroidalization with smooth source and no horizontal boundary

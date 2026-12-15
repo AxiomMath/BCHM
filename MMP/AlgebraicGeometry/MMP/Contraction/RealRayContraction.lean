@@ -3,7 +3,7 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.MMP.Contraction.RelativeContraction
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
-public import MMP.Formalized.lem_bfd_negative_ray_vertex
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.NegativeRayRationalVertex
 
 /-!
 # Contraction of a negative extremal ray for real boundaries

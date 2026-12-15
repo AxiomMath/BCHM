@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.prop_tzn1_al_maximal_order_case
-public import MMP.Formalized.def_tzn1_al_curable
-public import MMP.Formalized.lem_tzn1_al_contact_datum_exists_finite
-public import MMP.Formalized.lem_tzn1_al_base_change_class
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_base_change_smooth
-public import MMP.Formalized.lem_tzn1_al_submanifold_base_change
-import all MMP.Formalized.prop_tzn1_al_maximal_order_case
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.MaximalOrderCase
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Curable
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.DatumExistsFinite
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.OrderReductionClass
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.SmoothPullbackCommute
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.RestrictedBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.MaximalOrderCase
 
 /-!
 # The maximal order construction is curable

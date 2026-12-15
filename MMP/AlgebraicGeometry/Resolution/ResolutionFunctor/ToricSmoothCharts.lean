@@ -1,29 +1,29 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_res2_resolution_functor
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.def_tsr_res2_monoid_chart
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_monoid_generates
-public import MMP.Formalized.lem_tsr_res2_br_centre_nonzero
-public import MMP.Formalized.lem_tsr_res2_br_monoid_charts
-public import MMP.Formalized.lem_tsr_res2_br_smooth
-public import MMP.Formalized.lem_tsr_res2_br_varieties
-public import MMP.Formalized.lem_tsr_res2_saturated_chart
-public import MMP.Formalized.lem_tsr_res2_torus_stable_centres
-public import MMP.Formalized.lem_tsr_saturation_dual_cone
-public import MMP.Formalized.lem_tsr_smooth_toric_smooth
-public import MMP.Formalized.lem_tsr_sub_monoid_presentation
-public import MMP.Formalized.lem_tsr_toric_orbit_ideal_prime
-public import MMP.Formalized.lem_tsr_toric_smooth_criterion
-public import MMP.Formalized.lem_tsr_toric_variety_is_variety
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.AlgebraicGeometry.Toric.MonoidChart
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidGenerates
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.CentreNonzero
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.MonoidCharts
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Smooth
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Varieties
+public import MMP.RingTheory.MonoidAlgebra.ToricMonoidOfNormal
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.TorusStableCentres
+public import MMP.Analysis.Convex.RationalCone.SubmonoidDualCone
+public import MMP.AlgebraicGeometry.Toric.Smooth.SmoothOfSmoothCone
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidDualPresentation
+public import MMP.AlgebraicGeometry.Toric.OrbitIdealPrime
+public import MMP.AlgebraicGeometry.Toric.Smooth.SmoothnessCriterion
+public import MMP.AlgebraicGeometry.Toric.IsVariety
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
 # The resolution of an affine toric variety is covered by smooth toric charts

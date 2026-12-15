@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_points
-public import MMP.Helpers.lem_tzn1_qt_equivariant_neighbourhood_points
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.DiagonalizablePoints
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.DiagonalizablePointsAux
 
 /-!
 # Equivariance under a finite diagonalizable group is tested on its points

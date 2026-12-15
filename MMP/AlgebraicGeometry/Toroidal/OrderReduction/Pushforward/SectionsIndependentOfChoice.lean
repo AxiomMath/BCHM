@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.lem_tzn1_al_pushforward_stages
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_sections_agree
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Stages
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreSectionsAgree
 
 /-!
 # Ideals of sections of pushforwards of a centre along a submanifold

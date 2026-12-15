@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nak_big_add_pseff
-public import MMP.Formalized.lem_nak_big_pseff
-public import MMP.Formalized.lem_nak_big_pullback
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPullback
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Valuation

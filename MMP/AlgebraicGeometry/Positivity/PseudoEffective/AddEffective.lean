@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bnv_big_add_effective
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddEffective
 
 /-!
 # A pseudo-effective divisor plus an effective divisor is pseudo-effective

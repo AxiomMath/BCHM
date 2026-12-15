@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_free_off_centres_irreducible
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Irreducible
 
 /-!
 # Cobordant sequences act freely off their centres

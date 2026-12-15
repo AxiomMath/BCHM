@@ -2,7 +2,7 @@ module
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toric_monoid
+public import MMP.Algebra.Monoid.ToricMonoid
 
 /-!
 # The affine toric variety of a toric monoid

@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_common_resolution
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Intersection.CurveProjectionFormula
 public import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 public import MMP.AlgebraicGeometry.Divisor.Negativity.NegativityLemma
 public import MMP.Combinatorics.WeightedGraph.ChainDeterminant
-public import MMP.Formalized.lem_nud_curve_degree_bridge
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bcv_model_effective_exceptional
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Divisor.Birational.EffectiveZeroPushforwardExceptional
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 public import MMP.AlgebraicGeometry.Intersection.PullbackCurveDegree
 
 /-!

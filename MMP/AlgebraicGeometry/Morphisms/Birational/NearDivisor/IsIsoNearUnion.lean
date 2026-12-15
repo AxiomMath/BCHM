@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_scaling_iso_near
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.IsoNear
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import Mathlib.Order.CompletePartialOrder
 

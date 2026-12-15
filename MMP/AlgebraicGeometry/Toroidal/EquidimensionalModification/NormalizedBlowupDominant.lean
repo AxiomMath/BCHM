@@ -1,27 +1,27 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.lem_tsr_ak_base_snc
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_basic
-public import MMP.Formalized.lem_tsr_ak_pullback_ideal_nonzero
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Formalized.lem_tsr_lib_blowup_variety
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_iso_off_centre
-public import MMP.Formalized.lem_tsr_ak_nonzero_ideal_cosupport
-import all MMP.Formalized.lem_tsr_ak_upstairs_chart
-import all MMP.Formalized.lem_tsr_ak_upstairs_chart_lift_maps
-import all MMP.Formalized.prop_tsr_remove_horizontal
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBaseSnc
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.VarietyAndNormal
+public import MMP.AlgebraicGeometry.IdealSheafComapNeBot
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyNonzeroIdeal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.IdealSheafCosupportNonempty
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.VerticalChartsAfterModification
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.LiftChartMaps
+import all MMP.AlgebraicGeometry.Toroidal.RemoveHorizontalDivisors
 public import MMP.AlgebraicGeometry.Curves.NormalizationSmooth
 public import MMP.AlgebraicGeometry.Resolution.Blowup.CoherentIdealBlowup
 public import MMP.AlgebraicGeometry.Resolution.CurveOnSurface.WeakSequenceLengthBound
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.lem_tsr_linearity_pullback_monoid
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidPullback
 
 /-!
 # Dominance of the induced morphism of normalized blow-ups

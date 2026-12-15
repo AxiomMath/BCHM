@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_compare
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModelAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
 Helpers of card `lem_tzn1_qt_slice_torified_toroidal_roof`, copied by the card engine from its accepted proof file.

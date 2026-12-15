@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_bpr_horizontal
-public import MMP.Formalized.lem_bpr_generic_fibre_coefficients
-public import MMP.Formalized.lem_bpr_generic_fibre_function_field
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
-public import MMP.Formalized.lem_bpr_generic_fibre_primes
-public import MMP.Formalized.lem_bpr_generic_fibre_principal
-public import MMP.Formalized.lem_bpr_vertical_absorption
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.FiberSpace.HorizontalPrimeDivisor
+public import MMP.AlgebraicGeometry.GenericFibre.Coefficients
+public import MMP.AlgebraicGeometry.GenericFibre.FunctionField
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
+public import MMP.AlgebraicGeometry.GenericFibre.PrimeDivisors
+public import MMP.AlgebraicGeometry.GenericFibre.Principal
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalAbsorption
 
 /-!
 # Effectivity on the generic fibre lifts to effectivity up to `∼_{ℝ,U}`

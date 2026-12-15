@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_power_eigensheaf
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_msp_model_root
-public import MMP.Formalized.lem_msp_eigen_rank_one_stalk
-public import MMP.Formalized.lem_msp_eigen_rank_one_contains
-public import MMP.Formalized.lem_msp_eigen_rank_one_horizontal
-public import MMP.Formalized.lem_msp_eigen_rank_one_regular_form
-public import MMP.Formalized.lem_msp_eigen_rank_one_order_bound
-public import MMP.Formalized.lem_msp_eigen_rank_one_discrepancy
-public import MMP.Formalized.lem_msp_eigen_rank_one_function_field_finite
-public import MMP.Formalized.lem_msp_model_invariants
-public import MMP.Formalized.lem_cbf_induced_klt_trivial
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RootFunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EigensheafStalk
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EigenfunctionEffectivity
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalEffectivity
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EffectiveFunctionRegularForm
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatingDivisorOrderBound
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.InducedFibrationDiscrepancy
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.FunctionFieldFinite
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.InvariantFunctions
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-import all MMP.Formalized.lem_msp_eigen_rank_one_order_bound
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatingDivisorOrderBound
 
 /-!
 # The first eigensheaf of a semistable root model has rank one

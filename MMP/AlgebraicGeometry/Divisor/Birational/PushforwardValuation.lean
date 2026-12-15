@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.DivisorOver
-public import MMP.Formalized.lem_bcv_model_valuation_rings
+public import MMP.AlgebraicGeometry.Morphisms.Birational.DivisorLocalRingImage
 
 /-!
 # The valuation of a prime divisor and of its push-forward

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_points
-public import MMP.Helpers.lem_tzn1_qt_kernel_characters
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.DiagonalizablePoints
+public import MMP.AlgebraicGeometry.Toric.FiniteKernelCharactersAux
 
 /-!
 # Actions of a finite diagonalizable group from automorphisms

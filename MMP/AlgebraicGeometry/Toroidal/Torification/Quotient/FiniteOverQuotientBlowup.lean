@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_blowup_map
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_stable_grading
-public import MMP.Formalized.lem_tzn1_qt_integral_closure_finite
-import all MMP.Formalized.lem_tzn1_qt_invariants_fg
-import all MMP.Formalized.lem_tzn1_qt_closed_quotient
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.BlowupMap
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.Charts
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.StableAffineOpenGrading
+public import MMP.RingTheory.NoetherNormalization.IntegralClosureFinite
+import all MMP.AlgebraicGeometry.DiagonalizableAction.InvariantsFG
+import all MMP.AlgebraicGeometry.GoodQuotient.ClosedInvariant
 
 /-!
 # The quotient of the torific blow-up is finite over the blow-up of the quotient

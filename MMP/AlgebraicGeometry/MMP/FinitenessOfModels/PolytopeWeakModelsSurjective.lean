@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bfm_polyope_klt
-public import MMP.Formalized.lem_bfm_affine_image_polytope
-public import MMP.Formalized.lem_bcv_linear_dlt
-public import MMP.Formalized.lem_bcv_model_klt_dlt
-public import MMP.Formalized.lem_bcv_dlt_zero_floor_klt
-public import MMP.Formalized.lem_bcv_equiv_models_i
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.PolytopeWeakModelsKlt
+public import MMP.Analysis.Convex.Polyhedron.AffineImage
+public import MMP.AlgebraicGeometry.Singularities.Dlt.RationalAffineChange
+public import MMP.AlgebraicGeometry.Singularities.Dlt.KltDlt
+public import MMP.AlgebraicGeometry.Singularities.Dlt.ZeroRoundDownKlt
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakModelLinearEquivalence
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 
 /-!

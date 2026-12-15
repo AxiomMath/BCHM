@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_canonical_model
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogCanonicalModel
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
-public import MMP.Formalized.lem_bsl_ample_model_pullback
-public import MMP.Formalized.lem_bcv_model_pullback_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_composition_pushforward
-public import MMP.Formalized.lem_bcv_poly_birational_morphism_contraction
-public import MMP.Formalized.lem_bcv_model_codim_one
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.AmpleModelPullbackExceptional
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardComp
+public import MMP.AlgebraicGeometry.MMP.Contraction.ProjectiveBirationalContraction
+public import MMP.AlgebraicGeometry.Morphisms.Birational.MorphismInCodimOne
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapComp
 

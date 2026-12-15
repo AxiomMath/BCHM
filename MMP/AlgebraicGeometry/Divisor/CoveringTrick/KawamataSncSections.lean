@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.lem_tsr_lib_serre_generation
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Modules.SerreGeneration
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
 public import MMP.AlgebraicGeometry.Resolution.MaximalOrderAttained
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Positivity.AmpleCartierMultiples
-public import MMP.Helpers.lem_tsr_tor_snc_product
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPairProdAux
 public import MMP.AlgebraicGeometry.Divisor.AmpleSectionDivisor
 public import MMP.AlgebraicGeometry.Divisor.LocalSectionDivisor
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity

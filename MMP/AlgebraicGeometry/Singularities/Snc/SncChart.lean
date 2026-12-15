@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_snc_pair
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
 
 /-!
 # Simple normal crossing charts

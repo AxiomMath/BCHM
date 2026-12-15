@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_chart_neighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Neighbourhood
 
 /-!
 # Shrinking an equivariant chart neighbourhood

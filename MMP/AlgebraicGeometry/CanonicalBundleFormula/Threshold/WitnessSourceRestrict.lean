@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_sub_lc_over
-public import MMP.Formalized.lem_cbf_threshold_local_sub_lc_source
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverSourceLocal
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 
 /-!

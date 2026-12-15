@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_adjunction
-public import MMP.Formalized.def_voc_birational_contraction
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionBoundary
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bnv_plt_model_residue
-public import MMP.Formalized.lem_bpr_residue_pole_order
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelResidue
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoleOrder
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FunctionFieldBijection
 
 /-!

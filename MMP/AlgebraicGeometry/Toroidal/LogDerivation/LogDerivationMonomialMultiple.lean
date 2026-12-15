@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_model_log_smooth
-public import MMP.Formalized.lem_tzn1_or_lib_hartogs
-public import MMP.Formalized.lem_tzn1_or_lib_height_one_dvr
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tsr_lib_normal_components
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.LogSmooth
+public import MMP.RingTheory.DiscreteValuationRing.NormalDomainHeightOneIntersection
+public import MMP.RingTheory.DiscreteValuationRing.HeightOneLocalization
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
 
 /-!
 # Logarithmic derivations divide chart monomials

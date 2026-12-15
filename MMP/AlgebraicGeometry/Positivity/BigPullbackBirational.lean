@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.lem_bcv_poly_big_comparison
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.Positivity.BigSectionsComparison
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.NefModelEquivalence
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Positivity.RestrictOpenBase
-public import MMP.Formalized.lem_nak_pullback_composition
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
 
 /-!
 # Pull-backs of relatively big divisors along birational morphisms

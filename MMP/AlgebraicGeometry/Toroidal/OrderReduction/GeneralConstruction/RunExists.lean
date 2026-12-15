@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_replace
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Formalized.lem_tzn1_al_general_stage
-public import MMP.Formalized.prop_tzn1_al_general_case_numbers_decrease
-public import MMP.Formalized.prop_tzn1_al_general_case_blow_exists
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_sections_only
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-public import MMP.Formalized.lem_tzn1_al_monomial_part_stable
-public import MMP.Formalized.lem_tzn1_al_clean_part_stable
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_al_slices_exist
-import all MMP.Formalized.lem_tzn1_al_order_reduction_descends
-import all MMP.Formalized.prop_tzn1_al_general_case_numbers_decrease
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Replace
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.NumbersDecrease
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlowupExists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Concatenation
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DependsOnlyOnSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.MonomialSaturation
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.CleanPart
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.OrderReduction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.NumbersDecrease
 
 /-!
 # Runs of the general construction exist

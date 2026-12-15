@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_or_absolute_derivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivations
 public import MMP.AlgebraicGeometry.Morphisms.Etale.OverField
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Unramified.ClosedImmersion
 

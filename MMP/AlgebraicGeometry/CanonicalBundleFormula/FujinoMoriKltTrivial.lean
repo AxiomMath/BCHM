@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_horizontal_sections
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.HorizontalSections
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 public import MMP.AlgebraicGeometry.Divisor.Pullback
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.GeneralMember
 public import MMP.AlgebraicGeometry.MMP.BasepointFree.RelativelyFreeTwist
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 
 /-!
 # The Fujino–Mori fibration is klt-trivial

@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_replace
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Formalized.lem_tzn1_al_general_admissible
-public import MMP.Formalized.lem_tzn1_al_general_stage
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_transform
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_clean_part
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_monomial
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_log_order
-public import MMP.Formalized.lem_tzn1_al_clean_part_stable
-public import MMP.Formalized.lem_tzn1_or_log_clean_pullback
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Replace
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.TransformPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.PullbackCleanPart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.MonomialSaturation
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.LogOrder
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogCleanPullback
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # The final stage of the general construction along test morphisms

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.def_msp_power_pullback
-public import MMP.Formalized.lem_msp_stacks_smooth_top_differentials
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.DivisorPullback
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.TopDifferentialsFibreProduct
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
-public import MMP.Formalized.lem_msp_power_canonical_relative_form
-public import MMP.Formalized.lem_msp_power_adjunction
-import all MMP.Formalized.lem_msp_power_canonical_relative_form
-import all MMP.Formalized.lem_msp_power_adjunction
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.RelativeCanonicalLocalForm
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.RelativeCanonicalLocalForm
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
 
 /-!
 # Local coefficients of the canonical divisor of a fibre power

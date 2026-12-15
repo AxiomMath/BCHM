@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bfm_dimension
-public import MMP.Formalized.def_bfm_klt_polytope_datum
-public import MMP.Formalized.def_bfm_ltm_cover
+public import MMP.Analysis.Convex.Polyhedron.AffineDimension
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.KltPolytopeDatum
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LogTerminalModelCover
 
 /-!
 # The covering property `P(n, d)`

@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nak_big_pseff
-public import MMP.Formalized.lem_nak_big_add_pseff
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddPseudoEffective
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 
 /-!

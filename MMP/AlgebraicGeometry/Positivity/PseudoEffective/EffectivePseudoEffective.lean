@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_big_of_ample_plus_effective
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBig
 
 /-!
 # Effective ℝ-divisors are pseudo-effective

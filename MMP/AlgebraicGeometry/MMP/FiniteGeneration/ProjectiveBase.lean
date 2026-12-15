@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_finitely_generated
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_section_algebra
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.FiniteType
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.RelativeSectionAlgebra
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bmn_proj_ltm
-public import MMP.Formalized.lem_bmn_proj_semiample
-public import MMP.Formalized.lem_voc_semiample_rational
-public import MMP.Formalized.def_voc_q_semiample
-public import MMP.Formalized.lem_voc_fg_non_positive
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.LogTerminalModelProjectiveBase
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.SemiampleProjectiveBase
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleRational
+public import MMP.AlgebraicGeometry.Positivity.Ample.QSemiampleOver
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveFiniteType
 public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 

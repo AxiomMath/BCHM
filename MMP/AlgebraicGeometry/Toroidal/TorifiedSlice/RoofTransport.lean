@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-public import MMP.Formalized.lem_tzn1_qt_toroidal_etale
-public import MMP.Formalized.lem_tsr_lib_closed_points
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 
 /-!
 # Transport of toroidality along an étale roof through a fibre product

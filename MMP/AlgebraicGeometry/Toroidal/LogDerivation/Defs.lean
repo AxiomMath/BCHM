@@ -3,7 +3,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Differentials.Presheaf
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Logarithmic derivations relative to a base

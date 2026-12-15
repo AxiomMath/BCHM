@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_extremal_contraction
-public import MMP.Formalized.thm_bfd_real_lc_ray_length
+public import MMP.AlgebraicGeometry.MMP.Contraction.ExtremalRayContraction
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RealLcRayLength
 public import MMP.AlgebraicGeometry.Positivity.Kleiman.RelativeRhoOne
 
 /-!

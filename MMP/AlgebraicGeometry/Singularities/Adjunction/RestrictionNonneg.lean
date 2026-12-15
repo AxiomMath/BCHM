@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bsl_restriction_effective
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.RestrictionEffective
 
 /-!
 # Restrictions of effective divisors are effective

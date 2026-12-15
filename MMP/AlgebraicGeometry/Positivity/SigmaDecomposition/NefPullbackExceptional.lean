@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_nak_sigma_exceptional_add
-public import MMP.Formalized.lem_nak_n_sigma_exceptional
-public import MMP.Formalized.lem_nud_nef_negative_part
-public import MMP.Formalized.lem_nud_nef_pseff
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_bcv_poly_pullback_big
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderExceptional
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartExceptional
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.NefNoNegativePart
+public import MMP.AlgebraicGeometry.Positivity.NefPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.Positivity.BigPullbackBirational
 
 /-!
 # The negative part of a nef pull-back plus an exceptional divisor

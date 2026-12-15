@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_divisorial_contraction
-public import MMP.Formalized.def_voc_extremal_contraction
-public import MMP.Formalized.def_voc_flip
-public import MMP.Formalized.def_voc_flipping_contraction
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.ExtremalRayContraction
+public import MMP.AlgebraicGeometry.MMP.Flip.FlipOfPair
+public import MMP.AlgebraicGeometry.MMP.Flip.FlippingContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # Steps of the minimal model program over a base

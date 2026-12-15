@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Projective.ProjectiveSchemes
 public import StacksFrontier.AlgebraicGeometry.Morphisms.Projective.QuasiProjectiveCategoryClosure
 public import StacksFrontier.AlgebraicGeometry.QuasiProjectiveFieldDescent.Basic

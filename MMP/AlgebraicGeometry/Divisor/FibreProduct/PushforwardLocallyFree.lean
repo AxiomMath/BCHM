@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_rank_one_generic_fibre
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.HorizontalEffectivityGenericFibre
 public import MMP.AlgebraicGeometry.ProjectiveBundle.VectorBundles
 import all MMP.AlgebraicGeometry.Positivity.BigBirationalTransform
 

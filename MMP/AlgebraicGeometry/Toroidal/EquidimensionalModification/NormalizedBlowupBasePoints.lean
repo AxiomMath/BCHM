@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.lem_tsr_ak_base_chart
-public import MMP.Formalized.lem_tsr_ak_restricted_smooth
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_snc_chart_exists
-public import MMP.Formalized.lem_tsr_toric_face_open
-public import MMP.Formalized.lem_tsr_toric_point_face
-public import MMP.Formalized.lem_tsr_blow_projective_morphism
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-public import MMP.Formalized.lem_tsr_blowup_chart
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
-import all MMP.Formalized.lem_tsr_normalized_blowup_charts
-import all MMP.Formalized.lem_tsr_normalized_blowup_boundary_finite
-import all MMP.Formalized.lem_tsr_ak_base_chart
-import all MMP.Formalized.lem_tsr_ak_restricted_smooth
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.SncChartNormalizedBlowup
+public import MMP.Analysis.Convex.Fan.RestrictSmoothSubdivisionFace
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExists
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
+public import MMP.AlgebraicGeometry.Toric.PointClosedOrbit
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Projective
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.BlowupCharts
+public import MMP.Analysis.Convex.Fan.LinearityCone
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.BoundaryPrimeDivisors
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.SncChartNormalizedBlowup
+import all MMP.Analysis.Convex.Fan.RestrictSmoothSubdivisionFace
 
 /-!
 # Points of the normalized blow-up of the base

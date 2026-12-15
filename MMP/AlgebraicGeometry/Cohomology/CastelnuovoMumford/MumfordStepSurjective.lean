@@ -2,9 +2,9 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Positivity.SemiampleBaseTwist
-public import MMP.Formalized.def_wpos_koszul_complex
-public import MMP.Formalized.lem_wpos_koszul_exact
-public import MMP.Formalized.lem_wpos_chase_surjective
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.KoszulComplex
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.KoszulExact
+public import MMP.Algebra.Homology.ResolutionDirectImageSurjective
 
 /-!
 # Mumford's step: surjectivity of multiplication maps

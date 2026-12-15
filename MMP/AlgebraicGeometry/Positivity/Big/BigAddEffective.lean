@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_big_add_pseff
-public import MMP.Formalized.lem_nak_effective_pseff
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.EffectivePseudoEffective
 
 /-!
 # Big plus effective is big

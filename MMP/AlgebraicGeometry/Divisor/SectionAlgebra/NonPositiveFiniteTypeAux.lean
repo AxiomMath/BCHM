@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Helpers.lem_voc_section_algebra_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebraAux
 
 /-!
 Helpers of card `lem_voc_fg_non_positive`, copied by the card engine from its accepted proof file.

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_nak_q_effective_representatives
-public import MMP.Formalized.lem_nak_order_prime
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RationalLinearSystem
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderPrimeDivisor
 
 /-!
 # The asymptotic order along a prime divisor is bounded by every representative

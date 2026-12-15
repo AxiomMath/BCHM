@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.def_tsr_projective_subdivision
-public import MMP.Formalized.def_tsr_star_subdivision
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
-public import MMP.Formalized.lem_tsr_cone_ray_generator
-public import MMP.Formalized.lem_tsr_res_star_apex_span
-public import MMP.Formalized.lem_tsr_star_subdivision_fan
-public import MMP.Formalized.lem_tsr_star_subdivision_refines
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.Analysis.Convex.Fan.ProjectiveSubdivision
+public import MMP.Analysis.Convex.Fan.StarSubdivision
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
+public import MMP.Analysis.Convex.RationalCone.PrimitiveRayGenerator
+public import MMP.Analysis.Convex.Fan.FanFaceSpan
+public import MMP.Analysis.Convex.Fan.StarSubdivisionIsSubdivision
+public import MMP.Analysis.Convex.Fan.StarSubdivisionRefines
 
 /-!
 # Simplicial refinements of projective subdivisions

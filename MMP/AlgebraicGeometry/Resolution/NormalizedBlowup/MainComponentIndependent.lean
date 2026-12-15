@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ak_main_component
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.MainComponent
 
 /-!
 # Independence of the main component from the choice of centre

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
 public import MMP.AlgebraicGeometry.Resolution.BirationalTransformTriple
 
 /-!

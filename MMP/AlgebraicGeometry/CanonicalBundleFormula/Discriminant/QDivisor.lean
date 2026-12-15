@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_cbf_threshold_rational
-public import MMP.Formalized.lem_cbf_threshold_resolution
-public import MMP.Formalized.lem_cbf_threshold_resolution_exists
-public import MMP.Formalized.lem_cbf_threshold_value
-public import MMP.Formalized.lem_cbf_generic_snc
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Rationality
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.ComputingResolutionExists
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Attained
+public import MMP.AlgebraicGeometry.Singularities.Snc.GenericRelativeSnc
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.ClosedFibreParameters
 public import MMP.AlgebraicGeometry.Singularities.Snc.LocalEquations
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_order
-import all MMP.Formalized.lem_cbf_threshold_resolution
-import all MMP.Formalized.lem_cbf_threshold_resolution_exists
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackCartierOrder
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.ComputingResolutionExists
 
 /-!
 # The discriminant is a `ℚ`-divisor

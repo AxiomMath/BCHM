@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_q_effective_representatives
+public import MMP.AlgebraicGeometry.Divisor.RationalLinearSystemOver
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Basic
-public import MMP.Formalized.lem_ami_asymptotic_directed_denominator
-public import MMP.Formalized.lem_ami_asymptotic_directed_floor_compare
-public import MMP.Formalized.lem_ami_asymptotic_directed_general_member
-public import MMP.Formalized.lem_ami_asymptotic_directed_principalize
-public import MMP.Formalized.lem_ami_asymptotic_directed_pullback_coeff
-public import MMP.Formalized.lem_ami_asymptotic_directed_snc_log_resolution
-public import MMP.Formalized.lem_nak_q_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.CommonDenominator
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.RoundDownComparison
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.GeneralMemberFreeModFixed
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.PrincipalizeBaseIdeal
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PullbackCoeffLinear
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.SncCriterion
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalenceOverPoint
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.WellDefined
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PushforwardComparison
 public import MMP.AlgebraicGeometry.Positivity.RelativeEffectiveAdjoint
@@ -17,11 +17,11 @@ public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
 public import MMP.AlgebraicGeometry.SpreadingOut.CartesianFibres
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.MoriComparison
 public import MMP.AlgebraicGeometry.Dimension.LocallyOfFiniteType
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.PrimeDivisorImage
 public import MMP.AlgebraicGeometry.Divisor.RegularWeilCartier
 import all MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IndependentOfResolution
-import all MMP.Formalized.lem_ami_asymptotic_directed_floor_compare
+import all MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.RoundDownComparison
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimension
 
 /-!

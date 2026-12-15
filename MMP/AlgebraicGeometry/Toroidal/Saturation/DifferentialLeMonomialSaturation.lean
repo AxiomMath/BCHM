@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_or_differential_saturation
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialSaturation
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
 
 /-!
 # The differential saturation lies in the monomial saturation

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_mk_functorial_transform
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
 
 /-!
 # Running transforms along reduced pullbacks

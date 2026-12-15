@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 
 /-!
 # Pull-backs of snc coordinates are monomial

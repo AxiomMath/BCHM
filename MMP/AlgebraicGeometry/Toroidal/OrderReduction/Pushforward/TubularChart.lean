@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.lem_tzn1_submanifold_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
 
 /-!
 # Tubular charts along a submanifold of codimension one

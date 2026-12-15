@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_log_smooth_boundary_codim_one
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.BoundaryCodimOne
 
 /-!
 # Log smooth schemes have a dense open part

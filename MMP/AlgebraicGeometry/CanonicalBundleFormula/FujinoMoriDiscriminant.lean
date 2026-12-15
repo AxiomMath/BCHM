@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_fm_model
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_vertical_minimum
-public import MMP.Formalized.lem_cbf_discriminant_shift
-public import MMP.Formalized.lem_cbf_klt_trivial_shift
-public import MMP.Formalized.lem_cbf_klt_trivial_sub_lc
-public import MMP.Formalized.lem_cbf_vertical_minimum_zero
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModel
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimum
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.PullbackShift
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialShift
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialSubLcGeneric
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimumCoeffZero
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
-import all MMP.Formalized.lem_cbf_threshold_value
-import all MMP.Formalized.lem_cbf_fm_sections
-import all MMP.Formalized.lem_cbf_klt_trivial_shift
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Attained
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriSections
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialShift
 
 /-!
 # The discriminant of a Fujino–Mori model

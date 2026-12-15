@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-public import MMP.Formalized.lem_tsr_lib_projective_operations
-public import MMP.Formalized.lem_tsr_lib_normal_components
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.ProjectivePermanence
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
 public import MMP.AlgebraicGeometry.Curves.NormalizationSmooth
 public import MMP.AlgebraicGeometry.Morphisms.Birational.NormalizationFinite
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents

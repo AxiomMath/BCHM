@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_cbf_sub_lc_over
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
 
 /-!
 # The log canonical threshold over a prime divisor of the base

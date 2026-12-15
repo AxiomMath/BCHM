@@ -1,13 +1,13 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monomial_valuation
-public import MMP.Formalized.lem_tsr_toric_divisor_prime
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuation
+public import MMP.AlgebraicGeometry.Toric.Divisor.IsPrimeDivisor
 public import MMP.AlgebraicGeometry.Divisor.Principal
-public import MMP.Formalized.def_tsr_toric_divisor
-public import MMP.Formalized.lem_tsr_monomial_valuation_is_valuation
-public import MMP.Formalized.lem_tsr_monomial_valuation_monomial
-public import MMP.Formalized.lem_tsr_toric_divisor_local_ring
-public import MMP.Formalized.lem_tsr_toric_orbit_ideal_prime
+public import MMP.AlgebraicGeometry.Toric.Divisor.Defs
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationHom
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationSingle
+public import MMP.AlgebraicGeometry.Toric.Divisor.LocalRing
+public import MMP.AlgebraicGeometry.Toric.OrbitIdealPrime
 
 /-!
 # The valuation of a toric divisor

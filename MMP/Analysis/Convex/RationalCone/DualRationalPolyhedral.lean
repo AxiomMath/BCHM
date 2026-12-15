@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_dual_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.DualCone
 
 /-!
 # The dual of a rational polyhedral cone is rational polyhedral

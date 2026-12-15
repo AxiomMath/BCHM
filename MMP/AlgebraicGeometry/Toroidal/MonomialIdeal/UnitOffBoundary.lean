@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.lem_tzn1_or_lib_hartogs
-public import MMP.Formalized.lem_tzn1_or_lib_height_one_dvr
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_log_smooth_boundary_codim_one
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.RingTheory.DiscreteValuationRing.NormalDomainHeightOneIntersection
+public import MMP.RingTheory.DiscreteValuationRing.HeightOneLocalization
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.BoundaryCodimOne
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 public import MMP.AlgebraicGeometry.Resolution.MonomialIdealSNC
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.Derivative
-import all MMP.Formalized.lem_tzn1_or_monomial_chart_form
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
 
 /-!
 # Functions invertible off the boundary generate monomial ideals

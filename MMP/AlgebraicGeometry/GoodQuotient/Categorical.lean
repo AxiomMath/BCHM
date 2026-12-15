@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
 
 /-!
 # Good quotients are categorical quotients

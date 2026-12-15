@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.def_tzn1_relative_parameters
-public import MMP.Formalized.lem_tzn1_centred_chart
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-import all MMP.Formalized.lem_tzn1_al_local_desingularization_parameters
-import all MMP.Formalized.lem_tzn1_etale_cotangent_criterion
-import all MMP.Formalized.lem_tzn1_centred_chart_vanishing
-import all MMP.Formalized.lem_tzn1_cb_submanifold_chart_jacobian
-import all MMP.Formalized.lem_tzn1_log_derivations_chart
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_uniqueness
-import all MMP.Formalized.lem_tzn1_centred_chart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.Toroidal.RelativeParameters
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Centred
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.Parameters
+import all MMP.AlgebraicGeometry.Morphisms.Etale.CotangentCriterion
+import all MMP.AlgebraicGeometry.Toroidal.Chart.LogDerivationVanishing
+import all MMP.AlgebraicGeometry.Toroidal.Chart.RelativeParametersJacobian
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExt
+import all MMP.AlgebraicGeometry.Toroidal.Chart.Centred
 
 /-!
 # A criterion for relative parameters

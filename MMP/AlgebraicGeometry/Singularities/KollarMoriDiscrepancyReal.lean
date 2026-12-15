@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 
 /-!
 # Kollár–Mori discrepancies as real discrepancies

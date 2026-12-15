@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_submanifold_derivations_lift_affine_sections
-public import MMP.Formalized.lem_tzn1_submanifold_derivations_lift_base_change
-public import MMP.Formalized.lem_tzn1_submanifold_derivations_lift_chart_lift
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
-import all MMP.Formalized.lem_tzn1_submanifold_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.AffineSectionDerivations
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.EtaleBaseChangeDerivations
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.CoordinateSubschemeLift
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
 
 /-!
 # Lifting logarithmic derivations from a `B`-submanifold on a principal open

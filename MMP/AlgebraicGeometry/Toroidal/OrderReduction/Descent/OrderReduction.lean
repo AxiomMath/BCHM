@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_order_reduction
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Formalized.lem_tzn1_or_log_order_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderSmoothPullback
 public import MMP.AlgebraicGeometry.Resolution.BlowupSequence.FlatDescent
-import all MMP.Formalized.lem_tzn1_mk_functorial_transform
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
 
 /-!
 # Order reductions descend along surjective étale morphisms

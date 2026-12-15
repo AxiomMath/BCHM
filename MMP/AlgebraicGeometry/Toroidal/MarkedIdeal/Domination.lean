@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.def_tzn1_mk_marked_transform
-public import MMP.Formalized.def_tzn1_mk_support
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Transform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
 
 /-!
 # Domination of marked ideals

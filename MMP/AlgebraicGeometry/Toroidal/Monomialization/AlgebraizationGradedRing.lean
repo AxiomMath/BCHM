@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_or_exact_chart
-public import MMP.Formalized.lem_tzn1_or_exact_fibres
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactSharpChart
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactHomFibres
 public import StacksFrontier.RingTheory.AdicCompletion.NoetherianRing.PowerSeriesSurjection
 
 /-!

@@ -1,7 +1,7 @@
 module
 public import Mathlib.Geometry.Convex.Cone.Pointed
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # Faces of a generated cone cut out by a supporting functional

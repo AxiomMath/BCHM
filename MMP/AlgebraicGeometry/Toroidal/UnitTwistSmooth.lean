@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_lib_smooth_differentials
+public import MMP.RingTheory.Kaehler.FormallySmoothFundamentalSequence
 
 /-!
 # Twisting coordinates by units keeps smoothness

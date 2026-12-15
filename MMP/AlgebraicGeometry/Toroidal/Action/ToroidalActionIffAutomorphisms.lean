@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_qt_toroidal
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-import all MMP.Formalized.def_tzn1_qt_simple
-import all MMP.Formalized.def_tzn1_qt_toroidal
-import all MMP.Formalized.def_tzn1_qt_toroidal_automorphism
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAction
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+import all MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+import all MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAction
+import all MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
 
 /-!
 # Toroidal actions are actions by toroidal automorphisms

@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_weak
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_linear_equivalence_over
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_poly_contracted_curves
-public import MMP.Formalized.lem_bcv_poly_same_curves_isomorphic
-public import MMP.Formalized.lem_bcv_poly_weak_local_package
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.thm_bcv_polytopal_weak_models
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.ContractedCurvesNefTrivial
+public import MMP.AlgebraicGeometry.MMP.Contraction.ContractionDeterminedByCurves
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelLocalConeDecomposition
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.WeakModelBoundariesPolytope
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforwardSections
 public import MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas
 

@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_wpos_chase_vanishing
+public import MMP.Algebra.Homology.FiniteResolutionDerivedVanishingAux
 
 /-!
 Helpers of card `lem_wpos_chase_surjective`, copied by the card engine from its accepted proof file.

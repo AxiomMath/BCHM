@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_adjunction
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.lem_bnv_plt_model_canonical
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.AdjunctionBoundary
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.ModelCanonical
 
 /-!
 # Adjunction along a birational contraction of a plt datum

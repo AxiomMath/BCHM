@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_ws_pushout_monoid
-public import MMP.Formalized.lem_tsr_ws_free
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutMonoid
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.MonoidAlgebraFree
 
 /-!
 # The pushout algebra of a weakly semistable cone

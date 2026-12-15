@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 public import MMP.AlgebraicGeometry.Divisor.Pullback
-public import MMP.Formalized.lem_tsr_ak_snc_chart_unlabelled
+public import MMP.AlgebraicGeometry.Singularities.Snc.ChartUnlabelledComponents
 public import MMP.AlgebraicGeometry.IdealSheafComap
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms

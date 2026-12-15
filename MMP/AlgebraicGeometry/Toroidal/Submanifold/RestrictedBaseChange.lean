@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_al_submanifold_base_change_codim
-public import MMP.Formalized.lem_tzn1_base_change_chart
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_log_smooth_base_boundary
-public import MMP.Formalized.lem_tsr_lib_normal_components
-import all MMP.Formalized.lem_tzn1_base_change_strict
-import all MMP.Formalized.lem_tzn1_qt_slice_torified_compare
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.BaseChange
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Chart
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.BaseBoundary
+public import MMP.AlgebraicGeometry.Normalization.NormalConnectedComponents
+import all MMP.AlgebraicGeometry.Toroidal.BaseChange.StrictSmooth
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModel
 
 /-!
 # Base change of a `B`-submanifold is the restricted base change

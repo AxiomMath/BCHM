@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_snc_ideal
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdeal
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.DerivativeIdealOrder
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.DerivativeIdealTransform
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
 
 /-!
 # The normal crossing ideal is trivial off the boundary

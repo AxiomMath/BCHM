@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
-public import MMP.Formalized.lem_tzn1_qt_stabilizer_degrees
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.StabilizerDegrees
 
 /-!
 # Semi-invariant functions not vanishing at a point with closed orbit

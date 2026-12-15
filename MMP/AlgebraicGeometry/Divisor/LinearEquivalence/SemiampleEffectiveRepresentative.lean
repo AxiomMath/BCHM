@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_voc_semiample
-public import MMP.Formalized.lem_bnv_ample_effective
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_pullback_principal
-public import MMP.Formalized.lem_bnv_absolute_linear_equivalence
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.AmpleEffectiveRepresentative
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RLinearEquivalenceOverSpec
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 
 /-!

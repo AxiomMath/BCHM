@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.def_tzn1_mk_marked_transform
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.lem_tzn1_mk_maximal_order_criterion
-public import MMP.Formalized.lem_tzn1_mk_derivative_admissible
-import all MMP.Formalized.lem_tzn1_cb_flem
-import all MMP.Formalized.lem_tzn1_mk_sum_transform
-import all MMP.Formalized.lem_tzn1_mk_derivative_transform
-import all MMP.Formalized.lem_tzn1_mk_maximal_contact_transform
-import all MMP.Formalized.lem_tzn1_mk_derivative_admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Transform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrderCriterion
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeAdmissible
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ControlledTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSumTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContactTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeAdmissible
 
 /-!
 # Maximal order is preserved by admissible cobordant sequences

@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_faithfully_flat
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.IdealSheafFlatSurjective
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
 # Ideals of sections along the last stage of a smooth reduced pullback

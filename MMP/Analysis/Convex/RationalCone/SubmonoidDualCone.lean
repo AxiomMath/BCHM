@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_cone_dual_finite
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!

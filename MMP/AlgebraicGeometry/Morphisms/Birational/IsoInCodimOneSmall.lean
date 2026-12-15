@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_small_birational_map
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallBirationalMap
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 
 /-!

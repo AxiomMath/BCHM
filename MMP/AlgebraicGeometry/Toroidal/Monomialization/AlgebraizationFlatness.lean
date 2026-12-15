@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_or_algebraization_general_graded_ring
-public import MMP.Formalized.lem_tzn1_or_lib_completion_flat_map
-import all MMP.Formalized.lem_tzn1_or_algebraization_general_graded_ring
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.AlgebraizationGradedRing
+public import MMP.RingTheory.AdicCompletion.FlatLocalHom
+import all MMP.AlgebraicGeometry.Toroidal.Monomialization.AlgebraizationGradedRing
 
 /-!
 # The graded ring of a sharp chart maps flatly to the completed local ring

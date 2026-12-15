@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_main_component
-public import MMP.Formalized.lem_tzn1_tz_main_component_action
+public import MMP.AlgebraicGeometry.Toroidal.SemistableReduction.BaseChangeMainComponent
+public import MMP.AlgebraicGeometry.Toroidal.MainComponentAutomorphismInvariance
 
 /-!
 # Automorphisms over the base act on the main component of a base change

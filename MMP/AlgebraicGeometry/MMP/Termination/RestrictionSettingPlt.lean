@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.lem_bqp_plt_on_resolution
-public import MMP.Formalized.lem_bsl_plt_model
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.Singularities.Plt.TestedOnOneResolution
+public import MMP.AlgebraicGeometry.Singularities.Plt.WeakLcModelOfPlt
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp
 public import MMP.AlgebraicGeometry.MMP.Fourfold.MinimalModel.LowerDimDltModel
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_eigen_rank_one_function_field_finite
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.FunctionFieldFinite
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.StalkValuationSubring
 
 /-!

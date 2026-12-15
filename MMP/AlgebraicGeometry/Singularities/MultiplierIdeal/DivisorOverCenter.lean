@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_ami_divisor_over
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.SmoothProperDivisorOver
 
 /-!
 # The centre of a divisor over a smooth variety

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_unbounded_datum
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.lem_bnv_unbounded_linear
-public import MMP.Formalized.lem_bpr_log_pullback_exceptional
-public import MMP.Formalized.lem_nak_n_sigma_exceptional
-public import MMP.Formalized.lem_nak_n_sigma_homogeneous
-public import MMP.Formalized.lem_nak_n_sigma_numerical
-public import MMP.Formalized.lem_nak_principal_numerically_trivial
-public import MMP.Formalized.lem_nak_pseff_scale
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.Defs
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.PhiAdjoint
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.LogPullbackExceptional
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartExceptional
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartHomogeneous
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartNumerical
+public import MMP.AlgebraicGeometry.Intersection.RLinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Smul
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalPushforward
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts

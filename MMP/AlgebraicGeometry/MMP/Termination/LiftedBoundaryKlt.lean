@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.def_bsl_xi
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_terminal
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.MMP.Termination.LiftDivisor
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Intersection.RCartierPresentation
-public import MMP.Formalized.lem_bsl_terminal_negative_b
-public import MMP.Formalized.lem_bfd_klt_smaller_boundary
-public import MMP.Formalized.lem_bpr_adjunction_klt
-public import MMP.Formalized.lem_bpr_different_smooth
-public import MMP.Formalized.lem_bpr_different_is_choice_free
-public import MMP.Formalized.lem_bpr_residue_exists
-public import MMP.Formalized.lem_bnv_log_smooth_plt
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSettingBounds
+public import MMP.AlgebraicGeometry.Singularities.KltSmallerBoundary
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.PltAdjunctionKlt
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentSmooth
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentChoiceFree
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidueExists
+public import MMP.AlgebraicGeometry.Singularities.LogSmoothPlt
 
 /-!
 # The lifted boundary on the restricted divisor is klt

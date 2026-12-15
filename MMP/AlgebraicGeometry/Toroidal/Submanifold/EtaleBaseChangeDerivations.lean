@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.lem_tzn1_log_derivations_etale
-public import MMP.Formalized.lem_tzn1_derivation_radical
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+public import MMP.RingTheory.Derivation.Radical
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
 
 /-!
 # Derivations preserving a `B`-submanifold along étale maps

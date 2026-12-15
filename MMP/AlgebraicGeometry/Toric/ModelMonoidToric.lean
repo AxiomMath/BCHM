@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_cb_model_monoid
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_saturation_dual
-public import MMP.Formalized.lem_tsr_saturation_dual_cone
+public import MMP.AlgebraicGeometry.Toric.ModelMonoid
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.Analysis.Convex.RationalCone.SaturationEqToricMonoid
+public import MMP.Analysis.Convex.RationalCone.SubmonoidDualCone
 public import MMP.Attr
 public import Mathlib.GroupTheory.MonoidLocalization.Finite
 public import Mathlib.RingTheory.TotallySplit

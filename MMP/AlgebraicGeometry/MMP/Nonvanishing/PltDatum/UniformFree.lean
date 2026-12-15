@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_bpr_different_choice_free
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-public import MMP.Formalized.lem_bnv_big_add_effective
-public import MMP.Formalized.lem_bnv_plt_restriction_big
-public import MMP.Formalized.lem_bnv_restriction_effective
-public import MMP.Formalized.lem_bpr_different_effective
-public import MMP.Formalized.lem_bnv_different_linear
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
-public import MMP.Formalized.thm_bcv_base_rational
-public import MMP.Formalized.def_voc_q_semiample
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddEffective
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.RestrictionBig
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.RestrictionNonneg
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentEffective
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentAdditive
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.KltRationalSemiample
+public import MMP.AlgebraicGeometry.Positivity.Ample.QSemiampleOver
 public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 public import MMP.AlgebraicGeometry.FiberSpace.VerticalFibreDivisor
 

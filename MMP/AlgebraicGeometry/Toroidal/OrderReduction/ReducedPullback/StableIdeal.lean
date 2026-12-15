@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
 
 /-!
 # Stable ideals along reduced pullbacks by smooth morphisms

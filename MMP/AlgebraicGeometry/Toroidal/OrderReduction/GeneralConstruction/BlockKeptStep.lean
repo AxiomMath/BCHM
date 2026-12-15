@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_identifications
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_al_descent_blowup_iso
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_sections_only
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_centre
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_extend
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_stable
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Identifications
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOfEqualSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DependsOnlyOnSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.PullbackCentre
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.PullbackExtend
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.PullbackStable
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
 
 /-!
 # Extracting a kept step of an appended block

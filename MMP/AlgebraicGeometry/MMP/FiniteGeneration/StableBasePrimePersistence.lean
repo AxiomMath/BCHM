@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.MMP.Fourfold.StableBase
-public import MMP.Formalized.lem_bqp_affine_birational_model
-public import MMP.Formalized.lem_bqp_stable_base_primes_exceptional
-public import MMP.Formalized.lem_bqp_negativity_persists
-public import MMP.Formalized.lem_bqp_exceptional_stable_base
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogTerminalModelAffineBase
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.StableBasePrimesExceptional
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.ContractedNegativityPersists
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.ContractedDivisorStableBase
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Persistence of divisorial stable base primes over an affine birational base

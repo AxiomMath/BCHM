@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_torific_blowup
-public import MMP.Formalized.lem_tzn1_qt_torific_action
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificBlowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.ActionLift
 
 /-!
 # Invariance of a morphism under a torus action on a torific blow-up

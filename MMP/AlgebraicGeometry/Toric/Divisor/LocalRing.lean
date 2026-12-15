@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.lem_tsr_cone_face_lattice
-public import MMP.Formalized.lem_tsr_cone_ray_basis
-public import MMP.Formalized.lem_tsr_cone_rays_finite
-public import MMP.Formalized.lem_tsr_monoid_ray_description
-public import MMP.Formalized.lem_tsr_monomial_valuation_well_defined
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.FaceLatticeFunctionals
+public import MMP.Analysis.Convex.RationalCone.RayGeneratorBasis
+public import MMP.Analysis.Convex.RationalCone.FiniteRays
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidRays
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationWellDefined
 
 /-!
 # The local ring of an affine toric variety along a toric divisor

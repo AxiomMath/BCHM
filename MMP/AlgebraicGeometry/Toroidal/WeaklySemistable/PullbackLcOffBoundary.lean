@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_cbf_sub_lc_over
-public import MMP.Formalized.lem_tzn2_weakly_semistable_smooth_open
-public import MMP.Formalized.lem_msp_components_over_prime
-public import MMP.Formalized.lem_tsr_sing_etale_snc
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.SmoothOffDivisor
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
+public import MMP.AlgebraicGeometry.Singularities.Snc.EtalePullback
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
-import all MMP.Formalized.lem_tsr_sing_etale_snc
+import all MMP.AlgebraicGeometry.Singularities.Snc.EtalePullback
 
 /-!
 # The pull-back of a divisor off the boundary is log canonical near its preimage

@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_bcv_poly_cone_package
-public import MMP.Formalized.lem_bcv_poly_nef_test
-public import MMP.Formalized.lem_bcv_poly_coordinates_setup
-public import MMP.Formalized.lem_bcv_poly_local_to_global
-public import MMP.Formalized.lem_bfm_stacks_ample_factor
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.ConeDecompositionNearAdjoint
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.NefTestConeDecomposition
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PolytopeCoordinates
+public import MMP.Analysis.Convex.Polyhedron.CompactLocalInequalities
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierIntermediateBase
 
 /-!
 # Finitely many rational curves test nefness on Shokurov's polytope

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nak_sigma
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
 
 /-!
 # Adding an ample divisor decreases the numerical order

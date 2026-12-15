@@ -9,9 +9,9 @@ public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RayLength
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.Basic
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms
-public import MMP.Formalized.lem_bfd_lc_klt_interpolation
-public import MMP.Formalized.lem_bfd_real_klt_rational_simplex
-public import MMP.Formalized.lem_bfd_negative_ray_vertex
+public import MMP.AlgebraicGeometry.Singularities.LcKltInterpolation
+public import MMP.AlgebraicGeometry.Singularities.RealKltRationalSimplex
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.NegativeRayRationalVertex
 
 /-!
 # Lengths of negative extremal rays for real log canonical boundaries

@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_lc_threshold
-public import MMP.Formalized.def_msp_model_boundary
-public import MMP.Formalized.def_msp_primes_over
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_msp_lct_on_model_discriminant_transfer
-public import MMP.Formalized.lem_msp_lct_on_model_smooth_lc
-public import MMP.Formalized.lem_msp_lct_on_model_toroidal_lc
-public import MMP.Formalized.lem_msp_horizontal_boundary
-public import MMP.Formalized.lem_msp_components_over_prime
-public import MMP.Formalized.lem_msp_vertical_prime_image
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.CrepantBoundary
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOver
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DiscriminantTransfer
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PullbackLcOffBoundary
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.ReducedPullbackLc
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.VerticalPrimeImage
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Positivity.RestrictOpenBase
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.Morphisms.GenericSmoothness
-import all MMP.Formalized.lem_msp_components_over_prime
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
 
 /-!
 # The candidate log canonical threshold on a semistable root model is attained

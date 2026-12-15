@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bcv_cones_pseff
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bcv_rational_polyhedron
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_bfm_klt_polytope_datum
-public import MMP.Formalized.def_bfm_ltm_cover
-public import MMP.Formalized.def_bfm_cover_property
-public import MMP.Formalized.def_bfm_dimension
-public import MMP.Formalized.lem_bfm_cover_step
-public import MMP.Formalized.def_voc_common_resolution
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.PseudoEffectiveBoundaries
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.KltPolytopeDatum
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LogTerminalModelCover
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.CoveringProperty
+public import MMP.Analysis.Convex.Polyhedron.AffineDimension
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.CoverStep
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
 
 /-!
 # Finitely many log terminal models cover a klt polytope

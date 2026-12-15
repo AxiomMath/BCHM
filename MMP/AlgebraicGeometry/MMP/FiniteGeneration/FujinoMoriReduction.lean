@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_iitaka_dimension
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_section_ring
+public import MMP.AlgebraicGeometry.Positivity.Big.IitakaDimension
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.SectionRing
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-import MMP.Formalized.thm_iit_fm_reduction_snc
-import MMP.Formalized.lem_iit_kappa_zero_veronese
-import MMP.Formalized.lem_iit_crepant_model
-import MMP.Formalized.lem_iit_crepant_kappa
-import MMP.Formalized.lem_iit_crepant_sections
-import MMP.Formalized.lem_tsr_sing_canonical_form
-import MMP.Formalized.lem_iit_smooth_snc_klt
-import MMP.Formalized.lem_nak_big_of_ample_plus_effective
-import MMP.Formalized.lem_tsr_lib_projective_operations
+import MMP.AlgebraicGeometry.MMP.FiniteGeneration.FujinoMoriReductionSnc
+import MMP.AlgebraicGeometry.Divisor.IitakaDimension.ZeroVeronese
+import MMP.AlgebraicGeometry.Singularities.CrepantModelKlt
+import MMP.AlgebraicGeometry.Divisor.IitakaDimension.CrepantModel
+import MMP.AlgebraicGeometry.Divisor.IitakaDimension.CrepantModelSections
+import MMP.AlgebraicGeometry.Divisor.Canonical.ExistsDivisorOfForm
+import MMP.AlgebraicGeometry.Singularities.Snc.KltOfCoeffLtOne
+import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBig
+import MMP.AlgebraicGeometry.Morphisms.ProjectivePermanence
 import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 import MMP.AlgebraicGeometry.Singularities.FiniteLowDiscrepancyKlt
@@ -21,7 +21,7 @@ import MMP.AlgebraicGeometry.MMP.Flip.FlipLocus
 import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 import MMP.AlgebraicGeometry.Resolution.Surface.NegativeDefinite.LogDiscrepancyVector
-import MMP.Helpers.lem_voc_sections_non_positive
+import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 import MMP.AlgebraicGeometry.Divisor.SNC
 import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness

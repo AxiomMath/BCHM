@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_log_form
+public import MMP.AlgebraicGeometry.Toric.LogForm
 public import Mathlib.LinearAlgebra.Determinant
 
 /-!

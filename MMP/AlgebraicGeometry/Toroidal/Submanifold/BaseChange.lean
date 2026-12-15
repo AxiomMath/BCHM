@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_base_change_chart
-import all MMP.Formalized.lem_tzn1_al_submanifold_smooth_pullback
-import all MMP.Formalized.def_tzn1_submanifold
-import all MMP.Formalized.def_tzn1_relative_parameters
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Chart
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+import all MMP.AlgebraicGeometry.Toroidal.RelativeParameters
 
 /-!
 # Base change of a `B`-submanifold

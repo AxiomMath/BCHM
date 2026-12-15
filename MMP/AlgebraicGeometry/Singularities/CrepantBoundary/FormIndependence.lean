@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_pullback_principal
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
 
 /-!
 # Independence of the crepant boundary from the choice of a top form

@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_common_resolution
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-public import MMP.Formalized.lem_bpr_antiample_over_resolution
-public import MMP.Formalized.lem_bmn_stacks_projective_over_qp
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolution
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleOverResolution
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverQuasiProjective
 public import MMP.AlgebraicGeometry.Morphisms.Birational.InverseCompHom
 public import MMP.AlgebraicGeometry.Resolution.StrongResolution.QuasiProjective
 

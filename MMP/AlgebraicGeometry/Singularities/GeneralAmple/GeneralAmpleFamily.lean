@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_general_ample
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.LogResolutionTriple
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Resolution.Surface.PointBlowupCurvePullback
 

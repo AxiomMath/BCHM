@@ -1,9 +1,9 @@
 module
 
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.lem_tsr_lib_product_variety
-public import MMP.Formalized.lem_tsr_lib_variety_dimension_formula
-public import MMP.Formalized.lem_tsr_lib_closed_points
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Variety.ProductAlgClosed
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionFormula
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 public import MMP.RingTheory.RegularLocalRing.FlatRegularParameters
 public import StacksFrontier.AlgebraicGeometry.Chow.Degrees.ZeroCycleDegree

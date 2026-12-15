@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_compare
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_taylor_pair
-public import MMP.Formalized.lem_tzn1_mk_gluing_ideals
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModelAux
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TaylorPair
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.TaylorStableIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Restriction
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_qt_slice_torified_compare
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModel
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 public import MMP.AlgebraicGeometry.StalkValuationRing
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Gluing lemma for the homogenized ideal

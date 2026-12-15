@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_sharp_chart
-public import MMP.Formalized.def_tzn1_or_sharp_monoid
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_or_face_splitting
-public import MMP.Helpers.lem_tzn1_qt_boundary_components
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_base_chart
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_model_map
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.SharpMonoid
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceGroupSplitting
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentsAux
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestriction
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceModelMap
 
 /-!
 # Sharp charts at an arbitrary point

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_krull_height
-public import MMP.Formalized.lem_tsr_tor_snc_local_equation
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.RingTheory.KrullDimension.PrincipalIdealHeight
+public import MMP.AlgebraicGeometry.Singularities.Snc.ComponentLocalEquation
 
 /-!
 # The preimage of an snc boundary is a divisor

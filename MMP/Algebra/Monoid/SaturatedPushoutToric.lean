@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_base_change_chart_saturated_pushout
-public import MMP.Formalized.def_tzn1_toric_monoid
+public import MMP.Algebra.Monoid.SaturatedPushout
+public import MMP.Algebra.Monoid.ToricMonoid
 public import Mathlib.Algebra.EuclideanDomain.Int
 public import Mathlib.Algebra.Order.Ring.Star
 public import Mathlib.Algebra.Order.Star.Int

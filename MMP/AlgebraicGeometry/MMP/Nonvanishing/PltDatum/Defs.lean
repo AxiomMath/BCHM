@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_residue
-public import MMP.Formalized.def_bpr_sup_norm
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_weak_lc_model
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.SupNorm
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_bpr_form_divisor
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
 
 /-!
 # Plt data for the non-vanishing theorem

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.lem_tsr_linearity_pullback
-public import MMP.Formalized.lem_tsr_linearity_subdivision_fan
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionPullback
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionIsFan
 
 /-!
 # Images of cones of a pulled-back linearity subdivision

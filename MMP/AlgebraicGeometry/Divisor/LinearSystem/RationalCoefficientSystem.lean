@@ -1,7 +1,7 @@
 module
 
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_voc_rational_solutions
+public import MMP.LinearAlgebra.Matrix.RationalApproximation
 
 /-!
 # Rational coefficient systems for divisors

@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tsr_arrangement_refinement
-public import MMP.Formalized.lem_tsr_multiplicity_drop
-public import MMP.Formalized.lem_tsr_pulling_simplicial
-public import MMP.Formalized.lem_tsr_res_mult_one_smooth
-public import MMP.Formalized.lem_tsr_res_multiplicity_finite
-public import MMP.Formalized.lem_tsr_res_parallelepiped_point
+public import MMP.Analysis.Convex.Fan.HyperplaneArrangementRefinement
+public import MMP.Analysis.Convex.RationalCone.MultiplicityExchange
+public import MMP.Analysis.Convex.Fan.PullingSimplicialRefinement
+public import MMP.Analysis.Convex.RationalCone.SmoothOfMultiplicityOne
+public import MMP.Analysis.Convex.RationalCone.MultiplicityNeZero
+public import MMP.Analysis.Convex.RationalCone.ParallelepipedLatticePoint
 
 /-!
 # Smooth projective refinements

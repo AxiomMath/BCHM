@@ -2,13 +2,13 @@ module
 public import Mathlib
 public import StacksFrontier.AlgebraicGeometry.FiniteMorphismProjective.Projective
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompHomIso
-public import MMP.Formalized.def_voc_non_positive
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
 
 /-!
 # Log terminal models over a finite cover of the base

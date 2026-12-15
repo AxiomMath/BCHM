@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.MMP.Basic
-public import MMP.Formalized.lem_voc_divisor_coefficient_system
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalCoefficientSystem
 
 /-!
 # An `ℝ`-Cartier Weil divisor is `ℚ`-Cartier

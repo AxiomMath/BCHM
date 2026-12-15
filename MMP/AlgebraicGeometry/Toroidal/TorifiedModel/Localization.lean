@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_face_of_point
-public import MMP.Formalized.lem_tzn1_qt_model_torific_local_generator
-public import MMP.Formalized.lem_tzn1_qt_localized_monoid
-public import MMP.Formalized.lem_tzn1_qt_localized_components
-public import MMP.Formalized.lem_tzn1_qt_saturation_normalization
-import all MMP.Helpers.lem_tzn1_log_derivations_chart_rank
-import all MMP.Formalized.lem_tzn1_qt_model_torific_chart_action
-import all MMP.Formalized.lem_tzn1_qt_model_torific_toric_charts
-import all MMP.Formalized.lem_tzn1_qt_model_torific_strict_types
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toric.FaceOfPoint
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.LocalMonomialGenerator
+public import MMP.AlgebraicGeometry.Toric.LocalizationAtPoint
+public import MMP.AlgebraicGeometry.Toric.LocalizedBoundaryComponents
+public import MMP.AlgebraicGeometry.Toric.SaturationNormalization
+import all MMP.AlgebraicGeometry.Toroidal.Chart.RankAux
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.ChartAction
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.MonomialBlowupCharts
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedModel.BiregularBoundaryComponents
 
 /-!
 # Localizing a chart of the torified model at a point

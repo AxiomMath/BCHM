@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.lem_tsr_lib_blowup_affine_charts
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.AlgebraicGeometry.Resolution.Blowup.AffineCharts
 
 /-!
 # Charts of the blow-up of a monomial ideal

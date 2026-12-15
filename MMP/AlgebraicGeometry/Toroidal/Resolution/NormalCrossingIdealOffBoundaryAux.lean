@@ -4,7 +4,7 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.DerivativeIdealOrder
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.DerivativeIdealTransform
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
 
 /-!
 Helpers of card `lem_tsr_res2_snc_ideal_off_boundary`, copied by the card engine from its accepted proof file.

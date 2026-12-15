@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.lem_tzn2_stacks_smooth_descent
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.SmoothDescent
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
 
 /-!
 # Weakly semistable morphisms are smooth off the divisor

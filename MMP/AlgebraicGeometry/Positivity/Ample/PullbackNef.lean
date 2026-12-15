@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_mov_pullback_divisorial_sheaf
-public import MMP.Formalized.lem_vlm_curve_degree_dictionary
-public import MMP.Helpers.thm_bfd_real_basepoint_free
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Divisor.DominantCartierPullbackSheaf
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeDictionary
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.RealBasepointFreeAux
 
 /-!
 # Pull-backs of ample divisors are nef

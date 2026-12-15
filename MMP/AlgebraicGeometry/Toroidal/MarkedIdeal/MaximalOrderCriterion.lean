@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_mk_maximal_order
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
 
 /-!
 # A criterion for maximal logarithmic order

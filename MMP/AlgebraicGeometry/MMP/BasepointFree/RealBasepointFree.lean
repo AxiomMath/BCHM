@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.MMP.BasepointFree.RelativeBasepointFree
-public import MMP.Formalized.lem_bfd_rational_perturbation_keeping_ample
+public import MMP.AlgebraicGeometry.Singularities.RationalKltPerturbationAmple
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalNullDivisor
 public import MMP.AlgebraicGeometry.MMP.Termination.FlipSequenceStabilizedTail
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration

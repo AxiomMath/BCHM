@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bnv_plt_family_ample
-public import MMP.Formalized.lem_bnv_pseff_linear_equivalence
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.FamilyAmple
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.LinearEquivalence
 
 /-!
 # Bigness of adjoint divisors from a plt non-vanishing datum

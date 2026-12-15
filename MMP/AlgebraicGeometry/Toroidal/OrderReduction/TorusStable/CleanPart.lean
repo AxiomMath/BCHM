@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_balanced
-public import MMP.Formalized.def_tzn1_or_clean_part
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_al_monomial_part_stable
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Balanced
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.MonomialSaturation
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 public import MMP.AlgebraicGeometry.Resolution.DivisorTupleRestrictionLift
 
 /-!

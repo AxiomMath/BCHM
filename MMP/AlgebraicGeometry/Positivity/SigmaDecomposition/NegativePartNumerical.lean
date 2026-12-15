@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.lem_nak_pseff_numerical
-public import MMP.Formalized.lem_nak_sigma_numerical
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Numerical
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderNumerical
 
 /-!
 # Numerical invariance of Nakayama's negative part `N_σ`

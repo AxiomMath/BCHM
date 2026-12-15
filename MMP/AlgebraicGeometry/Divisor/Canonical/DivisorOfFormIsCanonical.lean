@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_toric_form_canonical
-public import MMP.Formalized.lem_tsr_toric_form_stalks
+public import MMP.AlgebraicGeometry.Divisor.Canonical.HasDivisorIsCanonical
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.SmoothLocusStalks
 public import MMP.RingTheory.Kaehler.MapBijective
 
 /-!

@@ -4,16 +4,16 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Principal
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.lem_bcv_big_to_ample
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_equiv_models_ii
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmple
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModelNumericalEquivalence
 public import MMP.AlgebraicGeometry.Singularities.KawamataLogTerminalLogCanonical
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 

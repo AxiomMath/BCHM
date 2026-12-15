@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_lattice
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tsr_torus_complement
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.LinearAlgebra.LatticePairing
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 
 /-!
 # The cone of a toric monoid with a base map

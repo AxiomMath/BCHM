@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_voc_small_birational_map
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bpr_residue_pole_order
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallBirationalMap
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoleOrder
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms
 

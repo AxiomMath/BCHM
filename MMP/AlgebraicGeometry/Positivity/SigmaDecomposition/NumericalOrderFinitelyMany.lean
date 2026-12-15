@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bfm_ample_span
-public import MMP.Formalized.lem_nak_sigma_components_independent
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.EffectiveAmpleSpan
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderComponentsIndependent
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_or_sharp_monoid
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.SharpMonoid
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Sharp charts of a log smooth scheme

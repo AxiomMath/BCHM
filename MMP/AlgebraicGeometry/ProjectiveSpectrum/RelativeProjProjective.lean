@@ -1,11 +1,11 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.RegularEmbedding.ConesBlowups
-public import MMP.Formalized.lem_tzn1_qt_proj_projective_global_degree
-public import MMP.Formalized.lem_tzn1_qt_proj_projective_pieces_finite
-public import MMP.Formalized.lem_tzn1_qt_proj_projective_veronese_iso
-import all MMP.Formalized.lem_tzn1_qt_proj_projective_veronese_iso
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.UniformVeroneseDegree
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.PiecesFiniteType
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.VeroneseProjIso
+import all MMP.AlgebraicGeometry.ProjectiveSpectrum.VeroneseProjIso
 import all MMP.AlgebraicGeometry.ProjectiveSpectrum.RelativeProjDegreeOne
 
 /-!

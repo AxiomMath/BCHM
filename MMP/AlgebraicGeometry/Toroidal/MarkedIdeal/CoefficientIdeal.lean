@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_mk_homogenized_sum
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSum
 
 /-!
 # Coefficient ideals of marked ideals

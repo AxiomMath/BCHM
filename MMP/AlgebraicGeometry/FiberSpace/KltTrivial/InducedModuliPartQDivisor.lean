@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.def_cbf_moduli_part
-public import MMP.Formalized.lem_cbf_induced_discriminant_q_divisor
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.ModuliPart
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.InducedQDivisor
 
 /-!
 # The moduli part of an induced klt-trivial fibration is a `ℚ`-divisor

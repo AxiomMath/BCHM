@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 # The boundary of an open subscheme of a smooth model

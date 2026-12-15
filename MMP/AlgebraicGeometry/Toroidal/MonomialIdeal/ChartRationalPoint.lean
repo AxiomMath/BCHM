@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_or_absolute_derivations
-public import MMP.Formalized.lem_tzn1_or_formal_monomial
-public import MMP.Formalized.lem_tzn1_or_face_splitting
-public import MMP.Formalized.lem_tzn1_derivation_radical
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivations
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.DerivationStableMonomial
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceGroupSplitting
+public import MMP.RingTheory.Derivation.Radical
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 public import StacksFrontier.AlgebraicGeometry.Chow.Degrees.ZeroCycleDegree
 
 /-!

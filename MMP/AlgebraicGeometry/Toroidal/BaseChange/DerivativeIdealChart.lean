@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_derivations_compatibility
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_existence
-public import MMP.Formalized.lem_tzn1_cb_monomial_center_derivations_chart_generators
-public import MMP.Helpers.lem_tzn1_submanifold_derivations_lift_chart_lift
-import all MMP.Formalized.lem_tzn1_cb_monomial_center_derivations
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.BasisDerivations
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartCoordWeight
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGenerators
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.CoordinateSubschemeLiftAux
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.MonomialCentre
 
 /-!
 # Derivative ideals on a base change chart

@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_effective_pseff
-public import MMP.Formalized.lem_nak_order_prime
-public import MMP.Formalized.lem_nak_pseff_add
-public import MMP.Formalized.lem_nak_pseff_pullback
-public import MMP.Formalized.lem_nak_sigma_exceptional_add
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.EffectivePseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderPrimeDivisor
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Add
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.Pullback
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderExceptional
 
 /-!
 # Negative parts and exceptional divisors

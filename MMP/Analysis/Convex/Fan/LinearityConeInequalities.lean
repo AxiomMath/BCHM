@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_linearity_subdivision
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
 
 /-!
 # The linearity cones by inequalities

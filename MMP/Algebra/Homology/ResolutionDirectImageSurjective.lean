@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_wpos_chase_vanishing
+public import MMP.Algebra.Homology.FiniteResolutionDerivedVanishingAux
 
 /-!
 # Surjectivity of direct images along a resolution

@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_divisorial_contraction
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_extremal_contraction
-public import MMP.Formalized.def_voc_flipping_contraction
-public import MMP.Formalized.def_voc_mori_fibre_space
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_bcv_mmp
-public import MMP.Formalized.thm_bfd_real_ray_contraction
-public import MMP.Formalized.lem_bcv_scaling_contraction_voc
-public import MMP.Formalized.lem_bcv_scaling_ray_contraction_extremal
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_model_dlt_lc
-public import MMP.Formalized.lem_bcv_dlt_klt_perturbation
-public import MMP.Formalized.lem_tzn1_graph_embedding
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.MMP.Contraction.ExtremalRayContraction
+public import MMP.AlgebraicGeometry.MMP.Flip.FlippingContraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.MoriFibreSpace
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.ScalingNumberExtremalRay
+public import MMP.AlgebraicGeometry.MMP.Contraction.RealRayContraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.RelativeContractionOfRay
+public import MMP.AlgebraicGeometry.MMP.Contraction.RayContractionExtremal
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Singularities.Dlt.DltLogCanonical
+public import MMP.AlgebraicGeometry.Singularities.Dlt.QFactorialKltPerturbation
+public import MMP.AlgebraicGeometry.ProjectiveSpace.GraphEmbedding
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.MMP.Contraction.ExtremalContractionTrichotomy
 
 /-!

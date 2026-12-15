@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_embedding
-public import MMP.Formalized.lem_tsr_toric_log_form_order
-public import MMP.Formalized.lem_tsr_toric_boundary_union
-public import MMP.Formalized.lem_tsr_toric_divisor_prime
+public import MMP.AlgebraicGeometry.Toroidal.Embedding.Defs
+public import MMP.AlgebraicGeometry.Toric.Canonical.LogFormOrder
+public import MMP.AlgebraicGeometry.Toric.Boundary.UnionToricDivisors
+public import MMP.AlgebraicGeometry.Toric.Divisor.IsPrimeDivisor
 
 /-!
 # Boundary coefficients of a toroidal embedding in a toric chart

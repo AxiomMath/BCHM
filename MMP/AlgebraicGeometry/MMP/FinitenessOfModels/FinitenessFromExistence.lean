@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_bqp_thm_e
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bqp_general_ample
-public import MMP.Formalized.def_voc_very_general
-public import MMP.Formalized.lem_bcv_polytopal_translate
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bfm_polyope_e_base
-public import MMP.Formalized.lem_bfm_stacks_ample_factor
-public import MMP.Formalized.lem_bfm_stacks_very_ample
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.Induction.FinitenessOfModels
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.ContainsGeneralAmple
+public import MMP.Topology.VeryGeneral
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalPolytopeTranslate
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.PolytopeWeakModelsProjectiveBase
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierIntermediateBase
+public import MMP.AlgebraicGeometry.Positivity.Ample.VeryAmpleIsAmple
 public import MMP.AlgebraicGeometry.Divisor.VeryAmpleSections
 
 /-!

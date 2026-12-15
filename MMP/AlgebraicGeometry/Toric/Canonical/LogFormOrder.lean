@@ -1,10 +1,10 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.Basic
-public import MMP.Formalized.lem_tsr_toric_divisor_complete
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_toric_divisor_local_ring
-public import MMP.Formalized.lem_tsr_log_form_basis_change
-public import MMP.Formalized.lem_tsr_monomial_valuation_monomial
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeDivisorOutsideTorus
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.AlgebraicGeometry.Toric.Divisor.LocalRing
+public import MMP.AlgebraicGeometry.Toric.LogFormBasisChange
+public import MMP.RingTheory.MonoidAlgebra.MonomialValuationSingle
 
 /-!
 # Orders of the logarithmic volume form on an affine toric variety

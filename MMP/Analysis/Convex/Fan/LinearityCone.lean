@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_sub_cut_cone
-public import MMP.Formalized.lem_tsr_sub_linearity_cone_description
+public import MMP.Analysis.Convex.RationalCone.CutCone
+public import MMP.Analysis.Convex.Fan.LinearityConeInequalities
 
 /-!
 # Linearity cones of rational polyhedral cones

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_stable_base_locus
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.lem_bcv_model_exceptional_fixed
-public import MMP.Formalized.lem_bcv_model_pushforward_linear_equivalence
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalEffectiveFixed
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardLinearEquivalence
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.Morphisms.Birational.Transform
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform

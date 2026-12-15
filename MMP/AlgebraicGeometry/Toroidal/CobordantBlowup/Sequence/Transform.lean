@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
-public import MMP.Formalized.def_tzn1_cb_sequence
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
 
 /-!
 # The transform of an ideal along a cobordant sequence

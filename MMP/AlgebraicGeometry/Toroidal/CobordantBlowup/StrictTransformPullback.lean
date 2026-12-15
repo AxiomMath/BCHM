@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.AdmissibleCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
 
 /-!
 # Strict transforms pull back along morphisms of cobordant blow-ups

@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ak_normalization_in_field
-public import MMP.Formalized.def_tsr_vertical_toroidal
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-public import MMP.Formalized.thm_tsr_kawamata_cover
-public import MMP.Formalized.prop_tsr_ak_reduced_fibres_given_cover
-public import MMP.Formalized.lem_tsr_normalized_base_change_components_projective
-public import MMP.Formalized.lem_tsr_kawamata_cover_galois
+public import MMP.AlgebraicGeometry.Normalization.InField
+public import MMP.AlgebraicGeometry.Toroidal.Vertical
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.Kawamata
+public import MMP.AlgebraicGeometry.Toroidal.ReducedFibres.GivenKummerCover
+public import MMP.AlgebraicGeometry.Normalization.BaseChangeComponentsProjective
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataAbelianGalois
 public import MMP.AlgebraicGeometry.Resolution.Surface.PointBlowupCurvePullback
 public import MMP.AlgebraicGeometry.Intersection.Surface.Symmetry
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity

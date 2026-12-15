@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_nak_hyperplane_degree
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.lem_mmp_foundation_cohomological_intersection_cartier_cut
+public import MMP.AlgebraicGeometry.Intersection.SheafIntersectionNumber.CartierCut
 public import MMP.AlgebraicGeometry.Intersection.SelfIntersectionHilbertDegree
 public import MMP.AlgebraicGeometry.Intersection.AmpleDegreePositive
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction

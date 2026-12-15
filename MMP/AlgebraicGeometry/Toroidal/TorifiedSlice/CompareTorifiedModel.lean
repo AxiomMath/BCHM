@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
-public import MMP.Formalized.lem_tzn1_qt_graded_ideal_stable
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
+public import MMP.AlgebraicGeometry.DiagonalizableAction.GradedPieceIdealStable
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 public import StacksFrontier.AlgebraicGeometry.Spaces.ReducedClosedSubspace
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_unique
-public import MMP.Formalized.lem_tzn1_qt_blowup_flat_base_change
-public import MMP.Formalized.lem_tzn1_qt_normalization_smooth_base_change
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.LiftUnique
+public import MMP.AlgebraicGeometry.Resolution.Blowup.FlatBaseChange
+public import MMP.AlgebraicGeometry.Normalization.SmoothBaseChange
 
 /-!
 # The torified slice and the torified model agree over an étale roof

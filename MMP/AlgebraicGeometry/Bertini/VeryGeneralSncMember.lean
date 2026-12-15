@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_very_general_member
+public import MMP.AlgebraicGeometry.Bertini.VeryGeneralMember
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre

@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_res2_snc_ideal
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_basic
-public import MMP.Formalized.lem_tsr_res2_snc_ideal_off_boundary
-public import MMP.Formalized.lem_tsr_res2_snc_blowup_chart
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_res2_barycentric_in_monoid
-public import MMP.Formalized.lem_tsr_res2_chartwise_smooth
-public import MMP.Formalized.lem_tsr_res2_snc_chartwise
-public import MMP.Formalized.lem_tsr_ak_base_points
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdeal
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.VarietyAndNormal
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdealOffBoundary
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingBlowupChart
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.Analysis.Convex.Fan.Barycentric.DualConeMembership
+public import MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.Smooth
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingBlowupChartwiseToric
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBasePoints
 public import MMP.AlgebraicGeometry.Morphisms.SmoothStalkDimension
-import all MMP.Formalized.lem_tsr_res2_snc_chartwise
-import all MMP.Formalized.lem_tsr_res2_chartwise_smooth
-import all MMP.Formalized.lem_tsr_ak_base_points
+import all MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingBlowupChartwiseToric
+import all MMP.AlgebraicGeometry.Toroidal.ChartwiseToric.Smooth
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBasePoints
 
 /-!
 # The normalized blow-up of the normal crossing ideal is smooth

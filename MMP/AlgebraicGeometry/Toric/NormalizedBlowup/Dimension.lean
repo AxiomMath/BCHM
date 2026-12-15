@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_blow_projective
-public import MMP.Formalized.lem_tsr_normalized_blowup_charts
-public import MMP.Formalized.lem_tsr_lib_variety_dimension_formula
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_toric_variety_dimension
-public import MMP.Formalized.lem_tsr_toric_variety_is_variety
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.NormalVariety
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionFormula
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Toric.Dimension
+public import MMP.AlgebraicGeometry.Toric.IsVariety
+public import MMP.Analysis.Convex.Fan.LinearityCone
 
 /-!
 # The dimension of a toric normalized blow-up

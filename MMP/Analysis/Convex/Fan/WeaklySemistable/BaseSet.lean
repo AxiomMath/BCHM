@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.def_tsr_ws_height
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Height
 
 /-!
 # The base set of a weakly semistable cone

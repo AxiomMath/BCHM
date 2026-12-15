@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_torific_ideal
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificIdeal
 
 /-!
 # Torific ideals are stable under automorphisms commuting with the torus

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # Cones on linearly independent vectors

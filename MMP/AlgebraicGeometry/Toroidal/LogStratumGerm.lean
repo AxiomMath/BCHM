@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_cb_branches
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
 
 /-!
 # The log stratum germ at a point

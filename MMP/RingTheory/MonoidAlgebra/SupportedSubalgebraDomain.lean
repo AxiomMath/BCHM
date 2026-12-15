@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 
 /-!
 # Semigroup algebras of submonoids of a lattice are domains

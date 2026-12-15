@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_res2_snc_ideal_chart
-public import MMP.Formalized.lem_tsr_normalized_blowup_base_change
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdealChart
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.SmoothBaseChange
 
 /-!
 # The normalized blow-up of the normal crossing ideal in a smooth toroidal chart

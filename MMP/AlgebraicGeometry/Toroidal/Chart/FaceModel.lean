@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_centred_chart_face_monoid
-public import MMP.Formalized.lem_tzn1_centred_chart_root_cover
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_model_map
-import all MMP.Formalized.lem_tzn1_centred_chart_root_cover
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_face_localization
-import all MMP.Formalized.lem_tzn1_base_chart_exists
-import all MMP.Formalized.lem_tzn1_or_sharp_chart_base_chart
-import all MMP.Formalized.lem_tzn1_qt_boundary_components
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toric.FaceLocalization
+public import MMP.AlgebraicGeometry.Toric.UnitRootCover
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceModelMap
+import all MMP.AlgebraicGeometry.Toric.UnitRootCover
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceLocalization
+import all MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExists
+import all MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestriction
+import all MMP.AlgebraicGeometry.Toric.BoundaryComponents
 
 /-!
 # The model of a toroidal chart at a face

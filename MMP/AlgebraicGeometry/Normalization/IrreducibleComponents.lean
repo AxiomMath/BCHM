@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
 
 /-!
 # The normalization and the irreducible components

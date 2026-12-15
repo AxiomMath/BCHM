@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_qt_untouched_locus
-public import MMP.Formalized.lem_tzn1_qt_untouched_product
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedLocus
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedTorusBundle
 
 /-!
 # Points off the boundary lie over the untouched locus

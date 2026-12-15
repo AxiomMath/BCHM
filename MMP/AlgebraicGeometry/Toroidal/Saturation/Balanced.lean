@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.def_tzn1_or_log_clean
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogClean
 
 /-!
 # Balanced ideal sheaves

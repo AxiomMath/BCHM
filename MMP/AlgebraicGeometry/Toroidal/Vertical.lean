@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.def_tsr_vertical_cone
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Vertical
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
 
 /-!
 # Vertical toroidal morphisms

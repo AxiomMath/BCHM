@@ -1,7 +1,7 @@
 module
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_gluing_scheme
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.GluingScheme
 
 /-!
 # Pullbacks of a global function to the gluing scheme agree

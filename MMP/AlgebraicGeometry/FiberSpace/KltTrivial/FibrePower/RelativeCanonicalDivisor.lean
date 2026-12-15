@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_model_relative_canonical
-public import MMP.Formalized.def_msp_power_pullback
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.DivisorPullback
 
 /-!
 # The relative canonical divisor of a fibre power

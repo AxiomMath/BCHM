@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_conv_closed_subgroup_functional
+public import MMP.NumberTheory.DiophantineApproximation.ClosedSubgroupIntegralFunctional
 
 /-!
 # Kronecker's theorem

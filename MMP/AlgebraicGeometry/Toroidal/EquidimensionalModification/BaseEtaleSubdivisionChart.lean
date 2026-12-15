@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_ak_upstairs_chart_subdivision_chart
-import all MMP.Formalized.lem_tsr_ak_upstairs_chart
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.SubdivisionCharts
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.VerticalChartsAfterModification
 
 /-!
 # The étale chart of the modified base on a cone of the subdivision

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_pushout_monoid
+public import MMP.Algebra.Monoid.Pushout
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
 

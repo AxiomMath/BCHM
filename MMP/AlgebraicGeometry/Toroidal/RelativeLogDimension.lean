@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # The relative logarithmic dimension of a toroidal chart

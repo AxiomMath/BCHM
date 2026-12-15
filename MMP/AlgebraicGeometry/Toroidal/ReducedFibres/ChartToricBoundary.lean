@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_torus_complement
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
 
 /-!
 # The toric boundary pulled back along a chart over a cone without vanishing rays

@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_bcv_general_ample_exists
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamilyExists
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Intersection.RelativeN1FiniteDimensional
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PushforwardComparison
 public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalCurveNegativity

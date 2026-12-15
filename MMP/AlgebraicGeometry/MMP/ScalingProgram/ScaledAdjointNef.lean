@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_bcv_dlt_klt_perturbation
-public import MMP.Formalized.lem_bcv_scaling_step_q_factorial
-public import MMP.Formalized.lem_bcv_scaling_step_descent
-public import MMP.Formalized.lem_bcv_scaling_descended_nef
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_bcv_scaling_step_resolution
+public import MMP.AlgebraicGeometry.Singularities.Dlt.QFactorialKltPerturbation
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepQFactorial
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDescent
+public import MMP.AlgebraicGeometry.Positivity.NefDescent
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepCommonResolution
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor
 
 /-!

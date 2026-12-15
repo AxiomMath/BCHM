@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_scaling_mmp_step
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.lem_bcv_scaling_one_step_ample_decomposition
-public import MMP.Formalized.lem_bcv_scaling_step_prime_divisors
-public import MMP.Formalized.lem_bcv_scaling_step_discrepancy_le
-public import MMP.Formalized.lem_bcv_scaling_one_step_centres
-public import MMP.Formalized.lem_bcv_scaling_centre_transport
-public import MMP.Formalized.lem_bcv_scaling_centre_projective
-public import MMP.Formalized.lem_mmp_foundation_variety_dimension_trdeg
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.Step
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepAmpleDecomposition
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPrimeDivisors
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDiscrepancyMonotone
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepIsoNearNonKltCentres
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreTransport
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreExistsProper
+public import MMP.AlgebraicGeometry.Dimension.VarietyDimensionTrdeg
 public import MMP.AlgebraicGeometry.Singularities.DivisorOfFunctionFieldTransport
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelComparison
 
 /-!

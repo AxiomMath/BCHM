@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_slice_data_base_change
+public import MMP.AlgebraicGeometry.Toroidal.Torification.SliceDataBaseChange
 
 /-!
 # Lifting points through a cartesian square over an action map

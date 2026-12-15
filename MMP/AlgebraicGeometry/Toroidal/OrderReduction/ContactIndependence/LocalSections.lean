@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_cb_monomial_center_derivations_etale_descent
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Morphisms.IdealSheafFlatDescent
 
 /-!
 # Ideals on two stages agreeing along a smooth cover

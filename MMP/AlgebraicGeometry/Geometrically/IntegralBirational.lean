@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn2_stacks_geometrically_reduced
+public import MMP.AlgebraicGeometry.Geometrically.ReducedPerfectField
 
 /-!
 # Geometric integrality is a birational property

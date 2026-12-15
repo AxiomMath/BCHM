@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_finite
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_iso_off_centre
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_stable_grading
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.FiniteOverQuotientBlowup
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.StableAffineOpenGrading
 
 /-!
 # The quotient of the torific blow-up is an isomorphism off the descended centre

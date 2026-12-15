@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_slice_pullback_eigen
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_point_action
+public import MMP.AlgebraicGeometry.Toroidal.Slice.HomogeneousEigenvectors
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.PointAction
 
 /-!
 # An invariant basic open inside a neighbourhood of a fixed point

@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_qt_toroidal
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.def_tzn1_qt_chart_neighbourhood
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_neighbourhood
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_unit_cocycle
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_correction
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_map
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_etale
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_boundary
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_unit_cocycle
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_shrink
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAction
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Neighbourhood
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.NeighbourhoodExists
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.UnitCocycle
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.SemiInvariantCorrection
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ModelMap
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.CorrectedEtale
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.UnitRescaling
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.UnitCocycle
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Shrink
 
 /-!
 # Equivariant charts at toroidal fixed points

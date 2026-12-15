@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_dual_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.DualCone
 
 /-!
 # Faces of a cone

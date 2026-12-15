@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_hyperplane_degree
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_degree_linear_equivalence
-public import MMP.Formalized.lem_nak_degree_prime_positive
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegree
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreeLinearEquivalence
+public import MMP.AlgebraicGeometry.Intersection.HyperplaneDegreePrimePositive
 
 /-!
 # A pseudo-effective divisor has non-negative degree

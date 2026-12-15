@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_base_change_composite
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.CompositeAux
 
 /-!
 Helpers of card `lem_tzn1_al_equivariant_pullback_base_change_smooth`, copied by the card engine from its accepted proof file.

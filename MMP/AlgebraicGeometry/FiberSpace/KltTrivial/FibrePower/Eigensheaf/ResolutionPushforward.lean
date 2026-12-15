@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.lem_msp_power_canonical
-public import MMP.Formalized.lem_msp_power_projective
-public import MMP.Formalized.lem_tsr_toroidal_canonical_pushforward
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.CanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.NormalProjective
+public import MMP.AlgebraicGeometry.Toroidal.CanonicalPushforward
 public import MMP.AlgebraicGeometry.Resolution.StrongResolutionCharZero
 
 /-!

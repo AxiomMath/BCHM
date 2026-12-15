@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_nonzerodivisor
+public import MMP.AlgebraicGeometry.Toroidal.Chart.MonomialNonZeroDivisor
 
 /-!
 # Independence of the coordinate and monomial derivations in a toroidal chart

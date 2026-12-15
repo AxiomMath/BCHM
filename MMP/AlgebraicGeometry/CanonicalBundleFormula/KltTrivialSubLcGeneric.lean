@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_cbf_divisor_transfer
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.FunctionField.ProperModelDivisorTransfer
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Resolution.SNCWeight.Subtraction

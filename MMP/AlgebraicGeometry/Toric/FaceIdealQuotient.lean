@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_affine_toric_normal
+public import MMP.RingTheory.MonoidAlgebra.ToricNormal
 public import Mathlib.Algebra.Group.Submonoid.Saturation
 
 /-!

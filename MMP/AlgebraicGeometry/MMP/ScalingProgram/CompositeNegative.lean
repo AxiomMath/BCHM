@@ -1,14 +1,14 @@
 module
-public import MMP.Formalized.def_bcv_scaling_sequence_composite
-public import MMP.Formalized.lem_bcv_enough_iv
-public import MMP.Formalized.lem_bcv_model_composition_contraction
-public import MMP.Formalized.lem_bcv_model_composition_pushforward
-public import MMP.Formalized.lem_bcv_scaling_centre_transport
-public import MMP.Formalized.lem_bcv_scaling_centre_projective
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_scaling_step_discrepancy_le
-public import MMP.Formalized.lem_bcv_scaling_step_discrepancy_strict
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceComposite
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NegativeOfLogDiscrepancy
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionComp
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardComp
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreTransport
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreExistsProper
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDiscrepancyMonotone
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDiscrepancyStrict
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
 import MMP.AlgebraicGeometry.Morphisms.Birational.FromFunctionFieldComp
 import MMP.AlgebraicGeometry.Singularities.FunctionFieldIdentification
 

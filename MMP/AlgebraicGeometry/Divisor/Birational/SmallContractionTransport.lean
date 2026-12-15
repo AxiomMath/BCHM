@@ -1,7 +1,7 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
-public import MMP.Formalized.lem_bcv_scaling_small_iso_codim_one
-public import MMP.Formalized.lem_bcv_scaling_iso_codim_one_pushforward
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionsIsoInCodimOne
+public import MMP.AlgebraicGeometry.Divisor.Birational.IsoInCodimOnePushforward
 
 /-!
 # Transport of pulled-back divisors across a modification of small contractions

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_or_lib_hartogs
+public import MMP.RingTheory.DiscreteValuationRing.NormalDomainHeightOneIntersection
 
 /-!
 # A noetherian normal domain is the intersection of its height-one localizations

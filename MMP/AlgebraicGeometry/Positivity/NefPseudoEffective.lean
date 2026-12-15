@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_ample_big
-public import MMP.Formalized.lem_nud_nef_plus_ample
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.AmpleBig
+public import MMP.AlgebraicGeometry.Positivity.NefPlusAmple
 
 /-!
 # Nef divisors are pseudo-effective

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_small_birational_map
-public import MMP.Formalized.lem_bcv_model_codim_one
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.Contraction.SmallBirationalMap
+public import MMP.AlgebraicGeometry.Morphisms.Birational.MorphismInCodimOne
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 

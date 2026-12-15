@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_or_exact_chart
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactSharpChart
 
 /-!
 # Exactness of a log smooth scheme at a point

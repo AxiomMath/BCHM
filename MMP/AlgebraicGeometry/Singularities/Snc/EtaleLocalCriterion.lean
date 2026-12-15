@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_ak_local_components
+public import MMP.AlgebraicGeometry.Divisor.EtaleLocalMonomialComponents
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
-import all MMP.Formalized.lem_tsr_ak_local_components
-import MMP.Formalized.lem_tsr_lib_etale_local_parameters
-import MMP.Formalized.lem_tsr_lib_closed_points
+import all MMP.AlgebraicGeometry.Divisor.EtaleLocalMonomialComponents
+import MMP.AlgebraicGeometry.Morphisms.Etale.RegularParameters
+import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 import MMP.AlgebraicGeometry.Resolution.OrderReduction.RegularStalkComponents
 import MMP.AlgebraicGeometry.Resolution.MonomialIdealSNC
 import MMP.AlgebraicGeometry.Resolution.OrderUpperSemicontinuous

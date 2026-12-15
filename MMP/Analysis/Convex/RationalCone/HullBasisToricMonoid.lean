@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 
 /-!
 # Lattice points of the dual of a cone spanned by part of a basis

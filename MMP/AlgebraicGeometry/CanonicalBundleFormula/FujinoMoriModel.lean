@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_cbf_horizontal_sections
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.HorizontalSections
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
 
 /-!
 # Fujino–Mori models

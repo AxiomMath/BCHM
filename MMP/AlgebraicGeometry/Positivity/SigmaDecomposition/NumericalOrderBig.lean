@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.def_nak_q_linear_equivalence
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_order_ample_zero
-public import MMP.Formalized.lem_nak_order_continuous
-public import MMP.Formalized.lem_nak_order_subadditive
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.AmpleZero
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Continuity
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Subadditive
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.def_bqp_general_ample
-public import MMP.Formalized.def_voc_weak_lc_model
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.ContainsGeneralAmple
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
 
 /-!
 # Finiteness of models in a given dimension

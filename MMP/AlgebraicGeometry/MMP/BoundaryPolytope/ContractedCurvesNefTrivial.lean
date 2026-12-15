@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_nud_curve_degree_bridge
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.RelativeDivisorDegree
 public import MMP.AlgebraicGeometry.MMP.ConeTheorem.SupportingDivisorStein
 public import MMP.AlgebraicGeometry.Intersection.SelfIntersectionHilbertDegree

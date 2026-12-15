@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_cb_sections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
 public import Mathlib.RingTheory.Ideal.BigOperators
 
 /-!

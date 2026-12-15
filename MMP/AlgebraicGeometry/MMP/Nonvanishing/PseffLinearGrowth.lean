@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.Positivity.NefBigOfAmpleApproximation
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.Birational
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
-public import MMP.Formalized.def_nak_p_sigma
-public import MMP.Formalized.lem_nak_p_sigma_pseff
-public import MMP.Formalized.lem_nak_n_sigma_of_p_sigma
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nud_pseff_degree_nonneg
-public import MMP.Formalized.lem_nud_pseff_degree_zero_trivial
-public import MMP.Formalized.lem_nud_growth_movable
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.PositivePart
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.PositivePartPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.PositivePartNegativePart
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PseffDegreeNonneg
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PseffDegreeZeroTrivial
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.MovableLinearGrowth
 
 /-!
 # Linear growth of twisted sections of pseudo-effective divisors

@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_moduli_integer_coefficients
-public import MMP.Formalized.def_msp_power_eigensheaf
-public import MMP.Formalized.def_msp_power_root
-public import MMP.Formalized.lem_msp_power_rank_one
-public import MMP.Formalized.lem_msp_power_rank_one_stalk
-public import MMP.Formalized.lem_msp_power_boundary_bound
-public import MMP.Formalized.lem_msp_power_extremal_component
-public import MMP.Formalized.lem_msp_power_adjunction
-import all MMP.Formalized.lem_msp_power_adjunction
-import all MMP.Formalized.lem_msp_power_boundary_bound
-import all MMP.Formalized.lem_msp_power_extremal_component
-import all MMP.Formalized.lem_msp_power_rank_one
-import all MMP.Formalized.lem_msp_power_rank_one_stalk
-import all MMP.Formalized.lem_msp_moduli_integer_coefficients
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.ModuliPartIntegerCoefficients
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RootFunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.RankOne
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Stalk
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.BoundaryLeDiscriminant
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.ExtremalComponent
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.BoundaryLeDiscriminant
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.ExtremalComponent
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.RankOne
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Stalk
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.ModuliPartIntegerCoefficients
 
 /-!
 # The eigensheaves are the powers of the moduli part

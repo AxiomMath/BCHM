@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tsr_toric_form_canonical
-public import MMP.Formalized.lem_tsr_toric_log_form_divisor
-public import MMP.Formalized.lem_tsr_toric_variety_dimension
-public import MMP.Formalized.lem_tsr_toric_variety_is_variety
+public import MMP.AlgebraicGeometry.Divisor.Canonical.HasDivisorIsCanonical
+public import MMP.AlgebraicGeometry.Toric.Canonical.LogFormDivisor
+public import MMP.AlgebraicGeometry.Toric.Dimension
+public import MMP.AlgebraicGeometry.Toric.IsVariety
 
 /-!
 # The canonical divisor of an affine toric variety

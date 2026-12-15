@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_linear_equivalence_over
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_voc_relatively_free_local
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.RelativelyFreeLocalCriterion
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
 public import MMP.AlgebraicGeometry.MMP.Threefold.Canonical
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_ws_boundary_monomial
-public import MMP.Formalized.lem_tsr_wsc_generic_point
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponent
+public import MMP.AlgebraicGeometry.Toroidal.Chart.GenericPointToricDivisor
 
 /-!
 # No ray of a face chart maps to zero

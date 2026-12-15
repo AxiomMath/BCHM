@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.lem_bcv_model_exceptional_fixed
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.Divisor.Birational.ExceptionalEffectiveFixed
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Dimension.LocallyOfFiniteType
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier

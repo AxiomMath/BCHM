@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_bsl_free_part_free_base_ideal_stalks
-public import MMP.Formalized.lem_bsl_free_part_free_comap_ideal
-public import MMP.Formalized.lem_bsl_free_part_free_pullback_section
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
+public import MMP.AlgebraicGeometry.Divisor.FreePart.BaseIdealQcqs
+public import MMP.AlgebraicGeometry.Divisor.FreePart.PullbackIdealAffine
+public import MMP.AlgebraicGeometry.Divisor.FreePart.CartierSheafSectionPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 public import MMP.AlgebraicGeometry.Intersection.QCartierCurveProjection
 
 /-!

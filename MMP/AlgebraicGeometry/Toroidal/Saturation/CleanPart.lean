@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_balanced
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Balanced
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
 public import MMP.AlgebraicGeometry.Resolution.MarkedIdeal.Basic
 
 /-!

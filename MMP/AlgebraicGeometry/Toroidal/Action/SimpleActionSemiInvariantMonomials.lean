@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_units
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_unit_cocycle
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_shrink
-import all MMP.Formalized.lem_tzn1_qt_cocycle
-import all MMP.Formalized.lem_tzn1_or_exact_criterion
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionUnitCocycle
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.UnitCocycle
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Shrink
+import all MMP.AlgebraicGeometry.DiagonalizableAction.CocycleCharacter
+import all MMP.AlgebraicGeometry.Toroidal.Exactification.ExactConeCriterion
 
 /-!
 # Semi-invariant monomials for a simple action

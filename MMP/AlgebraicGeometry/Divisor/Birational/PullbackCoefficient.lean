@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.lem_bpr_pullback_coefficient_strict_transform
-public import MMP.Formalized.lem_bpr_noncontracted_strict_transform
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackStrictTransform
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NoncontractedStrictTransform
 
 /-!
 # Coefficients of a pull-back at a prime divisor that is not contracted

@@ -8,7 +8,7 @@ public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Intersection.PullbackCurveDegree
 public import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 public import MMP.Combinatorics.WeightedGraph.ChainDeterminant
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Divisor.PrimeDivisorGenericPoint
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.Divisor.Negativity.NegativityLemma

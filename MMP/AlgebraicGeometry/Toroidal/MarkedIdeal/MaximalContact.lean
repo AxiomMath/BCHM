@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_mk_marked_ideal
-public import MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 
 /-!
 # Maximal contact for marked ideals on a log smooth scheme

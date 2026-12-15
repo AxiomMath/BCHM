@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_al_chart_dimension_rank
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
-public import MMP.Helpers.lem_tzn1_strict_smooth_chart
-public import MMP.Formalized.lem_tzn1_cb_blowup_chart
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_rank
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeDimensionRank
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothChartAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ToroidalChart
+import all MMP.AlgebraicGeometry.Toroidal.Chart.Rank
 
 /-!
 # Slices of a cobordant sequence have the original dimension

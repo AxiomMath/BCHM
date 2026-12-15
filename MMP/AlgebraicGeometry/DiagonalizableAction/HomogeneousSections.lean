@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_torus_action
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
 
 /-!
 # Graded pieces of a scheme with an action of a diagonalizable group

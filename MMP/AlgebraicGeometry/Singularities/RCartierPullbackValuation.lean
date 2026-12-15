@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 
 /-!

@@ -1,11 +1,11 @@
 module
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_principal
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_variety
-public import MMP.Formalized.lem_bpr_generic_fibre_noetherian
-public import MMP.Formalized.lem_bpr_generic_fibre_function_field
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricPrincipal
+public import MMP.AlgebraicGeometry.GenericFibre.ProjectiveVariety
+public import MMP.AlgebraicGeometry.GenericFibre.Noetherian
+public import MMP.AlgebraicGeometry.GenericFibre.FunctionField
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
-public import MMP.Formalized.lem_bpr_generic_fibre_dimension
+public import MMP.AlgebraicGeometry.GenericFibre.Dimension
 
 /-!
 # Canonical divisors restrict to the geometric generic fibre

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.lem_tzn1_submanifold_derivations_lift_local_surjective
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogDerivationsLiftPrincipalOpen
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
 
 /-!
 # The logarithmic order does not drop on restriction to a `B`-submanifold

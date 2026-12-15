@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_al_base_change_pullback
-public import MMP.Formalized.lem_tzn1_al_centre_descends
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_stage_iso
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_stable_ideal
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
-public import MMP.Formalized.lem_tzn1_cb_center_smooth_pullback
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-public import MMP.Formalized.lem_tzn1_al_descent_equal_through
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.ReducedPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TrivialTorusFactor
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.StageIso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.StableIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.EqualThrough
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.Basic
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!

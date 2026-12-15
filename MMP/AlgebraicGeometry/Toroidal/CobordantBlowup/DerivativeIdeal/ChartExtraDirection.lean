@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_cb_monomial_center_derivations_twisted_uniqueness
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Morphisms.Etale.TwistedDerivationUnramified
 
 /-!
 # Chart derivations of a chart with an extra monoid direction

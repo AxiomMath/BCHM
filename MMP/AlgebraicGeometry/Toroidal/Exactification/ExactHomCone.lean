@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_sharp_monoid
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_or_minkowski_weyl
-public import MMP.Formalized.lem_tzn1_toric_monoid_halfspaces
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.SharpMonoid
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.Analysis.Convex.Polyhedron.MinkowskiWeylCone
+public import MMP.Algebra.Monoid.ToricMonoidHalfspaces
 
 /-!
 # The cone of an exact homomorphism into a toric monoid

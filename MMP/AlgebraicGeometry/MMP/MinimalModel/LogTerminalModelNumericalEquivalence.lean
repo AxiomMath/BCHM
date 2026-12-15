@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_model_terminal_transfer
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModelNumericalTransfer
 
 /-!
 # Log terminal models of numerically equivalent pairs

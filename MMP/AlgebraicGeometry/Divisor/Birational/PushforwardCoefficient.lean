@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_birational_contraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 

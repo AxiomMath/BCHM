@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step_local_maps
-public import MMP.Formalized.lem_tzn1_qt_tower_invariant_charts
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepLocalMaps
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.InvariantCharts
 
 /-!
 # The glued quotient morphism to the relative `Proj`

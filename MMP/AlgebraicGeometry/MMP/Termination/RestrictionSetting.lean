@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.def_voc_weak_lc_model
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 
 /-!

@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_face_ideal
+public import MMP.AlgebraicGeometry.Toric.FaceIdeal
 
 /-!
 # The ideal of the face of a point is prime

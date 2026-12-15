@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.lem_bnv_agree_strict_transform
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearStrictTransform
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialIsoOfOpens
 
 /-!

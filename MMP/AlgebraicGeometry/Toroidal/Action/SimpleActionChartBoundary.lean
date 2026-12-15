@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_simple_chart_etale
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionChartEtale
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
 # The boundary of the equivariant map of a simple action

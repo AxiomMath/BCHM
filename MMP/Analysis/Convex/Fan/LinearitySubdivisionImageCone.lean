@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.lem_tsr_ak_image_cone
-public import MMP.Formalized.lem_tsr_linearity_subdivision_fan
-public import MMP.Formalized.lem_tsr_sub_face_generators
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
-public import MMP.Formalized.lem_tsr_cone_ray_generator
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionMap
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionIsFan
+public import MMP.Analysis.Convex.RationalCone.FaceGenerators
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
+public import MMP.Analysis.Convex.RationalCone.PrimitiveRayGenerator
 
 /-!
 # The image of a cone of a pulled-back linearity subdivision

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_smooth_cone_monoid
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.Analysis.Convex.RationalCone.HullBasisToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 
 /-!

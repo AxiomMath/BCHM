@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_iitaka_dimension
-public import MMP.Formalized.lem_iit_mathlib_trdeg_mono
-public import MMP.Formalized.lem_iit_ratio_field_monotone
-public import MMP.Formalized.lem_iit_sections_nonzero_add
+public import MMP.AlgebraicGeometry.Positivity.Big.IitakaDimension
+public import MMP.FieldTheory.Transcendental.TrdegTower
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.RatioFieldMonotone
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.SectionsNonzeroAdd
 
 /-!
 # The Iitaka dimension of a positive multiple

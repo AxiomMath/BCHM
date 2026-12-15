@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
 
 /-!
 # Base changes compose

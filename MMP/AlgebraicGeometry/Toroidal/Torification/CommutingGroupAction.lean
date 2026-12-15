@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_torific_ideal
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_categorical
-public import MMP.Formalized.lem_tzn1_qt_torific_ideal_automorphism
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_unique
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificIdeal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Categorical
+public import MMP.AlgebraicGeometry.Toroidal.Torification.IdealAutomorphismStable
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.LiftUnique
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 public import MMP.AlgebraicGeometry.Curves.NormalizationSmooth
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Resolution.Blowup.CoherentIdealBlowup
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Groups commuting with the torus act on the torific blow-up

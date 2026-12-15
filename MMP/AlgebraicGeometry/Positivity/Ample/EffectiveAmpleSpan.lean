@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_numerical_equivalence_over
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.Intersection.RelativePicardNumberFinite
-public import MMP.Formalized.lem_nak_effective_ample_avoiding
-public import MMP.Formalized.lem_bfm_stacks_ample_factor
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
+public import MMP.AlgebraicGeometry.Positivity.EffectiveAmpleAvoidingPoints
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierIntermediateBase
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PushforwardComparison
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel

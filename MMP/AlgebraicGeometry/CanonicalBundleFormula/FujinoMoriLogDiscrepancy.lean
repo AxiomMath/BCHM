@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_fm_model
-public import MMP.Formalized.def_cbf_vertical_minimum
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModel
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimum
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_cbf_vertical_minimum_effective
-import all MMP.Formalized.lem_cbf_fm_sections
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimumEffective
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriSections
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 import all MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints
 import all MMP.AlgebraicGeometry.MMP.Flip.FlipPreservesCanonical

@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_qt_slice_exists
-public import MMP.Helpers.lem_tzn1_qt_submanifold_branches
-public import MMP.Helpers.lem_tzn1_qt_submanifold_simple
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-public import MMP.Formalized.lem_tzn1_qt_slice_submanifold
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_qt_slice_torsor
-public import MMP.Formalized.lem_tzn1_qt_submanifold_branches
-import all MMP.Formalized.def_tzn1_qt_simple
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.Slice.SliceFunctions
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.BranchesAux
+public import MMP.AlgebraicGeometry.Toroidal.Action.StableSubmanifoldSimpleAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+public import MMP.AlgebraicGeometry.Toroidal.Slice.Submanifold
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.Slice.TorsorQuotient
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Branches
+import all MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
 
 /-!
 # The slice through a closed point of a torus action

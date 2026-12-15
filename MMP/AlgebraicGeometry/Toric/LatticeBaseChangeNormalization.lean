@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_lattice
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_lib_normalization_universal
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_monoid_generates
-public import MMP.Formalized.lem_tsr_saturation_dual
-public import MMP.Formalized.lem_tsr_saturation_normalization
-public import MMP.Formalized.lem_tsr_cone_dual_finite
-public import MMP.Formalized.lem_tsr_cone_duality
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.LinearAlgebra.LatticePairing
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Normalization.LocallyOfFiniteTypeField
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidGenerates
+public import MMP.Analysis.Convex.RationalCone.SaturationEqToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraIntegralClosure
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
+public import MMP.Analysis.Convex.RationalCone.Duality
 
 /-!
 # Normalized lattice base change of an affine toric variety

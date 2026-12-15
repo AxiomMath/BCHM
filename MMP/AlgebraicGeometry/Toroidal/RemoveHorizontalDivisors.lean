@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.lem_tsr_smooth_chart
-public import MMP.Formalized.lem_tsr_smooth_cone_monoid
-public import MMP.Formalized.lem_tsr_smooth_cone_ray_set
-public import MMP.Formalized.lem_tsr_smooth_cone_rays
-public import MMP.Formalized.lem_tsr_smooth_cone_is_cone
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
-public import MMP.Formalized.lem_tsr_toric_face_open
-public import MMP.Formalized.lem_tsr_ak_boundary_preimage
-public import MMP.Formalized.lem_tsr_ak_preimage_divisor
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_torus_complement
-public import MMP.Formalized.lem_tsr_cone_face_is_cone
-public import MMP.Formalized.lem_tsr_face_cone
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChart
+public import MMP.Analysis.Convex.RationalCone.HullBasisToricMonoid
+public import MMP.Analysis.Convex.RationalCone.HullBasisRays
+public import MMP.Analysis.Convex.RationalCone.HullBasisPrimitiveGenerators
+public import MMP.Analysis.Convex.RationalCone.HullBasisSalient
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryPreimage
+public import MMP.AlgebraicGeometry.Singularities.Snc.BoundaryPreimageDivisor
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
+public import MMP.Analysis.Convex.RationalCone.SupportingFace
+public import MMP.Analysis.Convex.RationalCone.ExposedFaceRationalPolyhedral
 
 /-!
 # Removing horizontal divisors

@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_cbf_discriminant_bad_locus_base_change
-public import MMP.Formalized.def_cbf_induced_fibration
-public import MMP.Formalized.lem_cbf_threshold_local
-public import MMP.Formalized.lem_cbf_threshold_set_crepant
-import all MMP.Formalized.lem_cbf_threshold_local_sub_lc_shrink
-import all MMP.Formalized.lem_cbf_threshold_local_witness_shrink
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
-import all MMP.Formalized.lem_cbf_induced_fibration_nu_generically_finite
-import all MMP.Formalized.lem_cbf_finite_base_change_sub_lc
-import all MMP.Formalized.lem_cbf_threshold_set_crepant
-import all MMP.Formalized.thm_cbf_canonical_bundle_formula_model
-import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.SmoothBaseChangeResolution
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibration
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Locality
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.CrepantInvariance
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverShrink
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.WitnessShrink
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationGenericallyFinite
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.CrepantInvariance
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModelExists
+import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 import MMP.AlgebraicGeometry.MMP.MinimalModel.NefWeakModelStep
 
 /-!

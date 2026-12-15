@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_divisor_over
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.SmoothProperDivisorOver
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancy
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Basic
-public import MMP.Formalized.lem_ami_relative_canonical_forms
+public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.TopFormDivisors
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PushforwardComparison
 public import MMP.AlgebraicGeometry.Divisor.PullbackExistence
 public import MMP.AlgebraicGeometry.Resolution.Surface.NegativeDefinite.LogDiscrepancyVector

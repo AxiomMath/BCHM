@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.lem_tsr_torus_complement
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Toric.Boundary.TorusComplement
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
 # Toroidal morphisms are smooth off the boundary

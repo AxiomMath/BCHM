@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_big_open
-public import MMP.Formalized.lem_nak_order_big_finite
-public import MMP.Formalized.lem_nak_order_convex
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOpen
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.BigFinite
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Convexity
 
 /-!
 # Continuity of the asymptotic order at a big divisor

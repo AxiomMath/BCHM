@@ -1,8 +1,8 @@
 module
 public import Mathlib.Algebra.Field.Defs
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-import all MMP.Formalized.lem_tzn1_cb_sequence_admissible_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.AdmissibleSmoothPullback
 
 /-!
 # The exceptional coordinate of a cobordant blow-up is a non-zero-divisor

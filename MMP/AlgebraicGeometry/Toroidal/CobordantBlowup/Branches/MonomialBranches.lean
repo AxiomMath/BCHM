@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_tzn1_cb_branches
-public import MMP.Formalized.lem_tzn1_cb_henselization_etale
-public import MMP.Formalized.lem_tzn1_cb_boundary_faces
-public import MMP.Formalized.lem_tzn1_cb_henselization_normal
-public import MMP.Formalized.lem_tzn1_cb_henselization_quotient
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.Defs
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijective
+public import MMP.AlgebraicGeometry.Toric.BoundaryPointFace
+public import MMP.RingTheory.Henselian.HenselizationNormalDomain
+public import MMP.RingTheory.Henselian.HenselizationQuotientResidueField
 public import MMP.AlgebraicGeometry.IdealSheafComap
 public import StacksFrontier.AlgebraicGeometry.Descent.EtaleLocal.Normal
 

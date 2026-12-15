@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_wpos_castelnuovo_mumford_regular
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.Regularity
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
-public import MMP.Formalized.lem_wpos_finite_generating_subspace
-public import MMP.Formalized.def_wpos_koszul_complex
-public import MMP.Formalized.lem_wpos_koszul_exact
-public import MMP.Formalized.lem_wpos_chase_vanishing
-public import MMP.Helpers.lem_wpos_mumford_step_vanishing
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.FiniteGeneratingSubspace
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.KoszulComplex
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.KoszulExact
+public import MMP.Algebra.Homology.FiniteResolutionDerivedVanishing
+public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.MumfordStepVanishingAux
 public import MMP.AlgebraicGeometry.Cohomology.ProperCoherentSections
 
 /-!

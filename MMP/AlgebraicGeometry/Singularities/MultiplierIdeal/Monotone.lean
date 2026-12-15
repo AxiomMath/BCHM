@@ -6,7 +6,7 @@ public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IndependentOfR
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PushforwardComparison
 public import MMP.AlgebraicGeometry.Divisor.PullbackExistence
-public import MMP.Formalized.lem_ami_log_resolution_subsupport
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.SmallerSupport
 
 /-!
 # Monotonicity of multiplier ideals

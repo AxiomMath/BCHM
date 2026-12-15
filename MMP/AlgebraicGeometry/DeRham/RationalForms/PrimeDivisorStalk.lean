@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_form_divisor
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.TopFormDivisor
 
 /-!
 # Top forms at the generic point of a prime divisor

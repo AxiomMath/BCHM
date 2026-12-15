@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.lem_tsr_tor_snc_product
-public import MMP.Formalized.lem_tsr_ws_prechart_criterion
-public import MMP.Formalized.lem_tsr_toric_product
-public import MMP.Formalized.lem_tsr_ws_cone_product
-public import MMP.Formalized.lem_tsr_lib_fibre_product_points
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPairProd
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrechartCriterion
+public import MMP.AlgebraicGeometry.Toric.Product
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Prod
+public import MMP.AlgebraicGeometry.Pullbacks.FiberPoints
 
 /-!
 # Products of weakly semistable morphisms

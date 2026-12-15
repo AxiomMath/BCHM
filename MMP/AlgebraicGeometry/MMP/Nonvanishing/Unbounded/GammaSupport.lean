@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bnv_unbounded_r_support
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.RSupport
 
 /-!
 # Support of the divisors `Γ_t` of an unbounded datum

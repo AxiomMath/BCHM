@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_mk_support
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
 
 /-!
 # Taylor pairs

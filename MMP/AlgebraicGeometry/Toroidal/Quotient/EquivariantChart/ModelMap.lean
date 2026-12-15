@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_qt_chart_neighbourhood
-public import MMP.Formalized.def_tzn1_qt_grading
-import all MMP.Formalized.lem_tzn1_qt_finite_grading
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Neighbourhood
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+import all MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
 
 /-!
 # An equivariant map to the model

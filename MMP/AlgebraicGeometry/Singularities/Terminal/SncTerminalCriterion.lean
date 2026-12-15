@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_voc_terminal
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
 public import MMP.AlgebraicGeometry.Singularities.SncLogDiscrepancyFormula
 
 /-!

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_scaling_centre_projective
-public import MMP.Formalized.lem_bcv_scaling_step_discrepancy_strict
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreExistsProper
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepDiscrepancyStrict
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelComparison
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.DivisorOfFunctionFieldTransport

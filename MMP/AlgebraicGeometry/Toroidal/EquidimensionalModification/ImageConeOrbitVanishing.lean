@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.def_tsr_orbit_ideal
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
 
 /-!
 # The coordinates of the image cone vanish on the closed orbit

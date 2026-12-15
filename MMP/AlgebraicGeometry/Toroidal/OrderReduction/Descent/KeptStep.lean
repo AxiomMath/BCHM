@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_centre
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_blowup_exists
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_al_vertex_pullback
-public import MMP.Formalized.lem_tzn1_cb_torus_lifts
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.KeptCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Exists
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.VertexPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TorusActionLift
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
 
 /-!
 # Extending a sequence and its reduced pullback by a kept step

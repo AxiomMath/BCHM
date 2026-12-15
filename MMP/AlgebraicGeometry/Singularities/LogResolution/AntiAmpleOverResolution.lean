@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
-public import MMP.Formalized.lem_bpr_principalization_antiample
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.PrincipalizationAntiAmple
 public import MMP.AlgebraicGeometry.Divisor.Negativity.FibreSupport
 public import MMP.AlgebraicGeometry.Morphisms.ProjectiveFieldExtension
 

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.lem_bcv_scaling_line_bundle_divisor
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PulledBackSheafDivisor
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBaseTwist
 
 /-!

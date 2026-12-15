@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_a
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_stable_base_locus
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfPlFlips
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableBaseLocus
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.Snc.Basic
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.lem_bsl_smooth
-public import MMP.Formalized.lem_bsl_contract
-public import MMP.Formalized.lem_bcv_model_klt_dlt
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.NeutralModelLogSmooth
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.NeutralModelLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Dlt.KltDlt
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
 public import MMP.AlgebraicGeometry.Positivity.BoundaryLinearity
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion
 

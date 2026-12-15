@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_replace
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Formalized.lem_tzn1_al_general_stage
-public import MMP.Formalized.prop_tzn1_al_general_case_iso_invariants
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_al_slices_exist
-import all MMP.Formalized.lem_tzn1_al_order_reduction_descends
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Replace
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.IsoInvariants
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.OrderReduction
 
 /-!
 # The numbers of the general construction decrease

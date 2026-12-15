@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.def_bqp_thm_e
-public import MMP.Formalized.lem_bsl_special_one
-public import MMP.Formalized.lem_bsl_iso_near_compose
-public import MMP.Formalized.lem_bsl_iso_near_union
-public import MMP.Formalized.lem_bsl_iso_near_transform
-public import MMP.Formalized.lem_bsl_stacks_normalization_factor
-public import MMP.Formalized.lem_bsl_stacks_relative_ample_factor
-public import MMP.Formalized.lem_bqp_stacks_normalization
-public import MMP.Formalized.lem_bfm_stacks_very_ample
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.FinitenessOfModels
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.SpecialFinitenessOneComponent
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.IsIsoNearComp
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.IsIsoNearUnion
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.IsIsoNearStrictTransform
+public import MMP.AlgebraicGeometry.Normalization.DominantFactorsThroughNormalization
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOfComp
+public import MMP.AlgebraicGeometry.Normalization.NormalizationOfVariety
+public import MMP.AlgebraicGeometry.Positivity.Ample.VeryAmpleIsAmple
 public import MMP.AlgebraicGeometry.Divisor.VeryAmpleSections
 
 /-!

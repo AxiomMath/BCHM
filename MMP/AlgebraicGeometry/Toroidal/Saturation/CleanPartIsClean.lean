@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_balanced
-public import MMP.Formalized.def_tzn1_or_clean
-public import MMP.Formalized.def_tzn1_or_clean_part
-public import MMP.Formalized.lem_tzn1_or_commute
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Balanced
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Clean
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealInvertibleMonomial
 
 /-!
 # The clean part of a balanced ideal sheaf is clean

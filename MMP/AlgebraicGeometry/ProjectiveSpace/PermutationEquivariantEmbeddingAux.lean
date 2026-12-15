@@ -4,8 +4,8 @@ public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 public import MMP.AlgebraicGeometry.ProjectiveSpace.ProjComparison
-public import MMP.Helpers.lem_tzn1_lg_equivariant_embedding_segre
-public import MMP.Helpers.lem_tzn1_lg_equivariant_embedding_segre_permutation
+public import MMP.AlgebraicGeometry.ProjectiveSpace.SegreAux
+public import MMP.AlgebraicGeometry.ProjectiveSpace.SegrePermutationAux
 
 /-!
 Helpers of card `lem_tzn1_lg_equivariant_embedding_projective`, copied by the card engine from its accepted proof file.

@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_semiample
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.lem_bcv_ample_numerical_invariance
-public import MMP.Formalized.lem_bcv_big_to_ample
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bfd_klt_smaller_boundary
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.thm_bcv_base_point_free
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleNumericalInvariance
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmple
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Singularities.KltSmallerBoundary
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.KltRealSemiample
 public import MMP.AlgebraicGeometry.MMP.Flip.FlippedCurveDiscrepancy
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOperations

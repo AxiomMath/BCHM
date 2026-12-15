@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_locus
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_stable
-import all MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_stable
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.ChartsOverAffineOpen
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.ChartsStable
+import all MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.ChartsStable
 
 /-!
 # Overlaps of the charts of the normalized blow-up

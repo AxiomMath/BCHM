@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary
 
 /-!

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_or_log_order
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
 
 /-!
 # Upper semicontinuity of the logarithmic order

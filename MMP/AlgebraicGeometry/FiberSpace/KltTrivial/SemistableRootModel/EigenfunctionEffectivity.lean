@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_msp_model_root
-public import MMP.Formalized.def_msp_model_relative_canonical
-public import MMP.Formalized.def_msp_vertical
-public import MMP.Formalized.lem_msp_horizontal_boundary
-public import MMP.Formalized.lem_msp_model_adjunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RootFunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
-public import MMP.Helpers.lem_voc_sections_non_positive
-import all MMP.Formalized.lem_msp_horizontal_boundary
-import all MMP.Formalized.lem_msp_model_adjunction
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
 
 /-!
 # Eigenfunctions of a semistable root model effective along horizontal divisors

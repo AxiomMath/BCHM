@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 
 /-!
 # The order of an effective divisor along a divisor over a variety is nonnegative

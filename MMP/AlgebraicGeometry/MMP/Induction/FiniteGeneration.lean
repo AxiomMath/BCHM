@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_bqp_rational_hull
-public import MMP.Formalized.def_bqp_relative_fixed_divisor
-public import MMP.Formalized.def_voc_finitely_generated
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_stable_fixed_divisor
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.SmallestRationalAffineHull
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.FixedDivisorOver
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.FiniteType
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableFixedDivisor
 
 /-!
 # Finite generation in a given dimension

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_ws_pushout_monoid
-public import MMP.Formalized.lem_tsr_ws_height_shift
-public import MMP.Formalized.lem_tsr_ws_monoid_height
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutMonoid
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.HeightAdd
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.ToricMonoidHeight
 
 /-!
 # Membership in the pushout monoid in terms of heights

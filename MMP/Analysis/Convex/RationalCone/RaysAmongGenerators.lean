@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.lem_tsr_sub_face_generators
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.RationalCone.FaceGenerators
 
 /-!
 # The rays of a cone lie among its generators

@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.prop_wpos_kollar_global_generation
-public import MMP.Formalized.lem_msp_power_generation_resolution
-public import MMP.Formalized.lem_msp_power_generation_twisted_sections
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.Vanishing.KollarGlobalGeneration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.ResolutionPushforward
+public import MMP.AlgebraicGeometry.Divisor.CartierTwistedSections
 
 /-!
 # Kollár's theorem on the fibre power of a semistable root model

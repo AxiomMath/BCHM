@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Flip.Defs
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 

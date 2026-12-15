@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_resolution_functor
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # The blow-ups of a resolution functor are projective

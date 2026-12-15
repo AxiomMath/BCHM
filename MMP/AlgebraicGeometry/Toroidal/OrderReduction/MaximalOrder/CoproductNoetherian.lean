@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_cover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductCover
 
 /-!
 # Noetherianity of the coproduct of a maximal contact datum

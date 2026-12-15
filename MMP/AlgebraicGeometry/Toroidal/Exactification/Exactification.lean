@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_or_exact_point
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.lem_tzn1_or_fm_projection
-public import MMP.Formalized.lem_tzn1_base_change_chart
-public import MMP.Formalized.lem_tzn1_or_exact_criterion
-public import MMP.Formalized.lem_tzn1_or_resolve_closed
-public import MMP.Formalized.lem_tzn1_or_flatten_labelling
-public import MMP.Formalized.lem_tzn1_or_flatten_cones
-public import MMP.Formalized.lem_tzn1_or_flatten_zonotope
-public import MMP.Formalized.lem_tzn1_or_flatten_divisibility
-public import MMP.Formalized.lem_tzn1_or_flatten_valuation
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactAtPoint
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.Analysis.Convex.Polyhedron.FourierMotzkin
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Chart
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.ExactConeCriterion
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.BaseModificationPrincipalization
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLabelling
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.FiniteChartCones
+public import MMP.Analysis.Convex.Polyhedron.ZonotopeNormalCones
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.InvertibleMonomialDivisibility
+public import MMP.AlgebraicGeometry.Toroidal.Exactification.DominatingValuation
 
 /-!
 # Exactification of all charts by a base modification

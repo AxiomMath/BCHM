@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_iitaka_dimension
-public import MMP.Formalized.def_voc_section_ring
+public import MMP.AlgebraicGeometry.Positivity.Big.IitakaDimension
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.SectionRing
 public import MMP.AlgebraicGeometry.Positivity.AmpleCartierMultiples
 
 /-!

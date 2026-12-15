@@ -2,7 +2,7 @@ module
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.WellDefined
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IndependentOfResolution
 public import MMP.AlgebraicGeometry.Divisor.SmoothRDivisors
-public import MMP.Formalized.lem_ami_log_resolution_subsupport
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.SmallerSupport
 public import MMP.AlgebraicGeometry.Divisor.PullbackOrder
 
 /-!

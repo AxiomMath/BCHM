@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_mk_log_order_product
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.LogOrderMul
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
 
 /-!
 # The logarithmic order of a power of an ideal sheaf

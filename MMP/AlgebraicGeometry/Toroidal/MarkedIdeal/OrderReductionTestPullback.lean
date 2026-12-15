@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_mk_functorial
-public import MMP.Formalized.lem_tzn1_mk_functorial_support
-public import MMP.Formalized.def_tzn1_mk_order_reduction
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.AdmissibleTestPullback
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.SupportTestPullback
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReduction
 
 /-!
 # Order reductions pull back along test morphisms

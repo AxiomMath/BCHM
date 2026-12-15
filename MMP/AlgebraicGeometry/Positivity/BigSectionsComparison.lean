@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
@@ -9,7 +9,7 @@ public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafCoherent
 public import MMP.AlgebraicGeometry.Positivity.RelativeNefBigSurface
 public import MMP.AlgebraicGeometry.Divisor.PushforwardDivisorialSheafIso
 public import MMP.AlgebraicGeometry.Morphisms.OpenSubschemeFunctionField
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Comparison of bigness through sections

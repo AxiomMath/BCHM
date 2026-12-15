@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_qt_coarse_model_image
-public import MMP.Formalized.lem_tzn1_qt_generic_untouched
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
-public import MMP.Formalized.lem_tzn1_qt_untouched_product
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Image
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.GenericUntouched
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.UntouchedTorusBundle
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
 
 /-!
 # The log smooth coarse model is birational onto its image

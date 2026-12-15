@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_order_function
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.Analysis.Convex.Fan.OrderFunction
 
 /-!
 # The linearity subdivision of a cone

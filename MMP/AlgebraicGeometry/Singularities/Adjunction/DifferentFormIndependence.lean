@@ -1,16 +1,16 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.lem_bpr_form_change_r_cartier
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.lem_bpr_crepant_boundary_independent
-public import MMP.Formalized.lem_bpr_crepant_boundary_strict_transform
-public import MMP.Formalized.lem_bpr_different_pullback_form
-public import MMP.Formalized.lem_bpr_different_smooth
-public import MMP.Formalized.lem_bpr_residue_pole_order
-public import MMP.Formalized.lem_bpr_residue_pullback
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_strict_transform_local
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormChangeRCartier
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.FormIndependence
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.StrictTransform
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentPullbackForm
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentSmooth
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoleOrder
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePullback
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformLocalRing
 public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Conductor.ExceptionalFamilyTriviality
 public import MMP.AlgebraicGeometry.Resolution.Principalization.ResolutionPrincipalization

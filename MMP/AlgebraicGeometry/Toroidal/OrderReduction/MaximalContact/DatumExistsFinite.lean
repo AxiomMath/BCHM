@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_contact_datum
-public import MMP.Formalized.lem_tzn1_al_contact_datum_exists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.Datum
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.DatumExists
 
 /-!
 # Finite maximal contact data on quasi-compact schemes

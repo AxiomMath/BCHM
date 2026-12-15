@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.lem_bpr_generic_fibre_local_rings
+public import MMP.AlgebraicGeometry.GenericFibre.LocalRings
 
 /-!
 # The generic fibre of a morphism from a normal scheme is normal

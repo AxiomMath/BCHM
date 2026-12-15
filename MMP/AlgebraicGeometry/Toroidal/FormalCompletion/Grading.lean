@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_or_graded_model
+public import MMP.AlgebraicGeometry.Toroidal.FormalCompletion.GradedLocalModel
 
 /-!
 # The formal grading of the completed graded local model

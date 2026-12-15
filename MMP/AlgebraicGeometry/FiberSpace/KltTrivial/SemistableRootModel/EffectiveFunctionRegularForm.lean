@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_msp_model_relative_canonical
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
 public import MMP.AlgebraicGeometry.Singularities.Basic
-public import MMP.Formalized.lem_tzn2_weakly_semistable_smooth_open
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.SmoothOffDivisor
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
 public import MMP.AlgebraicGeometry.Positivity.RelativeBigDecomposition
 public import MMP.AlgebraicGeometry.Positivity.RelativeNefBigSurface
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.RingTheory.LocalRing.ResidueField.IntegralSeparable
-import all MMP.Formalized.lem_tsr_tor_form_divisor_canonical
-import all MMP.Formalized.lem_msp_horizontal_boundary
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
+import all MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfFormIsCanonical
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
 
 /-!
 # The top form attached to an effective function on a semistable root model is regular

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_lib_blowup_basic
-public import MMP.Formalized.lem_tsr_res2_br_centre_nonzero
+public import MMP.AlgebraicGeometry.Resolution.Blowup.VarietyBasic
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.CentreNonzero
 
 /-!
 # The schemes of the resolution of a variety are varieties

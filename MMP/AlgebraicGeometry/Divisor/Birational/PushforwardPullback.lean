@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 
 /-!
 # Push-forward of a pull-back through a common resolution

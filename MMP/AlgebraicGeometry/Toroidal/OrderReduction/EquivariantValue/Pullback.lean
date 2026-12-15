@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_sequence_base_change
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_al_equivariant_value
-public import MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_value_defined
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_two_routes
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_chart_smooth
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_chart_base_change
-public import MMP.Formalized.lem_tzn1_al_slices_exist
-import all MMP.Formalized.lem_tzn1_al_equivariant_value
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_equivariant_pullback_two_routes
-import all MMP.Formalized.lem_tzn1_al_slices_exist
-import all MMP.Formalized.lem_tzn1_cb_sequence_base_change
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackValueDefined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackTwoRoutes
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackChartSmooth
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackChartBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackTwoRoutes
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Sequence
 
 /-!
 # Equivariant values pull back along equivariant test morphisms

@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
 
 /-!
 # Flatness at a point along a source flat at that point

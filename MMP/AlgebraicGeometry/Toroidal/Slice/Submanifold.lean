@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.def_tzn1_log_derivations
-public import MMP.Formalized.lem_tzn1_qt_stable_homogeneous
-public import MMP.Formalized.lem_tzn1_parameters_criterion_several
-import all MMP.Formalized.def_tzn1_submanifold
-import all MMP.Formalized.lem_tzn1_qt_torific_free
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_base_change
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_existence
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.StableIdealHomogeneous
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeParametersJacobianCriterion
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealTrivialFreeLocus
+import all MMP.AlgebraicGeometry.Morphisms.DerivationBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartCoordWeight
 
 /-!
 # Slices of torus actions are submanifolds

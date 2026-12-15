@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-import all MMP.Formalized.lem_tzn1_base_chart_exists
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+import all MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExists
 
 /-!
 # Restricting a base chart to its vanishing coordinates

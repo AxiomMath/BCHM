@@ -1,7 +1,7 @@
 module
 public import MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
-public import MMP.Formalized.lem_bpr_generic_fibre_principal
-public import MMP.Formalized.lem_nak_pullback_principal
+public import MMP.AlgebraicGeometry.GenericFibre.Principal
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
 
 /-!
 # Global sections on the generic fibre

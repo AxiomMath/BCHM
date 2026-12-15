@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bmn_proj_ltm
-public import MMP.Formalized.thm_bmn_all_dimensions
-public import MMP.Formalized.thm_bqp_klt_compactification
-public import MMP.Formalized.lem_bqp_restrict_ltm
-public import MMP.Formalized.lem_bqp_restrict_big
-public import MMP.Formalized.lem_bqp_restrict_pseff
-public import MMP.Formalized.lem_bmn_normal_base_big
-public import MMP.Formalized.lem_bsl_stacks_relative_ample_factor
-public import MMP.Formalized.lem_bcv_poly_big_comparison
-public import MMP.Helpers.lem_voc_sections_non_positive
-public import MMP.Helpers.thm_bqp_klt_compactification
-import all MMP.Formalized.lem_bqp_affine_birational_model
-import all MMP.Formalized.lem_bcv_model_semiample_contraction
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.LogTerminalModelProjectiveBase
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.Existence.TheoremsAToFAllDimensions
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExists
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogTerminalModelRestrictOpen
+public import MMP.AlgebraicGeometry.Positivity.BigRestrictOpenBase
+public import MMP.AlgebraicGeometry.Positivity.PseffRestrictOpenBase
+public import MMP.AlgebraicGeometry.Positivity.Big.FiniteBaseModification
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOfComp
+public import MMP.AlgebraicGeometry.Positivity.BigSectionsComparison
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
+import all MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogTerminalModelAffineBase
+import all MMP.AlgebraicGeometry.MMP.Contraction.SemiampleContraction
 
 /-!
 # Log terminal models over a normal quasi-projective base

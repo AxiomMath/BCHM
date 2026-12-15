@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_model_boundary
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.def_msp_vertical
-public import MMP.Formalized.lem_msp_model_adjunction
-public import MMP.Formalized.lem_msp_model_dominant
-public import MMP.Formalized.lem_msp_root_field_is_field
-public import MMP.Formalized.lem_msp_root_cover_finite
-public import MMP.Formalized.lem_cbf_induced_klt_trivial
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.CrepantBoundary
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.DominatesTotalSpace
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.RootFieldIsField
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Finite
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
-import all MMP.Formalized.lem_cbf_induced_klt_trivial
-import all MMP.Formalized.lem_msp_model_adjunction
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Adjunction
 
 /-!
 # The horizontal part of the boundary of a semistable root model

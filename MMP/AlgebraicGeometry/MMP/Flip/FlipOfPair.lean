@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_flipping_contraction
+public import MMP.AlgebraicGeometry.MMP.Flip.FlippingContraction
 
 /-!
 # Flips of flipping contractions

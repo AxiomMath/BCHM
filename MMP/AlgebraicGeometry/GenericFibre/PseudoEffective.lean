@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_ample
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_big
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_variety
-public import MMP.Formalized.lem_bfd_big_ample_plus_effective_absolute
-public import MMP.Formalized.lem_bfd_ample_plus_effective_big_absolute
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricAmple
+public import MMP.AlgebraicGeometry.GenericFibre.Big
+public import MMP.AlgebraicGeometry.GenericFibre.ProjectiveVariety
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffectiveAbsolute
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigAbsolute
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 

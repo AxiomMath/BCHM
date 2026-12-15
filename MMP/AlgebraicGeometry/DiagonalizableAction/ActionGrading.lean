@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
 
 /-!
 # Actions of diagonalizable groups on affine schemes are gradings

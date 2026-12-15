@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_base_change
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
 
 /-!
 # Test morphisms

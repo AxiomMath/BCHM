@@ -1,9 +1,9 @@
 module
 
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.lem_bpr_generic_fibre_cartier_sheaf
-public import MMP.Formalized.lem_bpr_generic_fibre_principal
-public import MMP.Formalized.lem_bfd_trivial_cartier_principal
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.GenericFibre.CartierSheaf
+public import MMP.AlgebraicGeometry.GenericFibre.Principal
+public import MMP.AlgebraicGeometry.Divisor.TrivialSheafPrincipal
 public import MMP.AlgebraicGeometry.Modules.InvertibleSubsingleton
 
 /-!

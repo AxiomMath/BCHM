@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.lem_tzn1_or_etale_snc
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.SncDivisorPreimage
 
 /-!
 # Étale neighbourhoods of an SNC base

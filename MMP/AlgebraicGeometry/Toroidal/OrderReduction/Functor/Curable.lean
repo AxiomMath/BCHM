@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.def_tzn1_relative_log_dimension
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.RelativeLogDimension
 
 /-!
 # Curable order reduction functors

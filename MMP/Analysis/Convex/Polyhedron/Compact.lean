@@ -3,7 +3,7 @@ public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.Analysis.Convex.Hull
 public import Mathlib.Analysis.Normed.Order.Lattice
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_rational_polyhedron
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalPolytope
 
 /-!
 # Closed conditions cut compact subsets of a polytope of divisors

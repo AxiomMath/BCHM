@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_torific_ideal
-public import MMP.Formalized.lem_tzn1_qt_orbits_closed
-public import MMP.Formalized.lem_tzn1_qt_semi_invariant_unit
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificIdeal
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ClosedOrbits
+public import MMP.AlgebraicGeometry.DiagonalizableAction.SemiInvariantUnit
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 public import MMP.AlgebraicGeometry.Morphisms.VarietyFibreDimension
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # The torific ideal is trivial where the action is free

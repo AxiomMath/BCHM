@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 
 /-!
 # Stable ideals are homogeneous

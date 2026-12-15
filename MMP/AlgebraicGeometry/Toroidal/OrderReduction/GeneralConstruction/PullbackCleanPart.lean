@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_clean_part
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_monomial
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.CleanPart
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.MonomialSaturation
 public import MMP.AlgebraicGeometry.Resolution.DivisorTupleRestrictionLift
 
 /-!

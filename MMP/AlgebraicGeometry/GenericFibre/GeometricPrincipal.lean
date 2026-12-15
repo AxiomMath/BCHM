@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.lem_bfd_field_extension_orders
-public import MMP.Formalized.lem_bpr_generic_fibre_principal
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.Geometrically.BaseFieldExtensionOrders
+public import MMP.AlgebraicGeometry.GenericFibre.Principal
 
 /-!
 # Principal divisors restrict to principal divisors on the geometric generic fibre

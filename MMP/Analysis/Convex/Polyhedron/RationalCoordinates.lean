@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_rational_affine_subspace_euclidean
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineSubspace
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 public import Mathlib.NumberTheory.NumberField.Basic

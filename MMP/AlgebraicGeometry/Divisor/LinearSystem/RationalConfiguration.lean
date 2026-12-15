@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_sup_norm
-public import MMP.Formalized.lem_voc_rational_solutions
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.SupNorm
+public import MMP.LinearAlgebra.Matrix.RationalApproximation
 public import MMP.AlgebraicGeometry.Divisor.Principal
 
 /-!

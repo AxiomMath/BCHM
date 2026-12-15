@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bfm_f_datum
-public import MMP.Formalized.lem_bfm_ltm_exists
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FiniteGenerationDatum
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LogTerminalModelExistence
 
 /-!
 # Log terminal models for finite generation data

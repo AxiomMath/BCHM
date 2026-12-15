@@ -3,7 +3,7 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
 Helpers of card `lem_tsr_kawamata_cover_local_model`, copied by the card engine from its accepted proof file.

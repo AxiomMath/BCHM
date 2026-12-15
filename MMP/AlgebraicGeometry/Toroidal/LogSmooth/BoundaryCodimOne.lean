@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_model_boundary_codim_one
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.BoundaryCodimOne
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
 
 /-!
 # The boundary of a log smooth scheme is a divisor

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.lem_tsr_cone_rays_finite
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.Analysis.Convex.RationalCone.FiniteRays
 
 /-!
 # The toric boundary is the union of the toric divisors

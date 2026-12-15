@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.lem_bpr_strict_transform_local
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformLocalRing
 
 /-!
 # Pull-backs keep their coefficients at strict transforms

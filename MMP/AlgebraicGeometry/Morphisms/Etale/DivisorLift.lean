@@ -4,8 +4,8 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Valuation
 public import MMP.AlgebraicGeometry.MMP.Abundance.Basic
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
-public import MMP.Formalized.lem_tsr_lib_etale_open
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
+public import MMP.AlgebraicGeometry.Morphisms.Flat.IsOpenMap
 
 /-!
 # Lifting divisors over a variety along étale morphisms

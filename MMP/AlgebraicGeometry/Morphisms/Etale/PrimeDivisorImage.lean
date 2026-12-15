@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
 public import MMP.AlgebraicGeometry.Divisor.Principal
 
 /-!

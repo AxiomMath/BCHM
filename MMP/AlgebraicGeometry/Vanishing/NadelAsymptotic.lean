@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_ami_asymptotic_computed_by_divisor
-public import MMP.Formalized.lem_bcv_ample_numerical_invariance
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-import all MMP.Formalized.lem_ami_nadel_divisor
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.ComputedByDivisor
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleNumericalInvariance
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+import all MMP.AlgebraicGeometry.Vanishing.NadelRealDivisor
 
 /-!
 # Nadel vanishing for asymptotic multiplier ideals

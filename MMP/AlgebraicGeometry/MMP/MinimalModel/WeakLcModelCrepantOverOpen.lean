@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bqp_exceptional_contracted
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelContractsPositiveDiscrepancy
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Morphisms.Birational.TwoOutOfThree
 

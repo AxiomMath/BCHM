@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_mk_derivative_maximal_order
-public import MMP.Formalized.lem_tzn1_mk_maximal_order_criterion
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
-public import MMP.Formalized.lem_tzn1_parameter_criterion
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
-import all MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.DerivativeMaximalOrder
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrderCriterion
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeParameterCriterion
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 
 /-!
 # Maximal contacts exist locally

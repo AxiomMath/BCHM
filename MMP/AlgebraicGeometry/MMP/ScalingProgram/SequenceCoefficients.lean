@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_bcv_scaling_sequence_transform
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
-public import MMP.Formalized.lem_bcv_scaling_step_birational_contraction
-public import MMP.Formalized.lem_bcv_scaling_step_prime_divisors
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceTransform
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepBirationalContraction
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPrimeDivisors
 
 /-!
 # Coefficients of transforms along a sequence of steps of the minimal model program

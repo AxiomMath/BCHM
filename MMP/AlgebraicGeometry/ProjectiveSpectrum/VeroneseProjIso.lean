@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.ProjectiveSpace.NoetherNormalization
-public import MMP.Formalized.lem_tzn1_qt_proj_projective_veronese_natural
+public import MMP.AlgebraicGeometry.ProjectiveSpectrum.VeroneseProjIsoNatural
 public import StacksFrontier.AlgebraicGeometry.Blowup.ProjBaseChangeGlobal
 public import StacksFrontier.AlgebraicGeometry.RelativeProj.Charts.Descent
 public import StacksFrontier.AlgebraicGeometry.RelativeProjSituation.SectionRingBaseChange

@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 
 /-!
 # Base modifications of SNC bases

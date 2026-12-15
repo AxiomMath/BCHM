@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Helpers.lem_tzn1_base_change_composite
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.CompositeAux
 
 /-!
 # Base change commutes with smooth pullback

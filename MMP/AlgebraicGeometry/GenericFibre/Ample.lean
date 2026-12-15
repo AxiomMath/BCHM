@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_divisor_restriction
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 public import MMP.AlgebraicGeometry.FiberSpace.NumericallyTrivialDescent
@@ -9,7 +9,7 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.AlgClosed.Continuation
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 public import MMP.AlgebraicGeometry.Positivity.Kleiman.RelativeCartier
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
 
 /-!
 # Relatively ample divisors restrict to ample divisors on the generic fibre

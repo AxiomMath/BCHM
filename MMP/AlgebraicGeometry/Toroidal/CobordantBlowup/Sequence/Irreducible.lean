@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
-public import MMP.Formalized.def_tzn1_cb_vertex
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesVertexIdeal
 
 /-!
 # Cobordant sequences off their centres are irreducible

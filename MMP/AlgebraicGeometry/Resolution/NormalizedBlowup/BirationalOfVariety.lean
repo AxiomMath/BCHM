@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_normalized_blowup
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
-public import MMP.Formalized.lem_tsr_blow_birational
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Birational
 
 /-!
 # The normalized blow-up of a variety is a birational morphism

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.lem_tsr_cone_monoid_face
-public import MMP.Formalized.lem_tsr_toric_face_open
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidFace
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
 
 /-!
 # Points of affine toric varieties and closed torus orbits

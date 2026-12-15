@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_orbit_projection
+public import MMP.RingTheory.MonoidAlgebra.OrbitProjection
 
 /-!
 # The projection onto a face is a ring homomorphism

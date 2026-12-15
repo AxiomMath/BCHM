@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bcv_rational_affine_subspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
 public import Mathlib.Algebra.Order.Archimedean.Real.Hom
 public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 

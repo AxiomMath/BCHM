@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FiniteGeneration
-public import MMP.Formalized.lem_bqp_affine_birational_model
-public import MMP.Formalized.lem_bfd_uniform_cartier_index
-public import MMP.Formalized.lem_voc_section_algebra_non_positive
-public import MMP.Formalized.def_voc_section_algebra
-public import MMP.Helpers.lem_voc_section_algebra_non_positive
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogTerminalModelAffineBase
+public import MMP.AlgebraicGeometry.Divisor.UniformCartierIndex
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebra
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.RelativeSectionAlgebra
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebraAux
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 

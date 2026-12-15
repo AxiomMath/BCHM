@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_cbf_finite_pullback
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FormalSumPullback
 
 /-!
 # The vertical minimum of a `ℚ`-divisor

@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_snc_ideal
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdeal
 
 /-!
 # Invariance of the normal crossing ideal under automorphisms

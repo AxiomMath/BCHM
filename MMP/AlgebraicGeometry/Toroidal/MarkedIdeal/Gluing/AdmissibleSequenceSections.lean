@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
-public import MMP.Formalized.def_tzn1_mk_taylor_pair
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.lem_tzn1_mk_gluing_centres
-public import MMP.Formalized.lem_tzn1_mk_gluing_lift
-public import MMP.Formalized.lem_tzn1_cb_derivation_extension
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Formalized.lem_tzn1_cb_exceptional
-import all MMP.Formalized.lem_tzn1_cb_derivation_extension
-import all MMP.Formalized.lem_tzn1_mk_gluing_lift
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TaylorPair
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.LiftCobordantBlowup
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivationTransform
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalDivisibility
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivationTransform
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Gluing.LiftCobordantBlowup
 
 /-!
 # Taylor pairs and the centres of an admissible sequence

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_relative_parameters
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-import all MMP.Formalized.def_tzn1_relative_parameters
+public import MMP.AlgebraicGeometry.Toroidal.RelativeParameters
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+import all MMP.AlgebraicGeometry.Toroidal.RelativeParameters
 
 /-!
 # Relative parameters have a logarithmic Jacobian of full rank

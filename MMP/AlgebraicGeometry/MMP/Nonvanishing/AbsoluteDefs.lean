@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.def_voc_relatively_pseff
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 
 /-!

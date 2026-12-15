@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_rees_algebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.AdmissibleCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebra
 public import MMP.AlgebraicGeometry.Resolution.MarkedIdeal.Basic
 
 /-!

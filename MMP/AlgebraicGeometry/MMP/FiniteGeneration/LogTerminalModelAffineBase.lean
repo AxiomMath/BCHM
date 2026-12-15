@@ -1,32 +1,32 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_rational_hull
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.SmallestRationalAffineHull
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FiniteGeneration
 public import MMP.AlgebraicGeometry.MMP.Fourfold.ElementaryAlgebra
 public import MMP.AlgebraicGeometry.MMP.BasepointFree.UniformRelativeFreeness
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.RealKltCompactification
 public import MMP.AlgebraicGeometry.Singularities.RealKltPolytope
-public import MMP.Helpers.thm_bqp_klt_compactification
-public import MMP.Formalized.thm_bqp_klt_compactification_qfactorial
-public import MMP.Formalized.lem_bqp_restrict_ltm
-public import MMP.Formalized.lem_bqp_big_over_birational
-public import MMP.Formalized.lem_bqp_effective_over_birational
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.lem_bqp_zero_big_over_birational
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.def_bqp_closure
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
+public import MMP.AlgebraicGeometry.MMP.Compactification.QFactorialKltCompactification
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogTerminalModelRestrictOpen
+public import MMP.AlgebraicGeometry.Positivity.BigOverBirational
+public import MMP.AlgebraicGeometry.Positivity.EffectiveOverBirational
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.Positivity.ZeroBigOverBirational
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.Compactification.DivisorClosure
 import MMP.AlgebraicGeometry.SpreadingOut.CartesianFibres
-import MMP.Formalized.lem_bfd_stacks_projective_composition
+import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapComp
-import MMP.Formalized.lem_bcv_poly_pushforward_prime
-import MMP.Formalized.def_voc_birational_contraction
+import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPrimeDivisor
+import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
 import MMP.AlgebraicGeometry.Positivity.SemiampleDescent
 import MMP.AlgebraicGeometry.MMP.Threefold.DiscrepancyComparison
 import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
@@ -37,8 +37,8 @@ import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.LinEquiv
 import MMP.AlgebraicGeometry.Singularities.DivisorOverValuationIso
 import MMP.AlgebraicGeometry.Singularities.LocalGenerator
-import MMP.Formalized.lem_bcv_model_composition_contraction
-import MMP.Formalized.lem_bcv_model_composition_pushforward
+import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionComp
+import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardComp
 import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 

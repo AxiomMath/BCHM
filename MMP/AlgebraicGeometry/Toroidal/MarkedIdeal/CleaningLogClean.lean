@@ -1,24 +1,24 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
-public import MMP.Formalized.def_tzn1_mk_weighted_monomial_part
-public import MMP.Formalized.def_tzn1_or_clean
-public import MMP.Formalized.def_tzn1_or_log_clean
-public import MMP.Formalized.lem_tzn1_mk_monomial_centre
-public import MMP.Formalized.lem_tzn1_cb_monomial_center_derivations
-public import MMP.Formalized.lem_tzn1_or_commute
-public import MMP.Formalized.lem_tzn1_or_monomial_saturation_monomial
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_al_centre_principal
-public import MMP.Formalized.lem_tzn1_cb_blowup_chart
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
-public import MMP.Formalized.lem_tzn1_cb_model_monoid_toric
-import all MMP.Formalized.lem_tzn1_or_commute
-import all MMP.Formalized.lem_tzn1_mk_sum_transform
-import all MMP.Formalized.lem_tzn1_cb_center_base_change
-import all MMP.Formalized.lem_tzn1_or_monomial_chart_form
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPart
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Clean
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogClean
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MonomialCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.MonomialCentre
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealInvertibleMonomial
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SaturationIsMonomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePrincipal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toric.ModelMonoidToric
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealInvertibleMonomial
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizedSumTransform
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
 
 /-!
 # Cleaning a log clean ideal by one cobordant blow-up

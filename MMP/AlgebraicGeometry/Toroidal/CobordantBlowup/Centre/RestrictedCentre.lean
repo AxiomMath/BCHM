@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_restricted_adapted_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChart
 
 /-!
 # Restriction of a centre to a submanifold

@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
-public import MMP.Formalized.lem_tzn1_or_monomial_chart_closed
-public import MMP.Formalized.lem_tsr_lib_closed_points
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartRationalPoint
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 
 /-!
 # Derivation-stable ideals in the stalks of a toroidal chart are monomial

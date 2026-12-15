@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_log_derivations_etale
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
 
 /-!
 # Derivations in a toroidal chart descend

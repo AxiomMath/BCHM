@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Function fields along birational maps, and rational maps over a base

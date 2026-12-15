@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_saturation
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.lem_tsr_saturation_dual_cone
-public import MMP.Formalized.lem_tsr_saturation_dual
-public import MMP.Formalized.lem_tsr_res2_normal_chart_saturated
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.RationalCone.Saturation
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.SubmonoidDualCone
+public import MMP.Analysis.Convex.RationalCone.SaturationEqToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.SaturatedOfNormal
 public import MMP.AlgebraicGeometry.StalkValuationRing
 
 /-!

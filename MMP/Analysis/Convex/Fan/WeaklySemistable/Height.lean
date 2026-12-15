@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_ray
+public import MMP.Analysis.Convex.RationalCone.Ray
 public import Mathlib.Order.Int.ConditionallyCompleteOrder
 
 /-!

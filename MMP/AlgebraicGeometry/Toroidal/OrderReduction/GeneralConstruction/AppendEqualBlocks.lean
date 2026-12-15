@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback_identifications
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_identity_pullback
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-import all MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-import all MMP.Formalized.lem_tzn1_al_maximal_order_value_identity_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Identifications
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Identity
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Identity
 public import MMP.AlgebraicGeometry.IdealSheafComap
 
 /-!

@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.lem_bcv_ample_model_exceptional_part
-public import MMP.Formalized.lem_bcv_model_pushforward_linear_equivalence
-public import MMP.Formalized.lem_bcv_model_pushforward_pullback
-public import MMP.Formalized.lem_bpr_antiample_exceptional_resolution
-public import MMP.Formalized.lem_bcv_model_exceptional_curves
-public import MMP.Formalized.lem_bcv_model_codim_one
-public import MMP.Formalized.lem_bcv_model_strict_transform
-public import MMP.Formalized.lem_bcv_model_linear_numerical
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.AmpleModelFixedPartExceptional
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardLinearEquivalence
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPullback
+public import MMP.AlgebraicGeometry.Singularities.LogResolution.AntiAmpleCommonResolution
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalDivisorCurves
+public import MMP.AlgebraicGeometry.Morphisms.Birational.MorphismInCodimOne
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 public import MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas

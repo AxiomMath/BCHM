@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_fibre_product
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackFibreProduct
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Slice charts on equivariant étale covers

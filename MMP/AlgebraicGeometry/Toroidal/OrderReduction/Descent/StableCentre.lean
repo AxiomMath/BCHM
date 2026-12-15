@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.lem_tzn1_al_descent_cech
-public import MMP.Formalized.lem_tzn1_al_descent_centre_adapted
-public import MMP.Formalized.lem_tzn1_al_descent_sections
-public import MMP.Formalized.lem_tzn1_al_descent_stable
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.BaseChangeSelfOverlap
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.Centre
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.TorusStable.FaithfullyFlatDescent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # Descent of a stable centre along an étale base change

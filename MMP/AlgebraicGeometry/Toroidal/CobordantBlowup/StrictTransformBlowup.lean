@@ -1,16 +1,16 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_restricted_center
-public import MMP.Formalized.lem_tzn1_cb_restricted_sections
-public import MMP.Formalized.lem_tzn1_cb_restricted_adapted_chart
-import all MMP.Formalized.lem_tzn1_cb_sections_chart_model
-public import MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
-import all MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
-import all MMP.Formalized.lem_tzn1_mk_functorial_transform
-import all MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
-import all MMP.Formalized.lem_tzn1_cb_sections_derivations
-import all MMP.Formalized.lem_tzn1_cb_sections_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedCentre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChart
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealChartModel
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealDerivation
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealChart
 
 /-!
 # The strict transform of a submanifold is the cobordant blow-up of the submanifold

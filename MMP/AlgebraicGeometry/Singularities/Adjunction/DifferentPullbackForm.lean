@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.def_bpr_residue
-public import MMP.Formalized.lem_bpr_crepant_boundary_strict_transform
-public import MMP.Formalized.lem_bpr_residue_pullback
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_pullback
-public import MMP.Formalized.lem_bpr_strict_transform_local
-public import MMP.Formalized.lem_bpr_form_divisor_pushforward
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.StrictTransform
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePullback
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.StrictTransformPullback
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformLocalRing
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisorPushforward
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 public import MMP.AlgebraicGeometry.Divisor.Canonical.OrdFormBijective
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FunctionFieldBijection
 public import MMP.AlgebraicGeometry.Morphisms.Birational.GenericStalkMap

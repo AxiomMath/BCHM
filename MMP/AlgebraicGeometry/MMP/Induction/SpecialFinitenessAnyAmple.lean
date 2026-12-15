@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.lem_bsl_general_member
-public import MMP.Formalized.lem_bsl_general_transfer
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.GeneralAmpleMember
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.GeneralAmpleTransfer
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 
 /-!

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bcv_dlt_generic_log_smooth
-public import MMP.Formalized.lem_bcv_lc_combination_non_klt_centres
+public import MMP.AlgebraicGeometry.Singularities.Dlt.GenericLogSmoothCriterion
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SegmentNonKltCentres
 public import MMP.AlgebraicGeometry.Divisor.Canonical.CrepantPullback
 public import MMP.AlgebraicGeometry.Singularities.KltLogDiscrepancyDiscrete
 public import MMP.AlgebraicGeometry.Divisor.SmallAffineMovingDivisors

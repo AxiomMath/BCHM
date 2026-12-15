@@ -1,29 +1,29 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_toroidal
-public import MMP.Formalized.lem_tzn1_qt_finite_quotient
-public import MMP.Formalized.lem_tzn1_qt_quotient_image
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_relative_spec
-public import MMP.Formalized.lem_tzn1_qt_finite_grading
-public import MMP.Formalized.lem_tzn1_qt_slice_invariants
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
-public import MMP.Formalized.lem_tzn1_qt_kernel_characters
-public import MMP.Formalized.lem_tzn1_qt_submanifold_branches
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_categorical
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-public import MMP.Formalized.lem_tzn1_qt_toroidal_via_automorphisms
-public import MMP.Formalized.lem_tzn1_qt_toroidal_etale
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_qt_henselization_quotient
-import all MMP.Formalized.lem_tzn1_qt_torific_slice_data_slice
-import all MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood
-import all MMP.Formalized.lem_tzn1_qt_finite_quotient
-import all MMP.Formalized.lem_tzn1_qt_restricted_grading
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAction
+public import MMP.AlgebraicGeometry.GoodQuotient.FiniteGroupFixedPoint
+public import MMP.AlgebraicGeometry.GoodQuotient.StableSubschemeImage
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.RelativeSpecInvariants
+public import MMP.AlgebraicGeometry.DiagonalizableAction.FiniteGroupCharacterGrading
+public import MMP.AlgebraicGeometry.Toroidal.Slice.GradedSliceInvariants
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
+public import MMP.AlgebraicGeometry.Toric.FiniteKernelCharacters
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Branches
+public import MMP.AlgebraicGeometry.GoodQuotient.Categorical
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalActionIffAutomorphisms
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.RingTheory.Henselian.HenselizationQuotient
+import all MMP.AlgebraicGeometry.Toroidal.Torification.SliceThroughClosedPoint
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.EtaleNeighbourhood
+import all MMP.AlgebraicGeometry.GoodQuotient.FiniteGroupFixedPoint
+import all MMP.AlgebraicGeometry.DiagonalizableAction.RestrictedGrading
 
 /-!
 # Good quotients of toroidal torus actions are log smooth

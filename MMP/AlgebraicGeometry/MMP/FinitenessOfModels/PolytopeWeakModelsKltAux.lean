@@ -2,10 +2,10 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 public import MMP.AlgebraicGeometry.Intersection.CartierCurveDegree
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
-public import MMP.Helpers.lem_bcv_linear_ample
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmpleLinearAux
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion
 

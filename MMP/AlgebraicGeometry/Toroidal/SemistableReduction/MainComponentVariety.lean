@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn2_main_component
+public import MMP.AlgebraicGeometry.Toroidal.SemistableReduction.BaseChangeMainComponent
 public import MMP.AlgebraicGeometry.Divisor.Basic
 
 /-!

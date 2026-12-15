@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.lem_tsr_ws_decomposition
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BaseSetDecomposition
 
 /-!
 # The monoid algebra of a weakly semistable cone is free over the base

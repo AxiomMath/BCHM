@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Ideals of sections of a centre in an adapted chart

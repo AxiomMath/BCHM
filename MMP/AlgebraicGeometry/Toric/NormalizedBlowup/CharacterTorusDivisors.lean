@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_blow_birational
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Birational
 public import MMP.AlgebraicGeometry.Divisor.Principal
-public import MMP.Formalized.lem_tsr_normalized_blowup_torus_iso
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_interior_monomial
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.TorusIso
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
 
 /-!
 # Characters along prime divisors of a normalized blow-up meeting the torus

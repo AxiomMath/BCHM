@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_unbounded_datum
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.lem_bnv_unbounded_gamma_negative
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.lem_bpr_ample_section_divisor
-public import MMP.Formalized.lem_bpr_generic_fibre_cartier
-public import MMP.Formalized.lem_bpr_strict_transform_prime
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.Defs
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.GammaNegativePart
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.Positivity.Ample.CartierThroughClosedAvoidingPoints
+public import MMP.AlgebraicGeometry.GenericFibre.Cartier
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformPrime
 
 /-!
 # Boundary components of unbounded data avoid σ-negative parts

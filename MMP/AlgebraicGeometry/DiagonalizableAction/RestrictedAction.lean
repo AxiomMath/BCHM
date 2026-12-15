@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Helpers.lem_tzn1_qt_torific_quotient_iso
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.IsoOffCentreAux
 
 /-!
 # Restricting an action to a subgroup of a diagonalizable group

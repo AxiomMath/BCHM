@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Rescaling the monomials of a toroidal chart map by units

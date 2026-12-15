@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_lib_kummer
+public import MMP.FieldTheory.KummerMultiRadical
 public import MMP.AlgebraicGeometry.Divisor.Canonical.PluricanonicalForms
 
 /-!

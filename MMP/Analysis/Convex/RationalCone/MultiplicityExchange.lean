@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tsr_multiplicity
-public import MMP.Formalized.lem_tsr_res_multiplicity_drop_independent
-public import MMP.Formalized.lem_tsr_res_simplicial_is_simplicial
-public import MMP.Formalized.lem_tsr_res_simplicial_rays
+public import MMP.Analysis.Convex.RationalCone.Multiplicity
+public import MMP.LinearAlgebra.LinearIndependentUpdate
+public import MMP.Analysis.Convex.RationalCone.SimplicialHull
+public import MMP.Analysis.Convex.RationalCone.SimplicialRays
 
 /-!
 # Exchanging a ray generator multiplies the multiplicity by its coefficient

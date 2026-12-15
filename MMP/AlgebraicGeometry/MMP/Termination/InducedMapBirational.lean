@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bsl_induced_map
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
 public import MMP.AlgebraicGeometry.Morphisms.Birational.Representatives
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverValuationIso
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapGerm

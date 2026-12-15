@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_ami_asymptotic_multiplier_ideal
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Asymptotic.Defs
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Restriction
 
 /-!

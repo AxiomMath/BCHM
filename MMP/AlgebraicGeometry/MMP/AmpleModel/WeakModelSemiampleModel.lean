@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_semiample_model
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.lem_bcv_weak_big
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.thm_bcv_base
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.SemiampleModel
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.NefAdjointBigBoundarySemiample
 
 /-!
 # Weak log canonical models are semiample models

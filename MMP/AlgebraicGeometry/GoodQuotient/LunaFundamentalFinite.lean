@@ -1,5 +1,5 @@
 module
-public import MMP.Helpers.lem_tzn1_qt_etale_completions
+public import MMP.AlgebraicGeometry.Morphisms.Etale.CompletedLocalRingIsoAux
 
 /-!
 # Luna's fundamental lemma for finite groups

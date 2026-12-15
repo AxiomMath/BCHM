@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_voc_log_canonical_model
-public import MMP.Formalized.def_voc_log_smooth
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_terminal
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogCanonicalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogSmooth
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
 
 /-!
 # Terminal data of a sequence of log canonical models

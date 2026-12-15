@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_msp_fibre_component_prime
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibreComponentPrime
 public import MMP.AlgebraicGeometry.Divisor.PullbackColength
 
 /-!

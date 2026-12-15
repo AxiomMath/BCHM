@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_multiplicity
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
+public import MMP.Analysis.Convex.RationalCone.Multiplicity
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
 public import Mathlib.Geometry.Convex.Cone.Simplicial
 public import Mathlib.Order.CompletePartialOrder
 

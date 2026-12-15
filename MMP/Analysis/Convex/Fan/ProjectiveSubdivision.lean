@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_fan
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.Analysis.Convex.Fan.Defs
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 
 /-!
 # Projective subdivisions

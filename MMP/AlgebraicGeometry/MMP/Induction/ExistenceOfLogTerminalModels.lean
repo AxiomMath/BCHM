@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 
 /-!
 # Existence of log terminal models in a given dimension

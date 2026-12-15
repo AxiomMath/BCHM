@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_tsr_ws_prechart
-public import MMP.Formalized.lem_tsr_ws_prechart_criterion
-public import MMP.Formalized.lem_tsr_wsc_every_coordinate
-public import MMP.Formalized.lem_tsr_wsc_face_chart
-public import MMP.Formalized.lem_tsr_wsc_ray_nonzero
-public import MMP.Formalized.lem_tsr_wsc_ray_on_axis
-public import MMP.Formalized.lem_tsr_wsc_ray_reduced
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Prechart
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrechartCriterion
+public import MMP.AlgebraicGeometry.Toroidal.Chart.EveryCoordinateRay
+public import MMP.AlgebraicGeometry.Toroidal.Chart.FaceChart
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RayNonzero
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RayOnAxis
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RayReduced
 
 /-!
 # A fibre criterion for weak semistability

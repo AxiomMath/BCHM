@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 
 /-!
 # The order of a divisor vanishes off its support

@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_roof
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_transport
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_model_point
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.EquivariantRoof
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.RoofTransport
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.TorifiedModelFixedPoint
 
 /-!
 # The torified slice carries a toroidal action

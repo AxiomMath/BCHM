@@ -1,10 +1,10 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible_sequence
-public import MMP.Formalized.def_tzn1_cb_controlled_transform
-public import MMP.Formalized.def_tzn1_cb_sections
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_mk_marked_ideal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ControlledTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Defs
 
 /-!
 # Admissible sequences for a marked ideal

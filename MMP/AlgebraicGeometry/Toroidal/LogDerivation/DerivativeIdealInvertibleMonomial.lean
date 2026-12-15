@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.lem_tzn1_log_derivations_monomial
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.MonomialIdeal
 
 /-!
 # Derivative ideals commute with invertible monomial factors

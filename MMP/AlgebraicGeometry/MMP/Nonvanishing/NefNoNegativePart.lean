@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.lem_nak_order_ample_zero
-public import MMP.Formalized.lem_nud_nef_pseff
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.AmpleZero
+public import MMP.AlgebraicGeometry.Positivity.NefPseudoEffective
 
 /-!
 # Nef divisors have no negative part

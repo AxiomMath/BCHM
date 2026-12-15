@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.lem_tsr_lib_flat_local_faithful
-public import MMP.Formalized.lem_tsr_ws_fibres_reduced
-public import MMP.Formalized.lem_tsr_monoid_fg
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.RingTheory.LocalRing.FlatLocalFaithfullyFlat
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.ClosedFibresReduced
+public import MMP.Analysis.Convex.RationalCone.Gordan
 public import MMP.AlgebraicGeometry.Morphisms.Etale.OverField
 
 /-!

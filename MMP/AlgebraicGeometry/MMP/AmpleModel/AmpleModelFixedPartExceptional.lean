@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_ample_model
-public import MMP.Formalized.lem_bcv_model_ample_member_avoids
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_mov_pullback_divisorial_sheaf
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.AmpleModel
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleMemberAvoiding
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Divisor.DominantCartierPullbackSheaf
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOperations
 import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor
 

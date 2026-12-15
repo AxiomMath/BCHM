@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bqp_plt_on_resolution
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Plt.TestedOnOneResolution
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
 public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy

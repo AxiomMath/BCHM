@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_monomial
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
 
 /-!
 # The support of a monomial ideal

@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_crepant_boundary
-public import MMP.Formalized.lem_bpr_crepant_boundary_strict_transform
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.Defs
+public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary.StrictTransform
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 

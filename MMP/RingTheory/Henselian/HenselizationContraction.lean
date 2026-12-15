@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_henselization_flat
+public import MMP.RingTheory.Henselian.FaithfullyFlatOfIsHenselization
 
 /-!
 # Ideals of a local ring are contracted from its henselization

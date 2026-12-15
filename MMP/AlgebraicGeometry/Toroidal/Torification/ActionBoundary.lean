@@ -1,8 +1,8 @@
 module
 public import StacksFrontier.AlgebraicGeometry.Spaces.ReducedClosedSubspace
-public import MMP.Formalized.def_tzn1_qt_torific_blowup
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
-public import MMP.Formalized.lem_tzn1_qt_torific_invariant
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificBlowup
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
+public import MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
 public import StacksFrontier.AlgebraicGeometry.Etale.FpqcDescentApplication.OpenImmersion
 
 /-!

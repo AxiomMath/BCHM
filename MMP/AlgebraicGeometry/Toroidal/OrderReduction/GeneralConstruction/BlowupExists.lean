@@ -1,15 +1,15 @@
 module
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_mk_weighted_monomial_part
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_blowup_exists
-public import MMP.Formalized.lem_tzn1_cb_torus_lifts
-public import MMP.Formalized.lem_tzn1_cb_log_smooth
-public import MMP.Formalized.lem_tzn1_cb_sections_stable
-public import MMP.Formalized.lem_tzn1_mk_monomial_centre
-public import MMP.Formalized.lem_tzn1_or_monomial_saturation_monomial
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Exists
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TorusActionLift
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealStable
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MonomialCentre
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SaturationIsMonomial
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
 
 /-!
 # Blowing up the weighted monomial part extends a labelled cobordant sequence

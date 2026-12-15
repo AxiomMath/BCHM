@@ -33,13 +33,13 @@ status:
   axioms: [propext, Classical.choice, Quot.sound]
   main_results:
     - declaration: MMP.Mori.IsQuasiProjectiveVariety.exists_isLogTerminalModel
-      file: MMP/Formalized/thm_bmn_main_ltm.lean
+      file: MMP/AlgebraicGeometry/MMP/MinimalModel/Existence/LogTerminalModelExists.lean
     - declaration: MMP.Mori.IsQuasiProjectiveVariety.exists_isLogCanonicalModel
-      file: MMP/Formalized/thm_bmn_main_lcm.lean
+      file: MMP/AlgebraicGeometry/MMP/MinimalModel/Existence/LogCanonicalModelExists.lean
     - declaration: MMP.Mori.IsQuasiProjectiveVariety.sectionAlgebraFiniteType
-      file: MMP/Formalized/thm_bmn_main_fg.lean
+      file: MMP/AlgebraicGeometry/MMP/FiniteGeneration/LogCanonicalRingFG.lean
     - declaration: MMP.Mori.Divisor.IsCanonicalDivisor.finiteType_sectionRing
-      file: MMP/Formalized/thm_iit_canonical_ring_fg.lean
+      file: MMP/AlgebraicGeometry/MMP/FiniteGeneration/CanonicalRingFG.lean
     - declaration: AlgebraicGeometry.Scheme.canonicalRing_finiteType
       file: Solution/CanonicalRing.lean
 

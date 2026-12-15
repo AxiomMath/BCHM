@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_scaling_morphism_birational_contraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.ProperBirationalContraction
 
 /-!
 # Projective birational morphisms are birational contractions

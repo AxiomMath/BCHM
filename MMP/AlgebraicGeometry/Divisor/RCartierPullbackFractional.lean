@@ -2,7 +2,7 @@ module
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.Valuation
 public import MMP.AlgebraicGeometry.SpreadingOut.CartesianFibres
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 
 /-!
 # The fractional part of a pulled-back `ℝ`-Cartier divisor

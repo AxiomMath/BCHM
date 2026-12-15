@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_snc_monomial_ideal
-public import MMP.Formalized.lem_tsr_ak_snc_chart_unlabelled
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheaf
+public import MMP.AlgebraicGeometry.Singularities.Snc.ChartUnlabelledComponents
 public import StacksFrontier.AlgebraicGeometry.ResolutionsAndBounds.IdealSheafStalk
 
 /-!

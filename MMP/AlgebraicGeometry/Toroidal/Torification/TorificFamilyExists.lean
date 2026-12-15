@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_torific_set
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
-public import MMP.Formalized.lem_tzn1_qt_stabilizer_degrees
-public import MMP.Formalized.lem_tzn1_qt_kernel_characters
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificFamily
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
+public import MMP.AlgebraicGeometry.DiagonalizableAction.StabilizerDegrees
+public import MMP.AlgebraicGeometry.Toric.FiniteKernelCharacters
 
 /-!
 # Existence of torific families

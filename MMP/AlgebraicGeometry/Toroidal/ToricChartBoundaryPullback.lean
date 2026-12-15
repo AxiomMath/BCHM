@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Vanishing.CoveringTrick
-public import MMP.Formalized.lem_tsr_ak_snc_chart_unlabelled
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_generic_point
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
-public import MMP.Formalized.lem_tsr_smooth_cone_monoid
-public import MMP.Formalized.lem_tsr_lib_laurent_normal
+public import MMP.AlgebraicGeometry.Singularities.Snc.ChartUnlabelledComponents
+public import MMP.AlgebraicGeometry.Morphisms.Flat.PreimageGenericPoint
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
+public import MMP.Analysis.Convex.RationalCone.HullBasisToricMonoid
+public import MMP.RingTheory.MonoidAlgebra.LatticeLaurentPolynomial
 
 /-!
 # The pulled-back boundary on a toric chart

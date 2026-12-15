@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_contact
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coproduct_cover
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coefficient_pullback
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_value_pullback
-public import MMP.Formalized.lem_tzn1_al_contact_failure
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductContact
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoproductCover
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoefficientEtalePullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.ValuePushforwardEtale
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.Failure
 
 /-!
 # Order reduction on maximal contact hypersurfaces does not depend on the maximal contact datum

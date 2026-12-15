@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn2_weakly_semistable_smooth_open
-public import MMP.Formalized.lem_msp_vertical_prime_fibre_component
-public import MMP.Formalized.lem_msp_stacks_flat_smooth_fibre
-public import MMP.Formalized.lem_msp_stacks_reduced_generically_smooth
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.SmoothOffDivisor
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.VerticalPrimeFibreComponent
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.FlatSmoothFibre
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.GenericSmoothnessCharZero
 
 /-!
 # Weakly semistable morphisms are smooth in codimension one

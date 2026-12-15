@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_voc_weak_lc_model
-public import MMP.Formalized.lem_bcv_poly_pullback_big
-public import MMP.Formalized.lem_bcv_weak_big
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModel
+public import MMP.AlgebraicGeometry.Positivity.BigPullbackBirational
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.RelativeDivisorDegree
-public import MMP.Formalized.lem_nud_curve_degree_bridge
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 public import MMP.AlgebraicGeometry.Positivity.Kleiman.RelativeReal
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bpr_big_ample_plus_effective
-public import MMP.Formalized.lem_bcv_poly_birational_morphism_contraction
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bcv_model_common_resolution_base
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_linear_equivalence_over
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAmplePlusEffective
+public import MMP.AlgebraicGeometry.MMP.Contraction.ProjectiveBirationalContraction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Morphisms.Birational.CommonResolutionOver
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!

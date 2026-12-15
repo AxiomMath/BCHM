@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tsr_product_cone
-public import MMP.Formalized.def_tsr_ws_cone
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
-public import MMP.Formalized.lem_tsr_ws_rays_among_generators
+public import MMP.Analysis.Convex.RationalCone.ProductCone
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Defs
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
+public import MMP.Analysis.Convex.RationalCone.RaysAmongGenerators
 
 /-!
 # Products of weakly semistable cones

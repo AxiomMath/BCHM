@@ -6,7 +6,7 @@ public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.MMP.Models
 public import MMP.AlgebraicGeometry.MMP.ConeTheorem.RelativeConeTheoremFinite
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
-public import MMP.Formalized.lem_bfd_ample_absorption
+public import MMP.AlgebraicGeometry.Singularities.KltAmpleAbsorption
 public import MMP.AlgebraicGeometry.MMP.Fourfold.RelativeCurveFormDegree
 
 /-!

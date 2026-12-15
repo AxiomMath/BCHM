@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
 
 /-!
 # The boundary divisor of an open subset

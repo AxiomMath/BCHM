@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Helpers.lem_tzn1_cb_restricted_adapted_chart
-public import MMP.Helpers.lem_tzn1_submanifold_chart
-public import MMP.Helpers.lem_tzn1_cb_center_base_change
-public import MMP.Helpers.lem_tzn1_or_sharp_chart_base_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.CentreAux
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestrictionAux
 public import MMP.AlgebraicGeometry.IdealSheafComap
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
 
 /-!
 # Restricting an adapted chart of `𝔾ₘ × Y` to the slice `t = 1`

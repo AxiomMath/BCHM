@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_rational_polytope_euclidean
+public import MMP.Analysis.Convex.Polyhedron.RationalPolytope
 public import MMP.AlgebraicGeometry.Divisor.Basic
 
 /-!

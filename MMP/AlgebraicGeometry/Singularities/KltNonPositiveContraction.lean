@@ -1,12 +1,12 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.def_voc_pair
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
-public import MMP.Formalized.lem_bcv_scaling_common_resolution_log_discrepancy
-public import MMP.Formalized.lem_bcv_model_pushforward_resolution
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionLogDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCommonResolution
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfForm

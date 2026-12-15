@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_stage_iso
-public import MMP.Formalized.lem_tzn1_al_contact_independence_local_labels
-public import MMP.Formalized.lem_tzn1_al_contact_independence_local_next_stage
-public import MMP.Formalized.lem_tzn1_al_contact_independence_local_sections
-public import MMP.Formalized.lem_tzn1_al_contact_independence_stage_sections
-public import MMP.Formalized.lem_tzn1_al_local_equality
-import all MMP.Formalized.lem_tzn1_al_local_equality
-import all MMP.Formalized.lem_tzn1_al_contact_independence_local_labels
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.StageIso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.LocalLabels
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.LocalNextStage
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.LocalSections
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.StageSections
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.LocalLabels
 
 /-!
 # Equality of labelled sequences up to sections is smooth local

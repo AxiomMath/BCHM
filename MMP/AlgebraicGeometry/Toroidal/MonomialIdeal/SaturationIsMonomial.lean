@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
-import all MMP.Formalized.lem_tzn1_or_monomial_criterion
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
 
 /-!
 # The monomial saturation is a monomial ideal

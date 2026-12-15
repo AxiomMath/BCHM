@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.lem_bpr_residue_library
-public import MMP.Formalized.lem_bpr_residue_pole_order
-public import MMP.Formalized.lem_bpr_restriction_cartier
-public import MMP.Formalized.lem_bpr_restriction_unique
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoincare
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResiduePoleOrder
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Cartier
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.PoincareResidueSmoothDivisor
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
 

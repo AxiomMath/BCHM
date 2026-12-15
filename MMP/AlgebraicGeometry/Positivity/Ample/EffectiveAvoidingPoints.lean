@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.lem_nak_effective_ample_avoiding
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.EffectiveAmpleAvoidingPoints
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 
 /-!

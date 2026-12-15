@@ -1,14 +1,14 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_general_ample
-public import MMP.Formalized.def_bcv_general_ample_family
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.LogResolutionTriple
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
 public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Positivity.RationalAmpleCombination
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafCartierComparison
-public import MMP.Formalized.lem_bcv_model_ample_relatively_ample
-public import MMP.Formalized.lem_bcv_model_ample_cartier_avoiding_point
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierRelativelyAmple
+public import MMP.AlgebraicGeometry.Positivity.AmpleCartierAvoidingPoint
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmplePullbackTwist
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics

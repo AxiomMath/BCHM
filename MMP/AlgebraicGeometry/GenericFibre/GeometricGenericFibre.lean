@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_bfd_stein_field
+public import MMP.AlgebraicGeometry.GenericFibre.SteinField
 
 /-!
 # The geometric generic fibre of a morphism

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_rees_integral_closure
-public import MMP.Formalized.lem_tzn1_cb_integral_closure_smooth
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraIntegralClosure
+public import MMP.RingTheory.IntegralClosureSmoothBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
 public import StacksFrontier.AlgebraicGeometry.DivisorFlatPullback.Basic
 
 /-!

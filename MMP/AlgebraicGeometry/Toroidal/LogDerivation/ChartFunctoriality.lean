@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_descent
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_existence
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_generation
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_independence
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_rank
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartDescent
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartCoordWeight
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartGeneration
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartIndependence
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Rank
 
 /-!
 # Logarithmic derivations in a toroidal chart

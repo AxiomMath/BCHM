@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tsr_snc_chart_exists
-public import MMP.Helpers.lem_tzn1_base_chart_exists
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExistsAux
 
 /-!
 Helpers of card `lem_tzn1_log_smooth_toroidal_snc_chart`, copied by the card engine from its accepted proof file.

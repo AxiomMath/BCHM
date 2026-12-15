@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-public import MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-import all MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
-import all MMP.Formalized.lem_tzn1_log_derivations_chart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
 
 /-!
 # A basis of the logarithmic derivations over the affine opens of a toroidal chart

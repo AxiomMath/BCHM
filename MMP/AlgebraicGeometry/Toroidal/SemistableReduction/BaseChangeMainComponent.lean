@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_main_component
+public import MMP.AlgebraicGeometry.Pullbacks.MainComponent
 
 /-!
 # The main component of a dominant base change

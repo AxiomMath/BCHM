@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_nak_pullback_linear
-public import MMP.Formalized.lem_nak_pullback_principal
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
+public import MMP.AlgebraicGeometry.Divisor.PrincipalDivisorPullbackDominant
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 
 /-!
 # Push-forward of a divisorial sheaf along a proper birational morphism

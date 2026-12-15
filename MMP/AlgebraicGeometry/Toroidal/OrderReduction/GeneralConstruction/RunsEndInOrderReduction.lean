@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-import all MMP.Formalized.prop_tzn1_al_general_case_unique
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.lem_tzn1_mk_functorial_transform
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TransformPullback
 
 /-!
 # Runs of an order reduction functor end in order reductions

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bcv_conv_positive_multiples
-public import MMP.Formalized.lem_bcv_conv_rational_hyperplane
-public import MMP.Formalized.lem_bcv_conv_rational_hyperplane_proper
+public import MMP.NumberTheory.DiophantineApproximation.KroneckerPositiveMultiples
+public import MMP.Analysis.Convex.Polyhedron.RationalHyperplane
+public import MMP.Analysis.Convex.Polyhedron.HyperplaneNeUniv
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.RingTheory.FiniteLength
 

@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_a
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.lem_bsl_b_to_c_ample_part
-public import MMP.Formalized.lem_bsl_b_to_c_smooth_model
-public import MMP.Formalized.lem_bsl_b_to_c_mobile_model
-public import MMP.Formalized.lem_bsl_b_to_c_general_ample
-public import MMP.Formalized.lem_bsl_b_to_c_log_smooth_case
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfPlFlips
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.BigKltAmplePart
+public import MMP.AlgebraicGeometry.MMP.Induction.SmoothModelAmpleBoundary
+public import MMP.AlgebraicGeometry.MMP.Induction.MobileFixedComponentModel
+public import MMP.AlgebraicGeometry.MMP.Induction.GeneralAmpleBoundaryReplacement
+public import MMP.AlgebraicGeometry.MMP.Induction.LogTerminalModelsLogSmooth
 
 /-!
 # Existence of pl-flips and special finiteness imply existence of log terminal models

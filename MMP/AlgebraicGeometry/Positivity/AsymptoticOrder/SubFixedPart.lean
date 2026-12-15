@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_order_linear
-public import MMP.Formalized.lem_nak_order_nonneg
-public import MMP.Formalized.lem_nak_order_representative_dominates
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderLinear
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderNonneg
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RepresentativeBound
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 
 /-!

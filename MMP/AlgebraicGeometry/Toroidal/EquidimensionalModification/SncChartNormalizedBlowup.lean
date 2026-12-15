@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_normalized_blowup_base_change
-public import MMP.Formalized.lem_tsr_snc_monomial_ideal_chart
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChart
 
 /-!
 # Normalized blow-ups of snc monomial ideals in an snc chart

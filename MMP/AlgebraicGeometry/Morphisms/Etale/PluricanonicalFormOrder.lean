@@ -1,6 +1,6 @@
 module
 public import MMP.AlgebraicGeometry.MMP.Threefold.DiscrepancyComparison
-public import MMP.Formalized.lem_tsr_etale_dominant_same_dimension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DominantSameDimension
 
 /-!
 # Étale pull-backs preserve the order of rational pluricanonical forms

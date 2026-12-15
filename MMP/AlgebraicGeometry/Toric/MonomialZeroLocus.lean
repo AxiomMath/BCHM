@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_qt_valuation_ideal
-public import MMP.Formalized.lem_tzn1_affine_toric_boundary
-public import MMP.Formalized.lem_tzn1_affine_toric_normal
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toric.BoundaryComponentIdealMonomials
+public import MMP.AlgebraicGeometry.Toric.ToricBoundaryDivisor
+public import MMP.RingTheory.MonoidAlgebra.ToricNormal
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 
 /-!
 # The zero locus of a monomial on an affine toric variety

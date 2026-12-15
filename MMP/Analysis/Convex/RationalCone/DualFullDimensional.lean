@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_cone_duality
+public import MMP.Analysis.Convex.RationalCone.Duality
 public import Mathlib.RingTheory.Coalgebra.IsFrobenius
 public import Mathlib.RingTheory.HopfAlgebra.Basic
 public import Mathlib.RingTheory.TotallySplit

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_drop_units_graded_equivariant
-import all MMP.Formalized.lem_tzn1_qt_drop_units_model_action
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.GradedEquivariant
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelCharacterAction
 
 /-!
 # The weighted action of a diagonalizable group on a toroidal model

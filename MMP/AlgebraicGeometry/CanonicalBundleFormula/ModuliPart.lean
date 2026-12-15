@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_cbf_discriminant
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
 
 /-!
 # The moduli part of a klt-trivial fibration

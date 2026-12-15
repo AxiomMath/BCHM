@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_pushforward_sequence
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.def_tzn1_mk_order_reduction
-public import MMP.Formalized.lem_tzn1_al_coefficient_class
-public import MMP.Formalized.lem_tzn1_mk_restriction_order_reduction
-public import MMP.Formalized.lem_tzn1_mk_equivalent_order_reduction
-public import MMP.Formalized.lem_tzn1_mk_homogenization_equivalent
-import all MMP.Formalized.lem_tzn1_mk_homogenization_equivalent
-import all MMP.Formalized.lem_tzn1_al_pushforward_stages
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReductionMaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.EquivalentOrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizationEquivalent
+import all MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.HomogenizationEquivalent
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.Stages
 
 /-!
 # Pushforwards of values of an order reduction functor are order reductions

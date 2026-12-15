@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_cbf_discriminant_bad_locus_base_change
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.SmoothBaseChangeResolution
 public import MMP.AlgebraicGeometry.Resolution.SNCPullback
 public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.ClosedFibreParameters
@@ -10,10 +10,10 @@ public import MMP.AlgebraicGeometry.Divisor.PullbackExistence
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverPrimePullback
 public import MMP.AlgebraicGeometry.Morphisms.DominantMorphismRestrict
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
-import all MMP.Formalized.lem_cbf_threshold_resolution_exists
-import all MMP.Formalized.lem_cbf_discriminant_bad_locus_base_change
-import all MMP.Formalized.lem_cbf_threshold_resolution
-import all MMP.Formalized.lem_cbf_discriminant_q_divisor
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.ComputingResolutionExists
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.SmoothBaseChangeResolution
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.QDivisor
 import all MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 
 /-!

@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_normalization
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_identification
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_action
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_boundary
-import all MMP.Formalized.lem_tzn1_cb_blowup_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.NormalizedPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesModel
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartIdentification
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Boundary
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SmoothPullback
 
 /-!
 # Cobordant blow-ups under base change

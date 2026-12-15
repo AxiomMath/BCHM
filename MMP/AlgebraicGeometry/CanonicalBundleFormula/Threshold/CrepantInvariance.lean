@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_lc_threshold
-public import MMP.Formalized.lem_cbf_divisor_transfer
-public import MMP.Formalized.lem_nak_pullback_composition
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
+public import MMP.AlgebraicGeometry.FunctionField.ProperModelDivisorTransfer
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackComp
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Divisor.Canonical.CrepantPullback
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverBirationalModel

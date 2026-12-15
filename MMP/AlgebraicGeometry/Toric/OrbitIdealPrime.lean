@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_orbit_ideal
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
 public import Mathlib.Algebra.Group.UniqueProds.VectorSpace
 public import Mathlib.RingTheory.Ideal.BigOperators
 

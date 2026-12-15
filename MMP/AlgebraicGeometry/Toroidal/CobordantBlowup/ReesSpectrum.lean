@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_rees_algebra
-public import MMP.Formalized.lem_tzn1_cb_sections_filtration
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebra
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealFiltration
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.AlgebraSheaf
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.CategoryTheory.Monoidal.Mod

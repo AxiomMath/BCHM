@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_locus
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_stable_grading
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.ChartsOverAffineOpen
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.StableAffineOpenGrading
 
 /-!
 # The charts of the normalized blow-up are stable

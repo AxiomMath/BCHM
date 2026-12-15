@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_ample_numerically_trivial_twist
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_big_of_ample_plus_effective
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.AmpleNumericallyTrivialTwist
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBig
 
 /-!
 # Bigness is a numerical property

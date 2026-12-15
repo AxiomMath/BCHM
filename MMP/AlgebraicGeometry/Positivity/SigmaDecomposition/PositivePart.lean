@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_nak_n_sigma
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
 
 /-!
 # The positive part `P_σ(D)` of Nakayama's σ-decomposition

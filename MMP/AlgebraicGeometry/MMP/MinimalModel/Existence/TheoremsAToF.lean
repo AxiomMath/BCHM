@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_bqp_thm_a
-public import MMP.Formalized.def_bqp_thm_b
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_bqp_thm_e
-public import MMP.Formalized.def_bqp_thm_f
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfPlFlips
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.Induction.FinitenessOfModels
+public import MMP.AlgebraicGeometry.MMP.Induction.FiniteGeneration
 
 /-!
 # Theorems A–F in a given dimension

@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toroidal_chart
-import all MMP.Formalized.lem_tzn1_or_derivation_monomial_multiple
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.LogDerivationMonomialMultiple
 
 /-!
 # Monomials are nonzerodivisors on a toroidal chart

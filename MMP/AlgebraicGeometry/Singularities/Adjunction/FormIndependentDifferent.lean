@@ -1,8 +1,8 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.def_bpr_form_divisor
-public import MMP.Formalized.def_bpr_residue
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.DeRham.RationalForms.FormDivisor
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.TopFormResidue
 public import MMP.AlgebraicGeometry.MMP.Basic
 
 /-!

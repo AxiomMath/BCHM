@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_res_star_apex
+public import MMP.Analysis.Convex.Fan.FanNestedFaces
 
 /-!
 # Vectors of a cone outside a face lie outside the span of the face

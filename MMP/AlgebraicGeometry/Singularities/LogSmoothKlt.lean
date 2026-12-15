@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.lem_bcv_log_smooth_centre
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentre
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 
 /-!

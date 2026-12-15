@@ -12,7 +12,7 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.Basic
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
 public import MMP.AlgebraicGeometry.Morphisms.Birational.InverseCompHom
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 Helpers of card `lem_bsl_resolution_smooth_transform`, copied by the card engine from its accepted proof file.

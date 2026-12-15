@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_full_pullback_s_regular
-public import MMP.Formalized.lem_tzn1_al_vertex_pullback
-import all MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ExceptionalNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.VertexPullback
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
 
 /-!
 # The induced morphism of cobordant blow-ups

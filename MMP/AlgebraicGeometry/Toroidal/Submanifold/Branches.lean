@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_etale_local_rings
-public import MMP.Formalized.lem_tzn1_qt_model_branch_components
-public import MMP.Formalized.lem_tzn1_submanifold_chart
-public import MMP.Helpers.lem_tzn1_cb_henselization_etale
-import all MMP.Formalized.def_tzn1_submanifold
-import all MMP.Formalized.def_tzn1_relative_parameters
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationIso
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.BranchComponents
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Chart
+public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijectiveAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+import all MMP.AlgebraicGeometry.Toroidal.RelativeParameters
 
 /-!
 # Branches along a submanifold

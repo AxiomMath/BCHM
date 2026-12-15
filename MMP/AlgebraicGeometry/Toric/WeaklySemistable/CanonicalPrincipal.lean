@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tsr_toric_log_form_order
-public import MMP.Formalized.lem_tsr_monomial_divisor
-public import MMP.Formalized.lem_tsr_ws_psi_pairing
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Toric.Canonical.LogFormOrder
+public import MMP.AlgebraicGeometry.Toric.CharacterDivisor
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponentRay
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # The canonical divisor of a weakly semistable toric variety is principal

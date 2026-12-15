@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_lib_closed_points
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
 
 /-!
 # Fibres of a toroidal chart

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_or_lib_dvr
-public import MMP.Formalized.lem_tzn1_model_normal
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_nonzerodivisor
-import all MMP.Formalized.lem_tzn1_or_exact_criterion
-import all MMP.Formalized.lem_tzn1_cb_monomial_nonzerodivisor
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.RingTheory.DiscreteValuationRing.DominatingNoetherianLocalDomain
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.Normal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.MonomialNonZeroDivisor
+import all MMP.AlgebraicGeometry.Toroidal.Exactification.ExactConeCriterion
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.HenselizationMonomialNeZero
 
 /-!
 # A dominating valuation on a base change chart

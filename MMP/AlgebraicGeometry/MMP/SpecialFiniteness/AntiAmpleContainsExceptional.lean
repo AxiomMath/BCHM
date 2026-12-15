@@ -2,7 +2,7 @@ module
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalNullDivisor
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleContractedCurve
 public import MMP.AlgebraicGeometry.FiberSpace.VerticalFibreDivisor
-public import MMP.Formalized.lem_bcv_model_exceptional_curves
+public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalDivisorCurves
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!

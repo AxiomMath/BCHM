@@ -1,16 +1,16 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_moduli_part
-public import MMP.Formalized.def_msp_model_boundary
-public import MMP.Formalized.def_msp_model_relative_canonical
-public import MMP.Formalized.def_msp_model_root
-public import MMP.Formalized.def_msp_semistable_root_model
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.ModuliPart
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.CrepantBoundary
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.RootFunction
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.SmoothDivisorResidueRestriction
 public import MMP.AlgebraicGeometry.Intersection.QCartierCurveNumber
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
-public import MMP.Formalized.lem_msp_root_cover_finite
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Finite
 
 /-!
 # Adjunction on a semistable root model

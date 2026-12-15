@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.lem_nak_sigma_finite
-public import MMP.Formalized.lem_nak_sigma_finitely_many
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderFinite
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderFinitelyMany
 
 /-!
 # Existence and uniqueness of the negative part `N_σ(D)`

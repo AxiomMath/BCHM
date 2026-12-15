@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_face_ideal
-public import MMP.Formalized.def_tzn1_qt_face_of_point
+public import MMP.AlgebraicGeometry.Toric.FaceIdeal
+public import MMP.AlgebraicGeometry.Toric.FaceOfPoint
 
 /-!
 # The orbit closure of a point of an affine toric variety

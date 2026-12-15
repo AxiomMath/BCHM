@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FiniteGeneration
-public import MMP.Formalized.lem_bqp_mmp_f_fg
-public import MMP.Formalized.lem_bqp_mmp_f_fixed
-public import MMP.Formalized.lem_bqp_mmp_f_persistence
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.CanonicalRingAffineBase
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.FixedPartRationalHull
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.StableBasePrimePersistence
 
 /-!
 # Existence of log terminal models implies birational finite generation

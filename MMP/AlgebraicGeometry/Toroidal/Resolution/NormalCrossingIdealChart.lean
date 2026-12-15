@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.def_tsr_res2_barycentric_set
-public import MMP.Formalized.def_tsr_res2_snc_ideal
-public import MMP.Formalized.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Formalized.lem_tsr_etale_dominant_same_dimension
-public import MMP.Formalized.lem_tsr_toric_variety_dimension
-public import MMP.Formalized.lem_tsr_smooth_toric_smooth
-public import MMP.Helpers.lem_tsr_snc_monomial_ideal_chart
-public import MMP.Helpers.lem_tsr_smooth_chart
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.Analysis.Convex.Fan.Barycentric.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Resolution.NormalCrossingIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdeal
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DominantSameDimension
+public import MMP.AlgebraicGeometry.Toric.Dimension
+public import MMP.AlgebraicGeometry.Toric.Smooth.SmoothOfSmoothCone
+public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
+public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.DerivativeIdealTransform
 
 /-!

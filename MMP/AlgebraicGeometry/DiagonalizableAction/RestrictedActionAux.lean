@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_torific_quotient_iso
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.IsoOffCentreAux
 
 /-!
 Helpers of card `lem_tzn1_qt_slice_torified_toroidal_restricted_action`, copied by the card engine from its accepted proof file.

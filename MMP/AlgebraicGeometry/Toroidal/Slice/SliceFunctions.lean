@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_orbits_closed
-public import MMP.Formalized.lem_tzn1_qt_semi_invariant_unit
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ClosedOrbits
+public import MMP.AlgebraicGeometry.DiagonalizableAction.SemiInvariantUnit
 
 /-!
 # Slice functions at a point with finite stabilizer

@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ws_base_set
-public import MMP.Formalized.def_tsr_ws_height
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.lem_tsr_ws_height_shift
-public import MMP.Formalized.lem_tsr_ws_monoid_height
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BaseSet
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Height
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.HeightAdd
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.ToricMonoidHeight
 
 /-!
 # Decomposition of the monoid of a weakly semistable cone

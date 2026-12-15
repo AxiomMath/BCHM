@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_qt_face_of_point
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
+public import MMP.AlgebraicGeometry.Toric.FaceOfPoint
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.Combinatorics.Quiver.ReflQuiver
 

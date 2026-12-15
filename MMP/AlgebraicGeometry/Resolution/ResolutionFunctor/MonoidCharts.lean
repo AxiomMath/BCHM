@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_coaction
-public import MMP.Formalized.def_tsr_res2_monoid_chart
-public import MMP.Formalized.lem_tsr_monoid_fg
-public import MMP.Formalized.lem_tsr_monoid_generates
-public import MMP.Formalized.lem_tsr_res2_graded_ideal
-public import MMP.Formalized.lem_tsr_res2_monoid_blowup_charts
-public import MMP.Formalized.lem_tsr_lib_blowup_flat_base_change
+public import MMP.RingTheory.MonoidAlgebra.Coaction
+public import MMP.AlgebraicGeometry.Toric.MonoidChart
+public import MMP.Analysis.Convex.RationalCone.Gordan
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidGenerates
+public import MMP.RingTheory.MonoidAlgebra.CoactionStableIdeal
+public import MMP.AlgebraicGeometry.Toric.MonomialBlowupCharts
+public import MMP.AlgebraicGeometry.Resolution.Blowup.FlatBaseChangeCanonicalLift
 public import MMP.AlgebraicGeometry.Resolution.BlowupSequence
 public import MMP.AlgebraicGeometry.Toric.Torus
 public import MMP.AlgebraicGeometry.Resolution.CurveOnSurface.WeakSequenceLengthBound

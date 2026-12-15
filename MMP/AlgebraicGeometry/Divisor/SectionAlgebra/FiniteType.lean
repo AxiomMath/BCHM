@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.def_voc_section_algebra
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.RelativeSectionAlgebra
 
 /-!
 # Finite generation of the section algebra of a divisor over a base

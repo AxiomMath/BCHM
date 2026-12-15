@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativePicardNumberOne
 

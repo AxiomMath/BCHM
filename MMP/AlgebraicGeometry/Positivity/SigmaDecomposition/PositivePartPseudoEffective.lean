@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_p_sigma
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_sigma_subtract_pseff
-public import MMP.Formalized.lem_nak_n_sigma_effective
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.PositivePart
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderSubPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePartNonneg
 
 /-!
 # The positive part `P_σ(D)` is pseudo-effective

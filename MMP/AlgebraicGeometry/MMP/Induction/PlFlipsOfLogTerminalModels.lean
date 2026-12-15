@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_a
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.thm_bqp_f_to_mmp
-public import MMP.Formalized.lem_bqp_rho_one_ray_contraction
-public import MMP.Formalized.lem_bqp_rational_pl_perturbation
-public import MMP.Formalized.lem_bqp_pl_flip_from_rational
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bsl_plt_km
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfPlFlips
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.FiniteGenerationOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Contraction.PicardNumberOneExtremalRay
+public import MMP.AlgebraicGeometry.MMP.Flip.RationalPlPerturbation
+public import MMP.AlgebraicGeometry.MMP.Flip.FlipOfPlFlippingContraction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Singularities.Plt.RationalBoundaryDiscrepancy
 public import MMP.AlgebraicGeometry.MMP.Flip.PlFlipFromRestrictedAlgebra
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.DiscrepancyComparisonCommonBase

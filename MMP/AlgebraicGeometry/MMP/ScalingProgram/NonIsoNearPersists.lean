@@ -1,15 +1,15 @@
 module
-public import MMP.Formalized.def_bcv_scaling_iso_near
-public import MMP.Formalized.def_bcv_scaling_sequence_composite
-public import MMP.Formalized.def_bcv_scaling_sequence_transform
-public import MMP.Formalized.lem_bcv_scaling_step_resolution
-public import MMP.Formalized.lem_bcv_scaling_common_resolution_log_discrepancy
-public import MMP.Formalized.lem_bcv_scaling_positive_multiplicity
-public import MMP.Formalized.lem_bcv_scaling_discrepancy_local
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_scaling_pushforward_valuation
-public import MMP.Formalized.lem_bcv_scaling_step_prime_divisors
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.IsoNear
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceComposite
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepSequenceTransform
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepCommonResolution
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionLogDiscrepancy
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.PositiveMultiplicityCentre
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.OpenIsoDiscrepancy
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardValuation
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.StepPrimeDivisors
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 public import MMP.AlgebraicGeometry.Divisor.Negativity.ProperBirational
 

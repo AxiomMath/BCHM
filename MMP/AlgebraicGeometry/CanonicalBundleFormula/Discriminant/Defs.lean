@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_lc_threshold
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
 
 /-!
 # The discriminant of a fibration

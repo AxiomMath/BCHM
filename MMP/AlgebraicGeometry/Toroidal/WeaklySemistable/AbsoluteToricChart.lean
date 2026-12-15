@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_tsr_ws_boundary_monomial
-public import MMP.Formalized.lem_tsr_ws_cone_product
-public import MMP.Formalized.lem_tsr_toric_product
-public import MMP.Formalized.lem_tsr_tor_snc_local_equation
-public import MMP.Formalized.lem_tsr_tor_snc_labelling
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_toric_variety_normal
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.BoundaryMonomialExponent
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Prod
+public import MMP.AlgebraicGeometry.Toric.Product
+public import MMP.AlgebraicGeometry.Singularities.Snc.ComponentLocalEquation
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartLabelling
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Toric.Normal
 
 /-!
 # Absolute toric charts of weakly semistable morphisms

@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_contact_independence
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_value_pullback
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_equality_relation
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_pullback_labelling
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_pushforward_exists
-public import MMP.Formalized.lem_tzn1_al_contact_independence_pushforward_equal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.Basic
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.ValuePushforwardEtale
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.EqualityEquivalence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequenceExists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.PushforwardEqual
 
 /-!
 # Two maximal contacts on a common étale scheme

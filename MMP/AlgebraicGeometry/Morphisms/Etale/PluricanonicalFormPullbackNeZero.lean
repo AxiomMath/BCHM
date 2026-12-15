@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_etale_dominant_same_dimension
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DominantSameDimension
 
 /-!
 # Étale pull-backs of rational pluricanonical forms are nonzero

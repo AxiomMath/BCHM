@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_dual_cone
+public import MMP.Analysis.Convex.RationalCone.DualCone
 
 /-!
 # The monoid of lattice points of a dual cone

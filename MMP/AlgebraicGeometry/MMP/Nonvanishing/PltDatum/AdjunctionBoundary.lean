@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_datum
-public import MMP.Formalized.def_bpr_different
-public import MMP.Formalized.def_voc_log_terminal_model
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Defs
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentWithForms
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
 
 /-!
 # The adjunction boundary of a plt datum along a rational map

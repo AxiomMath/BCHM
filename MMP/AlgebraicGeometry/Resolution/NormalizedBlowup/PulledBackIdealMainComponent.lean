@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ak_main_component
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_iso_off_centre
-public import MMP.Formalized.lem_tsr_ak_normalized_blowup_lift
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.MainComponent
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.LiftDominant
 public import MMP.AlgebraicGeometry.Curves.NormalizationSmooth
 public import MMP.AlgebraicGeometry.Normalization.Completion
 public import MMP.AlgebraicGeometry.Resolution.Blowup.CoherentIdealBlowup
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # The normalized blow-up of a pulled-back ideal and the main component

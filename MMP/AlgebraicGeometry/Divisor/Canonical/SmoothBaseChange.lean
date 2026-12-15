@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_cbf_stacks_smooth_base_change_dominant
+public import MMP.AlgebraicGeometry.Morphisms.DominantBaseChangeOpen
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Basic
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties

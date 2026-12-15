@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-public import MMP.Helpers.lem_tzn1_submanifold_chart
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
 
 /-!
 Helpers of card `lem_tzn1_or_etale_base`, copied by the card engine from its accepted proof file.

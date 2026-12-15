@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.lem_tzn1_log_smooth_normal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Normal
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding

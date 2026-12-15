@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ak_normalization_in_field
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Normalization.InField
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 public import MMP.AlgebraicGeometry.Divisor.Principal
-public import MMP.Formalized.lem_tsr_ak_kummer_local_equations
-public import MMP.Formalized.lem_tsr_ak_kummer_local_generic_algebra
-public import MMP.Formalized.lem_tsr_ak_kummer_local_labels
-public import MMP.Formalized.lem_tsr_ak_kummer_local_model
-public import MMP.Formalized.lem_tsr_ak_kummer_local_normalization_pullback
-public import MMP.Formalized.lem_tsr_ak_kummer_local_root_cover
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataLocalEquations
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.GenericKummerAlgebraSplitting
+public import MMP.AlgebraicGeometry.Singularities.Snc.ChartLabels
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KummerCoverNormalDomain
+public import MMP.AlgebraicGeometry.Normalization.InFieldEtalePullback
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.EtaleLocalRootOfUnit
 public import MMP.RingTheory.MvPolynomial.KummerQuotient
 public import MMP.AlgebraicGeometry.Normalization.EtaleGenericFibre
-public import MMP.Helpers.lem_tsr_etale_divisor_lift
-public import MMP.Formalized.lem_tsr_etale_dominant_same_dimension
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_lib_etale_local_ring
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DivisorLiftAux
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DominantSameDimension
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.StalkMap
 
 /-!
 # The local form of Kawamata's covering

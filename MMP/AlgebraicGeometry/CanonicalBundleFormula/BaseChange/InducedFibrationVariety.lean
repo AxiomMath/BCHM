@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_cbf_stacks_generic_fibre_integral
+public import MMP.AlgebraicGeometry.Geometrically.GenericFibreIntegral
 
 /-!
 # The base-changed component of a contraction is a variety

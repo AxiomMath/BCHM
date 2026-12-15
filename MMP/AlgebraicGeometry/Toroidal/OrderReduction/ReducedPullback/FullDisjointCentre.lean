@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_pullback_comparison
-public import MMP.Formalized.lem_tzn1_al_full_pullback_stable_ideal
-public import MMP.Formalized.lem_tzn1_al_full_pullback_torus_split
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.PullbackComparison
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.FullStableIdeal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.TorusDecompositionProduct
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
 
 /-!
 # Extending pullback comparisons by a cobordant blow-up with disjoint centre

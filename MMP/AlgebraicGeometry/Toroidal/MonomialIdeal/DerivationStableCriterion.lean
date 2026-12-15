@@ -1,13 +1,13 @@
 module
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
-public import MMP.Formalized.lem_tzn1_or_derivation_monomial_multiple
-public import MMP.Formalized.lem_tzn1_or_lib_completion
-public import MMP.Formalized.lem_tzn1_or_monomial_chart_form
-public import MMP.Formalized.lem_tzn1_log_derivations_etale
-import all MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
-import all MMP.Formalized.lem_tzn1_or_monomial_chart_form
-import all MMP.Formalized.lem_tzn1_log_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.LogDerivationMonomialMultiple
+public import MMP.RingTheory.LocalRing.FlatExtendedIdealContraction
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.EtaleBaseChange
 
 /-!
 # Monomial ideals are the ideals stable under logarithmic derivations

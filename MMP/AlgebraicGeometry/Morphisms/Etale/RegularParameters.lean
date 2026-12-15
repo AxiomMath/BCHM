@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_lib_regular_quotient
+public import MMP.RingTheory.RegularLocalRing.QuotientParameters
 
 /-!
 # Étale maps and regular parameters

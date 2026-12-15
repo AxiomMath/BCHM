@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_stabilizer
-public import MMP.Formalized.def_tzn1_qt_toroidal_automorphism
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_chart_point
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_finite_type
-public import MMP.Formalized.lem_tzn1_qt_toroidal_etale
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_qt_model_torific
-public import MMP.Formalized.lem_tzn1_qt_equivariant_neighbourhood_equivariance
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphism
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.ChartModelFixedPoint
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.FiniteType
+public import MMP.AlgebraicGeometry.Toroidal.Action.ToroidalAutomorphismEtaleLocal
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedModel.Basic
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.EquivarianceOnPoints
 
 /-!
 # Elements fixing a point of the torified model act toroidally there

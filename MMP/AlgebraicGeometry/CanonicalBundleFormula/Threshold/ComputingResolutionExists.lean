@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_bcv_log_discrepancy_open
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LogDiscrepancyLocal
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyCrepantPullbackDifference
 public import MMP.AlgebraicGeometry.Vanishing.CoveringTrick
 public import MMP.AlgebraicGeometry.Positivity.RestrictOpenBase

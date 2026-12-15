@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.def_tzn1_or_nonmonomial_locus
-public import MMP.Formalized.def_tzn1_or_absolute_derivations
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
-import all MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
-import all MMP.Formalized.lem_tzn1_or_monomial_criterion
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.NonmonomialLocus
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivations
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
 
 /-!
 # Schematic closures of monomial subschemes are monomial

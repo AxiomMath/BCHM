@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence_transform
-public import MMP.Formalized.def_tzn1_mk_marked_admissible
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Transform
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Admissible
 
 /-!
 # The transform of a marked ideal along a cobordant sequence

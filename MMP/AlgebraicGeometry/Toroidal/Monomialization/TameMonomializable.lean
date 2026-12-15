@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.def_tzn1_base_modification
-public import MMP.Formalized.def_tzn1_monomial
-public import MMP.Formalized.def_tzn1_or_tame
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tzn1_or_monomial_criterion
-public import MMP.Formalized.lem_tzn1_or_monomial_etale_descent
-public import MMP.Formalized.lem_tzn1_or_unit_off_boundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseModification
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.TameIdeal
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.DerivationStableCriterion
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.EtaleDescent
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.UnitOffBoundary
 
 /-!
 # Tame ideals become monomial after a base modification

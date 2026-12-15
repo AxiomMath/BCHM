@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_agree
-public import MMP.Formalized.lem_bnv_plt_transport_divisor
-public import MMP.Formalized.lem_bnv_agree_divisors
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearDivisor
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.TransportAdjunction
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearPushforward
 public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Divisor.PushforwardDivisorialSheafIso
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Agreement of birational contractions transports restricted divisorial sheaves

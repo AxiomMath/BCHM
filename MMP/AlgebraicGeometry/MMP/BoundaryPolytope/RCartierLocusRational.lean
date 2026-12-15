@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bcv_rational_affine_subspace
-public import MMP.Formalized.lem_bcv_rational_affine_intersection
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineIntersection
 public import MMP.AlgebraicGeometry.Divisor.SmallAffineMovingDivisors
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 

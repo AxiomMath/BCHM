@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_msp_vertical
+public import MMP.AlgebraicGeometry.FiberSpace.VerticalDivisor
 public import MMP.AlgebraicGeometry.Divisor.Principal
 
 /-!

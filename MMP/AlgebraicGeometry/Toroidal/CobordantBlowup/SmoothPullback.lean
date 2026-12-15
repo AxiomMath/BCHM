@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # Cobordant blow-ups under smooth pullback

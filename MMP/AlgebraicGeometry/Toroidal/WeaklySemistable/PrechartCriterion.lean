@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tsr_weakly_semistable
-public import MMP.Formalized.def_tsr_ws_prechart
-public import MMP.Formalized.lem_tsr_lib_closed_points
-public import MMP.Formalized.lem_tsr_tor_etale_pure_codim_one
-public import MMP.Formalized.lem_tsr_ws_boundary_vertical
-public import MMP.Formalized.lem_tsr_toric_variety_normal
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Defs
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Prechart
+public import MMP.AlgebraicGeometry.Morphisms.ClosedPointsFiniteTypeField
+public import MMP.AlgebraicGeometry.Morphisms.Etale.PureCodimOneDescent
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.BoundaryVertical
+public import MMP.AlgebraicGeometry.Toric.Normal
 
 /-!
 # Weakly semistable precharts suffice for weak semistability

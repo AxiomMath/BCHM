@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_cb_branches_monomial
-public import MMP.Helpers.lem_tzn1_or_sharp_chart_base_chart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestrictionAux
 public import MMP.AlgebraicGeometry.Resolution.OneBlowupTotalTransform
 public import MMP.AlgebraicGeometry.Divisor.PullbackExistence
 

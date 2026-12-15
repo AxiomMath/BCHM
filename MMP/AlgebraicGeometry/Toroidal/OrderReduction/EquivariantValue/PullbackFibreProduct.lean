@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_al_equivariant_splitting
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.TorusSplitting
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.CategoryTheory.Limits.Shapes.Connected
 

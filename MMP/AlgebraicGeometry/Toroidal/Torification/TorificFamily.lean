@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_stabilizer
+public import MMP.AlgebraicGeometry.DiagonalizableAction.PointStabilizer
 
 /-!
 # Torific families of characters

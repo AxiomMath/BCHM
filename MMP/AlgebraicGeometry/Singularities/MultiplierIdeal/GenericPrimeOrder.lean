@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_ami_divisor_over
-public import MMP.Formalized.def_ami_order_ideal
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.SmoothProperDivisorOver
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.IdealSheafOrder
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Basic
 public import MMP.AlgebraicGeometry.Singularities.LogResolution.ReducedUnion
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.Basic

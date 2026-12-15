@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_tsr_toroidal_morphism
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Toroidal.Defs
 public import MMP.AlgebraicGeometry.Divisor.Canonical.Basic
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
-public import MMP.Formalized.lem_tsr_ws_criterion
-public import MMP.Formalized.lem_tsr_ws_form_divisor_cartier
-public import MMP.Formalized.thm_tsr_ws_klt
-public import MMP.Formalized.lem_bnv_divisorial_pushforward
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibreCriterion
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FormDivisorCartier
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Klt
+public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafProperPushforward
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyComparison
 public import MMP.AlgebraicGeometry.Singularities.KltDiscrepancyBasics
 public import MMP.AlgebraicGeometry.Singularities.LocalGenerator

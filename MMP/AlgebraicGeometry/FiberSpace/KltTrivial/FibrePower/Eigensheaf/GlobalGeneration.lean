@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_eigensheaf
-public import MMP.Formalized.prop_wpos_kollar_global_generation
-public import MMP.Formalized.lem_msp_power_projective
-public import MMP.Formalized.lem_msp_power_weakly_semistable
-public import MMP.Formalized.lem_msp_power_generation_kollar
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Defs
+public import MMP.AlgebraicGeometry.Vanishing.KollarGlobalGeneration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.NormalProjective
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.WeaklySemistable
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.KollarGlobalGeneration
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Eigensheaf.Eigenprojector
 
 /-!
 # Global generation of the eigensheaves of a fibre power

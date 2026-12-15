@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_differential_operators
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
 
 /-!
 # Relative logarithmic order of an ideal sheaf

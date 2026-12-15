@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
-public import MMP.Formalized.lem_tzn1_cb_rees_integral_closure
-import all MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartVertex
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraIntegralClosure
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # The chart homomorphism of the Rees model is bijective over an open immersion

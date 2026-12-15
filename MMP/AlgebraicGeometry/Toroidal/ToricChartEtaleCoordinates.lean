@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_snc_chart
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_lib_smooth_etale_local_structure
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.EtaleLocallyAffineSpace
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
 public import MMP.AlgebraicGeometry.Resolution.ExceptionalDivisorPrime
 public import MMP.AlgebraicGeometry.AffineSpace.Etale
 

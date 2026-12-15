@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_transformed_module
-public import MMP.Formalized.lem_tzn1_cb_derivation_extension
-import all MMP.Formalized.lem_tzn1_cb_derivation_extension
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.TransformedDerivations
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivationTransform
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivationTransform
 
 /-!
 # Local generators of transformed modules of logarithmic derivations

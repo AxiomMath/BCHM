@@ -1,22 +1,22 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_al_slice_chart
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.lem_tzn1_al_descent
-public import MMP.Formalized.lem_tzn1_al_local_equality
-public import MMP.Formalized.lem_tzn1_al_slices_exist
-public import MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-public import MMP.Formalized.lem_tzn1_al_slice_overlap
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_compose
-public import MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_slice_overlap
-import all MMP.Formalized.lem_tzn1_al_smooth_pullback_defined
-import all MMP.Formalized.lem_tzn1_al_local_equality
-import all MMP.Formalized.lem_tzn1_al_slices_exist
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.Etale
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Overlap
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Compose
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Overlap
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothDefined
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
 
 /-!
 # Equivariant values on stages of cobordant sequences are sequences

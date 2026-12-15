@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_cb_model_monoid
-public import MMP.Formalized.lem_tzn1_cb_monomial_sections_toric
-public import MMP.Formalized.def_tzn1_toric_monoid
+public import MMP.AlgebraicGeometry.Toric.ModelMonoid
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealToric
+public import MMP.Algebra.Monoid.ToricMonoid
 public import Mathlib.Data.Finsupp.Pointwise
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.RegularLocalRing.Defs

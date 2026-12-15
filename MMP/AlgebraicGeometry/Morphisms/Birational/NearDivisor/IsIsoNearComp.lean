@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bcv_scaling_iso_near
-public import MMP.Formalized.lem_bsl_iso_near_transform
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.IsoNear
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NearDivisor.IsIsoNearStrictTransform
 
 /-!
 # Isomorphisms near a strict transform compose

@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_cbf_discriminant_bad_locus_resolution
-public import MMP.Formalized.lem_cbf_stacks_smooth_canonical_base_change
-public import MMP.Formalized.lem_tzn1_qt_smooth_normal
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.GenericLocusResolution
+public import MMP.AlgebraicGeometry.Divisor.Canonical.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.NormalOfSmooth
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
-public import MMP.Helpers.lem_iit_fixed_part_resolution
-import all MMP.Formalized.lem_cbf_threshold_local_sub_lc_shrink
-import all MMP.Formalized.lem_cbf_finite_base_change_sub_lc
+public import MMP.AlgebraicGeometry.Divisor.IitakaDimension.FixedPartResolutionAux
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverShrink
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
 import all MMP.AlgebraicGeometry.MMP.Flip.FlipPreservesCanonical
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimension
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
-import all MMP.Formalized.lem_cbf_induced_fibration_exists
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationVariety
 
 /-!
 # Smooth base change of a resolution over the generic locus

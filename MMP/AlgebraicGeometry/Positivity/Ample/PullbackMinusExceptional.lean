@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.AffineBaseRegularGeneration
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
-public import MMP.Formalized.lem_mov_pullback_divisorial_sheaf
+public import MMP.AlgebraicGeometry.Divisor.DominantCartierPullbackSheaf
 
 /-!
 # A pulled-back ample divisor minus a small anti-ample divisor is ample

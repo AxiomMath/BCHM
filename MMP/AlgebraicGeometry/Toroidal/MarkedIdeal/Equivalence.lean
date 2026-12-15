@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_mk_domination
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Domination
 
 /-!
 # Equivalence of marked ideals

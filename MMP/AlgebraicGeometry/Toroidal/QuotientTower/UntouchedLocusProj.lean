@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_tower_quotient_step
-public import MMP.Formalized.lem_tzn1_cb_sections_localization
+public import MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStep
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealQuasiCoherent
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.Birational
-import all MMP.Formalized.lem_tzn1_qt_tower_quotient_step_local_maps
+import all MMP.AlgebraicGeometry.Toroidal.QuotientTower.QuotientStepLocalMaps
 
 /-!
 # The relative `Proj` of the invariants of a good quotient over the untouched locus

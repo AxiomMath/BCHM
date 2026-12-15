@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_cbf_induced_fibration_function_field
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
 
 /-!
 # Generic finiteness of the base change morphism of an induced fibration

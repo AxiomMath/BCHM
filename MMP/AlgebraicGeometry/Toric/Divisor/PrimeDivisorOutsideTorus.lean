@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tsr_toric_divisor
+public import MMP.AlgebraicGeometry.Toric.Divisor.Defs
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_torus_open
-public import MMP.Formalized.lem_tsr_toric_prime_contains_divisor
-public import MMP.Formalized.lem_tsr_toric_orbit_ideal_prime
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
+public import MMP.AlgebraicGeometry.Toric.Divisor.PrimeContainsToricDivisor
+public import MMP.AlgebraicGeometry.Toric.OrbitIdealPrime
 
 /-!
 # Prime divisors outside the torus are toric divisors

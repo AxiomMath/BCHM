@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_blowup_charts
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts_normalization
+public import MMP.AlgebraicGeometry.Resolution.Blowup.AffineOpenCharts
+public import MMP.AlgebraicGeometry.Normalization.IntegralAffineSections
 
 /-!
 # Charts of the normalized blow-up over an affine open

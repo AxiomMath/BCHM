@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-import all MMP.Formalized.lem_tzn1_mk_derivative_composition
-import all MMP.Formalized.lem_tzn1_mk_log_order_sum_affine_sections
-import all MMP.Formalized.lem_tzn1_derivative_ideal_generators_affine_localization
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdealComp
+import all MMP.AlgebraicGeometry.Toroidal.LogOrder.DerivativeIdealAffineSections
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.BasicOpenRestriction
 
 /-!
 # Sections of derivative ideals over affine opens

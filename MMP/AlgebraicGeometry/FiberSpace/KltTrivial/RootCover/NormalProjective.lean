@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_root_cover
-public import MMP.Formalized.lem_msp_root_cover_finite
-public import MMP.Formalized.lem_tsr_lib_projective_operations
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Defs
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.Finite
+public import MMP.AlgebraicGeometry.Morphisms.ProjectivePermanence
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 
 /-!
 # The root cover of a projective variety is a normal projective variety

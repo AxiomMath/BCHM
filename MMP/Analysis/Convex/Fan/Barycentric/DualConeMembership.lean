@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_res2_barycentric_set
-public import MMP.Formalized.def_tsr_toric_monoid
+public import MMP.Analysis.Convex.Fan.Barycentric.Defs
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
 
 /-!
 # Barycentric sums of dual basis vectors lie in the dual cone

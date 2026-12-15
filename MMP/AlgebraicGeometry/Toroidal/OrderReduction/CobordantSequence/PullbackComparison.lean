@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
 
 /-!
 # Pullback comparisons of cobordant sequences

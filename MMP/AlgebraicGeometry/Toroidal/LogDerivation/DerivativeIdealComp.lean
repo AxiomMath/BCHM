@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_differential_operators
-public import MMP.Formalized.lem_tzn1_mk_log_derivations_coherent
-public import MMP.Formalized.lem_tzn1_etale_derivations_ideal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.Coherent
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtensionIdeal
 
 /-!
 # Composition of derivative ideals

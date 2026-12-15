@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_al_contact_datum
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.Datum
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
 
 /-!
 # The coproduct of a maximal contact datum

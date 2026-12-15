@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tsr_cone_ray_basis
-public import MMP.Formalized.lem_tsr_wsc_dimension
-public import MMP.Formalized.lem_tsr_wsc_local_dimension
-public import MMP.Formalized.lem_tsr_wsc_ray_fibre
+public import MMP.Analysis.Convex.RationalCone.RayGeneratorBasis
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Dimension
+public import MMP.AlgebraicGeometry.Dimension.StalkDimensionEquidimensional
+public import MMP.AlgebraicGeometry.Toroidal.Chart.RayFibre
 
 /-!
 # Equidimensional fibres put the rays on the coordinate axes

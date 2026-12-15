@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_categorical
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.GoodQuotient.Categorical
 
 /-!
 # Group actions descend to good quotients

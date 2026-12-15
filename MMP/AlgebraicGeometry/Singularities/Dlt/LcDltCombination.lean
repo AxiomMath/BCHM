@@ -1,11 +1,11 @@
 module
 
-public import MMP.Formalized.lem_bcv_dlt_generic_log_smooth
-public import MMP.Formalized.lem_bcv_lc_combination_non_klt_centres
-public import MMP.Formalized.lem_bcv_log_smooth_centre_coefficients
-public import MMP.Formalized.lem_bcv_log_smooth_centre_stratum
-public import MMP.Formalized.lem_bcv_stratum_extra_component
-public import MMP.Formalized.lem_bcv_model_dlt_lc
+public import MMP.AlgebraicGeometry.Singularities.Dlt.GenericLogSmoothCriterion
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SegmentNonKltCentres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentreCoefficients
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentreStratum
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.StratumExtraComponent
+public import MMP.AlgebraicGeometry.Singularities.Dlt.DltLogCanonical
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion
 
 /-!

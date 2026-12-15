@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_bpr_generic_fibre_linear_equivalence
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bfd_field_extension_orders
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.GenericFibre.LinearEquivalence
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.Geometrically.BaseFieldExtensionOrders
 
 /-!
 # Restricting `ℝ`-linear equivalence over a base to the geometric generic fibre

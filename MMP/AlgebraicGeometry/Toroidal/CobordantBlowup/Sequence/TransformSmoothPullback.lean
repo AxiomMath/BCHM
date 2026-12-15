@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_sequence_transform
-public import MMP.Formalized.lem_tzn1_cb_sequence_admissible_pullback
-public import MMP.Formalized.lem_tzn1_cb_sequence_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Transform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.AdmissibleSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SmoothPullback
 
 /-!
 # Transforms along cobordant sequences pull back along smooth morphisms

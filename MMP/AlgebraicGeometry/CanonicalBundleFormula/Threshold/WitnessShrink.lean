@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_cbf_threshold_local_sub_lc_shrink
-import all MMP.Formalized.lem_cbf_threshold_local_sub_lc_shrink
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverShrink
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverShrink
 
 /-!
 # Sub-lc pairs twisted by a pulled-back prime divisor on smaller opens

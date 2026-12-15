@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_normalization
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_chart_finite
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_chart_iso
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_grading_action
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-import all MMP.Formalized.lem_tzn1_al_smooth_pullback_defined_induced_map
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.NormalizedPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartVertex
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartFinite
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartBijective
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.VertexComplGradingAction
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.InducedMap
 
 /-!
 # The glued morphism of the Rees-algebra model of a base-changed cobordant blow-up

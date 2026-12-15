@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_mk_equivalence
-public import MMP.Formalized.def_tzn1_mk_order_reduction
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Equivalence
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.OrderReduction
 
 /-!
 # Order reductions of equivalent marked ideals

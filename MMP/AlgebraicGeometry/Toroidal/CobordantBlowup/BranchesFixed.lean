@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_blowup_chart
-public import MMP.Formalized.lem_tzn1_cb_iso_off_center
-public import MMP.Formalized.lem_tzn1_strict_smooth_chart
-public import MMP.Formalized.lem_tzn1_cb_branches_units_fixed
-public import MMP.Formalized.lem_tzn1_cb_branches_fixed_units
-public import MMP.Helpers.lem_tzn1_qt_submanifold_branches
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.ToroidalChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothChart
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.UnitsFixBranches
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.FixedBranchesUnits
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.BranchesAux
 
 /-!
 # Fixed branches of the boundary of a cobordant blow-up

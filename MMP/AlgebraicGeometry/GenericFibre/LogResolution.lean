@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.def_bfd_stein_field
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.GenericFibre.SteinField
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bfd_birational_stein_field
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldBirational
 import MMP.AlgebraicGeometry.Singularities.NormalBoundarySurfaceModel
 
 /-!

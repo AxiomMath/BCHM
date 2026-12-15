@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfd_absolute_nonvanishing
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bfd_closure_cardinality
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_normal
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_variety
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_big
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_pseff
-public import MMP.Formalized.lem_bfd_geometric_generic_fibre_klt
-public import MMP.Formalized.lem_bfd_finite_level_descent
-public import MMP.Formalized.lem_bfd_effective_descent
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.AbsoluteDefs
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.FunctionField.EmbeddingIntoComplex
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricNormal
+public import MMP.AlgebraicGeometry.GenericFibre.ProjectiveVariety
+public import MMP.AlgebraicGeometry.GenericFibre.Big
+public import MMP.AlgebraicGeometry.GenericFibre.PseudoEffective
+public import MMP.AlgebraicGeometry.GenericFibre.Klt
+public import MMP.AlgebraicGeometry.GenericFibre.FiniteLevelDescent
+public import MMP.AlgebraicGeometry.GenericFibre.EffectiveNormDescent
 public import MMP.AlgebraicGeometry.SpreadingOut.GeometricGenericFibre
 
 /-!

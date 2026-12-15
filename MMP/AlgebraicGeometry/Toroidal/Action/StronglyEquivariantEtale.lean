@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_finite_fundamental
-public import MMP.Formalized.lem_tzn1_qt_finite_quotient_finite
-public import MMP.Helpers.lem_tzn1_qt_orbit_closure
+public import MMP.AlgebraicGeometry.GoodQuotient.LunaFundamentalFinite
+public import MMP.AlgebraicGeometry.GoodQuotient.FiniteOverInvariants
+public import MMP.AlgebraicGeometry.Toric.OrbitClosureAux
 
 /-!
 # Equivariant étale maps at fixed points are strongly equivariant

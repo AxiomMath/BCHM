@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.def_voc_non_klt_centre
-public import MMP.Formalized.lem_bcv_big_to_ample
-public import MMP.Formalized.lem_bcv_scaling_cone_extremal_rays
-public import MMP.Formalized.lem_bcv_model_linear_numerical
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmple
+public import MMP.AlgebraicGeometry.MMP.ConeTheorem.NegativePartFiniteRays
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
 public import MMP.AlgebraicGeometry.Intersection.ConeOfCurves.RelativeDivisorDegree
-public import MMP.Helpers.lem_bcv_touch
+public import MMP.AlgebraicGeometry.MMP.ScalingProgram.TouchThreshold
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 
 /-!

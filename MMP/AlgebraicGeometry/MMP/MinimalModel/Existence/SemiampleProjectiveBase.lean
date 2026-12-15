@@ -1,19 +1,19 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_voc_semiample
-public import MMP.Formalized.def_voc_negative
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_weak_big
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bfd_projective_over_projective_setting
-public import MMP.Formalized.lem_bqp_klt_non_positive
-public import MMP.Formalized.thm_bcv_base
-public import MMP.Formalized.thm_bcv_base_point_free
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Ample.SemiampleOver
+public import MMP.AlgebraicGeometry.MMP.Contraction.NegativeContraction
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Positivity.BigPushforwardContraction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.ProjectiveSettingOfProjective
+public import MMP.AlgebraicGeometry.Singularities.KltNonPositiveContraction
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.NefAdjointBigBoundarySemiample
+public import MMP.AlgebraicGeometry.MMP.BasepointFree.KltRealSemiample
 
 /-!
 # Log terminal models over a projective base are semiample

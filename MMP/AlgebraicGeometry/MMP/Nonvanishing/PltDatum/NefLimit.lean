@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_plt_recurrent
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.lem_bnv_agree_divisors
-public import MMP.Formalized.lem_bnv_agree_strict_transform
-public import MMP.Formalized.lem_bnv_agree_transitive
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
-public import MMP.Formalized.lem_bpr_restriction_unique
-public import MMP.Formalized.lem_bcv_scaling_pullback_nef
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_bcv_poly_pushforward_prime
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.PltDatum.Recurrent
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearPushforward
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearStrictTransform
+public import MMP.AlgebraicGeometry.MMP.Contraction.AgreesNearTransitive
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Linearity
+public import MMP.AlgebraicGeometry.Positivity.NefPullback
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardPrimeDivisor
 public import MMP.AlgebraicGeometry.Intersection.RIntersectionNumber
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction
 public import MMP.AlgebraicGeometry.Intersection.QCartierCurveProjection
 

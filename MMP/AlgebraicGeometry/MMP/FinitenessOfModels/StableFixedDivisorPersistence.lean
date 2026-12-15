@@ -1,26 +1,26 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bfm_f_datum
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_stable_fixed_divisor
-public import MMP.Formalized.lem_bfm_e_to_f_1
-public import MMP.Formalized.lem_bfm_negative_open
-public import MMP.Formalized.lem_bfm_positive_coefficient_fixed
-public import MMP.Formalized.lem_bcv_enough_iv
-public import MMP.Formalized.lem_bcv_weak_i
-public import MMP.Formalized.lem_bcv_ample_iii_b
-public import MMP.Formalized.lem_bcv_pseff_dominant
-public import MMP.Formalized.lem_bpr_ample_plus_effective_big
-public import MMP.Formalized.lem_bcv_model_discrepancy_difference
-public import MMP.Formalized.lem_bcv_model_strict_transform
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FiniteGenerationDatum
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableFixedDivisor
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.DatumLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.LogDiscrepancyIncreaseOpen
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.PositiveCoefficientStablyFixed
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.NegativeOfLogDiscrepancy
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.WeakModelSemiampleModel
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.SemiampleModelFixedDivisor
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffectiveDominant
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBigOver
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CommonResolutionDifference
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackDifference
 public import MMP.AlgebraicGeometry.Intersection.RIntersectionNumber
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 
 /-!

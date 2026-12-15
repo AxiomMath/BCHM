@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_monomial_divisor
-public import MMP.Formalized.lem_tsr_toric_canonical
+public import MMP.AlgebraicGeometry.Toric.CharacterDivisor
+public import MMP.AlgebraicGeometry.Toric.Canonical.CanonicalDivisor
 
 /-!
 # Toric pairs

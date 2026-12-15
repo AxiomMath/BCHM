@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.lem_tsr_cone_dual_finite
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
 
 /-!
 # Faces of a rational polyhedral cone are cut out by finitely many lattice points

@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.def_tzn1_qt_torific_blowup
-public import MMP.Formalized.def_tzn1_qt_torific_set
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_qt_projective_composite
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_blowup_map
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_descended_ideal
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_finite
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_integral
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_iso
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_nonzero
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_relative_spec
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificBlowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.TorificFamily
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjectiveComp
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.BlowupMap
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.DescendedIdeal
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.FiniteOverQuotientBlowup
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.Integral
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.IsoOffCentre
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.DescendedCentreNonzero
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.RelativeSpecInvariants
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
-import all MMP.Formalized.lem_tzn1_qt_torific_invariant
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
 
 /-!
 # The quotient of the torific blow-up

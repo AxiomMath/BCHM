@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn2_stacks_smooth_normal
+public import MMP.RingTheory.SmoothNormal
 public import MMP.RingTheory.MvPolynomial.KummerQuotient
 public import StacksFrontier.AlgebraicGeometry.Variety.Defs.Basic
 

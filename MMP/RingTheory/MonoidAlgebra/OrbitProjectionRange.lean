@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_monoid_algebra
-public import MMP.Formalized.def_tsr_orbit_projection
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
+public import MMP.RingTheory.MonoidAlgebra.OrbitProjection
 
 /-!
 # The image of the projection onto a face

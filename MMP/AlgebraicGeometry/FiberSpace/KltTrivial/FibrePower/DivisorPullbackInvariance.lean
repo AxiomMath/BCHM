@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_divisorial_transport
-public import MMP.Formalized.lem_msp_power_generation_eigenprojector_relative_canonical
-public import MMP.Formalized.def_msp_power_canonical
-public import MMP.Formalized.def_msp_semistable_root_model
+public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafTransport
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalInvariance
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.RelativeCanonicalDivisor
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
 
 /-!
 # Automorphisms of fibre powers and invariance of pulled-back divisors

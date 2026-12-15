@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_c01_cycle_group
+public import MMP.AlgebraicGeometry.Chow.FieldCycleGroup
 public import StacksFrontier.AlgebraicGeometry.Chow.DimensionFunction.PrincipalDivisorFamily
 public import StacksFrontier.AlgebraicGeometry.Chow.KeyFormula.ComponentPushforward
 

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_toric_monoid
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
+public import MMP.Analysis.Convex.RationalCone.ToricMonoid
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
 
 /-!
 # The toric monoid of a cone via its rays

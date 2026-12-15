@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
-public import MMP.Formalized.lem_bfd_stein_field
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
-public import MMP.Formalized.lem_bfd_stacks_geometrically_normal
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
+public import MMP.AlgebraicGeometry.GenericFibre.SteinFieldFinite
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
+public import MMP.AlgebraicGeometry.Geometrically.NormalPerfectField
 
 /-!
 # The geometric generic fibre is normal

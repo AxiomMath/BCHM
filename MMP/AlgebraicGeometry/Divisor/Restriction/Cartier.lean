@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bpr_restriction_exists_unique
+public import MMP.AlgebraicGeometry.Divisor.Restriction.ExistsUnique
 
 /-!
 # Restrictions of Cartier divisors to prime divisors

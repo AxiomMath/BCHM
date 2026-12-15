@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_msp_semistable_root_model
-import all MMP.Formalized.lem_msp_root_cover_geometrically_integral
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.GenericFibreGeometricallyIntegral
 
 /-!
 # Algebraic closedness of function fields in a semistable root model

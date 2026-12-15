@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_finitely_generated
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_section_algebra
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.FiniteType
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.RelativeSectionAlgebra
 public import MMP.AlgebraicGeometry.Singularities.Basic
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafRestrictOpen
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding

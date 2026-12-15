@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
-public import MMP.Formalized.lem_tsr_smooth_cone_ray_set
-public import MMP.Formalized.lem_tsr_smooth_cone_rays
-public import MMP.Formalized.lem_tsr_lib_reduced_closed_unique
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
+public import MMP.Analysis.Convex.RationalCone.HullBasisRays
+public import MMP.Analysis.Convex.RationalCone.HullBasisPrimitiveGenerators
+public import MMP.AlgebraicGeometry.ReducedInducedSubscheme
 public import StacksFrontier.AlgebraicGeometry.MoreMorphisms.PseudoCoherentThree.DerivedChowFourierMukai
 public import StacksFrontier.AlgebraicGeometry.ResolutionsAndBounds.IdealSheafResolution
 public import StacksFrontier.AlgebraicGeometry.Spaces.ReducedClosedSubspace

@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_al_labels
-public import MMP.Formalized.def_tzn1_cb_sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Label
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
 
 /-!
 # Labelled cobordant sequences

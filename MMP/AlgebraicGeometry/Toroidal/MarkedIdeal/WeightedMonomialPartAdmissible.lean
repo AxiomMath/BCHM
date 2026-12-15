@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_admissible
-public import MMP.Formalized.def_tzn1_mk_weighted_monomial_part
-public import MMP.Formalized.lem_tzn1_mk_monomial_centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.AdmissibleCentre
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.WeightedMonomialPart
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MonomialCentre
 
 /-!
 # The weighted monomial part is admissible

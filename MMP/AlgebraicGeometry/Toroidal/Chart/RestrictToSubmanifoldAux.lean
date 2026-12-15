@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_submanifold_chart
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
 
 /-!
 Helpers of card `lem_tzn1_cb_submanifold_restricted_chart`, copied by the card engine from its accepted proof file.

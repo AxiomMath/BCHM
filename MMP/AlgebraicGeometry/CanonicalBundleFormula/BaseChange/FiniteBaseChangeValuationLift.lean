@@ -1,11 +1,11 @@
 module
-public import MMP.Formalized.lem_cbf_finite_base_change_prime_image
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteSurjectivePrimeImage
 public import MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
 public import MMP.AlgebraicGeometry.Morphisms.FiniteFunctionField
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
-import all MMP.Formalized.lem_cbf_induced_fibration_exists
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationVariety
 import all MMP.AlgebraicGeometry.Morphisms.ValuativeCentre
-import all MMP.Formalized.lem_cbf_divisorial_valuation_model
+import all MMP.AlgebraicGeometry.FunctionField.DivisorialValuationModel
 
 /-!
 # Lifting divisors along a finite base change

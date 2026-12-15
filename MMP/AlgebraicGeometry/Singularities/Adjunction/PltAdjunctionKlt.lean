@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bpr_adjunction_pushforward
-public import MMP.Formalized.lem_bpr_different_effective
-public import MMP.Formalized.lem_bfd_real_klt_one_resolution
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentPushforward
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentEffective
+public import MMP.AlgebraicGeometry.Singularities.KltOneResolution
 public import MMP.AlgebraicGeometry.Divisor.SmoothDivisorRestriction
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform

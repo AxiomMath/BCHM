@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.def_bsl_xi
-public import MMP.Formalized.def_voc_terminal
-public import MMP.Formalized.lem_bcv_model_pushforward_coefficient
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.MMP.Termination.LiftDivisor
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
+public import MMP.AlgebraicGeometry.Divisor.Birational.PushforwardCoefficient
 
 /-!
 # The divisor `Ξ` pushes forward to the different

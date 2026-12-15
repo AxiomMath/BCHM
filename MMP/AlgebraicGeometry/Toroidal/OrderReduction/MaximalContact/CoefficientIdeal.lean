@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_tzn1_mk_coefficient_ideal
-public import MMP.Formalized.def_tzn1_mk_homogenization
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
-public import MMP.Formalized.lem_tzn1_al_chart_dimension_rank
-public import MMP.Formalized.lem_tzn1_submanifold_log_smooth
-import all MMP.Formalized.lem_tzn1_submanifold_log_smooth
-public import MMP.Formalized.def_tzn1_mk_maximal_order
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_rank
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Homogenization
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.RelativeDimensionRank
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalOrder
+import all MMP.AlgebraicGeometry.Toroidal.Chart.Rank
 
 /-!
 # Coefficient ideals restricted to a maximal contact

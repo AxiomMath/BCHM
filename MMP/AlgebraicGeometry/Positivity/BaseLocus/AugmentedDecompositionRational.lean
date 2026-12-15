@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_augmented_base_locus
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_bpr_rational_linear_system
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.lem_bpr_same
-public import MMP.Formalized.lem_bpr_augmented_base_locus_decomposition
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedBaseLocus
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealRationalSupports
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.AugmentedDecomposition
 
 /-!
 # Decomposing a big `ℚ`-divisor away from its augmented base locus

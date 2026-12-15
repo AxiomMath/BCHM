@@ -1,16 +1,16 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.def_tzn1_or_log_clean
-public import MMP.Formalized.lem_tzn1_or_differential_saturation_pullback
-public import MMP.Formalized.lem_tzn1_or_saturation_inclusion
-public import MMP.Formalized.lem_tzn1_or_monomial_base_change
-public import MMP.Formalized.lem_tzn1_or_monomial_smooth_pullback
-public import MMP.Formalized.lem_tzn1_or_monomial_saturation_monomial
-public import MMP.Formalized.lem_tzn1_or_monomial_saturation_minimal
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogClean
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialSaturationPullback
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.DifferentialLeMonomialSaturation
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.BaseChange
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SaturationIsMonomial
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SaturationMinimal
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
 
 /-!
 # Logarithmic cleanness pulls back

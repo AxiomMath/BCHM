@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_res2_graded_ideal_span
+public import MMP.RingTheory.MonoidAlgebra.CoactionStableIdealSpan
 public import Mathlib.Data.Finset.Functor
 
 /-!

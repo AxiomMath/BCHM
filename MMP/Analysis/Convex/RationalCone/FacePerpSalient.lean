@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_sub_face_generators
+public import MMP.Analysis.Convex.RationalCone.FaceGenerators
 
 /-!
 # Faces of cones are cones

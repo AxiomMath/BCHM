@@ -1,23 +1,23 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_restriction
-public import MMP.Formalized.def_bsl_induced_map
-public import MMP.Formalized.def_bsl_restriction_setting
-public import MMP.Formalized.def_voc_birational_contraction
-public import MMP.Formalized.def_voc_terminal
-public import MMP.Formalized.def_bsl_adapted_resolution
-public import MMP.Formalized.lem_bcv_model_codim_one
-public import MMP.Formalized.lem_bcv_model_strict_transform
-public import MMP.Formalized.lem_bpr_noncontracted_strict_transform
-public import MMP.Formalized.lem_bpr_strict_transform_local
-public import MMP.Formalized.lem_bsl_induced_map_birational
-public import MMP.Formalized.lem_bsl_terminal_negative_nonexceptional
-public import MMP.Formalized.lem_bsl_terminal_negative_plt
-public import MMP.Formalized.lem_bsl_terminal_negative_resolution
+public import MMP.AlgebraicGeometry.Divisor.Restriction.Defs
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMap
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSetting
+public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContractionOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
+public import MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolution
+public import MMP.AlgebraicGeometry.Morphisms.Birational.MorphismInCodimOne
+public import MMP.AlgebraicGeometry.Divisor.Birational.StrictTransform
+public import MMP.AlgebraicGeometry.Morphisms.Birational.NoncontractedStrictTransform
+public import MMP.AlgebraicGeometry.Morphisms.Birational.StrictTransformLocalRing
+public import MMP.AlgebraicGeometry.MMP.Termination.InducedMapBirational
+public import MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolutionNonExceptional
+public import MMP.AlgebraicGeometry.MMP.Termination.RestrictionSettingPlt
+public import MMP.AlgebraicGeometry.MMP.Termination.AdaptedResolutionExists
 public import MMP.AlgebraicGeometry.Morphisms.Birational.IsOverComp
 public import MMP.AlgebraicGeometry.Morphisms.Birational.GenericStalkMap
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 
 /-!

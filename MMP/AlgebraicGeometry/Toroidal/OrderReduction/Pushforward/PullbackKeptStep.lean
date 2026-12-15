@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_center
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_cb_strict_transform_submanifold
-public import MMP.Formalized.lem_tzn1_al_full_pullback_hom_ext
-public import MMP.Formalized.lem_tzn1_al_pushforward_exists_sections_agree
-public import MMP.Formalized.lem_tzn1_al_pushforward_pullback_restrict
-public import MMP.Formalized.lem_tzn1_al_pushforward_pullback_strict_transform
-public import MMP.Formalized.lem_tzn1_al_pushforward_pullback_identification
-public import MMP.Formalized.lem_tzn1_al_equivariant_concatenation_sections_only
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_cb_pushforward_restricts
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformSubmanifold
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.HomExt
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreSectionsAgree
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.PullbackRestrict
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransformPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.PullbackIdentification
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DependsOnlyOnSections
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforwardStrictTransform
 
 /-!
 # A kept step of the pullback of a pushforward

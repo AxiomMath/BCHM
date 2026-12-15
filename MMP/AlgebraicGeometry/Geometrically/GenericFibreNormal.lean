@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bpr_generic_fibre_normal
-public import MMP.Formalized.lem_bfd_stacks_geometrically_normal
+public import MMP.AlgebraicGeometry.GenericFibre.Normal
+public import MMP.AlgebraicGeometry.Geometrically.NormalPerfectField
 
 /-!
 # Generic fibres over a base of characteristic zero are geometrically normal

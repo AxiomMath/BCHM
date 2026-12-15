@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_or_balanced
-public import MMP.Formalized.def_tzn1_or_monomial_saturation
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_or_log_clean_pullback_saturation
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.Balanced
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.Saturation
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.Saturation.LogCleanSaturationPullback
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
 # The monomial saturation of a torus-stable clean ideal is torus-stable

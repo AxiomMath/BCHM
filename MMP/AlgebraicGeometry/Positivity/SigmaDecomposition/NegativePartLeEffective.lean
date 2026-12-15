@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_n_sigma
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.lem_nak_sigma_numerical
-public import MMP.Formalized.lem_nak_sigma_effective_bound
-public import MMP.Formalized.lem_nak_order_prime
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NegativePart
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderNumerical
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderEffectiveBound
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderPrimeDivisor
 
 /-!
 # Nakayama's negative part is bounded by numerically equivalent effective divisors

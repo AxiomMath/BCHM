@@ -2,8 +2,8 @@ module
 public import Mathlib
 public import MMP.Attr
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_nud_curve_degree_bridge
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Intersection.CurveDegreeBridge
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOperations
 public import MMP.AlgebraicGeometry.Positivity.Kleiman.RelativeCartier

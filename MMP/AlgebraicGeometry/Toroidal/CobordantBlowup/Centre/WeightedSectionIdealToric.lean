@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_rees_integral_closure
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.ReesAlgebraIntegralClosure
 public import Mathlib.Algebra.MonoidAlgebra.Ideal
 public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 public import Mathlib.LinearAlgebra.FreeModule.PID

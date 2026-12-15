@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.lem_tsr_toric_product
-public import MMP.Formalized.lem_tsr_product_monoid
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_cone_generated_by_rays
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.AlgebraicGeometry.Toric.Product
+public import MMP.Analysis.Convex.RationalCone.ProductToricMonoid
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.Analysis.Convex.RationalCone.GeneratedByRays
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
 
 /-!
 # The toric boundary of a product of affine toric varieties

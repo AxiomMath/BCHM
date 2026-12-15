@@ -1,11 +1,11 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_submanifold
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-public import MMP.Formalized.lem_tsr_lib_smooth_etale_local_structure
-public import MMP.Helpers.lem_tsr_res2_chart_boundary_ideal
-import all MMP.Formalized.def_tzn1_submanifold
-import all MMP.Formalized.def_tzn1_relative_parameters
+public import MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.EtaleLocallyAffineSpace
+public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
+import all MMP.AlgebraicGeometry.Toroidal.RelativeParameters
 
 /-!
 # Smooth pullback of a `B`-submanifold

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_cb_pushforward
-public import MMP.Formalized.def_tzn1_cb_strict_transform
-public import MMP.Formalized.def_tzn1_cb_sequence
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CentrePushforward
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.StrictTransform
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
 
 /-!
 # The pushforward of a cobordant sequence from a submanifold

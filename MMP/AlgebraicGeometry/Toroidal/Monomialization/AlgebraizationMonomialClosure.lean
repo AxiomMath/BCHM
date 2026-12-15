@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_or_algebraization_general_chart
-public import MMP.Formalized.def_tzn1_or_nonmonomial_locus
-public import MMP.Formalized.lem_tzn1_or_etale_base_log_smooth
-public import MMP.Formalized.lem_tzn1_base_change_log_smooth
-public import MMP.Formalized.lem_tzn1_or_monomial_chart_form
-public import MMP.Formalized.lem_tzn1_or_monomial_smooth_pullback
-import all MMP.Formalized.lem_tzn1_or_closure_monomial
-import all MMP.Formalized.lem_tzn1_or_monomial_etale_descent
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.AlgebraizationExactChart
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.NonmonomialLocus
+public import MMP.AlgebraicGeometry.Toroidal.EtaleBaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.LogSmooth
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.ChartStalkDerivationStable
+public import MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.SchematicClosure
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.EtaleDescent
 
 /-!
 # The closure of the monomial locus is cut out by monomials

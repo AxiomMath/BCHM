@@ -1,7 +1,7 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_c01_div_cycle
-public import MMP.Formalized.def_c01_proper_pushforward_cycles
+public import MMP.AlgebraicGeometry.Chow.DivCycle
+public import MMP.AlgebraicGeometry.Chow.ProperPushforwardCycles
 public import StacksFrontier.AlgebraicGeometry.Chow.PrincipalDivisorPushforward
 
 /-!

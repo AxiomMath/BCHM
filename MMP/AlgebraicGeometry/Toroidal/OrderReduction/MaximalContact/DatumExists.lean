@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_contact_datum
-public import MMP.Formalized.lem_tzn1_mk_maximal_contact_exists
-public import MMP.Formalized.lem_tzn1_or_log_order_usc
-public import MMP.Formalized.lem_tzn1_strict_smooth_derivations
-public import MMP.Helpers.lem_tzn1_cb_monomial_center_derivations_chart_generators
-import all MMP.Formalized.def_tzn1_submanifold
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.Datum
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContactExists
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderUpperSemicontinuous
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothDerivativeIdeals
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.DerivativeIdeal.ChartGeneratorsAux
+import all MMP.AlgebraicGeometry.Toroidal.Submanifold.Defs
 
 /-!
 # Maximal contact data exist

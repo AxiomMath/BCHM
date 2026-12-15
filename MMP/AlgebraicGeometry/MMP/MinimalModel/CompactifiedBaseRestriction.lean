@@ -8,7 +8,7 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.ElementaryAlgebra
 public import MMP.AlgebraicGeometry.MMP.BasepointFree.UniformRelativeFreeness
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.RealKltCompactification
 public import MMP.AlgebraicGeometry.Singularities.RealKltPolytope
-public import MMP.Helpers.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 public import MMP.AlgebraicGeometry.SpreadingOut.CartesianFibres
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapComp

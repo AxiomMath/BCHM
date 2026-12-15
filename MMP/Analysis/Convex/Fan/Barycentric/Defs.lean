@@ -2,7 +2,7 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Order.Interval.Finset.Nat
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_lattice
+public import MMP.LinearAlgebra.LatticePairing
 
 /-!
 # The barycentric set

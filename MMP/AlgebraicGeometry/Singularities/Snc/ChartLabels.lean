@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_snc_chart
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChart
 
 /-!
 # Labels of an snc chart of a sum of prime and effective divisors

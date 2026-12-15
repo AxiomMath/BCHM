@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_asymptotic_order
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.def_nak_q_effective_representatives
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_big_of_ample_plus_effective
-public import MMP.Formalized.lem_nak_big_open
-public import MMP.Formalized.lem_nak_hyperplane_divisor
-public import MMP.Formalized.lem_nak_order_ample_zero
-public import MMP.Formalized.lem_nak_order_big_finite
-public import MMP.Formalized.lem_nak_order_representative_dominates
-public import MMP.Formalized.lem_nak_order_subadditive
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Defs
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.RationalLinearSystem
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBig
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOpen
+public import MMP.AlgebraicGeometry.Positivity.AmpleHyperplaneDivisor
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.AmpleZero
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.BigFinite
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.RepresentativeBound
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Subadditive
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 

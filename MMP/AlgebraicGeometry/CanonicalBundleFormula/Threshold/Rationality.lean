@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_lc_threshold
-public import MMP.Formalized.def_cbf_sub_lc_generic
-public import MMP.Formalized.lem_cbf_threshold_resolution
-public import MMP.Formalized.lem_cbf_threshold_resolution_exists
-public import MMP.Formalized.lem_cbf_threshold_value
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOverGenericPoint
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.LogResolution
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.ComputingResolutionExists
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.Attained
 
 /-!
 # Rationality of the lc threshold over a prime divisor

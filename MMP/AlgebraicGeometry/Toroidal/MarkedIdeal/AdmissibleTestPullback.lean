@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_sequence_base_change
-public import MMP.Formalized.lem_tzn1_cb_sequence_admissible_pullback
-public import MMP.Formalized.def_tzn1_cb_admissible_sequence
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-import all MMP.Formalized.lem_tzn1_cb_sequence_base_change
-import all MMP.Formalized.lem_tzn1_cb_sequence_admissible_pullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.AdmissibleSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Admissible
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Sequence
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.AdmissibleSmoothPullback
 
 /-!
 # Admissible cobordant sequences pull back along test morphisms

@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_rational_hull
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_bqp_affine_birational_model
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.SmallestRationalAffineHull
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.MMP.FiniteGeneration.LogTerminalModelAffineBase
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
 import all MMP.AlgebraicGeometry.MMP.MinimalModel.FixedPartUniformity
 import all MMP.AlgebraicGeometry.MMP.BasepointFree.UniformRelativeFreeness
 import all MMP.AlgebraicGeometry.MMP.Threefold.BigBoundaryModelFixedParts

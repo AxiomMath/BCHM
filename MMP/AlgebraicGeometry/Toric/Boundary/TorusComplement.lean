@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_toric_boundary
-public import MMP.Formalized.lem_tsr_interior_monomial
-public import MMP.Formalized.lem_tsr_toric_boundary_monomial
-public import MMP.Formalized.lem_tsr_torus_open
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.AlgebraicGeometry.Toric.Boundary.Defs
+public import MMP.Analysis.Convex.RationalCone.InteriorLatticePoint
+public import MMP.AlgebraicGeometry.Toric.Boundary.InteriorMonomial
+public import MMP.AlgebraicGeometry.Toric.TorusOpen
 
 /-!
 # The complement of the torus is the toric boundary

@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_nak_big_add_pseff
-public import MMP.Formalized.lem_nak_big_pseff
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigAddPseudoEffective
+public import MMP.AlgebraicGeometry.Positivity.Big.BigPseudoEffective
 
 /-!
 # The sum of pseudo-effective divisors is pseudo-effective

@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_differential_operators
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.DerivativeIdeal
 
 /-!
 # Derivative ideals of coherent ideals are coherent

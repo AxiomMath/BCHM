@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_contact_independence_local_labels
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-public import MMP.Formalized.lem_tzn1_al_contact_independence_blowup_sections
-public import MMP.Formalized.lem_tzn1_al_local_equality
-import all MMP.Formalized.lem_tzn1_al_local_equality
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.LocalLabels
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.CongrWeightedSections
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.LocalEquality
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
 
 /-!
 # Extending by one step an identification of two sequences with equal reduced pullbacks

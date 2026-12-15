@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_sequence_base_change
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.lem_tzn1_al_base_change_surjective
-import all MMP.Formalized.lem_tzn1_cb_sequence_base_change
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Sequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.SurjectiveProjection
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Sequence
 public import MMP.AlgebraicGeometry.IdealSheafComap
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.Basic
 public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.lem_tzn1_etale_derivations
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!

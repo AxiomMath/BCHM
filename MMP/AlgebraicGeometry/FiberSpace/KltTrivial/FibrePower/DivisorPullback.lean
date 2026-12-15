@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
 public import MMP.AlgebraicGeometry.Singularities.Basic
-public import MMP.Formalized.def_msp_semistable_root_model
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
 
 /-!
 # Pull-backs of divisors to fibre powers

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_bcv_add_divisor_avoiding_centres
-public import MMP.Formalized.lem_bcv_lc_combination_non_klt_centres
-public import MMP.Formalized.lem_bcv_dlt_generic_log_smooth
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLc
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SegmentNonKltCentres
+public import MMP.AlgebraicGeometry.Singularities.Dlt.GenericLogSmoothCriterion
 
 /-!
 # Adding a divisor avoiding the non-klt centres keeps dlt

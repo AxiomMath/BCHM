@@ -1,6 +1,6 @@
 module
 
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
 
 /-!
 # The generic fibre of a dominant morphism has the same function field

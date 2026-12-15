@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bcv_rational_polytope_euclidean
-public import MMP.Formalized.def_bfm_dimension
+public import MMP.Analysis.Convex.Polyhedron.RationalPolytope
+public import MMP.Analysis.Convex.Polyhedron.AffineDimension
 public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 
 /-!

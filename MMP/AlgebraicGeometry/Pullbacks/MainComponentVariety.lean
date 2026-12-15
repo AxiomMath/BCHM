@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_main_component
+public import MMP.AlgebraicGeometry.Pullbacks.MainComponent
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_tzn1_main_component_iso
+public import MMP.AlgebraicGeometry.Pullbacks.MainComponentIso
 
 /-!
 # The main component of a base change is a variety

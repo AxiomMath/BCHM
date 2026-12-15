@@ -1,25 +1,25 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_maximal_order_construction
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.lem_tzn1_al_contact_datum_exists
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value
-public import MMP.Formalized.lem_tzn1_al_pushforward_order_reduction
-public import MMP.Formalized.lem_tzn1_al_order_reduction_descends
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_two_contacts
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_value_pullback
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_base_change_smooth
-public import MMP.Formalized.lem_tzn1_al_pushforward_pullback
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_descent
-public import MMP.Formalized.lem_tzn1_al_equivariant_pullback_two_routes
-public import MMP.Formalized.lem_tzn1_al_equivariant_value
-import all MMP.Formalized.lem_tzn1_al_equivariant_order_reduction
-import all MMP.Formalized.lem_tzn1_al_contact_failure
-import all MMP.Formalized.lem_tzn1_al_order_reduction_descends
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
-import all MMP.Formalized.lem_tzn1_al_equivariant_value
-import all MMP.Formalized.lem_tzn1_al_equivariant_pullback_two_routes
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.Construction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.DatumExists
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.Value
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.OrderReduction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.TwoContacts
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.ValuePushforwardEtale
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.SmoothPullbackCommute
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.SequencePullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackDescent
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackTwoRoutes
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.OrderReduction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.Failure
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Descent.OrderReduction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.PullbackTwoRoutes
 
 /-!
 # The maximal order case of order reduction

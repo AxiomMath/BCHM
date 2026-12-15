@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.lem_bcv_log_smooth_centre
-public import MMP.Formalized.lem_bcv_log_smooth_centre_coefficients
-public import MMP.Formalized.lem_bcv_log_smooth_centre_stratum
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentre
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentreCoefficients
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.LogSmoothCentreStratum
 public import MMP.AlgebraicGeometry.Dimension.LocallyOfFiniteType
 
 /-!

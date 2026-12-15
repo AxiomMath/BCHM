@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_shrink
-public import MMP.Formalized.lem_tzn1_qt_cocycle
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Shrink
+public import MMP.AlgebraicGeometry.DiagonalizableAction.CocycleCharacter
 
 /-!
 # Semi-invariant and first-order corrections of chart monomials

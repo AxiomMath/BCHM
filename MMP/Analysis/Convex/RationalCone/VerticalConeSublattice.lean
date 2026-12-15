@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_vertical_cone
-public import MMP.Formalized.lem_tsr_ak_saturated_sublattice
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Vertical
+public import MMP.LinearAlgebra.SaturatedSublattice
 
 /-!
 # Verticality of a cone in a sublattice cut out by dual coordinates

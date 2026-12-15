@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_tsr_tor_snc_pair
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 
 /-!
 # SNC bases

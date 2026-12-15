@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_labelled_sequence
-public import MMP.Formalized.def_tzn1_al_reduced_pullback
-public import MMP.Formalized.def_tzn1_mk_test_morphism
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_al_base_change_surjective
-public import MMP.Formalized.lem_tzn1_al_full_pullback
-public import MMP.Formalized.lem_tzn1_al_reduced_pullback_stable_ideal
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change
-public import MMP.Formalized.lem_tzn1_or_log_order_base_change
-public import MMP.Formalized.lem_tzn1_or_log_order_smooth_pullback
-public import MMP.Helpers.lem_tzn1_al_centre_descends_euler
-public import MMP.Helpers.lem_tzn1_cb_simple_stabilizers
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-import all MMP.Formalized.lem_tzn1_or_absolute_derivations_etale
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CobordantSequence.Labelling
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Defs
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.TestMorphism
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.SurjectiveProjection
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.Full
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.StableIdeal
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Basic
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrderSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.EulerDerivationAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.SimpleActionAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.AbsoluteLogDerivationsEtale
 
 /-!
 # Logarithmic orders along reduced pullbacks

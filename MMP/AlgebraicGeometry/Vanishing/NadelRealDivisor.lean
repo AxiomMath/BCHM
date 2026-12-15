@@ -7,8 +7,8 @@ public import MMP.AlgebraicGeometry.Divisor.Canonical.Basic
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.AsymptoticExtension
 public import MMP.AlgebraicGeometry.Singularities.AdjointIdeal.Operations
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.WellDefined
-public import MMP.Formalized.lem_ami_rational_perturbation
-public import MMP.Formalized.lem_ami_rational_ample_multiple
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.RationalPerturbation
+public import MMP.AlgebraicGeometry.Positivity.RationalRelativeAmpleAffine
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts

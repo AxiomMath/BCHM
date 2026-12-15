@@ -1,12 +1,12 @@
 module
-public import MMP.Formalized.def_bcv_general_ample_family
-public import MMP.Formalized.def_voc_non_klt_centre
+public import MMP.AlgebraicGeometry.Singularities.GeneralAmple.GeneralAmpleFamily
+public import MMP.AlgebraicGeometry.Singularities.Pair.NonKltCentre
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
-public import MMP.Formalized.lem_bcv_divisor_lifts
-public import MMP.Formalized.lem_bcv_snc_lc_place
-public import MMP.Formalized.lem_bcv_mult_snc
-public import MMP.Formalized.lem_bpr_pullback_coefficient_strict_transform
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.CrepantPullbackInvariance
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.SncLcPlace
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.MultiplicityAvoidingCentre
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackStrictTransform
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 

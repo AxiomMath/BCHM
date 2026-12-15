@@ -1,9 +1,9 @@
 module
-public import MMP.Formalized.def_bcv_rational_affine_subspace
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAffineSubspace
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
-public import MMP.Formalized.lem_bcv_rational_adjoint_q_cartier
-public import MMP.Formalized.lem_bcv_poly_rational_extension
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.RationalAdjointQCartier
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineExtension
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 
 /-!
 # Crepant pull-back coefficients are rational affine

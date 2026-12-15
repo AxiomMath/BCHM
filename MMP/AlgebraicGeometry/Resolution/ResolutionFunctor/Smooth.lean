@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_resolution_functor
-public import MMP.Formalized.lem_tsr_res2_br_varieties
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Varieties
 
 /-!
 # The resolution of a variety is a smooth variety

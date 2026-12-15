@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_cones_lc
-public import MMP.Formalized.def_bpr_sup_norm
-public import MMP.Formalized.def_voc_dlt
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_plt
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalBoundaries
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.SupNorm
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bsl_bad_plt_large_support
-public import MMP.Formalized.lem_bsl_bad_plt_mixed_dlt
-public import MMP.Formalized.lem_bsl_spanning_primes
-public import MMP.Formalized.lem_bcv_lc_lower
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.DltBoundaryPrescribedComponents
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.MixedDltBoundary
+public import MMP.AlgebraicGeometry.MMP.SpecialFiniteness.GeneralAmpleSpanning
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.LcBoundaryLowering
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
-public import MMP.Helpers.lem_bcv_linear_ample
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmpleLinearAux
 public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor
 

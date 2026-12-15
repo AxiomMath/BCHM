@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_bpr_generic_fibre_coefficients
-public import MMP.Formalized.lem_bpr_generic_fibre_orders
+public import MMP.AlgebraicGeometry.GenericFibre.Coefficients
+public import MMP.AlgebraicGeometry.GenericFibre.Orders
 
 /-!
 # Principal divisors restrict to principal divisors on the generic fibre

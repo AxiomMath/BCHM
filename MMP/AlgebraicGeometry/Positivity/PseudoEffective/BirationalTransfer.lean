@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_r_linear_equivalence
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bnv_pullback_pseff
-public import MMP.Formalized.lem_bnv_pseff_add_effective
-public import MMP.Formalized.lem_bnv_pseff_linear_equivalence
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.PullbackNormal
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.AddEffective
+public import MMP.AlgebraicGeometry.Positivity.PseudoEffective.LinearEquivalence
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMap
 

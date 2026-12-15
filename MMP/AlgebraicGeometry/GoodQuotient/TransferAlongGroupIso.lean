@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_qt_good_quotient
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
 
 /-!
 # Good quotients along an isomorphism of diagonalizable groups

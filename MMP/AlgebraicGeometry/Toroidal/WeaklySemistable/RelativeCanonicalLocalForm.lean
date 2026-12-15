@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.lem_msp_stacks_smooth_top_differentials
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.TopDifferentialsFibreProduct
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Morphisms.SmoothLocalRings
 
 /-!

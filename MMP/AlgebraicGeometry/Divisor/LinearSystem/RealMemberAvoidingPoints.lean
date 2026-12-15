@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_real_linear_system
-public import MMP.Formalized.lem_bpr_rational_configuration_convex
-public import MMP.Formalized.lem_bpr_rational_members_avoiding_points
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RealOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalConfigurationConvex
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RationalMemberAvoidingPoints
 
 /-!
 # A real linear system has a member avoiding finitely many points

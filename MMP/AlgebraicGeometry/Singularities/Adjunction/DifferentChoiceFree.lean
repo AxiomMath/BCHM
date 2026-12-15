@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bpr_different_choice_free
-public import MMP.Formalized.lem_bpr_different_independent
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.FormIndependentDifferent
+public import MMP.AlgebraicGeometry.Singularities.Adjunction.DifferentFormIndependence
 
 /-!
 # Independence of the different from a choice of top forms

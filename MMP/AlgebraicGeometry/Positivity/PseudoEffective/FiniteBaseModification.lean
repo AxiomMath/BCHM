@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_relatively_pseff
-public import MMP.Formalized.lem_bmn_normal_base_big
-public import MMP.Formalized.lem_bmn_stacks_ample_finite
+public import MMP.AlgebraicGeometry.Positivity.Big.PseudoEffectiveOver
+public import MMP.AlgebraicGeometry.Positivity.Big.FiniteBaseModification
+public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleAffineComp
 
 /-!
 # Pseudo-effectivity over a finite birational modification of the base

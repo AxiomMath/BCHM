@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bcv_rational_affine_subspace_euclidean
-public import MMP.Formalized.lem_bcv_poly_rational_coordinates
+public import MMP.Analysis.Convex.Polyhedron.RationalAffineSubspace
+public import MMP.Analysis.Convex.Polyhedron.RationalCoordinates
 
 /-!
 # Extension of a rational-valued affine function from a rational affine subspace

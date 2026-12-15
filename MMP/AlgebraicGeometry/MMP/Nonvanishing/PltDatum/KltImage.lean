@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_voc_log_terminal_model
-public import MMP.Formalized.lem_bnv_log_smooth_plt
-public import MMP.Formalized.lem_bnv_negative_perturbation
-public import MMP.Formalized.lem_bnv_negative_plt
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogTerminalModel
+public import MMP.AlgebraicGeometry.Singularities.LogSmoothPlt
+public import MMP.AlgebraicGeometry.Divisor.Negativity.NefPerturbation
+public import MMP.AlgebraicGeometry.Singularities.PltNegativeContractionImage
 public import MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverBirationalModel
 
 /-!

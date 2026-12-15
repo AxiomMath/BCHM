@@ -1,6 +1,6 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toric_monoid
+public import MMP.Algebra.Monoid.ToricMonoid
 
 /-!
 # Sharp monoids

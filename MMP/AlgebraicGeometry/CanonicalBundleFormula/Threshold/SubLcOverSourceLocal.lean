@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_sub_lc_over
-public import MMP.Formalized.lem_bcv_log_discrepancy_open_divisor
-public import MMP.Formalized.lem_cbf_divisor_transfer
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Threshold.SubLcOver
+public import MMP.AlgebraicGeometry.Singularities.Discrepancy.RestrictOpenDivisorOver
+public import MMP.AlgebraicGeometry.FunctionField.ProperModelDivisorTransfer
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyCrepantPullback
 

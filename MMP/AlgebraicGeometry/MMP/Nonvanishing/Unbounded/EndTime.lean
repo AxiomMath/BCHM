@@ -1,12 +1,12 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bnv_unbounded_datum
-public import MMP.Formalized.lem_bnv_point_non_klt
-public import MMP.Formalized.lem_bfd_real_klt_one_resolution
-public import MMP.Formalized.lem_nak_sigma_pullback
-public import MMP.Formalized.lem_bnv_unbounded_r_support
-public import MMP.Formalized.lem_bfd_rational_perturbation_keeping_ample
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.Defs
+public import MMP.AlgebraicGeometry.Singularities.HighMultiplicityNotKlt
+public import MMP.AlgebraicGeometry.Singularities.KltOneResolution
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrderPullback
+public import MMP.AlgebraicGeometry.MMP.Nonvanishing.Unbounded.RSupport
+public import MMP.AlgebraicGeometry.Singularities.RationalKltPerturbationAmple
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 

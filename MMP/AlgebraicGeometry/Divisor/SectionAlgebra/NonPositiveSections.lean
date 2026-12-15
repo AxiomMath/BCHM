@@ -1,8 +1,8 @@
 module
 
-public import MMP.Formalized.def_voc_non_positive
-public import MMP.Formalized.lem_voc_effective_pullback_on_open
-public import MMP.Formalized.lem_voc_pushforward_pullback_real
+public import MMP.AlgebraicGeometry.MMP.Contraction.NonPositiveContraction
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackEffectiveOnOpen
+public import MMP.AlgebraicGeometry.Singularities.RCartierPullbackPushforward
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 

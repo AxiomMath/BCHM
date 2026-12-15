@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_ami_order_divisor
-public import MMP.Formalized.def_ami_q_effective_representatives
+public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.OrderAlongDivisorOver
+public import MMP.AlgebraicGeometry.Divisor.RationalLinearSystemOver
 
 /-!
 # The asymptotic order of an `ℝ`-divisor along a divisor over a smooth variety

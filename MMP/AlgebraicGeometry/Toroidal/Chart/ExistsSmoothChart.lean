@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_smooth_cone
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.def_tsr_toroidal_morphism
-public import MMP.Formalized.lem_tsr_ak_face_chart
-public import MMP.Formalized.lem_tsr_toric_smooth_criterion
+public import MMP.Analysis.Convex.RationalCone.SmoothCone
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Defs
+public import MMP.AlgebraicGeometry.Toroidal.ChartShrinkFace
+public import MMP.AlgebraicGeometry.Toric.Smooth.SmoothnessCriterion
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!

@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tsr_ws_pushout_cone
-public import MMP.Formalized.lem_tsr_cone_dual_finite
-public import MMP.Formalized.lem_tsr_cone_duality
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.PushoutCone
+public import MMP.Analysis.Convex.RationalCone.DualRationalPolyhedral
+public import MMP.Analysis.Convex.RationalCone.Duality
 
 /-!
 # The pushout cone is a cone

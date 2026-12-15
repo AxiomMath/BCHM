@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_bfd_stein_field
-public import MMP.Formalized.lem_bpr_generic_fibre_integral
+public import MMP.AlgebraicGeometry.GenericFibre.SteinField
+public import MMP.AlgebraicGeometry.GenericFibre.Integral
 
 /-!
 # Finiteness of Stein fields over residue fields at generic points

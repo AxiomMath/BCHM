@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_ample_iii
+public import MMP.AlgebraicGeometry.MMP.AmpleModel.AmpleModelOfSemiampleModel
 
 /-!
 # A semiample model with ample push-forward is the ample model

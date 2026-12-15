@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_relatively_big
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-public import MMP.Formalized.lem_nak_big_of_ample_plus_effective
+public import MMP.AlgebraicGeometry.Positivity.Big.AmplePlusEffectiveBig
 
 /-!
 # Ample divisors are big

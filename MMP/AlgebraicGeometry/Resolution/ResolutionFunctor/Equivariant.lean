@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_res2_resolution_functor
-public import MMP.Formalized.lem_tsr_res2_br_base_change
-public import MMP.Formalized.lem_tsr_res2_br_varieties
-public import MMP.Formalized.lem_tsr_res2_lift_action
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Defs
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.SmoothBaseChange
+public import MMP.AlgebraicGeometry.Resolution.ResolutionFunctor.Varieties
+public import MMP.AlgebraicGeometry.Morphisms.Birational.LiftGroupAction
 
 /-!
 # Equivariance of a resolution functor

@@ -2,7 +2,7 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Helpers.lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ActionFromAutomorphismsAux
 
 /-!
 Helpers of card `lem_tzn1_qt_slice_pullback_eigen`, copied by the card engine from its accepted proof file.

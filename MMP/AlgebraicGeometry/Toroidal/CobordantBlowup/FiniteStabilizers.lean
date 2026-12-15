@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_cb_blowup
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
 
 /-!
 # Finite stabilizers on the cobordant blow-up

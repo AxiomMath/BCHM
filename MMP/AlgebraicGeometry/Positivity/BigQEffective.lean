@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_ami_q_effective_representatives
-public import MMP.Formalized.def_voc_relatively_big
-public import MMP.Formalized.lem_nak_big_kodaira
-public import MMP.Formalized.lem_nak_q_linear_equivalence_over_point
+public import MMP.AlgebraicGeometry.Divisor.RationalLinearSystemOver
+public import MMP.AlgebraicGeometry.Positivity.Big.BigOver
+public import MMP.AlgebraicGeometry.Positivity.Big.KodairaLemma
+public import MMP.AlgebraicGeometry.Divisor.LinearEquivalence.QLinearEquivalenceOverPoint
 
 /-!
 # Big divisors have effective `ℚ`-linear representatives

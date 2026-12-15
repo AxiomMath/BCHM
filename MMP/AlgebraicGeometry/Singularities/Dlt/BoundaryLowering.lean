@@ -1,8 +1,8 @@
 module
 
-public import MMP.Formalized.def_voc_dlt
+public import MMP.AlgebraicGeometry.Singularities.Pair.DivisoriallyLogTerminal
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Singularities.BoundaryComparison
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion
 

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_mk_maximal_contact
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.MaximalContact
 
 /-!
 # Maximal contact data

@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_toric_monoid_halfspaces
+public import MMP.Algebra.Monoid.ToricMonoidHalfspaces
 public import Mathlib.Algebra.Order.Star.Int
 
 /-!

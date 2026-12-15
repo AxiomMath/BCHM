@@ -3,8 +3,8 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_nak_stacks_hyperplane_ample
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.ProjectiveSpace.HyperplaneBundleAmple
 public import MMP.AlgebraicGeometry.ProjectiveSpace.ProjComparison
 
 /-!

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_al_maximal_order_value_coefficient_pullback
-public import MMP.Formalized.lem_tzn1_al_etale_class
-public import MMP.Formalized.lem_tzn1_al_coefficient_class
-public import MMP.Formalized.lem_tzn1_al_contact_independence_pushforward_pullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.CoefficientEtalePullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.EtalePullbackClass
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalContact.CoefficientIdeal
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ContactIndependence.PushforwardPullback
 
 /-!
 # Values of order reduction functors and their pushforwards along étale morphisms

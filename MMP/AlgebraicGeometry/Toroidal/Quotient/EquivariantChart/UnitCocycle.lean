@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
-public import MMP.Formalized.lem_tzn1_qt_equivariant_chart_shrink
-public import MMP.Formalized.lem_tzn1_qt_unit_ratio
-public import MMP.Formalized.lem_tzn1_qt_henselization_contraction
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-import all MMP.Formalized.lem_tzn1_or_unit_off_boundary
-import all MMP.Formalized.lem_tzn1_or_derivation_monomial_multiple
-import all MMP.Formalized.lem_tzn1_or_exact_criterion
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_shrink
-import all MMP.Formalized.lem_tzn1_qt_equivariant_chart_henselization
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Shrink
+public import MMP.RingTheory.DiscreteValuationRing.AutomorphismFixingMinimalPrimes
+public import MMP.RingTheory.Henselian.HenselizationContraction
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.MonomialIdeal.UnitOffBoundary
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.LogDerivationMonomialMultiple
+import all MMP.AlgebraicGeometry.Toroidal.Exactification.ExactConeCriterion
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.Shrink
+import all MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.HenselizationAction
 
 /-!
 # Monomials of an equivariant chart neighbourhood are semi-invariant up to a cocycle of units

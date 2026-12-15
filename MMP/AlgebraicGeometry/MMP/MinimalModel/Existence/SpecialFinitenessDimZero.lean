@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_b
+public import MMP.AlgebraicGeometry.MMP.Induction.SpecialFiniteness
 public import MMP.AlgebraicGeometry.ProjectiveSpace.GeneralLinearSections
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding
 

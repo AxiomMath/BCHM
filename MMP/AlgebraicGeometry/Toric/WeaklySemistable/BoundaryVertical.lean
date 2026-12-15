@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_ws_boundary_zero_locus
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.WeaklySemistable.BoundaryZeroLocus
 
 /-!
 # The boundary of a weakly semistable cone is vertical

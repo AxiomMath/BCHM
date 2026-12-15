@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_numerical_equivalence_over
-public import MMP.Formalized.def_voc_r_linear_equivalence
+public import MMP.AlgebraicGeometry.Intersection.NumericalEquivalenceOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalence
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor
 public import MMP.Combinatorics.WeightedGraph.ChainDeterminant
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties

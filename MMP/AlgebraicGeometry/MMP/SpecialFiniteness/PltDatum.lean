@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_log_canonical_model
-public import MMP.Formalized.def_voc_plt
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.LogCanonicalModel
+public import MMP.AlgebraicGeometry.Singularities.Pair.PurelyLogTerminal
 
 /-!
 # Plt data of a sequence of models

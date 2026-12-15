@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_primes_over
-public import MMP.Formalized.def_tzn2_weakly_semistable
-public import MMP.Formalized.lem_msp_fibre_component_prime
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOver
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.WithReducedFibres
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibreComponentPrime
 
 /-!
 # Some prime divisor lies over every prime divisor

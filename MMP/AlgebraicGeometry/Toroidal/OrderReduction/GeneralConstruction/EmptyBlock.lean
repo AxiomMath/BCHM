@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_equivariant_value
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.def_tzn1_cb_sequence
-public import MMP.Formalized.def_tzn1_or_log_order
-public import MMP.Formalized.def_tzn1_mk_support
-public import MMP.Formalized.lem_tzn1_al_descent_no_delete
-public import MMP.Formalized.lem_tzn1_al_equivariant_value
-public import MMP.Formalized.lem_tzn1_al_slice_class
-public import MMP.Formalized.lem_tzn1_al_slices_exist
-public import MMP.Formalized.lem_tzn1_strict_smooth_pullback
-import all MMP.Formalized.lem_tzn1_al_slice_class
-import all MMP.Formalized.lem_tzn1_al_equivariant_value_iso
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Sequence.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogOrder.RelativeLogOrder
+public import MMP.AlgebraicGeometry.Toroidal.MarkedIdeal.Support
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.ReducedPullback.SmoothSurjective
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.StageSequence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.MarkedIdealRestriction
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.Exists
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.StrictSmoothPullback
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.SliceChart.MarkedIdealRestriction
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.EquivariantIso
 
 /-!
 # Equivariant values at marked ideals of logarithmic order less than their multiplicity

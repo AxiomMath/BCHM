@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_qt_good_quotient
-public import MMP.Formalized.lem_tzn1_qt_grading_decomposition
+public import MMP.AlgebraicGeometry.GoodQuotient.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.ActionGrading
 
 /-!
 # Images of stable closed subschemes under a good quotient

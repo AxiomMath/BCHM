@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_datum
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
-public import MMP.Formalized.lem_tzn1_qt_coarse_model_factorization
-public import MMP.Formalized.lem_tzn1_qt_good_quotient_categorical
-public import MMP.Formalized.lem_tzn1_qt_torific_action_invariant
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.CoarseDatum
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Factorization
+public import MMP.AlgebraicGeometry.GoodQuotient.Categorical
+public import MMP.AlgebraicGeometry.Toroidal.Torification.ActionInvariantMorphism
 
 /-!
 # The equivariant log smooth coarse model

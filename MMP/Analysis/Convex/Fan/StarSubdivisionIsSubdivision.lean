@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_projective_subdivision
-public import MMP.Formalized.def_tsr_star_subdivision
-public import MMP.Formalized.lem_tsr_linearity_subdivision_fan
-public import MMP.Formalized.lem_tsr_star_subdivision_projective
+public import MMP.Analysis.Convex.Fan.ProjectiveSubdivision
+public import MMP.Analysis.Convex.Fan.StarSubdivision
+public import MMP.Analysis.Convex.Fan.LinearitySubdivisionIsFan
+public import MMP.Analysis.Convex.Fan.StarSubdivisionProjective
 
 /-!
 # Star subdivisions of projective subdivisions

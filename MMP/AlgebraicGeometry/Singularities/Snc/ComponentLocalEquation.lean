@@ -2,7 +2,7 @@ module
 
 public import StacksFrontier.AlgebraicGeometry.Divisors.FittingIdeals.Basic
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_tor_snc_pair
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPair
 
 /-!
 # Local equations of components of an snc pair

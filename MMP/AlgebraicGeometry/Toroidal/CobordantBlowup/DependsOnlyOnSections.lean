@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.lem_tzn1_cb_sections_compare
-public import MMP.Formalized.lem_tzn1_cb_sections_base_change
-import all MMP.Formalized.lem_tzn1_cb_center_base_change
-import all MMP.Formalized.lem_tzn1_al_pushforward_exists_descent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealCompare
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealBaseChange
+import all MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.Pushforward.CentreEtaleDescent
 
 /-!
 # A cobordant blow-up depends only on the ideals of sections of its centre

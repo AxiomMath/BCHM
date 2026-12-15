@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_relative_log_dimension
+public import MMP.AlgebraicGeometry.Toroidal.RelativeLogDimension
 
 /-!
 # The rank of a toroidal chart

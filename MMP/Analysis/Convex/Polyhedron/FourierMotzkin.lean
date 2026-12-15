@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tzn1_or_fm_step
+public import MMP.Analysis.Convex.Polyhedron.FourierMotzkinStep
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Basic.Finite.Sum
 

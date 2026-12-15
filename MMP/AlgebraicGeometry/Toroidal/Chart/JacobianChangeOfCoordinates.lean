@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-import all MMP.Formalized.lem_tzn1_log_derivations_chart_uniqueness
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+import all MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExt
 
 /-!
 # Replacing chart coordinates by functions with invertible Jacobian

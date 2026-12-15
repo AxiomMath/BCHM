@@ -4,10 +4,10 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Basic
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 public import MMP.AlgebraicGeometry.ProjectiveSpace.ProjComparison
-public import MMP.Helpers.lem_tzn1_lg_equivariant_embedding_segre_permutation
-public import MMP.Formalized.lem_tzn1_lg_equivariant_embedding_projective
-public import MMP.Formalized.lem_tzn1_lg_equivariant_embedding_scalar
-public import MMP.Formalized.lem_tzn1_graph_embedding
+public import MMP.AlgebraicGeometry.ProjectiveSpace.SegrePermutationAux
+public import MMP.AlgebraicGeometry.ProjectiveSpace.PermutationEquivariantEmbedding
+public import MMP.AlgebraicGeometry.ProjectiveSpace.ScalarMatrixAction
+public import MMP.AlgebraicGeometry.ProjectiveSpace.GraphEmbedding
 
 /-!
 # The equivariant graph embedding

@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_al_curable
-public import MMP.Formalized.def_tzn1_al_order_reduction_functor
-public import MMP.Formalized.prop_tzn1_al_general_case
-public import MMP.Formalized.prop_tzn1_al_maximal_order_case
-public import MMP.Formalized.lem_tzn1_al_maximal_order_curable
-public import MMP.Formalized.lem_tzn1_al_base_change_class
-public import MMP.Formalized.thm_tzn1_al_existence
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Curable
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Functor.Defs
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.GeneralCase
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.MaximalOrderCase
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.MaximalOrder.Curable
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.OrderReductionClass
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.Existence
 
 /-!
 # Existence of curable order reduction functors

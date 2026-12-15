@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_identification
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_normalization
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesChartIdentification
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.NormalizedPullback
 
 /-!
 # The torus action on the base change of a cobordant blow-up

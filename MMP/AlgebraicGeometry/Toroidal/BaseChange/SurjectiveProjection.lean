@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.def_tzn1_base_change
-public import MMP.Formalized.lem_tzn1_log_smooth_dense
-public import MMP.Formalized.lem_tzn1_log_smooth_smooth_off_boundary
-public import MMP.Helpers.lem_tsr_tor_snc_product
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Defs
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.DenseComplBoundary
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.SmoothOffBoundary
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncPairProdAux
 
 /-!
 # The projection of a base change is surjective

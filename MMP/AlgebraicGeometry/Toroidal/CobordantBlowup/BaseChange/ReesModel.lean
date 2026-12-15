@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_normalization
-public import MMP.Formalized.lem_tzn1_cb_center_base_change
-public import MMP.Formalized.def_tzn1_cb_blowup
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_glue
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model_normal_dense
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.NormalizedPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.Centre
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Defs
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesModelGlue
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesModelNormal
 
 /-!
 # The Rees-algebra model of the base change of a cobordant blow-up

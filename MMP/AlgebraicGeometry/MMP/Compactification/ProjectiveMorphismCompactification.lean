@@ -2,10 +2,10 @@ module
 
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Divisor.Basic
-public import MMP.Formalized.lem_bqp_stacks_projective_embedding
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveEmbeddingProductBase
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 public import MMP.AlgebraicGeometry.Morphisms.HProjective
 public import MMP.AlgebraicGeometry.Variety.SmoothEmbedding

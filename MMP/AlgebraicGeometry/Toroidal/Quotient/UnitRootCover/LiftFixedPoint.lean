@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_base_change
-public import MMP.Formalized.lem_tzn1_qt_drop_units_model_fixed_point
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelBaseChange
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.ModelFixedPoint
 
 /-!
 # Lifting fixed points along a root extension of the units of a toric monoid

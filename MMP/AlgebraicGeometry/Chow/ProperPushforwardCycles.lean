@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_c01_total_cycle_group
+public import MMP.AlgebraicGeometry.Chow.FieldTotalCycleGroup
 public import StacksFrontier.AlgebraicGeometry.Chow.ProperPushforwardChow.Functoriality
 
 /-!

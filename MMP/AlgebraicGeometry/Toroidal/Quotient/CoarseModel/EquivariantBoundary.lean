@@ -1,9 +1,9 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.thm_tzn1_lg_equivariant_coarse_model
-public import MMP.Formalized.lem_tzn1_qt_quotient_group_action
-public import MMP.Formalized.lem_tzn1_qt_torific_ideal_automorphism
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Equivariant
+public import MMP.AlgebraicGeometry.GoodQuotient.GroupActionDescends
+public import MMP.AlgebraicGeometry.Toroidal.Torification.IdealAutomorphismStable
 
 /-!
 # The boundary of the equivariant log smooth coarse model is stable

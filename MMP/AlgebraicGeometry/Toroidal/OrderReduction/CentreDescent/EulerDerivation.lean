@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_base_change
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+public import MMP.AlgebraicGeometry.Morphisms.DerivationBaseChangeAux
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
 
 /-!
 # The Euler derivation of a trivial torus factor

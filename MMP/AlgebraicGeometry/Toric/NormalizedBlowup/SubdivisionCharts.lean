@@ -1,21 +1,21 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_linearity_subdivision
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.def_tsr_normalized_blowup
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tsr_toric_face_open
-public import MMP.Formalized.lem_tsr_cone_face_lattice
-public import MMP.Formalized.lem_tsr_sub_linearity_cone
-public import MMP.Formalized.lem_tsr_blowup_chart
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_saturation_algebra_fraction_field
-public import MMP.Formalized.lem_tsr_toric_variety_normal
-public import MMP.Formalized.lem_tsr_lib_normal_domain
-import all MMP.Formalized.lem_tsr_normalized_blowup_charts
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.Analysis.Convex.Fan.LinearitySubdivision
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.AlgebraicGeometry.Resolution.NormalizedBlowup.Defs
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
+public import MMP.Analysis.Convex.RationalCone.FaceLatticeFunctionals
+public import MMP.Analysis.Convex.Fan.LinearityCone
+public import MMP.AlgebraicGeometry.Toric.NormalizedBlowup.BlowupCharts
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraFractionRing
+public import MMP.AlgebraicGeometry.Toric.Normal
+public import MMP.AlgebraicGeometry.Normalization.IntegrallyClosedOfNormalSpec
+import all MMP.AlgebraicGeometry.Toric.NormalizedBlowup.Charts
 
 /-!
 # Cones of the linearity subdivision give charts of the normalized blow-up

@@ -1,10 +1,10 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_torific_quotient_charts
-public import MMP.Formalized.lem_tzn1_qt_blowup_universal
-public import MMP.Helpers.lem_tzn1_qt_torific_quotient_charts_blowup_charts
-import all MMP.Formalized.lem_tzn1_qt_torific_invariant
+public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.Charts
+public import MMP.AlgebraicGeometry.Resolution.Blowup.UniversalProperty
+public import MMP.AlgebraicGeometry.Resolution.Blowup.AffineOpenChartsAux
+import all MMP.AlgebraicGeometry.Toroidal.Torification.IdealInvariantGenerators
 
 /-!
 # The normalized torific blow-up maps to the blow-up of the quotient

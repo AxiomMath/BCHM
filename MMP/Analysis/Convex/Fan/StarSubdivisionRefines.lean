@@ -1,7 +1,7 @@
 module
 public import Mathlib.Geometry.Convex.Cone.Pointed
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_star_subdivision
+public import MMP.Analysis.Convex.Fan.StarSubdivision
 
 /-!
 # Star subdivisions are refinements

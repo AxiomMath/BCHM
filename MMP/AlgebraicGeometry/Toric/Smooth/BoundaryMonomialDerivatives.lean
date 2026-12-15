@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_monomial_ideal
-public import MMP.Formalized.def_tsr_res2_barycentric_set
-public import MMP.Formalized.lem_tsr_res2_barycentric_in_monoid
-public import MMP.Formalized.lem_tsr_smooth_toric_variety
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.RingTheory.MonoidAlgebra.MonomialIdeal
+public import MMP.Analysis.Convex.Fan.Barycentric.Defs
+public import MMP.Analysis.Convex.Fan.Barycentric.DualConeMembership
+public import MMP.AlgebraicGeometry.Toric.Smooth.PolynomialLocalization
 public import MMP.AlgebraicGeometry.Resolution.MaximalContact.Derivative
 
 /-!

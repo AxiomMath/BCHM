@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_closure
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_voc_pair
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.MMP.Compactification.DivisorClosure
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.Singularities.Pair.LogPair
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
-public import MMP.Formalized.lem_bqp_qfactorial_crepant_model
-public import MMP.Formalized.lem_bqp_small_onto_qfactorial
-public import MMP.Formalized.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
+public import MMP.AlgebraicGeometry.MMP.MinimalModel.QFactorialSmallCrepantModel
+public import MMP.AlgebraicGeometry.Morphisms.Birational.SmallOntoQFactorialIso
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExists
 
 /-!
 # `ℚ`-factorial klt compactifications

@@ -1,20 +1,20 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_cbf_discriminant
-public import MMP.Formalized.def_cbf_horizontal_sections
-public import MMP.Formalized.def_cbf_klt_trivial_fibration
-public import MMP.Formalized.def_voc_section_ring
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.Discriminant.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.HorizontalSections
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialFibration
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.SectionRing
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
-public import MMP.Formalized.def_cbf_fm_model
-public import MMP.Formalized.def_cbf_vertical_minimum
-public import MMP.Formalized.lem_cbf_klt_trivial_shift
-public import MMP.Formalized.thm_cbf_canonical_bundle_formula_model
-public import MMP.Formalized.thm_cbf_canonical_bundle_formula_section_ring
-public import MMP.Formalized.thm_cbf_canonical_bundle_formula_xi
-public import MMP.Formalized.thm_cbf_canonical_bundle_formula_discriminant
-public import MMP.Formalized.thm_cbf_canonical_bundle_formula_discrepancy
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModel
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.VerticalMinimum
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialShift
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriModelExists
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriSectionRing
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriVerticalEnlargement
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriDiscriminant
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.FujinoMoriLogDiscrepancy
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 
 /-!

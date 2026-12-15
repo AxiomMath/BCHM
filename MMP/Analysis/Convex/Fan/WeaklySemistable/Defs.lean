@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tsr_vertical_cone
+public import MMP.Analysis.Convex.Fan.WeaklySemistable.Vertical
 
 /-!
 # Weakly semistable cones

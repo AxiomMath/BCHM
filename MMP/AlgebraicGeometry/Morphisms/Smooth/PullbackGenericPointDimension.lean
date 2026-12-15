@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_tsr_ak_smooth_pullback_uniformizer
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.PullbackGenericPointMaximalIdeal
 
 /-!
 # Dimension of local rings at generic points of components of a smooth pullback

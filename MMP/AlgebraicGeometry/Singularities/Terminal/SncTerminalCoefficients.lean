@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_terminal
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.Pair.TerminalPair
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.ProperModel
 
 /-!

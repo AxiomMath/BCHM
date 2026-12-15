@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_qt_coarse_model_of_datum
+public import MMP.AlgebraicGeometry.Toroidal.Quotient.CoarseModel.Defs
 
 /-!
 # Factorization of the log smooth coarse model

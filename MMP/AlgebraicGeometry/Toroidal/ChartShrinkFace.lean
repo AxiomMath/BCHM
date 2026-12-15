@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_face
-public import MMP.Formalized.def_tsr_orbit_ideal
-public import MMP.Formalized.def_tsr_ray
-public import MMP.Formalized.def_tsr_toroidal_chart
-public import MMP.Formalized.lem_tsr_toric_face_open
-public import MMP.Formalized.lem_tsr_toric_face_boundary_preimage
-public import MMP.Formalized.lem_tsr_toric_point_face
-public import MMP.Formalized.lem_tsr_face_cone
-public import MMP.Formalized.lem_tsr_wsc_every_coordinate
+public import MMP.Analysis.Convex.RationalCone.ExposedFace
+public import MMP.AlgebraicGeometry.Toric.OrbitIdeal
+public import MMP.Analysis.Convex.RationalCone.Ray
+public import MMP.AlgebraicGeometry.Toroidal.Chart.Defs
+public import MMP.AlgebraicGeometry.Toric.FaceOpen
+public import MMP.AlgebraicGeometry.Toric.Boundary.FacePreimage
+public import MMP.AlgebraicGeometry.Toric.PointClosedOrbit
+public import MMP.Analysis.Convex.RationalCone.ExposedFaceRationalPolyhedral
+public import MMP.AlgebraicGeometry.Toroidal.Chart.EveryCoordinateRay
 
 /-!
 # Shrinking a toroidal chart to the face of its point

@@ -1,13 +1,13 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_affine_toric_variety
-public import MMP.Formalized.def_tsr_cone
-public import MMP.Formalized.def_tsr_lattice
-public import MMP.Formalized.def_tsr_toric_morphism
-public import MMP.Formalized.lem_tzn1_qt_normalization_smooth_base_change
-import all MMP.Formalized.lem_tsr_lattice_base_change_normalization
-import all MMP.Formalized.thm_tsr_ws_base_change
+public import MMP.AlgebraicGeometry.Toric.AffineToricVariety
+public import MMP.Analysis.Convex.RationalCone.Defs
+public import MMP.LinearAlgebra.LatticePairing
+public import MMP.AlgebraicGeometry.Toric.ToricMorphism
+public import MMP.AlgebraicGeometry.Normalization.SmoothBaseChange
+import all MMP.AlgebraicGeometry.Toric.LatticeBaseChangeNormalization
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.BaseChange
 
 /-!
 # Normalizing a toroidal chart pulled back by a Kummer map

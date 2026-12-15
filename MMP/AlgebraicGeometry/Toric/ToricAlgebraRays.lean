@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_monoid_ray_description
-public import MMP.Formalized.def_tsr_monoid_algebra
+public import MMP.Analysis.Convex.RationalCone.ToricMonoidRays
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebra
 
 /-!
 # The toric algebra of a cone as an intersection

@@ -6,7 +6,7 @@ public import MMP.AlgebraicGeometry.Singularities.PairClasses
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverRealization
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 

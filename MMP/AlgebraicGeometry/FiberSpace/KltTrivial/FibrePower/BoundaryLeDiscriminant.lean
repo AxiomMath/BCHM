@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_fibre_power
-public import MMP.Formalized.def_msp_power_boundary
-public import MMP.Formalized.lem_msp_power_adjunction
-public import MMP.Formalized.lem_msp_power_codim_one
-public import MMP.Formalized.lem_msp_lct_on_model
-public import MMP.Formalized.lem_msp_horizontal_boundary
-public import MMP.Formalized.lem_msp_vertical_prime_image
-public import MMP.Formalized.lem_msp_components_over_prime
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Automorphism
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Boundary
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerSmoothInCodimOne
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Discriminant
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.VerticalPrimeImage
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
-import all MMP.Formalized.lem_msp_power_adjunction
-import all MMP.Formalized.lem_msp_power_codim_one
-import all MMP.Formalized.lem_msp_components_over_prime
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.Adjunction
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.FibrePowerSmoothInCodimOne
+import all MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimePullbackReduced
 public import MMP.AlgebraicGeometry.Curves.GenusOneDifferentialCharacter
 public import MMP.AlgebraicGeometry.CycleMap.Stacks.Pushforward
 public import MMP.AlgebraicGeometry.Divisor.LinearlyTrivialOver
@@ -22,10 +22,10 @@ public import MMP.AlgebraicGeometry.Resolution.Blowup.CoherentIdealBlowup
 public import MMP.AlgebraicGeometry.Resolution.CurveOnSurface.WeakSequenceLengthBound
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyCrepantPullback
 public import MMP.AlgebraicGeometry.Vanishing.SncTorsionFreeness
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
-public import MMP.Formalized.lem_cbf_induced_fibration_dominates
-public import MMP.Formalized.lem_tsr_lib_regular_quotient
-public import MMP.Formalized.lem_tsr_smooth_cone_is_cone
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationDominant
+public import MMP.RingTheory.RegularLocalRing.QuotientParameters
+public import MMP.Analysis.Convex.RationalCone.HullBasisSalient
 
 /-!
 # The boundary of a fibre power lies below the discriminant

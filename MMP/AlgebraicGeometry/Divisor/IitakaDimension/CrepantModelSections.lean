@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_cbf_sections_exceptional
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.SectionsAddExceptional
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 
 /-!

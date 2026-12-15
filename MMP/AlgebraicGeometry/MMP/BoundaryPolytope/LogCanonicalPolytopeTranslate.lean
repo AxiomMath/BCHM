@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_quasi_projective
-public import MMP.Formalized.lem_bcv_polytopal
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.LogCanonicalPolytope
 
 /-!
 # Log canonical boundaries in a translated rational affine subspace form a rational polytope

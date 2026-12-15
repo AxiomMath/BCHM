@@ -1,8 +1,8 @@
 module
-public import MMP.Formalized.lem_tzn1_cb_sections_compare
-public import MMP.Formalized.lem_tzn1_cb_sections_pullback
-public import MMP.Formalized.lem_tzn1_al_sections_pullback_equal
-public import MMP.Formalized.lem_tzn1_al_ideal_descent
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealCompare
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.WeightedSectionIdealSmoothPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.SectionsPullbackEqual
+public import MMP.AlgebraicGeometry.IdealSheafFppfDescent
 
 /-!
 # Étale descent of weighted section ideals

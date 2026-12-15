@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.lem_tsr_lib_blowup_affine_charts
-public import MMP.Formalized.lem_tsr_saturation_algebra_domain
-public import MMP.Formalized.lem_tsr_saturation_algebra_fraction_field
+public import MMP.AlgebraicGeometry.Resolution.Blowup.AffineCharts
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraDomain
+public import MMP.RingTheory.MonoidAlgebra.SupportedSubalgebraFractionRing
 
 /-!
 # Blow-up charts of a monomial ideal of a semigroup algebra

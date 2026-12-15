@@ -1,19 +1,19 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_msp_model_boundary
-public import MMP.Formalized.def_msp_semistable_root_model
-public import MMP.Formalized.lem_cbf_finite_base_change
-public import MMP.Formalized.lem_cbf_induced_klt_trivial
-public import MMP.Formalized.lem_cbf_klt_trivial_sub_lc
-public import MMP.Formalized.lem_cbf_induced_fibration_contraction
-public import MMP.Formalized.lem_cbf_induced_fibration_nu_generically_finite
-import all MMP.Formalized.lem_cbf_induced_klt_trivial
-import all MMP.Formalized.lem_cbf_finite_base_change_sub_lc
-import all MMP.Formalized.lem_cbf_finite_base_change_local_equations
-import all MMP.Formalized.lem_cbf_induced_fibration_function_field
-import all MMP.Formalized.lem_msp_horizontal_boundary
-import all MMP.Formalized.lem_msp_eigen_rank_one_regular_form
-import all MMP.Formalized.lem_msp_eigen_rank_one_function_field_finite
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.CrepantBoundary
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.Defs
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeDiscriminant
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.KltTrivialSubLcGeneric
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationContraction
+public import MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationGenericallyFinite
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.KltTrivialBaseChange
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeSubLc
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.FiniteBaseChangeLocalEquations
+import all MMP.AlgebraicGeometry.CanonicalBundleFormula.BaseChange.InducedFibrationFunctionField
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.HorizontalBoundary
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.EffectiveFunctionRegularForm
+import all MMP.AlgebraicGeometry.FiberSpace.KltTrivial.SemistableRootModel.FunctionFieldFinite
 
 /-!
 # The discriminant of the induced fibration is computed on a semistable root model

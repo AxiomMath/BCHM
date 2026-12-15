@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_tzn1_or_base_type
-public import MMP.Formalized.lem_tzn1_model_normal
+public import MMP.AlgebraicGeometry.Toroidal.Monomialization.BaseType
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.Normal
 public import StacksFrontier.AlgebraicGeometry.Properties.NormalCoproduct
 
 /-!

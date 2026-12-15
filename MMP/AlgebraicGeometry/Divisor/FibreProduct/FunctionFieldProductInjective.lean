@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_msp_power_rank_one_product_affine_chart
+public import MMP.AlgebraicGeometry.Divisor.FibreProduct.AffineCharts
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Basic
 
 /-!

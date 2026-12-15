@@ -1,15 +1,15 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bqp_thm_c
-public import MMP.Formalized.def_bqp_thm_d
-public import MMP.Formalized.def_bqp_thm_f
-public import MMP.Formalized.def_bfm_f_datum
-public import MMP.Formalized.lem_bfd_projective_over_projective
-public import MMP.Formalized.lem_bfm_e_to_f_1
-public import MMP.Formalized.lem_bfm_e_to_f_1p
-public import MMP.Formalized.lem_bfm_e_to_f_2
-public import MMP.Formalized.lem_bfm_e_to_f_3
+public import MMP.AlgebraicGeometry.MMP.Induction.ExistenceOfLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.Induction.Nonvanishing
+public import MMP.AlgebraicGeometry.MMP.Induction.FiniteGeneration
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.FiniteGenerationDatum
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.DatumLogTerminalModels
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.DatumSectionAlgebraFiniteType
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.StableFixedDivisorPersistence
+public import MMP.AlgebraicGeometry.MMP.FinitenessOfModels.DivisibleMultipleFixedDivisor
 
 /-!
 # Existence of log terminal models and non-vanishing imply finite generation

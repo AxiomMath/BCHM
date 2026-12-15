@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_msp_root_field
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.RootCover.RootFieldAction
 
 /-!
 # The power basis obtained by adjoining a root of a binomial

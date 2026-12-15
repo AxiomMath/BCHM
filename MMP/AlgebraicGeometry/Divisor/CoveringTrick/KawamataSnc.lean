@@ -1,18 +1,18 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tsr_ak_kummer_local
-public import MMP.Formalized.def_tsr_tor_preimage_divisor
-public import MMP.Formalized.lem_tsr_kawamata_cover_local_model
-public import MMP.Formalized.lem_tsr_kawamata_cover_pullback_divisors
-public import MMP.Formalized.lem_tsr_ak_kummer_local_labels
-public import MMP.Formalized.lem_tsr_snc_chart_exists
-public import MMP.Formalized.lem_tsr_ak_base_snc
-public import MMP.Formalized.lem_tsr_ak_toric_chart_coordinates
-public import MMP.Formalized.lem_tsr_lib_smooth_etale_local_structure
-public import MMP.Formalized.lem_tsr_lib_normalization_in_field
-import all MMP.Formalized.lem_tsr_ak_base_snc
-import all MMP.Formalized.lem_tsr_ak_toric_chart_coordinates
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataLocalForm
+public import MMP.AlgebraicGeometry.Divisor.PreimageDivisor
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataLocalModel
+public import MMP.AlgebraicGeometry.Divisor.CoveringTrick.KawamataPullbackDivisors
+public import MMP.AlgebraicGeometry.Singularities.Snc.ChartLabels
+public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExists
+public import MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBaseSnc
+public import MMP.AlgebraicGeometry.Toroidal.ToricChartEtaleCoordinates
+public import MMP.AlgebraicGeometry.Morphisms.Smooth.EtaleLocallyAffineSpace
+public import MMP.AlgebraicGeometry.Normalization.InFieldFinite
+import all MMP.AlgebraicGeometry.Toroidal.EquidimensionalModification.NormalizedBlowupBaseSnc
+import all MMP.AlgebraicGeometry.Toroidal.ToricChartEtaleCoordinates
 
 /-!
 # The boundary of the Kawamata cover is snc

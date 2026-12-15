@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.def_voc_extremal_contraction
-public import MMP.Formalized.lem_bfd_projective_over_projective
+public import MMP.AlgebraicGeometry.MMP.Contraction.ExtremalRayContraction
+public import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
 public import MMP.AlgebraicGeometry.Morphisms.FiniteCoverTrace
 public import MMP.AlgebraicGeometry.Intersection.SelfIntersectionHilbertDegree
 

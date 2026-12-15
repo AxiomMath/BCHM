@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_height_one_dvr
-public import MMP.Formalized.lem_tzn1_qt_normal_height_one
+public import MMP.RingTheory.DiscreteValuationRing.LocalizationHeightOne
+public import MMP.RingTheory.DiscreteValuationRing.NormalHeightOneLocalizationsInf
 
 /-!
 # Automorphisms of a noetherian normal domain fixing minimal primes

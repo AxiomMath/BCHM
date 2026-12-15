@@ -1,29 +1,29 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_weighted_model
-public import MMP.Formalized.def_tzn1_affine_toric
-public import MMP.Formalized.def_tzn1_base_chart
-public import MMP.Formalized.def_tzn1_log_smooth_scheme
-public import MMP.Formalized.def_tzn1_qt_grading
-public import MMP.Formalized.def_tzn1_qt_simple
-public import MMP.Formalized.def_tzn1_snc_base
-public import MMP.Formalized.def_tzn1_toric_monoid
-public import MMP.Formalized.def_tzn1_torus_action
-public import MMP.Formalized.lem_tzn1_qt_normalized_blowup_action
-public import MMP.Formalized.lem_tzn1_qt_simple_chart
-public import MMP.Formalized.lem_tzn1_qt_slice_pullback
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_finite_type
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_toroidal_open_action
-public import MMP.Formalized.lem_tzn1_qt_slice_torified_compare
-public import MMP.Formalized.lem_tzn1_model_normal
-public import MMP.Formalized.lem_tzn1_qt_graded_ideal_stable
-public import MMP.Helpers.lem_tzn1_qt_slice_torified_compare
-public import MMP.Helpers.lem_tzn1_qt_normalized_blowup_action
-import all MMP.Formalized.lem_tzn1_qt_slice_torified_compare
-import all MMP.Formalized.lem_tzn1_qt_simple_chart_boundary
-import all MMP.Formalized.lem_tzn1_qt_slice_torified_charts
-import all MMP.Formalized.lem_tzn1_qt_invariants_fg
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.WeightedModelAction
+public import MMP.AlgebraicGeometry.Toric.ToricBoundary
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
+public import MMP.AlgebraicGeometry.Toroidal.LogSmooth.Defs
+public import MMP.AlgebraicGeometry.DiagonalizableAction.HomogeneousSections
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleAction
+public import MMP.AlgebraicGeometry.Toroidal.SncBase
+public import MMP.Algebra.Monoid.ToricMonoid
+public import MMP.AlgebraicGeometry.Toroidal.Action.TorusAction
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLift
+public import MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionChart
+public import MMP.AlgebraicGeometry.Toroidal.Slice.StronglyEquivariantChart
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.FiniteType
+public import MMP.AlgebraicGeometry.DiagonalizableAction.InvariantBasicOpenAction
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModel
+public import MMP.AlgebraicGeometry.Toroidal.ChartModel.Normal
+public import MMP.AlgebraicGeometry.DiagonalizableAction.GradedPieceIdealStable
+public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModelAux
+public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModel
+import all MMP.AlgebraicGeometry.Toroidal.Action.SimpleActionChartBoundary
+import all MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.Charts
+import all MMP.AlgebraicGeometry.DiagonalizableAction.InvariantsFG
 
 /-!
 # The equivariant roof from the torified slice to the torified model
@@ -255,6 +255,7 @@ private noncomputable abbrev rPrQ (k : Type u) [Field k] {B : Scheme.{u}} (sB : 
   (𝔸(ULift.{u} (Fin m); pullback (rA k sB V u) (rC k θ)) ↘ pullback (rA k sB V u) (rC k θ)) ≫
     pullback.snd (rA k sB V u) (rC k θ)
 
+set_option maxHeartbeats 400000 in
 /-- **The equivariant roof from the torified slice to the torified model.** Let `H = Spec k[N]`
 (`N` finite) act on the log smooth `B`-scheme `(S, D_S, f)` with `S` affine, let `z` be a `k`-point
 of `S` fixed by `H` at which the action is simple, let `λ : Fin n → N`,

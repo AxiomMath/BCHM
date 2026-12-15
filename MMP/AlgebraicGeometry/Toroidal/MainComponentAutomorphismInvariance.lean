@@ -1,7 +1,7 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_main_component
+public import MMP.AlgebraicGeometry.Pullbacks.MainComponent
 
 /-!
 # Invariance of the closure of the generic fibre of a base change under automorphisms

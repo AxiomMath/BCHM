@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_msp_primes_over_components
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.PrimesOverComponents
 
 /-!
 # Finitely many prime divisors lie over a prime divisor

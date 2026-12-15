@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tsr_ws_product
-public import MMP.Formalized.thm_tsr_ws_base_change
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.Prod
+public import MMP.AlgebraicGeometry.Toroidal.WeaklySemistable.BaseChange
 
 /-!
 # Fibre products of weakly semistable morphisms

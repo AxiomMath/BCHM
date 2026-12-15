@@ -1,17 +1,17 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_mobile
-public import MMP.Formalized.def_voc_linear_equivalence_over
-public import MMP.Formalized.def_voc_projective_morphism
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.MobileOver
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.RLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyDefs
 public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
-import MMP.Formalized.lem_bsl_free_part_base_ideal
-import MMP.Formalized.lem_bsl_free_part_component_nef
-import MMP.Formalized.lem_bsl_free_part_free
-import MMP.Formalized.lem_bsl_free_part_general_member
-import MMP.Formalized.lem_bfd_projective_over_projective
-import MMP.Formalized.lem_bfd_stacks_projective_composition
+import MMP.AlgebraicGeometry.Divisor.FreePart.BaseIdealCodimOne
+import MMP.AlgebraicGeometry.Divisor.FreePart.FreeMemberComponentNef
+import MMP.AlgebraicGeometry.Divisor.FreePart.PrincipalizedPullbackFree
+import MMP.AlgebraicGeometry.Divisor.FreePart.FreeSystemGeneralMember
+import MMP.AlgebraicGeometry.Variety.ProjectiveOverProjective
+import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogResolution
 import MMP.AlgebraicGeometry.Divisor.LocalSectionDivisor
 import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform

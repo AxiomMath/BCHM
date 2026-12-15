@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_bpr_mobile
-public import MMP.Formalized.def_wpos_relative_base_ideal
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.MobileOver
+public import MMP.AlgebraicGeometry.Positivity.RelativeBaseIdeal
 public import MMP.AlgebraicGeometry.MMP.Abundance.ComplementedNefThreefold
 
 /-!

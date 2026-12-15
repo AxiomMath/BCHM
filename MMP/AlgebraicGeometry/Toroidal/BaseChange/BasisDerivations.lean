@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_base_change_chart
-public import MMP.Formalized.lem_tzn1_log_derivations_chart
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_source_chart
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_uniqueness
-public import MMP.Helpers.lem_tzn1_log_derivations_chart_base_change
+public import MMP.AlgebraicGeometry.Toroidal.BaseChange.Chart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartFunctoriality
+public import MMP.AlgebraicGeometry.Toroidal.Chart.IdChart
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExtAux
+public import MMP.AlgebraicGeometry.Morphisms.DerivationBaseChangeAux
 
 /-!
 # Basis derivations under base change

@@ -1,10 +1,10 @@
 module
-public import MMP.Formalized.def_voc_stable_fixed_divisor
-public import MMP.Formalized.lem_bcv_model_linear_numerical
-public import MMP.Formalized.lem_bcv_model_numerically_trivial_pullbacks
-public import MMP.Formalized.lem_bcv_model_pullback_coefficient
-public import MMP.Formalized.lem_bcv_scaling_q_factorial_r_cartier
-public import MMP.Formalized.lem_nak_pullback_linear
+public import MMP.AlgebraicGeometry.Positivity.BaseLocus.StableFixedDivisor
+public import MMP.AlgebraicGeometry.Intersection.LinearEquivalenceNumerical
+public import MMP.AlgebraicGeometry.Divisor.Birational.NumericallyTrivialPullbacks
+public import MMP.AlgebraicGeometry.Divisor.Birational.PullbackCoefficient
+public import MMP.AlgebraicGeometry.Divisor.QFactorialRCartier
+public import MMP.AlgebraicGeometry.Divisor.RCartierPullbackLinear
 public import MMP.AlgebraicGeometry.Singularities.ExceptionalPullback
 
 /-!

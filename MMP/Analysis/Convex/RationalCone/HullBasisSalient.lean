@@ -1,7 +1,7 @@
 module
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import MMP.Attr
-public import MMP.Formalized.def_tsr_cone
+public import MMP.Analysis.Convex.RationalCone.Defs
 
 /-!
 # A cone spanned by part of a basis is strictly convex

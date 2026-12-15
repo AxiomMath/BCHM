@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.def_tzn1_toroidal_chart
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
 
 /-!
 # Relative parameters on a log smooth `B`-scheme

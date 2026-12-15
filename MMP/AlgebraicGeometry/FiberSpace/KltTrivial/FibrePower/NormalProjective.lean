@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_msp_power_weakly_semistable
-public import MMP.Formalized.lem_bfd_stacks_projective_composition
+public import MMP.AlgebraicGeometry.FiberSpace.KltTrivial.FibrePower.WeaklySemistable
+public import MMP.AlgebraicGeometry.Morphisms.ProjectiveComp
 
 /-!
 # Fibre powers of a semistable root model are normal projective varieties

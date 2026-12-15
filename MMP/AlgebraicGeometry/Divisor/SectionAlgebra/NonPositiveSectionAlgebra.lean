@@ -1,7 +1,7 @@
 module
-public import MMP.Formalized.def_voc_section_algebra
-public import MMP.Formalized.lem_voc_sections_non_positive
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.RelativeSectionAlgebra
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSections
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
 # Section algebras under a non-positive birational contraction

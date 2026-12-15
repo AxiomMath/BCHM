@@ -1,6 +1,6 @@
 module
-public import MMP.Formalized.lem_tzn1_affine_toric_torus_principal
-public import MMP.Formalized.def_tzn1_base_chart
+public import MMP.AlgebraicGeometry.Toric.TorusPrincipalOpen
+public import MMP.AlgebraicGeometry.Toroidal.BaseChart
 
 /-!
 # The boundary of the toroidal chart model contains the base boundary

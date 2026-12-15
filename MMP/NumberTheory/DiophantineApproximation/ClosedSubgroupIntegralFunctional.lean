@@ -1,5 +1,5 @@
 module
-public import MMP.Formalized.lem_bcv_conv_closed_subgroup_discrete
+public import MMP.NumberTheory.DiophantineApproximation.ClosedSubgroupDiscrete
 public import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-!

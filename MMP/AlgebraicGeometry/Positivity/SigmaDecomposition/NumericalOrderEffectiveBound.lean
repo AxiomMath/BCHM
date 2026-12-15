@@ -1,11 +1,11 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.def_nak_order
-public import MMP.Formalized.def_nak_sigma
-public import MMP.Formalized.def_voc_projective_morphism
-public import MMP.Formalized.lem_nak_order_ample_zero
-public import MMP.Formalized.lem_nak_order_subadditive
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.OrderAlongDivisor
+public import MMP.AlgebraicGeometry.Positivity.SigmaDecomposition.NumericalOrder
+public import MMP.AlgebraicGeometry.Morphisms.GrothendieckProjective
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.AmpleZero
+public import MMP.AlgebraicGeometry.Positivity.AsymptoticOrder.Subadditive
 
 /-!
 # The numerical order of an effective divisor is bounded by its order

@@ -1,11 +1,11 @@
 module
 public import MMP.Attr
-public import MMP.Formalized.def_tzn1_toroidal_chart
-public import MMP.Formalized.lem_tzn1_etale_derivations
-public import MMP.Formalized.lem_tzn1_or_derivation_monomial_multiple
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_hom_expansion
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_nonzerodivisor
-public import MMP.Formalized.lem_tzn1_log_derivations_chart_uniqueness
+public import MMP.AlgebraicGeometry.Toroidal.ToroidalChart
+public import MMP.AlgebraicGeometry.Morphisms.Etale.DerivationExtension
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.LogDerivationMonomialMultiple
+public import MMP.LinearAlgebra.AddMonoidHomBasisExpansion
+public import MMP.AlgebraicGeometry.Toroidal.Chart.MonomialNonZeroDivisor
+public import MMP.AlgebraicGeometry.Toroidal.LogDerivation.ChartExt
 
 /-!
 # The chart derivations generate the logarithmic derivations

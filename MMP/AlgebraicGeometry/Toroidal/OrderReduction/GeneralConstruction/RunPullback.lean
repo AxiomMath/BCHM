@@ -1,14 +1,14 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.prop_tzn1_al_general_case_unique
-public import MMP.Formalized.lem_tzn1_al_general_blocks_pullback
-public import MMP.Formalized.prop_tzn1_al_general_case_final_stage_pullback
-import all MMP.Formalized.lem_tzn1_al_general_blocks_pullback
-import all MMP.Formalized.lem_tzn1_al_general_stage
-import all MMP.Formalized.prop_tzn1_al_general_case_unique
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_unique
-import all MMP.Formalized.lem_tzn1_al_reduced_pullback_equivariant_smooth
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlocksPullback
+public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.FinalStagePullback
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.BlocksPullback
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.Stage
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.GeneralConstruction.RunUnique
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackUnique
+import all MMP.AlgebraicGeometry.Toroidal.OrderReduction.EquivariantValue.ReducedPullbackSmooth
 
 /-!
 # Runs of the general construction pull back along test morphisms

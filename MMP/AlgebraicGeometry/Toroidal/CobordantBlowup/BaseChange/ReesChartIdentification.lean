@@ -1,8 +1,8 @@
 module
 public import Mathlib
 public import MMP.Attr
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_normalization
-public import MMP.Formalized.lem_tzn1_cb_blowup_base_change_rees_model
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.NormalizedPullback
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.BaseChange.ReesModel
 
 /-!
 # Rees-algebra charts over a normalized base change
