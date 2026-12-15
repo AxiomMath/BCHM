@@ -56,7 +56,7 @@ open MMP.Mori hiding exceptionalSet
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_fourfold_fa15_contractible_chain_projective_targets
+namespace ContractibleChainProjectiveTargets
 
 private theorem solution
     {X : Scheme.{0}}
@@ -123,7 +123,7 @@ private theorem solution
   IsTriviallyConnected.exists_isBirationalContraction_isProjectiveVariety_of_hFlopSequencesTerminate
     MMP.Fourfold.hFlopSequence_length_lt_top hA hL hD
 
-end Proof_lem_fourfold_fa15_contractible_chain_projective_targets
+end ContractibleChainProjectiveTargets
 
 end
 
@@ -214,7 +214,7 @@ public theorem
         SatisfiesAbundanceAssumptions ℂ sX'
           (RationalMap.transformDivisor c.toRationalMap (divisorSeq K KY m))
           (RationalMap.transformDivisor c.toRationalMap (divisorSeq Δ ΔY m)) :=
-      by revert X sX K Δ hA hL D hD; first | exact Proof_lem_fourfold_fa15_contractible_chain_projective_targets.solution | exact Proof_lem_fourfold_fa15_contractible_chain_projective_targets.solution _ | exact Proof_lem_fourfold_fa15_contractible_chain_projective_targets.solution _ _ | exact Proof_lem_fourfold_fa15_contractible_chain_projective_targets.solution _ _ _ | exact Proof_lem_fourfold_fa15_contractible_chain_projective_targets.solution _ _ _ _
+      by revert X sX K Δ hA hL D hD; first | exact ContractibleChainProjectiveTargets.solution | exact ContractibleChainProjectiveTargets.solution _ | exact ContractibleChainProjectiveTargets.solution _ _ | exact ContractibleChainProjectiveTargets.solution _ _ _ | exact ContractibleChainProjectiveTargets.solution _ _ _ _
 
 end MMP.Flips
 

@@ -81,7 +81,7 @@ section
 
 universe u
 
-namespace Proof_prop_mmp_indexb_point_valuations
+namespace SingularPointValuationCount
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MMP.Fourfold MMP.Mori
 
@@ -596,7 +596,7 @@ private theorem solution
       rw [← hS₁, ← hS₂, hc₁.trans (hc.trans hc₂.symm)]
     exact Subtype.val_injective.image_injective h12
 
-end Proof_prop_mmp_indexb_point_valuations
+end SingularPointValuationCount
 
 end
 
@@ -629,7 +629,7 @@ public theorem le_encard_setOf_isCentre_singleton
         (∃ Z : IrreducibleCloseds Y, (Z : Set Y) = {y} ∧ MMP.Intersection.IsCentre ℂ sY v Z) ∧
         IsValuationLogDiscrepancy sY 0 v 2 ∧
         ∃ a : ℝ, IsValuationLogDiscrepancy sY Θ v a ∧ a < 2}.encard :=
-  Proof_prop_mmp_indexb_point_valuations.solution sY hYQ hYproj hYdim Θ hΘ0 hΘ y hy hyc hyΘ
+  SingularPointValuationCount.solution sY hYQ hYproj hYdim Θ hΘ0 hΘ y hy hyc hyΘ
     T hT To hTo
 
 end MMP.Fourfold

@@ -117,7 +117,7 @@ section
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold
 open MMP.Mori hiding IsPair
 
-namespace Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation
+namespace SurfacePreadmissibleGeneration
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -5675,7 +5675,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 section RIntersection
 
@@ -12551,7 +12551,7 @@ private theorem solution
       · simpa [h] using hσL α i'
     · simpa using h2 V hgV
 
-end Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation
+end SurfacePreadmissibleGeneration
 
 end
 
@@ -12585,7 +12585,7 @@ public theorem exists_generatesOn_of_mem_preadmissibleSections
           GeneratesOn (B i) m V
             ((s i : logPluricanonicalSections (sS i) 2 m (B i)) :
               RationalPluriForms (sS i) 2 m) :=
-                by revert I S sS hS hdim hQ B hB hdlt K hK hsemi; first | exact Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation.solution | exact Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation.solution _ | exact Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation.solution _ _ | exact Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation.solution _ _ _ | exact Proof_thm_mmp_surface_semiample_dlt_preadmissible_generation.solution _ _ _ _
+                by revert I S sS hS hdim hQ B hB hdlt K hK hsemi; first | exact SurfacePreadmissibleGeneration.solution | exact SurfacePreadmissibleGeneration.solution _ | exact SurfacePreadmissibleGeneration.solution _ _ | exact SurfacePreadmissibleGeneration.solution _ _ _ | exact SurfacePreadmissibleGeneration.solution _ _ _ _
 
 end MMP.Fourfold
 

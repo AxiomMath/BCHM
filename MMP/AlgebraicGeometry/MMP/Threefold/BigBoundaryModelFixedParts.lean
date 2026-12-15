@@ -1189,9 +1189,9 @@ private theorem isCanonicalDivisor_transformDivisor_of_isInverse {X Y W : Scheme
   have hWq : IsNormalVariety ℂ (q ≫ sY) := by rwa [hqY]
   have : LocallyOfFiniteType (p ≫ sX) := by rw [hpX]; infer_instance
   have : LocallyOfFiniteType (q ≫ sY) := by rw [hqY]; infer_instance
-  obtain ⟨KW, hKW, hpKW⟩ := MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq
+  obtain ⟨KW, hKW, hpKW⟩ := MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq
     hXv hWp hpb hK (by rwa [hpX])
-  have hqKW := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hYv hWq hqb hKY₀
+  have hqKW := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYv hWq hqb hKY₀
     (by rwa [hqY, ← hpX])
   have heq : MMP.Mori.RationalMap.transformDivisor φ K =
       MMP.Mori.RationalMap.transformDivisor (X := W) q.toRationalMap KW := by

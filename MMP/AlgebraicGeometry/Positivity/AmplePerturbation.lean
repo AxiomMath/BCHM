@@ -21,7 +21,7 @@ Then `A · C ≥ c j |E j · C|` for every curve `C`, since `A ± c j • E j` i
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], §3.1
 -/
 
-namespace MMP.FourfoldProofs.Km3aAmplePerturbationProof
+namespace MMP.FourfoldProofs.AmplePerturbation
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -142,7 +142,7 @@ private theorem add_sum_eq_inv_smul_add_sum {M : Type*} [AddCommGroup M] [Module
   field_simp
   ring
 
-end MMP.FourfoldProofs.Km3aAmplePerturbationProof
+end MMP.FourfoldProofs.AmplePerturbation
 
 end
 
@@ -179,7 +179,7 @@ namespace MMP.Mori
 
 namespace QDivisor
 
-open MMP.FourfoldProofs.Km3aAmplePerturbationProof in
+open MMP.FourfoldProofs.AmplePerturbation in
 /-- **Ample perturbation.** On a normal projective variety `Y` over a field `k`, let `A` be an
 ample `ℚ`-divisor and `E j` (`j : ι`, finite) `ℚ`-Cartier `ℚ`-divisors. Then there is a real
 `η > 0` such that `A + ∑ j, t j • E j` is ample whenever `|t j| < η` for all `j`. -/

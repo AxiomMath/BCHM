@@ -49,5 +49,5 @@ theorem exists_isLogDiscrepancy_of_isCanonicalDivisor
 end MMP.Flips
 
 @[deprecated MMP.Flips.exists_isLogDiscrepancy_of_isCanonicalDivisor (since := "2026-11-27")]
-alias Helpers_lem_bcv_lc_combination_non_klt_centres.exists_isLogDiscrepancy_of_canonical :=
+alias MMP.SegmentNonKltCentres.exists_isLogDiscrepancy_of_canonical :=
   MMP.Flips.exists_isLogDiscrepancy_of_isCanonicalDivisor

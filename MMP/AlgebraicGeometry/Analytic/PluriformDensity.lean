@@ -52,7 +52,7 @@ open MMP MMP.UnderlyingSpace Filter
 open MMP.Intersection.Scheme (dimension)
 open scoped ContDiff
 
-namespace MMP.Analytic.Proof_lem_mmp_analytic_etale_chart_atlas
+namespace MMP.Analytic.EtaleCoordinateAtlas
 
 /-- On a scheme smooth of relative dimension `n` over `ℂ`, the stalk of `Ω_{X/ℂ}` at every
 point has rank `n`. -/
@@ -417,11 +417,11 @@ private theorem exists_differentiableOn_coordinates [IsIntegral X]
 
 end ChartDerivatives
 
-end MMP.Analytic.Proof_lem_mmp_analytic_etale_chart_atlas
+end MMP.Analytic.EtaleCoordinateAtlas
 
 namespace MMP.Analytic.ComplexPoints
 
-open MMP.Analytic.Proof_lem_mmp_analytic_etale_chart_atlas in
+open MMP.Analytic.EtaleCoordinateAtlas in
 /-- **Étale coordinates form a holomorphic atlas.** Let `X` be a smooth complex variety of
 dimension `n`. Then
 
@@ -516,7 +516,7 @@ open CategoryTheory AlgebraicGeometry Topology MeasureTheory MMP.Analytic MMP.An
 variable {X : Scheme.{0}} (sX : X ⟶ Spec (.of ℂ)) {n : ℕ} [AlgebraicGeometry.IsVariety ℂ sX]
     [SmoothOfRelativeDimension n sX] [MeasurableSpace (ComplexPoints sX)] {m : ℕ} (hm : 0 < m)
 
-namespace MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic
+namespace MMP.Analytic.PluriformDensityIntrinsic
 
 section Evaluation
 
@@ -1822,11 +1822,11 @@ private lemma chartMeasure_smul (s : MMP.Mori.RationalPluriForms sX n m) (c : �
   rw [pluriformCoeff_smul, pluriformDensity_algebraMap_mul sX m hm]
   exact withDensity_smul' _ _ ENNReal.ofReal_ne_top
 
-end MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic
+end MMP.Analytic.PluriformDensityIntrinsic
 
 namespace MMP.Analytic.ComplexPoints
 
-open MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic in
+open MMP.Analytic.PluriformDensityIntrinsic in
 /-- **The density of a rational pluriform is intrinsic.** Let `X` be a smooth complex variety of
 dimension `n`, `m > 0` and `s` a rational `m`-canonical form on `X`. Then
 
@@ -1912,7 +1912,7 @@ public theorem pluriformChartMeasure_intrinsic {X : Scheme.{0}} (sX : X ⟶ Spec
 
 end MMP.Analytic.ComplexPoints
 
-namespace MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic
+namespace MMP.Analytic.PluriformDensityIntrinsic
 
 section OpenImmersion
 
@@ -2027,11 +2027,11 @@ private lemma chartMeasure_map_realize_of_isOpenImmersion {X : Scheme.{0}}
     map_map_comap_comp_restrictPreimage_of_isOpenEmbedding hr hWo _ hWz,
     restrict_withDensity hr.isOpen_range.measurableSet]
 
-end MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic
+end MMP.Analytic.PluriformDensityIntrinsic
 
 namespace MMP.Analytic.ComplexPoints
 
-open MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic in
+open MMP.Analytic.PluriformDensityIntrinsic in
 /-- **The glued measure of a rational pluriform restricts along open immersions.** Let `X` be a
 smooth complex variety of dimension `n`, `m > 0`, `s` a rational `m`-canonical form on `X` and
 `j : U ⟶ X` an open immersion. If `μ` is the glued measure `μ_s` of `s` on `X^an` and `ν` that of
@@ -2130,7 +2130,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Topology MeasureTheory MMP.Analytic MMP.Analytic.ComplexPoints
 
-namespace MMP.Analytic.Proof_lem_mmp_analytic_proper_closed_null
+namespace MMP.Analytic.ProperClosedNull
 
 /-- Lebesgue measure on `ℂⁿ` transported to the chart `W` and pushed to `X^an`. -/
 private noncomputable abbrev chartLebesgue {X : Scheme.{0}} (sX : X ⟶ Spec (.of ℂ)) {n : ℕ}
@@ -2315,7 +2315,7 @@ private theorem not_forall_eval_eq_zero {X : Scheme.{0}} (sX : X ⟶ Spec (.of �
   set ζ : W → (Fin n → ℂ) := fun y ↦ fun i ↦ eval U (z i) ⟨y.1, hW y.2⟩
   set Ω' : Set (ComplexPoints sX) := Ω ∩ chart V
   have hΩ'o : IsOpen Ω' :=
-    hΩo.inter (Proof_lem_mmp_analytic_pluriform_density_intrinsic.isOpen_chart sX V)
+    hΩo.inter (PluriformDensityIntrinsic.isOpen_chart sX V)
   have hy₀' : y₀ ∈ Ω' := ⟨hy₀, mem_chart_iff.2 hpV⟩
   set O' : Set (Fin n → ℂ) := ζ '' {y : W | y.1 ∈ Ω'}
   have hO'o : IsOpen O' := hWz.isOpenMap _ (hΩ'o.preimage continuous_subtype_val)
@@ -2534,7 +2534,7 @@ private theorem chartLebesgue_complexPoints_null {X : Scheme.{0}} (sX : X ⟶ Sp
   obtain ⟨G, hGd, hGf⟩ := (etaleCoordinate_atlas sX (n := n)).2.2 U z hz W hW hWo hWz U' f
   set O := ζ '' {y : W | y.1 ∈ chart U'}
   have hOo : IsOpen O := hWz.isOpenMap _
-    ((Proof_lem_mmp_analytic_pluriform_density_intrinsic.isOpen_chart sX U').preimage
+    ((PluriformDensityIntrinsic.isOpen_chart sX U').preimage
       continuous_subtype_val)
   have hfS : ∀ y' : W, y'.1 ∈ S → ∀ hy' : y'.1 ∈ chart U', eval U' f ⟨y'.1, hy'⟩ = 0 := by
     intro y' hy'S hy'
@@ -2577,7 +2577,7 @@ private theorem lowerSemicontinuous_iSup_mem_chart {X : Scheme.{0}} (sX : X ⟶ 
   classical
   letI : X.Over (Spec (.of ℂ)) := ⟨sX⟩
   have hS : IsOpen (chart (sX := sX) V) :=
-    Proof_lem_mmp_analytic_pluriform_density_intrinsic.isOpen_chart sX V
+    PluriformDensityIntrinsic.isOpen_chart sX V
   let e : ComplexPoints sX → ℂ := fun y ↦ if hy : y ∈ chart V then eval V g ⟨y, hy⟩ else 0
   have hev : ContinuousOn e (chart (sX := sX) V) :=
     MMP.Analytic.InvertibleModule.continuousOn_evalExt V g
@@ -2648,11 +2648,11 @@ private theorem pluriformDensity_pos_off_closed {X : Scheme.{0}} (sX : X ⟶ Spe
       Real.rpow_pos_of_pos (norm_pos_iff.2 hne) _
     linarith
 
-end MMP.Analytic.Proof_lem_mmp_analytic_proper_closed_null
+end MMP.Analytic.ProperClosedNull
 
 namespace MMP.Analytic.ComplexPoints
 
-open MMP.Analytic.Proof_lem_mmp_analytic_proper_closed_null in
+open MMP.Analytic.ProperClosedNull in
 /-- **Proper closed subsets are null.** Let `X` be a smooth irreducible complex variety,
 `m > 0`, `s` a rational section of `ω_X^{⊗m}`, and `W` a chart of étale coordinates `z` on `U`.
 For a proper Zariski closed subset `Z ⊊ X`, the set `Z^an` of `ℂ`-points of `X` over `Z` is null
@@ -2730,7 +2730,7 @@ open CategoryTheory AlgebraicGeometry Topology MeasureTheory MMP.Analytic MMP.An
 open scoped ENNReal NNReal TensorProduct
 open IsLocalRing
 
-namespace MMP.Analytic.Proof_lem_mmp_analytic_snc_density_integrable
+namespace MMP.Analytic.SncDensityIntegrable
 
 /-- `|w - c|^{-2e}` is integrable on every disc around `c` in `ℂ` when `e < 1`. -/
 private theorem integrableOn_ball_norm_sub_rpow {e : ℝ} (he : e < 1) (c : ℂ) (ε : ℝ) :
@@ -2939,7 +2939,7 @@ private theorem pluriformDensity_le_of_germ_eq_mul_prod {X : Scheme.{0}}
       ∏ i, (X.presheaf.map (homOfLE ((inf_le_right : V ⊓ U' ≤ U').trans hU')).op (z i)) ^ k i =
       X.presheaf.map (homOfLE (inf_le_right : V ⊓ U' ≤ U')).op h := by
     apply X.germToFunctionField_injective (V ⊓ U')
-    have hres := @Proof_lem_mmp_analytic_pluriform_density_intrinsic.germToFunctionField_res
+    have hres := @PluriformDensityIntrinsic.germToFunctionField_res
     rw [map_mul, map_prod, hres, hres, hfac]
     simp_rw [map_pow, hres]
     rw [← hgφ]
@@ -3172,13 +3172,13 @@ private theorem ordForm_eq_ord_pluriformCoeff {X : Scheme.{0}} (sX : X ⟶ Spec 
   let := MMP.Mori.functionFieldAlgebra sX
   have := MMP.Mori.isScalarTower_stalk_functionField sX p
   obtain ⟨b, hb⟩ := exists_basis_kaehler_stalk sX p hp _ ht
-  have hσ := Proof_lem_mmp_analytic_proper_closed_null.span_ιMulti_basis_eq_top b
+  have hσ := ProperClosedNull.span_ιMulti_basis_eq_top b
   have hb' : (b : Fin n → _) = fun i ↦
       KaehlerDifferential.D ℂ (X.presheaf.stalk p) (X.presheaf.germ U p hpU (z i)) := funext hb
   rw [hb'] at hσ
   obtain ⟨bK, hbK⟩ := exists_basis_kaehler_functionField sX U z hz
-  have hspan := Proof_lem_mmp_analytic_proper_closed_null.span_ιMulti_basis_eq_top bK
-  have hne := Proof_lem_mmp_analytic_proper_closed_null.ιMulti_basis_ne_zero bK
+  have hspan := ProperClosedNull.span_ιMulti_basis_eq_top bK
+  have hne := ProperClosedNull.ιMulti_basis_ne_zero bK
   have hbK' : (bK : Fin n → _) =
       fun i ↦ KaehlerDifferential.D ℂ X.functionField (X.germToFunctionField U (z i)) := funext hbK
   rw [hbK'] at hspan hne
@@ -3386,7 +3386,7 @@ private theorem exists_etale_coordinates_germ_eq_mul_prod {X : Scheme.{0}}
   have hU' : Nonempty (V ⊓ U : X.Opens) := ⟨⟨p, hpV, hpU⟩⟩
   refine ⟨U, hU, z, hz, hxU, V ⊓ U, hU', inf_le_right, mem_chart_iff.2 ⟨hpV, hpU⟩,
     X.presheaf.map (homOfLE inf_le_left).op h, k, hkm, ?_, hz0⟩
-  rw [Proof_lem_mmp_analytic_pluriform_density_intrinsic.germToFunctionField_res, ← hr,
+  rw [PluriformDensityIntrinsic.germToFunctionField_res, ← hr,
     Scheme.algebraMap_germ_eq_germToFunctionField]
 
 /-- **The local bound of the density**: around every point there are étale coordinates `z` on
@@ -3518,12 +3518,12 @@ private theorem isFiniteMeasure_pluriformChartMeasure {X : Scheme.{0}}
               (hWox x) (hWzx x) Set.univ := Measure.restrict_apply_le _ _
         _ < ∞ := hfin x
 
-end MMP.Analytic.Proof_lem_mmp_analytic_snc_density_integrable
+end MMP.Analytic.SncDensityIntegrable
 
 namespace MMP.Analytic.ComplexPoints
 
 open scoped Classical in
-open MMP.Analytic.Proof_lem_mmp_analytic_snc_density_integrable in
+open MMP.Analytic.SncDensityIntegrable in
 /-- **Integrability near an snc divisor.** Let `X` be a smooth projective complex variety of
 dimension `n`, `B` a `ℚ`-divisor with snc support and all coefficients `< 1`, and `s` a rational
 section of `ω_X^{⊗m}`, `m > 0`, with `div(s) + mB ≥ 0`. Then
@@ -3601,7 +3601,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Topology Polynomial MMP.Analytic MMP.Analytic.ComplexPoints
 
-namespace MMP.Analytic.Proof_lem_mmp_realization_etale_local_homeomorphism
+namespace MMP.Analytic.EtaleLocalHomeomorph
 
 section SimpleRoot
 
@@ -3975,11 +3975,11 @@ private theorem exists_standardEtalePresentation (f : X ⟶ S) [Etale f] (p : X)
 
 end Charts
 
-end MMP.Analytic.Proof_lem_mmp_realization_etale_local_homeomorphism
+end MMP.Analytic.EtaleLocalHomeomorph
 
 namespace MMP.Analytic.ComplexPoints
 
-open MMP.Analytic.Proof_lem_mmp_realization_etale_local_homeomorphism in
+open MMP.Analytic.EtaleLocalHomeomorph in
 /-- **Étale morphisms realize to local homeomorphisms.** Let `f : X ⟶ S` be an étale morphism
 of schemes of finite type over `ℂ` (no smoothness is assumed). Then the realized map
 `f^an : X^an → S^an`, `x ↦ x ≫ f`, is a local homeomorphism. -/
@@ -4035,7 +4035,7 @@ open MMP.Analytic MMP.Analytic.ComplexPoints
 
 namespace MMP.Analytic.ComplexPoints
 
-open MMP.Analytic.Proof_lem_mmp_analytic_pluriform_density_intrinsic in
+open MMP.Analytic.PluriformDensityIntrinsic in
 /-- **Proper closed subsets are null; `μ_s` charges nonempty opens.** Let `X` be a smooth
 irreducible complex variety of dimension `n`, `m > 0` and `s` a rational section of
 `ω_X^{⊗m}`. Then

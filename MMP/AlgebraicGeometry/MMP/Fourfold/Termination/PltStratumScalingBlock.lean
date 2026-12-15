@@ -97,7 +97,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_lem_fourfold_plt_scaling_block
+namespace PltFlipStratumScalingBlock
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -679,7 +679,7 @@ private theorem pos_of_isRCartierPullback (πZ : Z ⟶ S) (q : W ⟶ Z) [IsPrope
     rw [← Divisor.IsPullback.pullback_eq (hL₀ j) (hpbj j)]
     exact (hL₀ j).isCartier_pullback q (hB j)
   obtain ⟨C₀, hC₀⟩ : ∃ C₀ : ProperCurve sZ, C₀.point = q γ.point :=
-    ⟨⟨q γ.point, MMP.Fourfold.Oai4C1.isProperCurve_map q rfl γ hγq⟩, rfl⟩
+    ⟨⟨q γ.point, MMP.Fourfold.TerminalChainComparison.isProperCurve_map q rfl γ hγq⟩, rfl⟩
   have hC₀c : C₀.IsContractedBy πZ := by
     intro z hz
     rw [hC₀] at hz ⊢
@@ -898,10 +898,10 @@ private theorem isCanonicalDivisor_transformDivisor_of_resolution {X Y W : Schem
     exact (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (p ≫ sX) hpb).symm
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (p ≫ sX) hWp hdimW
   obtain ⟨KW, hKW, hpKW⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hX hWp hpb hK hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hX hWp hpb hK hK₀
   have hKW' : KW.IsCanonicalDivisor (q ≫ sY) n := by
     rwa [← hpq]
-  have hq := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hY hWq hqb hK' hKW'
+  have hq := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hY hWq hqb hK' hKW'
   rw [transformDivisor_eq_transformDivisor_transformDivisor hX hY hφE p q h hWp hWq hpb hqb hinv
     hcomp KW, hpKW] at hq
   exact hq
@@ -2126,7 +2126,7 @@ private theorem isNefWeakModel_id {Y S : Scheme.{0}} [IsIntegral Y] [IsLocallyNo
       MMP.Mori.RationalMap.transformDivisor (Scheme.RationalMap.id Y) N = N := by
     intro R _ N
     ext Q
-    exact MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint (f := 𝟙 Y)
+    exact MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint (f := 𝟙 Y)
       (isBirationalMorphism_of_isIso _) rfl N
   have hid : MMP.Mori.RationalMap.IsBirational (Scheme.RationalMap.id Y) :=
     MMP.Mori.RationalMap.isBirational_id
@@ -2920,10 +2920,10 @@ private theorem isBirationalMorphism_of_comp_of_isFinite {A B C : Scheme.{0}} [I
     exact (MMP.Fourfold.eq_of_specializes_of_isFinite h (genericPoint_specializes _)
       h1.symm).symm
   haveI : IsDominant g := isDominant_of_map_eq_genericPoint g hg
-  refine MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational g
+  refine MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational g
     (AlgebraicGeometry.isBirational_of_surjective_functionFieldMap g fun t => ?_)
   obtain ⟨z, hz⟩ := hgh.functionFieldMap_bijective.2 t
-  exact ⟨functionFieldMap h z, by rwa [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply g h rfl]⟩
+  exact ⟨functionFieldMap h z, by rwa [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply g h rfl]⟩
 
 /-- The two sides of a real flip step are small morphisms. -/
 private theorem IsRealFlipStep.isSmallMorphism {X Xp T : Scheme.{0}} [IsIntegral X]
@@ -3091,7 +3091,7 @@ private theorem exists_isFinite_isBirationalMorphism_factorization {A T : Scheme
       (dense_iff_closure_eq.mpr (genericPoint_spec _))
     exact hρgen
   have hρb : IsBirationalMorphism ρ :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isOpenImmersion _ U' hU'd
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isOpenImmersion _ U' hU'd
   -- the normalization of `Γ`
   obtain ⟨⟨hZvar, hZnorm, hfin, -, hνbir⟩, -, hlift, -⟩ :=
     MMP.Threefold.normalization_spec (iZ ≫ sT)
@@ -3280,7 +3280,7 @@ private theorem solution
     -- `V ⟶ T` is birational onto its image
     have hbirIm : IsBirationalMorphism (h ≫ ι ≫ f).toImage := by
       obtain ⟨Uh, hUh, hUhi⟩ :=
-        MMP.Fourfold.Oai4C1.CommonModel.exists_isOpenImmersion_of_isBirationalMorphism hhb
+        MMP.Fourfold.TerminalChainComparison.CommonModel.exists_isOpenImmersion_of_isBirationalMorphism hhb
       obtain ⟨V₀, W₀, hV₀, -, h₀, hiso₀⟩ := hflip.isSmall.exists_isIso
       have hjT : ι (genericPoint TS) = S.genericPoint :=
         map_genericPoint_eq_of_range_eq_support ι hι
@@ -3334,7 +3334,7 @@ private theorem solution
         rw [Scheme.Hom.comp_base, TopCat.coe_comp, DenseRange, Set.range_comp,
           Scheme.Opens.range_ι]
         exact hd
-      exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isOpenImmersion _ U' hU'd
+      exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isOpenImmersion _ U' hU'd
     obtain ⟨A, hA0, -, hAle⟩ := hA
     refine ⟨A, hA0, ?_, hAle⟩
     exact MMP.Mori.QDivisor.isRelativelyBig_of_isBirationalMorphism_toImage hV hTp hπV hbirIm
@@ -3772,7 +3772,7 @@ private theorem solution
       intro R _ N
       haveI := isSeparated_terminal' (modelStr (h ≫ ι ≫ sX) sY n)
       ext Q
-      exact MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint (f := 𝟙 _)
+      exact MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint (f := 𝟙 _)
         (isBirationalMorphism_of_isIso _) rfl N
     obtain ⟨D₁, hD₁, -⟩ := MMP.Flips.existsUnique_isRCartierPullback p
       (isRelativelyNef_iff.mp hIdn.isRelativelyNef).1
@@ -3972,7 +3972,7 @@ private theorem solution
     haveI : IsDominant σSp := hσSpb.isDominant
     set σ := hp ≫ σSp with hσdef
     have hσb : IsBirationalMorphism σ :=
-      MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hpb' hσSpb
+      MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hpb' hσSpb
     have hσκ' : σ ≫ κ = modelMap (h ≫ ι ≫ f) πY n := by
       rw [hσdef, Category.assoc, hσκ, hpπ]
     haveI : IsProper (σ ≫ κ) := by rw [hσdef, Category.assoc, hσκ]; infer_instance
@@ -4135,7 +4135,7 @@ private theorem solution
     change (divisorSeq CV CY' n - G) P' = 0
     linarith
 
-end Proof_lem_fourfold_plt_scaling_block
+end PltFlipStratumScalingBlock
 
 end
 
@@ -4261,6 +4261,6 @@ public theorem exists_scalingBlock_of_isRealFlipStep_of_isPlt
             (logCanonicalDivisor (divisorSeq KV KY n) (divisorSeq ΔV ΔY n))) ∧
         ∃ CSp : RDivisor TSp, IsRCartierPullback ιp (flipTransform f fp C) CSp ∧
           IsRCartierPullback hp CSp (divisorSeq CV CY n) :=
-            by revert X Xp T Z sX sXp sT sZ f fp g hfT hfpT hgZ hZ hX hXp hXq hXpq hdim hdimp K Kp hK B Bp hflip hplt C hC lam hlam hnef hnull S Sp hSB hSC hS TS TSp ι ιp hι hιp Δ Δp hΔ hΔp φ hφ hφf hφex hφcoeff V h hh hhb hV hVq KV hKV ΔV hΔV hΔVklt hcrep CS hCS CV hCV hCV0 hupklt hA; exact Proof_lem_fourfold_plt_scaling_block.solution
+            by revert X Xp T Z sX sXp sT sZ f fp g hfT hfpT hgZ hZ hX hXp hXq hXpq hdim hdimp K Kp hK B Bp hflip hplt C hC lam hlam hnef hnull S Sp hSB hSC hS TS TSp ι ιp hι hιp Δ Δp hΔ hΔp φ hφ hφf hφex hφcoeff V h hh hhb hV hVq KV hKV ΔV hΔV hΔVklt hcrep CS hCS CV hCV hCV0 hupklt hA; exact PltFlipStratumScalingBlock.solution
 
 end MMP.Fourfold

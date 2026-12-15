@@ -73,7 +73,7 @@ number is `MMP.Fourfold.relativePicardNumberN1`, and relative ampleness of the `
 
 section
 
-namespace Proof_thm_mmp_projective_fourfold_lc_contraction
+namespace LcFourfoldContraction
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
@@ -1783,7 +1783,7 @@ private theorem solution
     Finsupp.smul_single, Finsupp.sum_single_index (by simp), LinearMap.smul_apply] at h0
   exact neg_of_smul_neg_left h0 (by have := QDivisor.cartierIndex_pos hD; positivity)
 
-end Proof_thm_mmp_projective_fourfold_lc_contraction
+end LcFourfoldContraction
 
 end
 
@@ -1815,7 +1815,7 @@ public theorem exists_isRelativeContractionOfFace_of_isNegativeRelativeExtremalR
       IsContraction sX sZ c ∧ IsRelativeContractionOfFace h R c g ∧ g ≫ sS = sZ ∧
         MMP.Mori.IsProjectiveVariety ℂ sZ ∧ relativePicardNumberN1 sX c = 1 ∧
         (-(Divisor.toQDivisor K + B)).HasRelativelyAmpleMultiple c :=
-          by revert X S sX sS hX hS hSn h hh hdim K hK B hB R hR; first | exact Proof_thm_mmp_projective_fourfold_lc_contraction.solution | exact Proof_thm_mmp_projective_fourfold_lc_contraction.solution _ | exact Proof_thm_mmp_projective_fourfold_lc_contraction.solution _ _ | exact Proof_thm_mmp_projective_fourfold_lc_contraction.solution _ _ _ | exact Proof_thm_mmp_projective_fourfold_lc_contraction.solution _ _ _ _
+          by revert X S sX sS hX hS hSn h hh hdim K hK B hB R hR; first | exact LcFourfoldContraction.solution | exact LcFourfoldContraction.solution _ | exact LcFourfoldContraction.solution _ _ | exact LcFourfoldContraction.solution _ _ _ | exact LcFourfoldContraction.solution _ _ _ _
 
 end MMP.Fourfold
 

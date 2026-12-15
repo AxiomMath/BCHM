@@ -44,7 +44,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_mmp_index_positive_bad_steps_finite
+namespace PositiveBadStepsFinite
 
 /-- On a threefold, an irreducible closed subset of dimension at most one has codimension at
 least two. -/
@@ -171,7 +171,7 @@ private theorem solution : ∀ (T : StabilizedTail),
     (isRegularLocalRing_stalk_of_mem_smoothLocus hsm) hmld (hf n) (hf (n + 1)))
   omega
 
-end Proof_lem_mmp_index_positive_bad_steps_finite
+end PositiveBadStepsFinite
 
 end
 
@@ -186,6 +186,6 @@ public theorem finite_setOf_exists_curve_subset_badLocusPlusAt (T : StabilizedTa
     {i : ℕ | ∃ V : IrreducibleCloseds (T.X (i + 1)),
       topologicalKrullDim (V : Set (T.X (i + 1))) = 1 ∧
         (V : Set (T.X (i + 1))) ⊆ T.badLocusPlusAt i}.Finite :=
-          by revert T; first | exact Proof_lem_mmp_index_positive_bad_steps_finite.solution | exact Proof_lem_mmp_index_positive_bad_steps_finite.solution _ | exact Proof_lem_mmp_index_positive_bad_steps_finite.solution _ _ | exact Proof_lem_mmp_index_positive_bad_steps_finite.solution _ _ _ | exact Proof_lem_mmp_index_positive_bad_steps_finite.solution _ _ _ _
+          by revert T; first | exact PositiveBadStepsFinite.solution | exact PositiveBadStepsFinite.solution _ | exact PositiveBadStepsFinite.solution _ _ | exact PositiveBadStepsFinite.solution _ _ _ | exact PositiveBadStepsFinite.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedTail

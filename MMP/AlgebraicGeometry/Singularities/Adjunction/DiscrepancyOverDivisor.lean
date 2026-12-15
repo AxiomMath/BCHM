@@ -50,7 +50,7 @@ open CategoryTheory TopologicalSpace MMP.Mori
 open AlgebraicGeometry hiding PrimeDivisor
 open scoped WithZero
 
-namespace MMP.FourfoldProofs.Km5bDiscrepancyOverSRealisedOnXProof
+namespace MMP.FourfoldProofs.DiscrepancyOverDivisorRealised
 
 /-! ### Exceptional divisors -/
 
@@ -2248,7 +2248,7 @@ theorem solution.{v} {k : Type v} [Field k] [IsAlgClosed k] [CharZero k]
   · rw [hFa]
     exact ⟨fun ha => (hGd.eq ha).symm, fun ha => ha ▸ hGd⟩
 
-end MMP.FourfoldProofs.Km5bDiscrepancyOverSRealisedOnXProof
+end MMP.FourfoldProofs.DiscrepancyOverDivisorRealised
 
 end
 
@@ -2324,7 +2324,7 @@ public theorem exists_isExceptional_isDiscrepancy_iff_restrictPrimeDivisor
         (G.center : Set X) = S.idealSheaf.subschemeι '' (F.center : Set S.idealSheaf.subscheme) ∧
         ∀ a : ℚ, IsDiscrepancy sX (n + 1) K (Finsupp.single S 1 + B) G a ↔
           IsDiscrepancy (S.idealSheaf.subschemeι ≫ sX) n KS (B.restrictPrimeDivisor S) F a :=
-  MMP.FourfoldProofs.Km5bDiscrepancyOverSRealisedOnXProof.solution hX hK S hS hSC hB hKSB
+  MMP.FourfoldProofs.DiscrepancyOverDivisorRealised.solution hX hK S hS hSC hB hKSB
 
 end MMP.Mori
 

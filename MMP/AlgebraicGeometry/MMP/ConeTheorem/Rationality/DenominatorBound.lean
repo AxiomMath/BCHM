@@ -32,7 +32,7 @@ so it cannot vanish at every lattice point far out in the strip (its denominator
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bRationalityFreeDenominatorProof
+namespace MMP.FourfoldProofs.RationalityDenominatorBound
 
 section Drops
 
@@ -602,6 +602,6 @@ public theorem _root_.MMP.Mori.IsRationalityDatum.exists_eq_div_of_isNefThreshol
   rw [hN x y hx.1.1 hy.1.1 h1 h2] at hdrop
   exact hdrop hFZ
 
-end MMP.FourfoldProofs.Km3bRationalityFreeDenominatorProof
+end MMP.FourfoldProofs.RationalityDenominatorBound
 
 end

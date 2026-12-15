@@ -89,7 +89,7 @@ effective, exceptional and nef over `S`, hence zero.
 The model is stated as a crepant dlt lift (`MMP.Fourfold.IsCrepantDltLift`), which fixes its
 boundary to be `p⁻¹_* B + Exc(p)_red`; the model is moreover a projective variety, with compact
 underlying space, so that `P₃` applies to it. The auxiliary lemmas of the proof live in the
-namespace `Proof_lem_mmp_projective_lower_dlt_model`; the instance
+namespace `LowerDimCrepantDltModel`; the instance
 `AlgebraicGeometry.IsVariety.toIsIntegral` is switched off only for the main statement.
 -/
 
@@ -390,7 +390,7 @@ end RIntersectionDegree
 
 end MMP.Flips
 
-namespace Proof_lem_mmp_projective_lower_dlt_model
+namespace LowerDimCrepantDltModel
 
 open TopologicalSpace MMP.Mori MMP.Fourfold
 open MMP.Flips (genericPoint_eq_of_transformPrimeDivisor_eq_some
@@ -1446,13 +1446,13 @@ private theorem isCrepantDltLift_of_program
     isCrepantDltLift_of_isCrepantBoundary hS ⟨n, hKn⟩ hB hprojU hbirU hQU hdltU
       ⟨n, hΓΔ ▸ hΔU⟩ hexc1, hprojV⟩
 
-end Proof_lem_mmp_projective_lower_dlt_model
+end LowerDimCrepantDltModel
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
-open MMP.Mori Proof_lem_mmp_projective_lower_dlt_model
+open MMP.Mori LowerDimCrepantDltModel
 
 /-- **Crepant `ℚ`-factorial dlt models from `P₃`.** Assume `P₃`. If `(S, B)` is a projective
 complex dlt pair with rational boundary `B`, `dim S ≤ 3` and canonical divisor `K`, there is a

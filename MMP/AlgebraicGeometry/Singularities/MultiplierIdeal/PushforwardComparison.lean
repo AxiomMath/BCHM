@@ -50,7 +50,7 @@ Cartier Weil divisor is the Weil divisor of a Cartier divisor.
 
 ## Implementation notes
 
-The auxiliary lemmas live in the namespace `Proof_lem_p09a_pushforward_comparison`,
+The auxiliary lemmas live in the namespace `MultiplierIdealPushforwardComparison`,
 opened only for the main result.
 
 `μ_*𝒪_{X'}(E)` is `MMP.Intersection.multiplierIdealSections μ E`, the family of its sections over
@@ -196,7 +196,7 @@ theorem IsCartier.exists_isWeilDivisorOfCartier {X : Scheme.{u}} [IsIntegral X]
 
 end MMP.Mori.Divisor
 
-namespace Proof_lem_p09a_pushforward_comparison
+namespace MultiplierIdealPushforwardComparison
 
 open CategoryTheory TopologicalSpace AlgebraicGeometry MMP.Intersection
 open MMP.Mori (Divisor RDivisor)
@@ -374,12 +374,12 @@ private theorem multiplierIdealSections_congr {X Y : Scheme.{u}} [IsIntegral X]
   subst e
   rfl
 
-end Proof_lem_p09a_pushforward_comparison
+end MultiplierIdealPushforwardComparison
 
 namespace MMP.Intersection
 
 open CategoryTheory TopologicalSpace AlgebraicGeometry
-open Proof_lem_p09a_pushforward_comparison
+open MultiplierIdealPushforwardComparison
 
 open MMP.Mori (Divisor RDivisor)
 

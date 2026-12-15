@@ -84,7 +84,7 @@ point. Semiampleness of `Lᵢ` is `MMP.Fourfold.QDivisor.IsRelativelySemiample` 
 
 section
 
-namespace Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation
+namespace SdltThreefoldNormalizedGeneration
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Flips
 open MMP.Mori hiding IsPair
@@ -2427,7 +2427,7 @@ private theorem solution
 
 end
 
-end Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation
+end SdltThreefoldNormalizedGeneration
 
 end
 
@@ -2460,7 +2460,7 @@ public theorem IsSdltAdjointPair.exists_isAdjointGeneratorOn_of_isRelativelySemi
           (f : Γ(T, U)), IsAdjointGeneratorOn N 3 m Θ U g ∧
             ∀ i (_ : Nonempty (N.n i ⁻¹ᵁ U)),
               t i = ((N.X i).germToFunctionField (N.n i ⁻¹ᵁ U)).hom ((N.n i).app U f) • g i) ∧
-        ∃ (U : T.Opens) (_ : x ∈ U), IsAdjointGeneratorOn N 3 m Θ U t := by revert T sT hT N Δ Θ h hsemi; first | exact Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation.solution | exact Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation.solution _ | exact Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation.solution _ _ | exact Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation.solution _ _ _ | exact Proof_thm_fourfold_projective_sdlt_threefold_normalized_generation.solution _ _ _ _
+        ∃ (U : T.Opens) (_ : x ∈ U), IsAdjointGeneratorOn N 3 m Θ U t := by revert T sT hT N Δ Θ h hsemi; first | exact SdltThreefoldNormalizedGeneration.solution | exact SdltThreefoldNormalizedGeneration.solution _ | exact SdltThreefoldNormalizedGeneration.solution _ _ | exact SdltThreefoldNormalizedGeneration.solution _ _ _ | exact SdltThreefoldNormalizedGeneration.solution _ _ _ _
 
 end MMP.Fourfold
 

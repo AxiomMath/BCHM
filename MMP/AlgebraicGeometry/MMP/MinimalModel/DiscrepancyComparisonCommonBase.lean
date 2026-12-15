@@ -65,10 +65,10 @@ A divisor `E` over `Y` is a divisor `D` over `X` and a divisor `D'` over `X'` in
 valuation of `k(Y)`. "`f` is not an isomorphism above the generic point of `center_Y E`" is that
 this point lies outside `MMP.Mori.biregularLocus f`, and `f`-ampleness of a `ℚ`-divisor is
 `MMP.Mori.QDivisor.HasRelativelyAmpleMultiple`. Each result's auxiliary lemmas live in a namespace
-`Proof_<tag>` named after its label, opened only for that result; the helpers shared by
+of its own, named after the result, opened only for that result; the helpers shared by
 the three results (the transform of exceptional divisors, the negativity lemma for exceptional
 divisors, the pull-back of a nonzero form, a contracted curve over a point outside the biregular
-locus) live in `Proof_lem_km3c_discrepancy_comparison`, which the strict results also open. The
+locus) live in `DiscrepancyLeOfRelativelyNef`, which the strict results also open. The
 strict results erase the instance `AlgebraicGeometry.IsVariety.toIsIntegral` locally.
 
 ## References
@@ -442,7 +442,7 @@ public theorem QDivisor.HasRelativelyAmpleMultiple.intersectionNumber_pos {k : T
 
 end MMP.Mori
 
-namespace Proof_lem_km3c_discrepancy_comparison
+namespace DiscrepancyLeOfRelativelyNef
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
@@ -505,14 +505,14 @@ private theorem isEffective_neg_of_isRelativelyNef_of_coeff_eq_zero (k : Type u)
       rw [map_neg, transformDivisor_eq_zero_of_forall_not_isExceptional hexc, neg_zero]
       exact DivisorWithCoeffs.isEffective_zero
 
-end Proof_lem_km3c_discrepancy_comparison
+end DiscrepancyLeOfRelativelyNef
 
 namespace MMP.Mori
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
 open scoped WithZero
-open Proof_lem_km3c_discrepancy_comparison
+open DiscrepancyLeOfRelativelyNef
 
 /-- **Comparison of discrepancies** (Kollár–Mori 3.38). Let `f : X ⟶ Y`, `f' : X' ⟶ Y` be
 proper birational morphisms of normal varieties over an algebraically closed field of
@@ -600,7 +600,7 @@ public theorem isDiscrepancy_le_of_isRelativelyNef {k : Type u} [Field k] [IsAlg
 
 end MMP.Mori
 
-namespace Proof_lem_km3c_discrepancy_comparison
+namespace DiscrepancyLeOfRelativelyNef
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
@@ -878,14 +878,14 @@ private theorem exists_intersectionNumber_sub_eq_of_isCrepantBoundary {k : Type 
       hA2]
   ring
 
-end Proof_lem_km3c_discrepancy_comparison
+end DiscrepancyLeOfRelativelyNef
 
-namespace Proof_lem_km3c_discrepancy_comparison_strict_source
+namespace DiscrepancyComparisonStrictSource
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
 open MMP.Mori
-open Proof_lem_km3c_discrepancy_comparison
+open DiscrepancyLeOfRelativelyNef
 open scoped WithZero
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -995,7 +995,7 @@ private theorem exists_properCurve_lift {k : Type u} [Field k] {X Y Z : Scheme.{
   have hw' : g w ∈ closure {CX.point} := hCimg ▸ ⟨w, hw, rfl⟩
   rw [Scheme.Hom.comp_apply, Scheme.Hom.comp_apply, hCX _ hw', hgC]
 
-end Proof_lem_km3c_discrepancy_comparison_strict_source
+end DiscrepancyComparisonStrictSource
 
 namespace MMP.Mori
 
@@ -1005,8 +1005,8 @@ open scoped WithZero
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open Proof_lem_km3c_discrepancy_comparison_strict_source
-open Proof_lem_km3c_discrepancy_comparison
+open DiscrepancyComparisonStrictSource
+open DiscrepancyLeOfRelativelyNef
 
 /-- **Strict comparison of discrepancies, curve form.** In the setting of
 `MMP.Mori.isDiscrepancy_le_of_isRelativelyNef`, assume moreover that `K_X + Δ` is negative on
@@ -1201,12 +1201,12 @@ public theorem isDiscrepancy_lt_of_neg_hasRelativelyAmpleMultiple {k : Type u} [
 
 end MMP.Mori
 
-namespace Proof_lem_km3c_discrepancy_comparison_strict_target
+namespace DiscrepancyComparisonStrictTarget
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
 open MMP.Mori
-open Proof_lem_km3c_discrepancy_comparison
+open DiscrepancyLeOfRelativelyNef
 open scoped WithZero
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -1275,7 +1275,7 @@ private theorem intersectionNumber_sub_pos_of_isCrepantBoundary {k : Type u} [Fi
       nlinarith
   linarith
 
-end Proof_lem_km3c_discrepancy_comparison_strict_target
+end DiscrepancyComparisonStrictTarget
 
 namespace MMP.Mori
 
@@ -1285,8 +1285,8 @@ open scoped WithZero
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open Proof_lem_km3c_discrepancy_comparison_strict_target
-open Proof_lem_km3c_discrepancy_comparison
+open DiscrepancyComparisonStrictTarget
+open DiscrepancyLeOfRelativelyNef
 
 /-- **Strict comparison of discrepancies** (Kollár–Mori 3.38(5)). In the setting of
 `MMP.Mori.isDiscrepancy_le_of_isRelativelyNef`, assume moreover that `K_{X'} + Δ'` is `f'`-ample

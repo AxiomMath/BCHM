@@ -44,7 +44,7 @@ at `x` corresponding to the ones centred at `V`. In particular `(S, B_S)` is klt
 
 ## Implementation notes
 
-* The auxiliary lemmas live in the namespace `Proof_lem_mmp_indexc_generic_curve_surface`,
+* The auxiliary lemmas live in the namespace `SurfaceAtGenericPointOfCurve`,
   opened only for the main result. The generic fibre is built as `Spec` of the localization of
   `A = Γ(X, U)` at the nonzero polynomials in `u`; a divisor over `S` is spread out to a divisor
   over `U` by realizing its valuation on a projective model, and log discrepancies are compared
@@ -79,7 +79,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace
 
 universe u
 
-namespace Proof_lem_mmp_indexc_generic_curve_surface
+namespace SurfaceAtGenericPointOfCurve
 
 open MMP.Mori (QDivisor DivisorOver IsNormalVariety)
 
@@ -4330,12 +4330,12 @@ private lemma genφ_comp_specMvPolynomialFinOneIso {k : Type} [Field k] {X : Sch
 
 end AffineLine
 
-end Proof_lem_mmp_indexc_generic_curve_surface
+end SurfaceAtGenericPointOfCurve
 
 namespace MMP.Fourfold
 
 open MMP.Mori (QDivisor DivisorOver IsNormalVariety)
-open Proof_lem_mmp_indexc_generic_curve_surface
+open SurfaceAtGenericPointOfCurve
 open MMP.Mori (sectionAlgebra)
 
 /-- **The surface at the generic point of a curve.** Let `(X, B)` be an effective pair on a

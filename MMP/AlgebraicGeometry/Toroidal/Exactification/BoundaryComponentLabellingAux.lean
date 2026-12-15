@@ -1,0 +1,229 @@
+module
+
+public import Mathlib
+public import MMP.Attr
+public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
+public import MMP.AlgebraicGeometry.Toroidal.SharpChart.BaseChartRestrictionAux
+public import MMP.AlgebraicGeometry.Resolution.OneBlowupTotalTransform
+public import MMP.AlgebraicGeometry.Divisor.PullbackExistence
+
+/-!
+Stalk ideals of prime divisors and spans of smooth coordinates, used to show that base charts label
+the boundary components through a point (`BoundaryComponentLabelling.lean`).
+-/
+
+@[expose] public section
+
+namespace MMP.BoundaryComponentLabelling
+
+universe u
+
+open CategoryTheory AlgebraicGeometry
+open MvPolynomial
+
+
+
+
+section LabellingAux
+
+/-- Abstract matching: a family of principal primes `(a i)`, pairwise non-comparable, and a family
+of pairwise non-comparable primes `q e`, such that a prime contains some `a i` iff it contains some
+`q e`, are in unique bijection `q (f i) = (a i)`. -/
+theorem exists_labelling_aux {A ι ε : Type*} [CommRing A] (a : ι → A) (q : ε → Ideal A)
+    (h1 : ∀ i, (Ideal.span {a i}).IsPrime)
+    (h2 : ∀ i j, i ≠ j → a j ∉ Ideal.span {a i})
+    (h3 : ∀ e, (q e).IsPrime)
+    (h4 : ∀ e e', q e ≤ q e' → e = e')
+    (h5 : ∀ P : Ideal A, P.IsPrime → ((∃ i, a i ∈ P) ↔ ∃ e, q e ≤ P)) :
+    ∃ f : ι → ε, (∀ i, q (f i) = Ideal.span {a i}) ∧ Function.Injective f ∧
+      Function.Surjective f ∧
+      ∀ f' : ι → ε, (∀ i, q (f' i) = Ideal.span {a i}) → f' = f := by
+  have key : ∀ i, ∃ e, q e = Ideal.span {a i} := by
+    intro i
+    obtain ⟨e, he⟩ := (h5 _ (h1 i)).1 ⟨i, Ideal.mem_span_singleton_self _⟩
+    obtain ⟨i', hi'⟩ := (h5 _ (h3 e)).2 ⟨e, le_rfl⟩
+    have hii : i' = i := by
+      by_contra hne
+      exact h2 i i' (Ne.symm hne) (he hi')
+    refine ⟨e, le_antisymm he ?_⟩
+    rw [Ideal.span_singleton_le_iff_mem]
+    exact hii ▸ hi'
+  choose f hf using key
+  refine ⟨f, hf, ?_, ?_, ?_⟩
+  · intro i j hij
+    by_contra hne
+    have : Ideal.span {a i} = Ideal.span {a j} := by rw [← hf i, ← hf j, hij]
+    exact h2 i j hne (this ▸ Ideal.mem_span_singleton_self _)
+  · intro e
+    obtain ⟨i, hi⟩ := (h5 _ (h3 e)).2 ⟨e, le_rfl⟩
+    refine ⟨i, h4 _ _ ?_⟩
+    rw [hf i, Ideal.span_singleton_le_iff_mem]
+    exact hi
+  · intro f' hf'
+    funext i
+    exact h4 _ _ (by rw [hf', hf])
+
+end LabellingAux
+
+section SmoothAux
+
+
+/-- For a smooth ring map `ψ : k[x_ι] → S` and a prime `𝔮` of `S`, the ideal generated in `S_𝔮` by
+the image of a variable `x_i` with `ψ x_i ∈ 𝔮` is prime. -/
+theorem prime_span_of_smooth_aux {k : Type u} [Field k] {ι S A : Type u} [Finite ι]
+    [CommRing S] [CommRing A] [Algebra S A]
+    (ψ : MvPolynomial ι k →+* S) (hψ : ψ.Smooth) (𝔮 : Ideal S) [𝔮.IsPrime]
+    [IsLocalization.AtPrime A 𝔮] (i : ι) (hi : ψ (X i) ∈ 𝔮) :
+    (Ideal.span {algebraMap S A (ψ (X i))}).IsPrime := by
+  -- the ring map `k[T] → k[x_ι]`, `T ↦ x_i`
+  let τ : Polynomial k →+* MvPolynomial ι k :=
+    ((rename (R := k) (fun _ : PUnit.{u+1} => i)).toRingHom).comp
+      (MvPolynomial.pUnitAlgEquiv k).symm.toRingEquiv.toRingHom
+  have hτ : τ.Smooth := by
+    refine RingHom.Smooth.comp
+      (RingHom.Smooth.of_bijective (MvPolynomial.pUnitAlgEquiv k).symm.bijective) ?_
+    exact MMP.BaseChartRestriction.aux_smooth_rename (R := k) _
+      (fun _ _ _ => Subsingleton.elim _ _)
+  have hτX : τ Polynomial.X = X i := by
+    simp [τ]
+  let ψ₁ : Polynomial k →+* S := ψ.comp τ
+  have hψ₁ : ψ₁.Smooth := RingHom.Smooth.comp hτ hψ
+  letI : Algebra (Polynomial k) S := ψ₁.toAlgebra
+  letI : Algebra (Polynomial k) A := ((algebraMap S A).comp ψ₁).toAlgebra
+  haveI : IsScalarTower (Polynomial k) S A := IsScalarTower.of_algebraMap_eq (fun x => rfl)
+  haveI : Algebra.Smooth (Polynomial k) S := RingHom.smooth_algebraMap.mp hψ₁
+  haveI hmax : (Ideal.span {(Polynomial.X : Polynomial k)}).IsMaximal :=
+    PrincipalIdealRing.isMaximal_of_irreducible Polynomial.irreducible_X
+  letI := Ideal.Quotient.field (Ideal.span {(Polynomial.X : Polynomial k)})
+  have hP : (Ideal.span {(Polynomial.X : Polynomial k)}).map (algebraMap (Polynomial k) S) ≤ 𝔮 := by
+    rw [Ideal.map_span, Set.image_singleton, Ideal.span_le, Set.singleton_subset_iff]
+    show ψ₁ Polynomial.X ∈ 𝔮
+    simpa [ψ₁, hτX] using hi
+  obtain ⟨hd, -⟩ :=
+    MMP.MonomialBranches.isDomain_isIntegrallyClosed_quotient_localization_aux
+      (R := Polynomial k) (S := S) (A := A) 𝔮 (Ideal.span {(Polynomial.X : Polynomial k)}) hP
+  have : Ideal.map (algebraMap (Polynomial k) A) (Ideal.span {(Polynomial.X : Polynomial k)}) =
+      Ideal.span {algebraMap S A (ψ (X i))} := by
+    rw [Ideal.map_span, Set.image_singleton]
+    congr 2
+    show algebraMap S A (ψ₁ Polynomial.X) = _
+    simp [ψ₁, hτX]
+  rw [this] at hd
+  exact (Ideal.Quotient.isDomain_iff_prime _).mp hd
+
+/-- For a smooth ring map `ψ : k[x_ι] → S` and a prime `𝔮` of `S`, if `ψ x_i ∈ 𝔮` and `i ≠ j`, then
+the image of `x_j` in `S_𝔮` does not lie in the ideal generated by the image of `x_i`. -/
+theorem notMem_span_of_smooth_aux {k : Type u} [Field k] {ι S A : Type u}
+    [CommRing S] [CommRing A] [Algebra S A]
+    (ψ : MvPolynomial ι k →+* S) (hψ : ψ.Smooth) (𝔮 : Ideal S) [𝔮.IsPrime]
+    [IsLocalization.AtPrime A 𝔮] (i j : ι) (hij : i ≠ j) (hi : ψ (X i) ∈ 𝔮) :
+    algebraMap S A (ψ (X j)) ∉ Ideal.span {algebraMap S A (ψ (X i))} := by
+  letI : Algebra (MvPolynomial ι k) S := ψ.toAlgebra
+  letI : Algebra (MvPolynomial ι k) A := ((algebraMap S A).comp ψ).toAlgebra
+  haveI : IsScalarTower (MvPolynomial ι k) S A := IsScalarTower.of_algebraMap_eq (fun x => rfl)
+  haveI : Algebra.Smooth (MvPolynomial ι k) S := RingHom.smooth_algebraMap.mp hψ
+  haveI : Module.Flat (MvPolynomial ι k) S := inferInstance
+  haveI : Module.Flat S A := IsLocalization.flat A 𝔮.primeCompl
+  haveI : Module.Flat (MvPolynomial ι k) A := Module.Flat.trans (MvPolynomial ι k) S A
+  have hai : algebraMap (MvPolynomial ι k) A (X i) = algebraMap S A (ψ (X i)) := rfl
+  have haj : algebraMap (MvPolynomial ι k) A (X j) = algebraMap S A (ψ (X j)) := rfl
+  intro hmem
+  obtain ⟨c, hc⟩ := Ideal.mem_span_singleton'.mp hmem
+  have hnu : ¬ IsUnit (algebraMap S A (ψ (X i))) := by
+    rw [IsLocalization.AtPrime.isUnit_to_map_iff A 𝔮]
+    exact not_not.mpr hi
+  obtain ⟨n, a, y, hx, hrel⟩ := Module.Flat.isTrivialRelation_of_sum_smul_eq_zero
+    (R := MvPolynomial ι k) (M := A) (f := ![X j, X i]) (x := ![1, -c]) (by
+      simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one, Algebra.smul_def,
+        hai, haj, ← hc]
+      ring)
+  have hdiv : ∀ l, (X i : MvPolynomial ι k) ∣ a 0 l := by
+    intro l
+    have h := hrel l
+    simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one] at h
+    have h1 : (X i : MvPolynomial ι k) ∣ X j * a 0 l := ⟨-(a 1 l), by linear_combination h⟩
+    rcases (MvPolynomial.X_prime (R := k) (σ := ι) (i := i)).dvd_or_dvd h1 with h2 | h2
+    · exfalso
+      classical
+      obtain ⟨g, hg⟩ := h2
+      have := congrArg (MvPolynomial.eval (fun l : ι => if l = j then (1 : k) else 0)) hg
+      simp [hij] at this
+    · exact h2
+  apply hnu
+  have h0 := hx 0
+  simp only [Matrix.cons_val_zero] at h0
+  have : (1 : A) ∈ Ideal.span {algebraMap S A (ψ (X i))} := by
+    rw [h0]
+    refine Ideal.sum_mem _ fun l _ => ?_
+    obtain ⟨d, hd⟩ := hdiv l
+    rw [hd, Algebra.smul_def, map_mul, hai]
+    exact Ideal.mul_mem_right _ _ (Ideal.mul_mem_right _ _ (Ideal.mem_span_singleton_self _))
+  exact (Ideal.span_singleton_eq_top.mp (Ideal.eq_top_iff_one _ |>.mpr this))
+
+end SmoothAux
+
+section StalkAux
+
+theorem stalk_eq_stalkIdeal_aux {X : Scheme.{u}} (I : X.IdealSheafData) (x : X) :
+    IdealSheafData.stalk I x = I.stalkIdeal x :=
+  le_antisymm
+    (iSup_le fun U => iSup_le fun hx => le_iSup_of_le ⟨U, hx⟩ le_rfl)
+    (iSup_le fun U => le_iSup_of_le U.1 (le_iSup_of_le U.2 le_rfl))
+
+/-- The point of `Spec 𝒪_{X,x}` given by a prime `P` lies in the support of an ideal sheaf iff the
+stalk ideal at `x` is contained in `P`. -/
+theorem mem_support_iff_stalkIdeal_le_aux {X : Scheme.{u}} (I : X.IdealSheafData) (x : X)
+    (P : PrimeSpectrum (X.presheaf.stalk x)) :
+    X.fromSpecStalk x P ∈ I.support ↔ I.stalkIdeal x ≤ P.asIdeal := by
+  have h := Set.ext_iff.mp (MMP.Resolution.preimage_fromSpecStalk_support I x) P
+  have h' : X.fromSpecStalk x P ∈ I.support ↔
+      P ∈ PrimeSpectrum.zeroLocus (IdealSheafData.stalk I x : Set (X.presheaf.stalk x)) := h
+  rw [h', PrimeSpectrum.mem_zeroLocus, stalk_eq_stalkIdeal_aux]
+  exact Iff.rfl
+
+/-- At a point of a prime divisor, the stalk of its ideal sheaf is a prime ideal. -/
+theorem isPrime_stalkIdeal_aux {X : Scheme.{u}} (E : PrimeDivisor X) {x : X}
+    (hx : x ∈ E.support) : (E.idealSheaf.stalkIdeal x).IsPrime := by
+  have hx' : x ∈ Set.range E.idealSheaf.subschemeι := by
+    rw [Scheme.IdealSheafData.range_subschemeι]; exact hx
+  obtain ⟨z, rfl⟩ := hx'
+  have hint := E.integral
+  haveI : IsDomain (E.idealSheaf.subscheme.presheaf.stalk z) := inferInstance
+  rw [← Scheme.IdealSheafData.ker_stalkMap_subschemeι]
+  exact RingHom.ker_isPrime _
+
+/-- Two prime divisors through `x` whose stalk ideals at `x` are comparable are equal. -/
+theorem eq_of_stalkIdeal_le_aux {X : Scheme.{u}} (E E' : PrimeDivisor X) {x : X}
+    (hE' : x ∈ E'.support)
+    (h : E.idealSheaf.stalkIdeal x ≤ E'.idealSheaf.stalkIdeal x) : E = E' := by
+  -- the generic point of `E'` generalizes `x`
+  have hsp : E'.genericPoint ⤳ x := by
+    rw [specializes_iff_mem_closure, ← PrimeDivisor.support_eq_closure]
+    exact hE'
+  obtain ⟨P, hP⟩ : E'.genericPoint ∈ Set.range (X.fromSpecStalk x) := by
+    rw [Scheme.range_fromSpecStalk]; exact hsp
+  have h1 : E'.genericPoint ∈ E'.idealSheaf.support := by
+    change E'.genericPoint ∈ E'.support
+    rw [PrimeDivisor.support_eq_closure]; exact subset_closure rfl
+  have h1' : E'.idealSheaf.stalkIdeal x ≤ (P : PrimeSpectrum (X.presheaf.stalk x)).asIdeal :=
+    (mem_support_iff_stalkIdeal_le_aux E'.idealSheaf x P).mp (hP ▸ h1)
+  have h2 : E'.genericPoint ∈ E.idealSheaf.support := by
+    rw [← hP]
+    exact (mem_support_iff_stalkIdeal_le_aux E.idealSheaf x P).mpr (h.trans h1')
+  have h3 : E.genericPoint ⤳ E'.genericPoint := by
+    rw [specializes_iff_mem_closure, ← PrimeDivisor.support_eq_closure]
+    exact h2
+  by_contra hne
+  have hne' : E.genericPoint ≠ E'.genericPoint :=
+    fun heq => hne (PrimeDivisor.genericPoint_injective heq)
+  have hlt : E'.genericPoint < E.genericPoint :=
+    lt_of_le_not_ge (Scheme.le_iff_specializes.mpr h3) fun hle =>
+      hne' (((Scheme.le_iff_specializes.mp hle).antisymm h3).eq.symm)
+  have := Order.coheight_add_one_le hlt
+  rw [PrimeDivisor.coheight_genericPoint, PrimeDivisor.coheight_genericPoint] at this
+  norm_num at this
+
+end StalkAux
+
+
+end MMP.BoundaryComponentLabelling

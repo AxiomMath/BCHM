@@ -254,7 +254,7 @@ private theorem valuationOver_comp {A B C : Scheme.{0}} [IsIntegral A] [IsLocall
     Q.valuationOver c = (Q.valuationOver f).comap (functionFieldMap g) := by
   ext t
   simp only [MMP.Mori.PrimeDivisor.valuationOver_apply, Valuation.comap_apply]
-  rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply f g hc]
+  rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply f g hc]
 
 end Valuations
 
@@ -291,7 +291,7 @@ private theorem exists_of_inverseTransformDivisor_apply_ne_zero {X Y : Scheme.{0
     ∃ Q, D Q ≠ 0 ∧ P.valuationOver g = Q.divisorialValuation := by
   have := hg.isDominant
   obtain ⟨Q, hQ, hP⟩ := exists_of_mapPrimeDivisors_apply_ne_zero _ D P h
-  exact ⟨Q, hQ, MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint g
+  exact ⟨Q, hQ, MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint g
     hg.functionFieldMap_bijective.2 P Q
     (MMP.Threefold.Resolution.map_genericPoint_of_inverseTransformPrimeDivisor_eq_some hP).1⟩
 
@@ -313,7 +313,7 @@ private theorem exists_of_flipTransform_apply_ne_zero {Xm Xp Z : Scheme.{0}} [Is
   obtain ⟨Pm, hPm, hPmQ⟩ := exists_of_mapPrimeDivisors_apply_ne_zero _ D Q hQ
   refine ⟨Pm, hPm, ?_⟩
   rw [hPQ]
-  exact MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint fm
+  exact MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint fm
     hfm.functionFieldMap_bijective.2 Pm Q
     ((MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff fm Pm Q).mp hPmQ)
 
@@ -479,10 +479,10 @@ private theorem isLabel_of_isTransportedValuationFrom (i : ℕ) (c : C.I i → �
     have : IsProper (C.junction 0).p :=
       isProper_of_isProjectiveMorphism _ (C.junction 0).isProjectiveMorphism
     obtain ⟨S, hS, hη⟩ := MMP.Flips.exists_inverseTransformPrimeDivisor_eq_some Γ₀
-      (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus (C.junction 0).p
+      (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus (C.junction 0).p
         (C.junction 0).isBirationalMorphism Γ₀)
     have hSv : S.valuationOver (C.junction 0).p = Γ₀.divisorialValuation :=
-      MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint _
+      MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint _
         (C.junction 0).isBirationalMorphism.functionFieldMap_bijective.2 S Γ₀ hη
     rw [hRv] at hQ
     have hQS := isTransportedValuationFrom_left_unique i hQ (hSv ▸ htr)

@@ -38,7 +38,7 @@ curve `C` through that point contracted by `g`; as `-H` is `g`-ample and `H ≥ 
 
 The equality is one of subsets of `G`, with `g⁻¹(Σ)` the set-theoretic preimage of
 `MMP.Fourfold.badLocusBase fm fp`. The auxiliary lemmas live in the namespace
-`Proof_lem_mmp_indexc_graph_support`, opened only for the main result.
+`ThreefoldGraphDivisorSupport`, opened only for the main result.
 -/
 
 @[expose] public section
@@ -47,7 +47,7 @@ open CategoryTheory AlgebraicGeometry
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_mmp_indexc_graph_support
+namespace ThreefoldGraphDivisorSupport
 
 open Limits TopologicalSpace MMP.Mori MMP.Fourfold
 
@@ -278,11 +278,11 @@ private theorem preimage_badLocusBase_subset_supp
   exact hcy.mem_closed H.supp.isClosed (point_mem_supp_of_isContractedBy h ⟨c, hcurve⟩
     fun x hx => ((specializes_iff_mem_closure.mpr hx).mem_closed hFcl hcF).trans hcF.symm)
 
-end Proof_lem_mmp_indexc_graph_support
+end ThreefoldGraphDivisorSupport
 
 namespace MMP.Fourfold
 
-open Proof_lem_mmp_indexc_graph_support
+open ThreefoldGraphDivisorSupport
 
 open MMP.Mori
 

@@ -85,14 +85,14 @@ import MMP.AlgebraicGeometry.MMP.Fourfold.LocalSetting.ResolutionVanishing
 public import MMP.AlgebraicGeometry.Morphisms.HProjective
 
 /-!
-# lem mmp lc bpf local small model rational unit
+# The structure sheaf of a model of a local étale datum
 
-Chain fold of: `lem_mmp_lc_bpf_local_small_model_rational_unit`.
+For a model `g` of a local étale datum, `𝒪 ⟶ g_* 𝒪` is an isomorphism and `R¹ g_* 𝒪 = 0`.
 -/
 
-/-! ### `lem_mmp_lc_bpf_local_small_model_rational_unit` -/
+/-! ### The structure sheaf of a model of a local étale datum -/
 
-namespace MMP.Fold06.LemMmpLcBpfLocalSmallModelRationalUnit
+namespace MMP.EtaleDatumModelStructureSheaf
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
 
@@ -422,10 +422,10 @@ private theorem isBirationalMorphism_of_comp {X Y Z : Scheme.{u}} [IsIntegral X]
     [IsIntegral Z] (a : X ⟶ Y) (g : Y ⟶ Z) [LocallyOfFiniteType a] [IsDominant a]
     [IsDominant g] (h : IsBirationalMorphism (a ≫ g)) : IsBirationalMorphism a := by
   haveI : IsDominant (a ≫ g) := h.isDominant
-  refine MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational a
+  refine MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational a
     (isBirational_of_surjective_functionFieldMap a fun t => ?_)
   obtain ⟨z, hz⟩ := h.functionFieldMap_bijective.2 t
-  exact ⟨functionFieldMap g z, by rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply a g rfl, hz]⟩
+  exact ⟨functionFieldMap g z, by rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply a g rfl, hz]⟩
 
 /-- A proper birational morphism onto a normal variety induces an isomorphism on structure
 sheaves. -/
@@ -597,7 +597,7 @@ private theorem isIso_unitToPushforwardObjUnit_and_isZero_of_resolution {X Y' Z 
 
 end Geometry
 
-end MMP.Fold06.LemMmpLcBpfLocalSmallModelRationalUnit
+end MMP.EtaleDatumModelStructureSheaf
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
 
@@ -605,7 +605,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
-open MMP.Mori MMP.Fold06.LemMmpLcBpfLocalSmallModelRationalUnit
+open MMP.Mori MMP.EtaleDatumModelStructureSheaf
 
 variable {Y Yt Y' : Scheme.{0}} [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
   {sY : Y ⟶ Spec (.of ℂ)} {Θ : QDivisor Y} {T : IrreducibleCloseds Y} {π : Yt ⟶ Y} {b : ℕ}

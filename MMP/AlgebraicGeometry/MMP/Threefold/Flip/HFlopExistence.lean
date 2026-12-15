@@ -70,7 +70,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
-namespace Proof_lem_fourfold_projective_effective_divisor_flop_exists
+namespace EffectiveDivisorFlopExistence
 
 /-! ### Divisors -/
 
@@ -764,7 +764,7 @@ private theorem solution
   exact ⟨Y, inferInstance, inferInstance, inferInstance, inferInstance, sY, g, ρ, hHF, hY, hgp,
     hYQ, hcrep, hkltYM⟩
 
-end Proof_lem_fourfold_projective_effective_divisor_flop_exists
+end EffectiveDivisorFlopExistence
 
 end
 
@@ -806,6 +806,6 @@ public theorem exists_isHFlop_of_isKltPair
           (QDivisor.toRDivisor (Mori.RationalMap.transformDivisor ρ B)))) ∧
       MMP.Mori.IsKltPair sY 3 (Mori.RationalMap.transformDivisor ρ K)
         (Mori.RationalMap.transformDivisor ρ B) :=
-          by revert X V sX sV hX hXQ hV K B H hB hklt hH hHC f hf hfp hfi hρ htriv hHf; exact Proof_lem_fourfold_projective_effective_divisor_flop_exists.solution
+          by revert X V sX sV hX hXQ hV K B H hB hklt hH hHC f hf hfp hfi hρ htriv hHf; exact EffectiveDivisorFlopExistence.solution
 
 end MMP.Flips

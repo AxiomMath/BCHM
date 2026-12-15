@@ -63,7 +63,7 @@ a homologically trivial class has zero degree against `c₁(L₂) c₁(L₃)`.
 public section
 
 open AlgebraicGeometry CategoryTheory MMP
-open MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel
+open MMP.IsolatedPointAlgebraicKernel
 open scoped MMP.SubschemeOver
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -96,9 +96,9 @@ end Slot
 
 section Num
 
-attribute [local instance] MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec1
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec2
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec3
+attribute [local instance] MMP.IsolatedPointAlgebraicKernel.inv_vec1
+  MMP.IsolatedPointAlgebraicKernel.inv_vec2
+  MMP.IsolatedPointAlgebraicKernel.inv_vec3
 
 /-- **The adjunction relation in the last slot.** If `𝒪_X(A + ∑ₗ nₗ εₗ) ≅ 𝒪_X(N H)`, then for
 `g : W ⟶ X`: `(M₁ · M₂ · g^*A) = N (M₁ · M₂ · g^*H) - ∑ₗ nₗ (M₁ · M₂ · g^*εₗ)`. -/
@@ -162,7 +162,7 @@ end Num
 
 section Class
 
-attribute [local instance] MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec3
+attribute [local instance] MMP.IsolatedPointAlgebraicKernel.inv_vec3
 
 /-- **Divisors of class zero have zero intersection numbers.** On a smooth projective complex
 threefold `W` with Cartier divisors `π_P` cutting out the prime divisors `P`, a `ℚ`-divisor
@@ -232,9 +232,9 @@ end Class
 
 section Forms
 
-attribute [local instance] MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec1
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec2
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec3
+attribute [local instance] MMP.IsolatedPointAlgebraicKernel.inv_vec1
+  MMP.IsolatedPointAlgebraicKernel.inv_vec2
+  MMP.IsolatedPointAlgebraicKernel.inv_vec3
 
 variable {Z : Scheme.{0}} [Z.Over (Spec (.of ℂ))] [IsProper (Z ↘ Spec (.of ℂ))] [IsIntegral Z]
   {F : Divisor Z} [Fintype (DoubleSurface F)]
@@ -375,7 +375,7 @@ end Forms
 
 section ClassForms
 
-attribute [local instance] MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec3
+attribute [local instance] MMP.IsolatedPointAlgebraicKernel.inv_vec3
 
 variable {Z : Scheme.{0}} [Z.Over (Spec (.of ℂ))] [IsComplexScheme Z]
   [IsProper (Z ↘ Spec (.of ℂ))] [IsIntegral Z] {F : Divisor Z}
@@ -447,9 +447,9 @@ end ClassForms
 
 section Index
 
-attribute [local instance] MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec1
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec2
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec3
+attribute [local instance] MMP.IsolatedPointAlgebraicKernel.inv_vec1
+  MMP.IsolatedPointAlgebraicKernel.inv_vec2
+  MMP.IsolatedPointAlgebraicKernel.inv_vec3
 
 variable {Z : Scheme.{0}} [Z.Over (Spec (.of ℂ))] [IsComplexScheme Z]
   [IsProper (Z ↘ Spec (.of ℂ))] [IsIntegral Z] {F : Divisor Z}

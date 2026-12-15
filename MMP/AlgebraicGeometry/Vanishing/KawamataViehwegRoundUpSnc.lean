@@ -51,7 +51,7 @@ the claim.
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], Cor. 2.68
 -/
 
-namespace MMP.FourfoldProofs.MmpKmRoundUpVanishingProof
+namespace MMP.FourfoldProofs.KawamataViehwegRoundUpNefBig
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -92,11 +92,11 @@ private theorem toQDivisor_roundUp_sub_apply (M : QDivisor X) (E : MMP.Mori.Prim
     (Divisor.toQDivisor M.roundUp - M) E = ⌈M E⌉ - M E :=
   rfl
 
-end MMP.FourfoldProofs.MmpKmRoundUpVanishingProof
+end MMP.FourfoldProofs.KawamataViehwegRoundUpNefBig
 
 public section
 
-open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.MmpKmRoundUpVanishingProof
+open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.KawamataViehwegRoundUpNefBig
 open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori

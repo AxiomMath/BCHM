@@ -53,7 +53,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Filter
 
-namespace Proof_thm_oai4_dlt_termination
+namespace ElementaryDltProgramTermination
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -453,10 +453,10 @@ private theorem isCanonicalDivisor_flipTransform {X V X' : Scheme.{0}} [IsIntegr
     rw [MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sV (f ≫ sV) hf]
     exact hK.topologicalKrullDim_eq
   obtain ⟨ω, hω0, hω⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_divisorOfForm_eq_transformDivisor hV hX hf hdimV hK
+    MMP.Fourfold.TerminalChainComparison.Main.exists_divisorOfForm_eq_transformDivisor hV hX hf hdimV hK
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sV) hdimV
   have hbp := hfp.isBirationalMorphism
-  have hτ0 := MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero fp
+  have hτ0 := MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero fp
     hbp.functionFieldMap_bijective hd hω0
   have hdiv : divisorOfForm (pullbackRationalPluriForms sV fp ω) = flipTransform f fp K := by
     ext P
@@ -468,8 +468,8 @@ private theorem isCanonicalDivisor_flipTransform {X V X' : Scheme.{0}} [IsIntegr
     rw [ordForm_pullbackRationalPluriForms_of_isIso fp hbp.functionFieldMap_bijective hd P Q
       hPQ' ω]
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply]
-    rw [DivisorWithCoeffs.coeff_apply, MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hPQ'
-      (hPQ' ▸ MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus hfp.two_le_codimension P),
+    rw [DivisorWithCoeffs.coeff_apply, MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hPQ'
+      (hPQ' ▸ MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus hfp.two_le_codimension P),
       ← hω]
     rfl
   have hdimX' : topologicalKrullDim X' = n := by
@@ -691,7 +691,7 @@ private theorem hasRelativelyAmpleMultiple_neg_of_linearlyEquivalent {X Y : Sche
   have e : ∀ K₀ : Divisor X, -(Divisor.toQDivisor K₀ + Δ) = Divisor.toQDivisor (-K₀) + -Δ :=
     fun K₀ => by rw [map_neg, neg_add]
   rw [e] at h ⊢
-  exact MMP.Fourfold.Oai4C1.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent h
+  exact MMP.Fourfold.TerminalChainComparison.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent h
     (linearlyEquivalent_neg (X := X) hK)
 
 end Transfer
@@ -779,7 +779,7 @@ private theorem step_rebase (h : IsProjectiveElementaryDltStep sX sV sX' K Δ R 
       hfl.isContraction, hs, hamp', hfp, hfl.isProjectiveMorphism_flip, ?_, ?_⟩
     · rw [e]; exact (QDivisor.isQCartier_add_iff_of_linearlyEquivalent hlin').mp hq
     · rw [e]
-      exact MMP.Fourfold.Oai4C1.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent ha hlin'
+      exact MMP.Fourfold.TerminalChainComparison.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent ha hlin'
   · exact Or.inr hd
 
 end Step
@@ -1158,7 +1158,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X]
   fun hdim P => n_ne_top_of_kltTermination
     (fun hdim hB P => Program.n_ne_top_of_isKltPair hdim hB P) hdim P
 
-end Proof_thm_oai4_dlt_termination
+end ElementaryDltProgramTermination
 
 end
 
@@ -1176,7 +1176,7 @@ public theorem ElementaryDltProgram.n_ne_top {X : Scheme.{0}} [IsIntegral X] [Co
     [IsLocallyNoetherian X] [IsNormal X] {sX : X ⟶ Spec (.of ℂ)} {K : Divisor X}
     {Δ : QDivisor X} (hdim : topologicalKrullDim X = 4)
     (P : ElementaryDltProgram sX K Δ) : P.n ≠ ⊤ :=
-      by revert X sX K Δ hdim P; first | exact Proof_thm_oai4_dlt_termination.solution | exact Proof_thm_oai4_dlt_termination.solution _ | exact Proof_thm_oai4_dlt_termination.solution _ _ | exact Proof_thm_oai4_dlt_termination.solution _ _ _ | exact Proof_thm_oai4_dlt_termination.solution _ _ _ _
+      by revert X sX K Δ hdim P; first | exact ElementaryDltProgramTermination.solution | exact ElementaryDltProgramTermination.solution _ | exact ElementaryDltProgramTermination.solution _ _ | exact ElementaryDltProgramTermination.solution _ _ _ | exact ElementaryDltProgramTermination.solution _ _ _ _
 
 end MMP.Fourfold
 

@@ -53,7 +53,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_thm_fourfold_projective_dlt_flip_4
+namespace ProjectiveDltFourfoldFlip
 
 /-- The flip transform commutes with regarding a divisor as a `ℚ`-divisor. -/
 private theorem flipTransform_toQDivisor {X Y X' : Scheme.{0}} (f : X ⟶ Y) (fp : X' ⟶ Y)
@@ -161,7 +161,7 @@ private theorem solution :
       hasRelativelyAmpleMultiple := ha
       two_le_codimension := hfl.two_le_codimension }⟩
 
-end Proof_thm_fourfold_projective_dlt_flip_4
+end ProjectiveDltFourfoldFlip
 
 end
 
@@ -187,7 +187,7 @@ public theorem exists_isFlip_of_isDltPair_of_isContractionOfRay
     (hsmall : IsSmallMorphism sX sZ f) :
     ∃ (Xp : Scheme.{0}) (_ : CompactSpace Xp) (_ : IsLocallyNoetherian Xp) (_ : IsNormal Xp)
       (sXp : Xp ⟶ Spec (.of ℂ)) (fp : Xp ⟶ Z), IsFlip sX sZ sXp K B f fp :=
-        by revert X sX hX hQ hdim B hdlt n K hK R hR Z sZ f hf hsmall; first | exact Proof_thm_fourfold_projective_dlt_flip_4.solution | exact Proof_thm_fourfold_projective_dlt_flip_4.solution _ | exact Proof_thm_fourfold_projective_dlt_flip_4.solution _ _ | exact Proof_thm_fourfold_projective_dlt_flip_4.solution _ _ _ | exact Proof_thm_fourfold_projective_dlt_flip_4.solution _ _ _ _
+        by revert X sX hX hQ hdim B hdlt n K hK R hR Z sZ f hf hsmall; first | exact ProjectiveDltFourfoldFlip.solution | exact ProjectiveDltFourfoldFlip.solution _ | exact ProjectiveDltFourfoldFlip.solution _ _ | exact ProjectiveDltFourfoldFlip.solution _ _ _ | exact ProjectiveDltFourfoldFlip.solution _ _ _ _
 
 end MMP.Fourfold
 

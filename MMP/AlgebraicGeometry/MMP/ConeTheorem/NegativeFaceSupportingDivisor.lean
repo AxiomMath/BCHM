@@ -40,7 +40,7 @@ a `(K_X + Δ)`-negative extremal face is `MMP.Mori.IsNegativeExtremalFace` for t
 
 open CategoryTheory AlgebraicGeometry Module MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bNegativeFaceSupportingDivisorProof
+namespace MMP.FourfoldProofs.NegativeFaceSupportingDivisor
 
 /-- **Rational points of a subspace cut out by integral equations.** Let `β` be a basis of a real
 vector space `V` and `A` the space of linear forms `μ` with `∑ᵢ nⱼᵢ μ(βᵢ) = 0` for an integer
@@ -342,7 +342,7 @@ private theorem exists_isSupportingDivisor_of_not_isNef [IsAlgClosed k] [CharZer
   obtain ⟨D, hD⟩ := exists_eq_of_mem_numericalDivisorGroup (hφν ▸ (e.symm θ).2)
   exact ⟨D, isSupportingDivisor_of_nonneg (by rw [hD]; exact hνS.1) (by rw [hD]; exact hνS.2)⟩
 
-end MMP.FourfoldProofs.Km3bNegativeFaceSupportingDivisorProof
+end MMP.FourfoldProofs.NegativeFaceSupportingDivisor
 
 end
 
@@ -369,9 +369,9 @@ public theorem exists_isSupportingDivisor_of_isNegativeExtremalFace {k : Type} [
       (MMP.Fourfold.QDivisor.curveForm sX (Divisor.toQDivisor K + Δ) hklt.1.2.2) F) :
     ∃ D : X.CartierDivisor, IsSupportingDivisor k sX F D := by
   by_cases hnef : QDivisor.IsNef k sX (Divisor.toQDivisor K + Δ)
-  · exact FourfoldProofs.Km3bNegativeFaceSupportingDivisorProof.exists_isSupportingDivisor_of_isNef
+  · exact FourfoldProofs.NegativeFaceSupportingDivisor.exists_isSupportingDivisor_of_isNef
       hklt hF hnef
-  · exact FourfoldProofs.Km3bNegativeFaceSupportingDivisorProof.exists_isSupportingDivisor_of_not_isNef
+  · exact FourfoldProofs.NegativeFaceSupportingDivisor.exists_isSupportingDivisor_of_not_isNef
       hklt hΔ hF hnef
 
 end MMP.Mori

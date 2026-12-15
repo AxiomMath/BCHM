@@ -58,7 +58,7 @@ The ray and its negativity are `MMP.Fourfold.IsNegativeExtremalRayOf` for the `�
 
 section
 
-namespace Proof_lem_mmp_projective_fourfold_lc_supporting_divisor
+namespace LcFourfoldRaySupportingDivisor
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
@@ -1306,7 +1306,7 @@ private theorem solution
       exact hRneg z ((hℓdecomp z hz).2 ((mul_eq_zero.mp h0).resolve_left hM0)) hz0)
   exact ⟨L, hLnef, ⟨hLQ, hface⟩, a, ha, hamp⟩
 
-end Proof_lem_mmp_projective_fourfold_lc_supporting_divisor
+end LcFourfoldRaySupportingDivisor
 
 end
 
@@ -1333,7 +1333,7 @@ public theorem exists_isNef_curveForm_eq_zero_and_isAmple_of_isNegativeExtremalR
         {z | z ∈ closedConeOfCurves sX ∧ QDivisor.curveForm sX (Divisor.toQDivisor L) hL z = 0} =
           R) ∧
       ∃ a : ℚ, 0 < a ∧ (a • Divisor.toQDivisor L - (Divisor.toQDivisor K + B)).IsAmple :=
-        by revert X sX hX K hK B hB R hR; first | exact Proof_lem_mmp_projective_fourfold_lc_supporting_divisor.solution | exact Proof_lem_mmp_projective_fourfold_lc_supporting_divisor.solution _ | exact Proof_lem_mmp_projective_fourfold_lc_supporting_divisor.solution _ _ | exact Proof_lem_mmp_projective_fourfold_lc_supporting_divisor.solution _ _ _ | exact Proof_lem_mmp_projective_fourfold_lc_supporting_divisor.solution _ _ _ _
+        by revert X sX hX K hK B hB R hR; first | exact LcFourfoldRaySupportingDivisor.solution | exact LcFourfoldRaySupportingDivisor.solution _ | exact LcFourfoldRaySupportingDivisor.solution _ _ | exact LcFourfoldRaySupportingDivisor.solution _ _ _ | exact LcFourfoldRaySupportingDivisor.solution _ _ _ _
 
 end MMP.Fourfold
 

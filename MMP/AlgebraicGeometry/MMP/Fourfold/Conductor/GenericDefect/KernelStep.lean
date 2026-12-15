@@ -56,12 +56,12 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
-open MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel
+open MMP.IsolatedPointAlgebraicKernel
 
-attribute [local instance] MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec1
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec2
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.inv_vec3
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.isComplete_subscheme
+attribute [local instance] MMP.IsolatedPointAlgebraicKernel.inv_vec1
+  MMP.IsolatedPointAlgebraicKernel.inv_vec2
+  MMP.IsolatedPointAlgebraicKernel.inv_vec3
+  MMP.IsolatedPointAlgebraicKernel.isComplete_subscheme
 
 variable {Z Y : Scheme.{0}} [Z.Over (Spec (.of ℂ))] [CompactSpace Z] [IsLocallyNoetherian Z]
   [IsNormal Z] [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y] [IsComplexScheme Z]
@@ -665,7 +665,7 @@ theorem IsCurvePointExceptionalModel.lin_bGA_eq_zero_and_bilin_bB_eq_zero_of_fib
           ((Scheme.Modules.pullback E.1.idealSheaf.subschemeι).obj (MMP.CartierDivisor.sheaf Hh))
           L) M = 0 := by
   have hd :=
-    (MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.topologicalKrullDim_component hdim E).le
+    (MMP.IsolatedPointAlgebraicKernel.topologicalKrullDim_component hdim E).le
   have eHi : Nonempty ((Scheme.Modules.pullback E.1.idealSheaf.subschemeι).obj
       (MMP.CartierDivisor.sheaf Hh) ≅ (Scheme.Modules.pullback (E.1.idealSheaf.subschemeι ≫ r)).obj
         (MMP.CartierDivisor.sheaf HYc)) :=
@@ -957,11 +957,11 @@ theorem IsCurvePointExceptionalModel.lin_bLam_pos_and_lin_bGA_eq_zero
     ⟨(Scheme.Modules.pullback _).mapIso eH.some ≪≫ (Scheme.Modules.pullbackComp _ _).app _⟩
   refine ⟨lin_bLam_toQDivisor_pos π sY r hr.comp_eq _ hM Hc i (hπ i) hC
       ⟨e.some.symm ≪≫ eHi.some⟩ (hAmpW _)
-      (MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.topologicalKrullDim_component hdim i)
+      (MMP.IsolatedPointAlgebraicKernel.topologicalKrullDim_component hdim i)
       (by rw [hi]; exact zero_lt_one),
     lin_bGA_toQDivisor_eq_zero π sY r hr.comp_eq _ Hc Hh i (hπ i) hC
       ⟨e.some.symm ≪≫ eHi.some⟩ eHi (hAmpW _)
-      (MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.topologicalKrullDim_component hdim i)
+      (MMP.IsolatedPointAlgebraicKernel.topologicalKrullDim_component hdim i)
       hi.le⟩
 
 /-- `H|_{Fᵢ}|_S · A|_S = H|_S · A|_S ≥ 0` on every double surface `S` with first component
@@ -1363,10 +1363,10 @@ theorem IsCurvePointExceptionalModel.exists_mem_orientedSurfaceCoefficients_fora
     Zl hZl (fun σ => Finsupp.single (rho hB σ) 1) hZlin hRA
     (fun i hi x => hr.lin_bGA_eq_zero_and_bilin_bB_eq_zero π Hc Hh HYc eH i hi x)
     (fun i _ x hx => by
-      obtain ⟨h1, h2⟩ := MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.threefold_index
+      obtain ⟨h1, h2⟩ := MMP.IsolatedPointAlgebraicKernel.threefold_index
         hB hdim π hπ hZp Hc i (hAmpW _) x hx
       exact ⟨h1, fun h => LinearMap.mem_ker.2 (h2 h)⟩)
-    (fun σ _ x y hxy => MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.surface_index
+    (fun σ _ x y hxy => MMP.IsolatedPointAlgebraicKernel.surface_index
       hB hdim π hZp Hc σ (hAmpW _) x y hxy)
     (fun i hi => (hr.lin_bLam_pos_and_lin_bGA_eq_zero π hπ Hc Hh HYc hM eH hAmpW i (hwH i)
       (eCH i) hi).1)

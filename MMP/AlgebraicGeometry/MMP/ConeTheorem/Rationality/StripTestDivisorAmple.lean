@@ -46,7 +46,7 @@ discrepancy and algebraic Hartogs.
   Theorem 3.5, 3.4 Step 8
 -/
 
-namespace MMP.FourfoldProofs.Km3bStripTestDivisorAmpleProof
+namespace MMP.FourfoldProofs.StripTestDivisorAmple
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -856,7 +856,7 @@ private theorem numericallyEquivalent_add_of_isPullback {k : Type} [Field k] {X 
   push_cast at k1 k2 k3 k4
   linear_combination k2 - k1 - c * k3 - k4 + k5
 
-end MMP.FourfoldProofs.Km3bStripTestDivisorAmpleProof
+end MMP.FourfoldProofs.StripTestDivisorAmple
 
 end
 
@@ -872,7 +872,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bStripTestDivisorAmpleProof in
+open MMP.FourfoldProofs.StripTestDivisorAmple in
 /-- **The test divisors are ample** (Kollár–Mori 3.4, Step 8). Let `(X, Δ, a, H)` be a
 rationality datum with nef threshold `r` of `H` with respect to `K_X + Δ`, `p, q > 0` integers
 with `0 < aq - rp`, and `(j₀, c)` a tie-breaker of a `(p, q)`-adapted resolution

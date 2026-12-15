@@ -1,7 +1,7 @@
 module
 
-public import MMP.Formalized.def_voc_q_linear_equivalence_over
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Divisor.LinearSystem.QLinearEquivalenceOver
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
 public import MMP.AlgebraicGeometry.MMP.Flip.RelativePicardNumberOne
 
@@ -176,7 +176,7 @@ theorem QLinearlyEquivalentOver.rLinearlyEquivalentOver {D D' : RDivisor X}
 theorem isCartierCombination_of_mem_rLinearlyTrivialOver {E : RDivisor X}
     (h : E ∈ rLinearlyTrivialOver π) : MMP.Flips.IsCartierCombination E := by
   obtain ⟨k, l, r, φ, s, L, hL, rfl⟩ := h
-  let C := Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule X
+  let C := MMP.AvoidingCentresLc.cartierSubmodule X
   have hcart : ∀ L : Divisor X, L.IsCartier → Divisor.toRDivisor L ∈ C := fun L hL =>
     ⟨1, fun _ => 1, fun _ => L, fun _ => hL, by simp [MMP.Flips.toRDivisor_eq_mapCoeffs]⟩
   exact C.add_mem
@@ -230,12 +230,12 @@ theorem ProperDivisorOver.exists_isDiscrepancy_sum_smul_add_smul {k : Type u} [F
   classical
   obtain ⟨i₀⟩ := ‹Nonempty ι›
   obtain ⟨ℓ, hℓ⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_linearMap_isMultiplicityAlong hX
-      (Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' F) (E := F) rfl
+    MMP.AvoidingCentresLc.exists_linearMap_isMultiplicityAlong hX
+      (MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' F) (E := F) rfl
   obtain ⟨a₀, ha₀⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK (hKΔ i₀) F
-  let cs := Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule X
+  let cs := MMP.AvoidingCentresLc.cartierSubmodule X
   have hdiff : ∀ Θ : RDivisor X, IsCartierCombination (Divisor.toRDivisor K + Θ) →
       Θ - Δ i₀ ∈ cs := fun Θ hΘ => by
     simpa only [add_sub_add_left_eq_sub] using cs.sub_mem (x := Divisor.toRDivisor K + Θ) hΘ

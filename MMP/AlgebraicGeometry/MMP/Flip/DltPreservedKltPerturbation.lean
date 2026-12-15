@@ -78,7 +78,7 @@ In the perturbation result the linear equivalence `mD ∼ mΔ₁ + m'H` is betwe
 `E = mD` and `E₁ = mΔ₁`. A flip is `MMP.Mori.IsFlip`, with boundary and canonical divisor
 the transforms `MMP.Mori.flipTransform f f⁺ Δ` and `MMP.Mori.flipTransform f f⁺ K`; for the flip
 as a rational map `φ` (`MMP.Mori.IsFlipRationalMap`) the boundary is `φ_* Δ`, the same divisor.
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result; those about the locus over which a flip and its contraction are
 isomorphisms, about divisors over `X` and `X⁺`, and about snc divisors along open immersions,
 are public in `MMP.Mori`.
@@ -116,7 +116,7 @@ public theorem IsDltPair.isKltPair_of_forall_coeff_lt_one {k : Type u} [Field k]
 
 end MMP.Intersection
 
-namespace Proof_prop_km2b_dlt_perturbation_klt
+namespace DltPerturbationKlt
 
 open CategoryTheory AlgebraicGeometry MMP.Mori Filter Topology
 
@@ -144,12 +144,12 @@ private theorem eventually_sub_mul_add_mul_lt_one {a b d : ℚ} (ha : a ≤ 1)
     filter_upwards [self_mem_nhdsWithin] with ε (hε : 0 < ε)
     nlinarith
 
-end Proof_prop_km2b_dlt_perturbation_klt
+end DltPerturbationKlt
 
 namespace MMP.Mori
 
 open CategoryTheory AlgebraicGeometry
-open Proof_prop_km2b_dlt_perturbation_klt
+open DltPerturbationKlt
 
 /-- **Perturbing a dlt pair to a klt pair** (Kollár–Mori 2.43). Let `(X, Δ)` be a dlt pair,
 with canonical divisor `K` of dimension `n`, on a quasi-projective variety over an algebraically
@@ -205,7 +205,7 @@ public theorem IsDltPair.exists_forall_isKltPair_sub_smul_add_smul {k : Type u} 
 
 end MMP.Mori
 
-namespace Proof_thm_km3c_dlt_preserved_flip
+namespace DltPreservedUnderFlip
 
 open CategoryTheory TopologicalSpace
 open AlgebraicGeometry hiding PrimeDivisor
@@ -933,13 +933,13 @@ private theorem isDiscrepancy_lt_of_mem_image_exceptionalSet {k : Type u} [Field
 
 end Comparison
 
-end Proof_thm_km3c_dlt_preserved_flip
+end DltPreservedUnderFlip
 
 namespace MMP.Mori
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
-open Proof_thm_km3c_dlt_preserved_flip
+open DltPreservedUnderFlip
 
 /-! ### The locus over which both contractions are isomorphisms -/
 

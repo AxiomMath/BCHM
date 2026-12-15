@@ -98,13 +98,13 @@ theorem IsLogDiscrepancy.of_isCanonicalDivisor [PerfectField k] {n n' : ℕ} {K 
 end MMP.Flips
 
 @[deprecated MMP.Flips.exists_isDiscrepancyWith_of_isCartier (since := "2026-11-28")]
-alias Helpers_lem_bcv_non_klt_centres_strata.exists_isDiscrepancyWith_of_presentation_aux :=
+alias MMP.NonKltCentresStrata.exists_isDiscrepancyWith_of_presentation_aux :=
   MMP.Flips.exists_isDiscrepancyWith_of_isCartier
 
 @[deprecated MMP.Flips.IsLogDiscrepancy.of_isCanonicalDivisor (since := "2026-11-28")]
-alias Helpers_lem_bcv_non_klt_centres_strata.isLogDiscrepancy_of_canonical_aux :=
+alias MMP.NonKltCentresStrata.isLogDiscrepancy_of_canonical_aux :=
   MMP.Flips.IsLogDiscrepancy.of_isCanonicalDivisor
 
 @[deprecated MMP.Flips.ProperDivisorOver.hasNonemptyCenter (since := "2026-11-28")]
-alias Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' :=
+alias MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' :=
   MMP.Flips.ProperDivisorOver.hasNonemptyCenter

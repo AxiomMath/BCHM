@@ -1040,7 +1040,7 @@ private theorem isLogDiscrepancy_compIso [CompactSpace X] {sX : X ⟶ Spec (.of 
     simp only [QDivisor.coeff_toRDivisor, hord, hB P Γ hP, hc] at this ⊢
     exact this
   · obtain ⟨hC, hCpb⟩ := hpb i
-    exact ⟨_, Oai4C1.TwoEnds.divisor_isPullback_comp (hLpb i) hCpb
+    exact ⟨_, TerminalChainComparison.TwoEnds.divisor_isPullback_comp (hLpb i) hCpb
       (MMP.Threefold.Bridges.map_componentGenericPoint_notMem_supp (D.f ≫ f) (L i))⟩
   · have hcomp := MMP.Flips.pullbackRationalPluriForms_comp f D.f hbij
       D.isBirationalMorphism.functionFieldMap_bijective hd τ
@@ -1107,7 +1107,7 @@ private theorem flipTransform_apply_of_mem_commonBiregularLocus {Xm Xp Z : Schem
     (isBiregular_commonBiregularLocus_right fm fp) hU
   change inverseTransformDivisor fp (RationalMap.transformDivisor (X := Xm) fm.toRationalMap D) Pp
     = D Pm
-  rw [Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hQ
+  rw [TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hQ
     (le_biregularLocus (isBiregular_commonBiregularLocus_right fm fp) (hQ ▸ hU))]
   refine transformDivisor_apply_of_map_genericPoint (h.trans hQ) (fun E hE => ?_) D
   refine AlgebraicGeometry.PrimeDivisor.genericPoint_injective ?_
@@ -1131,7 +1131,7 @@ private theorem inverseTransformDivisor_ι_apply {R : Type*} [AddCommMonoid R] (
       rw [morphismRestrict_ι] at this
       exact this.symm
     exact isIso_of_mono_of_strongEpi (U.ι ∣_ U)
-  exact Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hWQ
+  exact TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hWQ
     (le_biregularLocus hiso (by rw [← SetLike.mem_coe, ← Scheme.Opens.range_ι]; exact ⟨_, hWQ⟩)) B
 
 /-- Every prime divisor `W` of an open subscheme `U ⊆ X` has the generic point of a prime
@@ -1302,7 +1302,7 @@ private theorem eq_of_isValuationLogDiscrepancy {sXm : Xm ⟶ Spec (.of ℂ)}
       ⟨_, Set.mem_univ (Classical.arbitrary Up)⟩).2 t
     obtain ⟨r, rfl⟩ := hbp.functionFieldMap_bijective.2 s
     exact ⟨r, (MMP.Positivity.DivisorOver.functionFieldMap_functionFieldMap_apply Up.ι fp r).symm⟩
-  apply Oai4C1.valuation_eq_of_comap_eq hsurj
+  apply TerminalChainComparison.valuation_eq_of_comap_eq hsurj
   change (vU.comap (functionFieldMap φ)).comap (functionFieldMap (Up.ι ≫ fp)) =
     vU'.comap (functionFieldMap (Up.ι ≫ fp))
   rw [← comap_functionFieldMap_comp φ (Up.ι ≫ fp), comap_functionFieldMap_comp Up.ι fp, hvU', hv',
@@ -1469,7 +1469,7 @@ private theorem coeff_eq_of_boundary_eq {V W : Scheme.{0}} {Y : ℕ → Scheme.{
     rw [← h, ← Scheme.Hom.comp_apply, Iso.inv_hom_id]
     rfl
   change _ = divisorSeq Θ ΘY (k + 1) Γ
-  rw [hb, Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hΓ
+  rw [hb, TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hΓ
     (le_biregularLocus (V := ⊤) (inferInstance : IsIso (e.hom ∣_ ⊤)) trivial)]
   rfl
 
@@ -1820,9 +1820,9 @@ private theorem exists_graphData {sXm : Xm ⟶ Spec (.of ℂ)} {sZ : Z ⟶ Spec 
   haveI : IsLocallyNoetherian G := LocallyOfFiniteType.isLocallyNoetherian (u ≫ sXm)
   haveI : CompactSpace G := QuasiCompact.compactSpace_of_compactSpace u
   have hbu : IsBirationalMorphism u :=
-    Oai4C1.CommonModel.isBirationalMorphism_of_isBirational u (hν.comp hb1)
+    TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational u (hν.comp hb1)
   have hbv : IsBirationalMorphism v :=
-    Oai4C1.CommonModel.isBirationalMorphism_of_isBirational v (hν.comp hb2)
+    TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational v (hν.comp hb2)
   have hcomp : u ≫ fm = v ≫ fp := by
     simp only [hudef, hvdef, Category.assoc, pullback.condition]
   have hlift : pullback.lift u v hcomp = ν ≫ ι := by
@@ -2569,7 +2569,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
     rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 /-- `D · C = ∑ r_j (L_j · C)`, computed from the degrees along `C`, for a presentation
 `D = ∑ r_j L_j` by Cartier divisors. -/
@@ -2789,7 +2789,7 @@ private theorem isRelativelyNef_neg_toRDivisor (h : IsFourfoldStepDiagram sXm sZ
     congr 1
     ring
   · obtain ⟨hL', d, -, hd, hxd⟩ := hx
-    have h0 := Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd 0)
+    have h0 := TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd 0)
     have hp := hpos C hC
     rw [hxd]
     simp only [Fin.sum_univ_one, Matrix.cons_val_zero]
@@ -2833,7 +2833,7 @@ private theorem coeff_nonneg_of_isGraphDivisor (h : IsFourfoldStepDiagram sXm sZ
     rw [neg_add_cancel]
     exact ⟨h0G, h0G, fun C _ m₁ r₁ L₁ x₁ m₂ r₂ L₂ x₂ h₁ h₂ =>
       (MMP.Flips.IsRIntersectionNumber.eq_and_linear ℂ (D.u ≫ sXm) C).1 0 r₁ L₁ r₂ L₂ x₁ x₂ h₁ h₂⟩
-  obtain ⟨n, hn⟩ := Oai4C1.Negativity.exists_topologicalKrullDim_eq_natCast sZ
+  obtain ⟨n, hn⟩ := TerminalChainComparison.Negativity.exists_topologicalKrullDim_eq_natCast sZ
   have heff := MMP.Flips.isEffective_of_isNumericallyEquivalentOver_pullback ℂ sZ (D.u ≫ sXm)
     hZ hGv (D.u ≫ fm) hf hbg h0Z hpb0 hM hnef hB (fun P hP => by
       have hco : Order.coheight ((D.u ≫ fm) P.genericPoint) ≤ 1 := by
@@ -2847,7 +2847,7 @@ private theorem coeff_nonneg_of_isGraphDivisor (h : IsFourfoldStepDiagram sXm sZ
         have hd := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sZ
           ((D.u ≫ fm) P.genericPoint)
         rw [hn] at hd
-        exact (Oai4C1.Negativity.withBot_add_two_le_iff hd).mpr (Order.add_one_le_of_lt hc)
+        exact (TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mpr (Order.add_one_le_of_lt hc)
       have hx : ringKrullDim (Z.presheaf.stalk ((D.u ≫ fm) P.genericPoint)) ≤ 1 := by
         rw [ringKrullDim_stalk_eq_coheight]
         exact_mod_cast hco

@@ -33,7 +33,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_prop_oai4_continuation_c
+namespace FibreTypeContractionMoriFibreSpace
 
 /-- Two contractions of the same extremal ray of `NE̅(X)` agree up to an isomorphism of their
 targets over `k`. -/
@@ -129,7 +129,7 @@ private theorem solution : ∀
       dim_lt := hfib
       hasRelativelyAmpleMultiple := hasRelativelyAmpleMultiple_comp_isIso φ hamp }
 
-end Proof_prop_oai4_continuation_c
+end FibreTypeContractionMoriFibreSpace
 
 end
 
@@ -156,6 +156,6 @@ public theorem isMoriFibreSpace_of_isContractionOfRay
     {Z : Scheme.{0}} {sZ : Z ⟶ Spec (.of ℂ)} {f : X ⟶ Z} (hf : IsContractionOfRay sX sZ R f)
     (hfib : hf.toIsContraction.IsFibreType) :
     IsMoriFibreSpace sX sZ K B f :=
-      by revert X sX hX hdim K hK B hB R hR Z sZ f hf hfib; first | exact Proof_prop_oai4_continuation_c.solution | exact Proof_prop_oai4_continuation_c.solution _ | exact Proof_prop_oai4_continuation_c.solution _ _ | exact Proof_prop_oai4_continuation_c.solution _ _ _ | exact Proof_prop_oai4_continuation_c.solution _ _ _ _
+      by revert X sX hX hdim K hK B hB R hR Z sZ f hf hfib; first | exact FibreTypeContractionMoriFibreSpace.solution | exact FibreTypeContractionMoriFibreSpace.solution _ | exact FibreTypeContractionMoriFibreSpace.solution _ _ | exact FibreTypeContractionMoriFibreSpace.solution _ _ _ | exact FibreTypeContractionMoriFibreSpace.solution _ _ _ _
 
 end MMP.Fourfold

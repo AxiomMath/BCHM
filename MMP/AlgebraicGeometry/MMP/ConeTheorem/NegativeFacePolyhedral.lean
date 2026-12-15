@@ -38,7 +38,7 @@ The sum `∑ ℝ_{≥0} ξⱼ` is the pointed cone `PointedCone.hull ℝ` of the
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], 3.3 Step 6
 -/
 
-namespace MMP.FourfoldProofs.Km3bNegativeFaceFinitelyGeneratedProof
+namespace MMP.FourfoldProofs.NegativeFacePolyhedral
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped TensorProduct
@@ -282,13 +282,13 @@ private theorem exists_eq_hull_of_isNegativeExtremalFace_coneDatum (D : ConeDatu
 
 end Abstract
 
-end MMP.FourfoldProofs.Km3bNegativeFaceFinitelyGeneratedProof
+end MMP.FourfoldProofs.NegativeFacePolyhedral
 
 open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bNegativeFaceFinitelyGeneratedProof in
+open MMP.FourfoldProofs.NegativeFacePolyhedral in
 open scoped TensorProduct in
 /-- **Negative extremal faces are finitely generated** (Kollár–Mori 3.3, Step 6). Let `X` be a
 projective variety over an algebraically closed field `k` of characteristic zero, `(X, Δ)` a klt

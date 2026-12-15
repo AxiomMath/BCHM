@@ -2012,7 +2012,7 @@ private theorem exists_isCanonicalDivisor {K : Type u} [Field K] [PerfectField K
 Take `ω = dt₁ ∧ ⋯ ∧ dt_d ∧ η₁ ∧ η₂` and `ω_S = η̄₁ ∧ η̄₂` (the images of `ηⱼ` in `Ω_{K(S)/K}`), for
 1-forms `η₁, η₂` of `k(X) = K(S)`. Let `P` be a prime divisor of `S`, `Γ` the prime divisor of
 `U` through `ι(η_P)` and `O = 𝒪_{U,Γ} ≅ 𝒪_{S,P}`. The split exact sequence of
-`lem_mmp_indexc_canonical_splitting` (`MMP.Mori.PrimeDivisor.exact_mapBaseChange_map_localRing`
+differentials (`MMP.Mori.PrimeDivisor.exact_mapBaseChange_map_localRing`
 for `U`, `m = d`, `n = d + 2`) gives `ω̃₁, ω̃₂ ∈ Ω_{O/k}` lifting a basis of `Ω_{O/K}` with
 `dt ∧ ω̃` generating `Ω^{d+2}_{O/k}` and `ω̄̃` generating `Ω²_{O/K}`; after clearing a common
 denominator `c ∈ O` of the `ηⱼ`, `ηⱼ ≡ ∑ βⱼᵢ ω̃ᵢ` modulo `span(dtᵢ)`, so both `ω` and `ω_S` are
@@ -3553,7 +3553,7 @@ model of the generic surface and a divisor `D'` over `U` with proper morphism an
 same valuation (through `ι = genι`), the log discrepancy of `D` for `(S, B_S)` (dimension `2`, over
 `K`) and that of `D'` for `(U, B|_U)` (dimension `d + 2`, over `k`) coincide, with either defined
 exactly when the other is. In the source: the determinant identity
-`ω_X = dt₁ ∧ ⋯ ∧ dt_d ∧ ω_S` of `lem_mmp_indexc_canonical_splitting` identifies the canonical
+`ω_X = dt₁ ∧ ⋯ ∧ dt_d ∧ ω_S` of the canonical splitting of differentials identifies the canonical
 divisors and `K_S + B_S` with the restriction of `K_X + B`, and the order of the pulled-back
 forms along `D` and `D'` is the same valuation. -/
 private theorem isLogDiscrepancy_genSurface_iff

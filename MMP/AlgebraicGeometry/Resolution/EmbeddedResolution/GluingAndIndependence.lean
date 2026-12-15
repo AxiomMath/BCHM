@@ -35,7 +35,7 @@ resolutions of a finite affine open cover glue to a unique blow-up sequence of `
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened for that result and for the later results that reuse them. Pull-back of a blow-up sequence is
 `MMP.Resolution.ClosedBlowupSequence.pullback` and the deletion of empty blow-ups is
 `MMP.Resolution.ClosedBlowupSequence.reduction`; characteristic `0`, affineness, smoothness and
@@ -48,7 +48,7 @@ equidimensionality of the ambient space are part of `MMP.Resolution.IsAdmissible
 
 @[expose] public section
 
-namespace Proof_lem_kr3f_embedded_resolution_independent_of_embedding
+namespace EmbeddedResolutionIndependentOfEmbedding
 
 open CategoryTheory AlgebraicGeometry MMP.Resolution
 
@@ -222,12 +222,12 @@ private theorem embeddedResolution_comp_eq {X A A' : Scheme.{u}} {sA : A ⟶ Spe
   congr 1
   exact canonicalPrincipalization_congr i.ker hE hj _ _
 
-end Proof_lem_kr3f_embedded_resolution_independent_of_embedding
+end EmbeddedResolutionIndependentOfEmbedding
 
 namespace MMP.Resolution
 
 open CategoryTheory AlgebraicGeometry
-open Proof_lem_kr3f_embedded_resolution_independent_of_embedding
+open EmbeddedResolutionIndependentOfEmbedding
 
 universe u
 
@@ -283,7 +283,7 @@ public theorem embeddedResolution_eq_of_isAdmissibleEmbedding {k : Type u} [Fiel
 
 end MMP.Resolution
 
-namespace Proof_lem_kr3f_br_open_cover
+namespace EmbeddedResolutionOpenCover
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MMP.Resolution
 open MMP.Resolution.ClosedBlowupSequence
@@ -723,13 +723,13 @@ private theorem surjective_sigmaDesc_basicOpen_ι {X : Scheme.{u}} [IsAffine X] 
   refine ⟨Sigma.ι (fun α ↦ (X.basicOpen (g α)).toScheme) α z, ?_⟩
   rw [← Scheme.Hom.comp_apply, Sigma.ι_desc]
 
-end Proof_lem_kr3f_br_open_cover
+end EmbeddedResolutionOpenCover
 
 namespace MMP.Resolution
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
 open MMP.Resolution.ClosedBlowupSequence
-open Proof_lem_kr3f_br_open_cover
+open EmbeddedResolutionOpenCover
 
 universe u
 
@@ -807,11 +807,11 @@ public theorem embeddedResolution_pullback_snd_eq_reduction_pullback {k : Type u
 
 end MMP.Resolution
 
-namespace Proof_lem_kr3f_embedded_resolution_smooth_morphisms
+namespace EmbeddedResolutionSmoothMorphisms
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MMP.Resolution
 open MMP.Resolution.ClosedBlowupSequence
-open Proof_lem_kr3f_br_open_cover
+open EmbeddedResolutionOpenCover
 
 universe u
 
@@ -886,14 +886,14 @@ private theorem exists_basicOpen_isPullback {k : Type u} [Field k] {X Y A : Sche
   subst hed
   exact ⟨g, hyg, D.toScheme, (isAffineOpen_top W.toScheme).basicOpen G, hP, ‹_›, _, sq6⟩
 
-end Proof_lem_kr3f_embedded_resolution_smooth_morphisms
+end EmbeddedResolutionSmoothMorphisms
 
 namespace MMP.Resolution
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
 open MMP.Resolution.ClosedBlowupSequence
-open Proof_lem_kr3f_br_open_cover
-open Proof_lem_kr3f_embedded_resolution_smooth_morphisms
+open EmbeddedResolutionOpenCover
+open EmbeddedResolutionSmoothMorphisms
 
 universe u
 
@@ -988,10 +988,10 @@ public theorem embeddedResolution_eq_reduction_pullback_of_smoothOfRelativeDimen
 
 end MMP.Resolution
 
-namespace Proof_lem_kr3f_br_glues
+namespace EmbeddedResolutionGlues
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Resolution Topology
-open Proof_lem_kr3f_embedded_resolution_independent_of_embedding
+open EmbeddedResolutionIndependentOfEmbedding
 
 universe u
 
@@ -1279,9 +1279,9 @@ private theorem isDisjointUnionOfVarieties_comp_of_isLocalIso {k : Type u} [Fiel
   have : CompactSpace X := QuasiCompact.compactSpace_of_compactSpace sX
   have : AlgebraicGeometry.IsNoetherian X := ⟨⟩
   exact ⟨inferInstance, inferInstance, inferInstance, inferInstance,
-    Proof_lem_kr3f_br_open_cover.disjoint_of_forall_exists_isIrreducible
+    EmbeddedResolutionOpenCover.disjoint_of_forall_exists_isIrreducible
       (exists_isOpen_isIrreducible_of_isLocalIso f
-        (Proof_lem_kr3f_br_open_cover.exists_isIrreducible_of_disjoint hX.2.2.2.2))⟩
+        (EmbeddedResolutionOpenCover.exists_isIrreducible_of_disjoint hX.2.2.2.2))⟩
 
 /-- Let `q : X' → X` be a surjective local isomorphism to a disjoint union of varieties and
 `X' ⊆ A'` an admissible embedding over `X`. Then `𝓑𝓡_{A'}(X')` has the same pull-back along both
@@ -1315,7 +1315,7 @@ private theorem embeddedResolution_pullback_fst_eq_pullback_snd {k : Type u} [Fi
   obtain ⟨A'', sA'', i'', hadm, hover⟩ := exists_isAdmissibleEmbedding _
     (Category.assoc (pullback.fst q q) q sX ▸
       isDisjointUnionOfVarieties_comp_of_isLocalIso hX (pullback.fst q q ≫ q))
-  have hBR := Proof_lem_kr3f_br_open_cover.hasNoEmptyBlowups_embeddedResolution sA' i'
+  have hBR := EmbeddedResolutionOpenCover.hasNoEmptyBlowups_embeddedResolution sA' i'
   rw [← ClosedBlowupSequence.reduction_eq_self
       (ClosedBlowupSequence.hasNoEmptyBlowups_pullback _ hBR (pullback.fst q q)),
     ← embeddedResolution_eq_reduction_pullback_of_smoothOfRelativeDimension h' hadm 0
@@ -1325,12 +1325,12 @@ private theorem embeddedResolution_pullback_fst_eq_pullback_snd {k : Type u} [Fi
     ClosedBlowupSequence.reduction_eq_self
       (ClosedBlowupSequence.hasNoEmptyBlowups_pullback _ hBR (pullback.snd q q))]
 
-end Proof_lem_kr3f_br_glues
+end EmbeddedResolutionGlues
 
 namespace MMP.Resolution
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Topology
-open Proof_lem_kr3f_br_glues
+open EmbeddedResolutionGlues
 
 universe u
 

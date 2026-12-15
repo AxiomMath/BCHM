@@ -90,7 +90,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_thm_fourfold_quasiprojective_specified_extraction_4
+namespace QuasiProjectiveKltSpecifiedExtraction
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -722,7 +722,7 @@ private theorem exists_isCanonicalDivisor_transformDivisor_eq {X Y : Scheme.{0}}
   have hd := MMP.Mori.toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX)
     hKX.topologicalKrullDim_eq
   obtain ⟨ω, hω0, hω⟩ := MMP.Positivity.IsCanonicalDivisor.exists_ordForm_eq hX hKX
-  have hτ0 := MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero f hbij hd hω0
+  have hτ0 := MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero f hbij hd hω0
   refine ⟨divisorOfForm (pullbackRationalPluriForms sX f ω), ?_, Finsupp.ext fun P => ?_⟩
   · have h := MMP.Positivity.linearlyEquivalent_divisorOfForm_zsmul hY hK₀ hτ0
     rw [one_zsmul] at h
@@ -3267,7 +3267,7 @@ private theorem solution
   exact ⟨V, inferInstance, inferInstance, inferInstance, q, E, a, CV, hV, hq, hqp, hval, hinj,
     hexc, ha, hCV, hCV0, hCVk, hCVc⟩
 
-end Proof_thm_fourfold_quasiprojective_specified_extraction_4
+end QuasiProjectiveKltSpecifiedExtraction
 
 end
 
@@ -3307,7 +3307,7 @@ public theorem exists_specifiedExtraction_of_isQuasiProjectiveVariety
       (∀ P, 0 ≤ CV.coeff P) ∧
       IsKltPair (q ≫ sS) CV ∧
       IsCrepantBoundary sS n K C q hV.1 hq CV :=
-        by revert S sS hS hdim C hC hklt I hI n K hK; first | exact Proof_thm_fourfold_quasiprojective_specified_extraction_4.solution | exact Proof_thm_fourfold_quasiprojective_specified_extraction_4.solution _ | exact Proof_thm_fourfold_quasiprojective_specified_extraction_4.solution _ _ | exact Proof_thm_fourfold_quasiprojective_specified_extraction_4.solution _ _ _ | exact Proof_thm_fourfold_quasiprojective_specified_extraction_4.solution _ _ _ _
+        by revert S sS hS hdim C hC hklt I hI n K hK; first | exact QuasiProjectiveKltSpecifiedExtraction.solution | exact QuasiProjectiveKltSpecifiedExtraction.solution _ | exact QuasiProjectiveKltSpecifiedExtraction.solution _ _ | exact QuasiProjectiveKltSpecifiedExtraction.solution _ _ _ | exact QuasiProjectiveKltSpecifiedExtraction.solution _ _ _ _
 
 end MMP.Fourfold
 

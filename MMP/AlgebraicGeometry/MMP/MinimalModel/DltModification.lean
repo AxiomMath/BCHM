@@ -302,8 +302,8 @@ private theorem exists_primeDivisor_of_map_genericPoint {X U U' Z : Scheme.{0}} 
   haveI := hiso'
   haveI := isIso_stalkMap_of_map_eq_genericPoint hf hQ
   refine ⟨F', hF', valuation_eq_of_valuationOver_eq f fp g hπ hπ' hU hU' hb hb' ?_⟩
-  rw [MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso f F Q hQ,
-    MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso fp F' Q hF']
+  rw [MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso f F Q hQ,
+    MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso fp F' Q hF']
 
 /-- **The strict transform of a canonical divisor across a small morphism is canonical.** For
 `f : U ⟶ Z` proper birational and `f⁺ : U' ⟶ Z` small, `(f⁺)⁻¹_* f_* K` is a canonical divisor
@@ -345,9 +345,9 @@ private theorem isCanonicalDivisor_flipTransform {U U' Z : Scheme.{0}}
   haveI : LocallyOfFiniteType (fp ≫ sZ) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sZ) n := by rwa [hfs]
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sZ) n := by rwa [hfp.comp_eq]
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZ hXn hf hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZ hXn hf hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n
       hfp.isBirationalMorphism h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
@@ -1635,8 +1635,8 @@ private theorem exists_primeDivisor_valuation_eq_of_isProper {N N' : Scheme.{0}}
   obtain ⟨F', hF', hiso⟩ := exists_primeDivisor_isIso_stalkMap q hq F
   haveI := hiso
   refine ⟨F', valuation_eq_of_valuationOver_eq q (𝟙 N) p rfl (Category.id_comp p) hN' hN hqp hp ?_⟩
-  rw [MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso q F' F hF',
-    MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso (𝟙 N) F F rfl]
+  rw [MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso q F' F hF',
+    MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso (𝟙 N) F F rfl]
 
 /-- **A normal projective model carrying given divisors.** For finitely many divisorial
 valuations of `k(X)`, each the valuation of a proper divisor over the projective normal variety

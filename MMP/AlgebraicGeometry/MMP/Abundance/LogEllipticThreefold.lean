@@ -46,7 +46,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Flips MMP.Mori
 
-namespace Proof_thm_fa15_log_elliptic_abundance
+namespace LogEllipticAbundance
 
 universe u
 
@@ -135,7 +135,7 @@ private theorem nonempty_divisorialSheaf_nsmul_iso_pullback_tensorPowModule {X Y
           tensorPowModuleAddIso Y L (n : ℤ) 1 ≪≫
           tensorPowModuleCongr Y L (by push_cast; ring))⟩
 
-/-- `ν ≤ 1` gives a free pencil (`lem_fa15_nu_one_free_pencil`). -/
+/-- `ν ≤ 1` gives a free pencil (as in `NumericalDimensionOnePencil.lean`). -/
 private theorem isEventuallyFreePencil_of_numericalDimension_le_one
     {k : Type} [Field k] [IsAlgClosed k] [CharZero k] {X : Scheme.{0}}
     {sX : X ⟶ Spec (.of k)} [IsLocallyNoetherian X] [IsNormal X] [IsIntegral X]
@@ -204,7 +204,7 @@ private theorem solution
         (isEventuallyFreePencil_of_numericalDimension_le_one h' hν)
     · exact isEventuallyFree_of_two_le_numericalDimension sX' h' hD' (by omega)
 
-end Proof_thm_fa15_log_elliptic_abundance
+end LogEllipticAbundance
 
 end
 
@@ -228,7 +228,7 @@ public theorem SatisfiesAbundanceAssumptions.isEventuallyFree
     [LocallyOfFiniteType sX] [QuasiCompact sX] {K : Divisor X} {Δ : QDivisor X}
     (h : SatisfiesAbundanceAssumptions ℂ sX K Δ) :
     IsEventuallyFree ℂ sX (Divisor.toQDivisor K + Δ) :=
-      by revert X sX K Δ h; first | exact Proof_thm_fa15_log_elliptic_abundance.solution | exact Proof_thm_fa15_log_elliptic_abundance.solution _ | exact Proof_thm_fa15_log_elliptic_abundance.solution _ _ | exact Proof_thm_fa15_log_elliptic_abundance.solution _ _ _ | exact Proof_thm_fa15_log_elliptic_abundance.solution _ _ _ _
+      by revert X sX K Δ h; first | exact LogEllipticAbundance.solution | exact LogEllipticAbundance.solution _ | exact LogEllipticAbundance.solution _ _ | exact LogEllipticAbundance.solution _ _ _ | exact LogEllipticAbundance.solution _ _ _ _
 
 end MMP.Flips
 

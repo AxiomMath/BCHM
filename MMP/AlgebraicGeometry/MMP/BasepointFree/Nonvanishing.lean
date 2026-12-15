@@ -25,7 +25,7 @@ resolution, on which the induction hypothesis applies.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3aNonvanishingProof
+namespace MMP.FourfoldProofs.NonvanishingTheorem
 
 section Relation
 
@@ -264,7 +264,7 @@ private theorem nonvanishingIn (k : Type) [Field k] [IsAlgClosed k] [CharZero k]
     exact hZ.hasNonvanishingProperty_of_isSmoothNonvanishingDatum
       fun _ _ _ _ _ _ _ _ _ _ _ hY => hasNonvanishingProperty_of_isSmoothNonvanishingDatum ih hY
 
-end MMP.FourfoldProofs.Km3aNonvanishingProof
+end MMP.FourfoldProofs.NonvanishingTheorem
 
 end
 
@@ -319,7 +319,7 @@ public theorem IsNonvanishingDatum.hasNonvanishingProperty
     [QuasiCompact sX] {n : ℕ} {K D : Divisor X} {G : QDivisor X} {a : ℚ}
     (h : IsNonvanishingDatum sX n K D G a) :
     HasNonvanishingProperty D G :=
-  MMP.FourfoldProofs.Km3aNonvanishingProof.nonvanishingIn k n X sX K D G a h
+  MMP.FourfoldProofs.NonvanishingTheorem.nonvanishingIn k n X sX K D G a h
 
 end MMP.Mori
 

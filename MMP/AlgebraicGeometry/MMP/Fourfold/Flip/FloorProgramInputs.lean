@@ -40,7 +40,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold Filter
 
-namespace Proof_thm_fourfold_projective_floor_program_inputs_4
+namespace FloorProgramInputsDimFour
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -454,7 +454,7 @@ private theorem solution : ProjectiveFloorProgramInputs 4 := by
   exact not_disjoint_exceptionalSet_supp_roundDown
     (isProjectiveQFactorialDltPair_model hX h N).1 (h N).2.1 hN
 
-end Proof_thm_fourfold_projective_floor_program_inputs_4
+end FloorProgramInputsDimFour
 
 end
 
@@ -467,6 +467,6 @@ namespace MMP.Fourfold
 @[mmp "thm_fourfold_projective_floor_program_inputs_4"]
 public theorem projectiveFloorProgramInputs_four :
     ProjectiveFloorProgramInputs 4 :=
-      by first | exact Proof_thm_fourfold_projective_floor_program_inputs_4.solution | exact Proof_thm_fourfold_projective_floor_program_inputs_4.solution _ | exact Proof_thm_fourfold_projective_floor_program_inputs_4.solution _ _ | exact Proof_thm_fourfold_projective_floor_program_inputs_4.solution _ _ _ | exact Proof_thm_fourfold_projective_floor_program_inputs_4.solution _ _ _ _
+      by first | exact FloorProgramInputsDimFour.solution | exact FloorProgramInputsDimFour.solution _ | exact FloorProgramInputsDimFour.solution _ _ | exact FloorProgramInputsDimFour.solution _ _ _ | exact FloorProgramInputsDimFour.solution _ _ _ _
 
 end MMP.Fourfold

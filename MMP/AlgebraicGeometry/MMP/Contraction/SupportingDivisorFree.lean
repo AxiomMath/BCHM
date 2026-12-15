@@ -54,7 +54,7 @@ outside `Supp (σ)₀` for a section `σ`, any local section `t` is `(t / σ) ·
 no poles near `x`, so is regular there by algebraic Hartogs.
 -/
 
-namespace MMP.FourfoldProofs.Km3bSupportingDivisorFreeMultipleProof
+namespace MMP.FourfoldProofs.SupportingDivisorFreeMultiple
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Intersection
 
@@ -364,7 +364,7 @@ private theorem isAmple_smul_sub_of_pos {k : Type} [Field k] [IsAlgClosed k] [Ch
   push_cast
   module
 
-end MMP.FourfoldProofs.Km3bSupportingDivisorFreeMultipleProof
+end MMP.FourfoldProofs.SupportingDivisorFreeMultiple
 
 end
 
@@ -376,7 +376,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bSupportingDivisorFreeMultipleProof in
+open MMP.FourfoldProofs.SupportingDivisorFreeMultiple in
 /-- **Free multiples of a supporting divisor** (Kollár–Mori 3.3, Step 7). Let `X` be a projective
 variety over an algebraically closed field `k` of characteristic zero, `(X, Δ)` a klt pair with
 canonical divisor `K` and `Δ` effective, `F` a `(K + Δ)`-negative extremal face of `NE̅(X)`, and

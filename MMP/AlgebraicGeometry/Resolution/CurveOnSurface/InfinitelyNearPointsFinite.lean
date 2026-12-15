@@ -47,7 +47,7 @@ through `zeroIso`; it is infinite when its length is `⊤`.
 
 universe u
 
-open AlgebraicGeometry CategoryTheory IsLocalRing MMP.Resolution.Kr1c
+open AlgebraicGeometry CategoryTheory IsLocalRing MMP.Resolution.PointBlowupCharts
 
 namespace MMP.Resolution
 

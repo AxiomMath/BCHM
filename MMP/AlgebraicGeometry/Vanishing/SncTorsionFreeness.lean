@@ -97,7 +97,7 @@ This is Kollár's torsion-freeness theorem in Ambro's and Fujino's form for snc 
   components, until semiample injectivity
   (`MMP.Mori.injective_derivedCohomologyOverField_map_divisorialSheafInclusion_of_semiample`)
   for a general hyperplane through `x` gives a contradiction. Its helpers are private, in the
-  namespace `Proof_thm_mmp_lc_bpf_snc_torsion_free`.
+  namespace `SncTorsionFree`.
 
 ## References
 
@@ -113,7 +113,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori
 
 universe u
 
-namespace Proof_thm_mmp_lc_bpf_snc_torsion_free
+namespace SncTorsionFree
 
 /-! ### The degenerate Leray sequence, in injectivity form -/
 
@@ -2943,11 +2943,11 @@ private theorem Model.false_of_isAss (m : Model X sX) (hX : MMP.Mori.IsProjectiv
   exact m.not_mono_rightDerived_map_inclusion q x hx A hAe hxA hAf D hD hD0
     (m.mono_rightDerived_map_inclusion hX q H hH a A hAe hAH hAf D hD hD0 hDS)
 
-end Proof_thm_mmp_lc_bpf_snc_torsion_free
+end SncTorsionFree
 
 namespace MMP.Mori
 
-open Proof_thm_mmp_lc_bpf_snc_torsion_free
+open SncTorsionFree
 
 /-- **Torsion-freeness of higher direct images** (Kollár, Ambro, Fujino). Let `f : V ⟶ X` be a
 projective morphism of complex projective varieties, with `V` smooth and `K` a canonical

@@ -106,7 +106,7 @@ Kollár's `π`-antiample divisor (Lemma 2.9) by a multiple of the divisor of the
 * The resolutions `f₀` and `f` are `MMP.Intersection.IsResolution`; "`f₀` is an isomorphism over
   `U ∖ {x}`" is `U ∖ {x} ⊆ MMP.Mori.biregularLocus f₀`, and `Sing(S)` is `MMP.Mori.singularLocus`.
   "`-D` is ample over `U`" is `MMP.Mori.Divisor.IsAmpleOver`.
-* The auxiliary lemmas live in the namespaces `Proof_<tag>` of the two cards.
+* The auxiliary lemmas live in the namespaces of the two main results.
 
 ## References
 
@@ -119,7 +119,7 @@ Kollár's `π`-antiample divisor (Lemma 2.9) by a multiple of the divisor of the
 
 universe u
 
-namespace Proof_lem_mmp_conductor_quasiprojective_supported_duality
+namespace QuasiProjectiveSupportedDuality
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace
 open MMP MMP.UnderlyingSpace MMP.FundamentalClass
@@ -163,13 +163,13 @@ private lemma bijective_dualityMap_pushforward_homeomorph {R : Type} [CommRing R
   exact (Function.Bijective.of_comp_iff _
     ⟨.of_comp h.1, surjective_pullback_homeomorph_symm _ φ A _⟩).1 h
 
-end Proof_lem_mmp_conductor_quasiprojective_supported_duality
+end QuasiProjectiveSupportedDuality
 
 namespace MMP.Analytic
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP
   MMP.UnderlyingSpace MMP.FundamentalClass
-  MMP.borelMooreHomology Proof_lem_mmp_conductor_quasiprojective_supported_duality
+  MMP.borelMooreHomology QuasiProjectiveSupportedDuality
 
 /-- **Supported duality near a proper algebraic subset of a smooth quasi-projective complex
 variety.** Let `M` be a non-singular quasi-projective complex variety of dimension `d` with
@@ -264,7 +264,7 @@ namespace MMP.Analytic
 open AlgebraicGeometry CategoryTheory TopologicalSpace Topology Set Filter MMP
   MMP.UnderlyingSpace MMP.FundamentalClass
   MMP.borelMooreHomology MMP.BorelMooreCross
-  MMP.ThomClass Proof_lem_mmp_conductor_quasiprojective_supported_duality
+  MMP.ThomClass QuasiProjectiveSupportedDuality
 open scoped Manifold ContDiff
 
 /-- **Proper neighbourhood deformations restrict to an open neighbourhood.** If `X` has
@@ -646,7 +646,7 @@ public theorem Divisor.IsRelativelyAmple.isAmpleOver {X Y : Scheme.{u}} [Compact
 
 end MMP.Mori
 
-namespace Proof_lem_mmp_conductor_threefold_antiample_fibre
+namespace ThreefoldAntiampleFibre
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -2288,13 +2288,13 @@ private theorem pairwise_disjoint_componentsOf_empty {X : Scheme.{u}} :
   obtain ⟨i, -⟩ := Set.mem_iUnion.1 (hC.1.2 hx)
   exact i.elim0
 
-end Proof_lem_mmp_conductor_threefold_antiample_fibre
+end ThreefoldAntiampleFibre
 
 namespace MMP.Threefold
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Resolution Limits
   Stacks.AlgebraicGeometry.ProjPolyChart Stacks.ProjectiveSpaceChartRatio
-  Proof_lem_mmp_conductor_threefold_antiample_fibre
+  ThreefoldAntiampleFibre
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 attribute [local instance] MvPolynomial.gradedAlgebra

@@ -47,7 +47,7 @@ The transforms are a family `G i : Divisor X_i` indexed by all `i : ℕ` and con
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], Claim 4.13.3
 -/
 
-namespace MMP.Flips.Fa4NoFlippingCurve
+namespace MMP.Flips.EventuallyNoFlippingCurveInDivisor
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips MMP.Fourfold
 
@@ -785,7 +785,7 @@ private theorem finite_setOf_flipChain_isFlippingCurve [CharZero K]
 
 end Sequence
 
-end MMP.Flips.Fa4NoFlippingCurve
+end MMP.Flips.EventuallyNoFlippingCurveInDivisor
 
 open CategoryTheory AlgebraicGeometry
 
@@ -793,7 +793,7 @@ namespace MMP.Flips
 
 open MMP.Mori
 
-open Fa4NoFlippingCurve MMP.Fourfold in
+open EventuallyNoFlippingCurveInDivisor MMP.Fourfold in
 /-- **FA Claim 4.13.3.** Let `S` be a sequence of flips for `(X, D)` with `X` a threefold over a
 field `K` of characteristic zero, and `G i` divisors on the models `X_i` with `G 0` reduced and
 `G (i + 1) = g_{i*} (G i)` for `i + 1 < L`. If for every `i ≥ i₀` with `i + 1 < L` no flipped

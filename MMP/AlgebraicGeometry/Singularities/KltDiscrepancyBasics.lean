@@ -113,7 +113,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori
 
 universe v
 
-namespace MMP.Proof_lem_fourfold_km_klt_dictionary
+namespace MMP.KltPairMoriDictionary
 
 /-- **Nagata compactification**: a separated morphism of finite type `f : Y ⟶ Z` to a
 quasi-compact quasi-separated scheme factors as a quasi-compact open immersion followed by a
@@ -293,7 +293,7 @@ private theorem neg_one_lt_of_isDiscrepancy (hP : IsPair sX B) (hK : K.IsCanonic
 
 end
 
-end MMP.Proof_lem_fourfold_km_klt_dictionary
+end MMP.KltPairMoriDictionary
 
 end
 
@@ -309,7 +309,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP.Proof_lem_fourfold_km_klt_dictionary in
+open MMP.KltPairMoriDictionary in
 /-- **Klt via log discrepancies is klt in the sense of Kollár–Mori.** Let `X` be an integral
 normal scheme over a perfect field `k`, `K` a canonical divisor of `X` of dimension `n`, and `B`
 a `ℚ`-divisor such that `(X, B)` is a pair. Then `(X, B)` is klt in the sense of
@@ -363,7 +363,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe v
 
-namespace MMP.Proof_lem_fourfold_rational_klt_convex
+namespace MMP.RationalKltConvex
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -436,7 +436,7 @@ private lemma isLogDiscrepancy_sum {n : ℕ} {D : DivisorOver k sX}
 
 end Helpers
 
-end MMP.Proof_lem_fourfold_rational_klt_convex
+end MMP.RationalKltConvex
 
 end
 
@@ -452,7 +452,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP.Proof_lem_fourfold_rational_klt_convex in
+open MMP.RationalKltConvex in
 /-- **Rational convex combinations of klt boundaries are klt.** Let `S` be a set of
 `ℚ`-divisors on a normal variety `X` with `(X, B')` klt for every `B' ∈ S`. If `B` is a
 `ℚ`-divisor whose associated `ℝ`-divisor lies in the real convex hull of `S`, and `K_X + B` is
@@ -504,7 +504,7 @@ section
 
 universe u
 
-namespace MMP.Proof_lem_km1b_contraction_unique
+namespace MMP.ContractionUnique
 
 /-- A contraction of `F` factors uniquely every other contraction of `F`. -/
 private theorem existsUnique_comp_eq {k : Type u} [Field k]
@@ -532,7 +532,7 @@ private theorem comp_eq_id {k : Type u} [Field k]
     (hσ : φ ≫ σ = φ') (hτ : φ' ≫ τ = φ) : σ ≫ τ = 𝟙 Z :=
   (existsUnique_comp_eq hφ hφ).unique (by rw [← Category.assoc, hσ, hτ]) (Category.comp_id φ)
 
-end MMP.Proof_lem_km1b_contraction_unique
+end MMP.ContractionUnique
 
 end
 
@@ -546,7 +546,7 @@ universe u
 
 namespace MMP.Mori
 
-open MMP.Proof_lem_km1b_contraction_unique in
+open MMP.ContractionUnique in
 /-- **Uniqueness of the contraction of an extremal face.** If `φ : X ⟶ Z` and `φ' : X ⟶ Z'` are
 contractions of the same extremal face `F` of `NE̅(X)`, then there is a unique isomorphism
 `σ : Z ≅ Z'` with `φ ≫ σ.hom = φ'`. -/
@@ -567,7 +567,7 @@ end
 
 section
 
-namespace MMP.Proof_lem_km2a_contraction_exceptional_set_covered_by_curves
+namespace MMP.ContractionExceptionalSetCurves
 
 open AlgebraicGeometry CategoryTheory MMP.Mori TopologicalSpace
 open TopologicalSpace.IrreducibleCloseds (closureSingleton coe_closureSingleton)
@@ -660,7 +660,7 @@ private theorem mem_biregularLocus_of_isFinite {X Y : Scheme.{u}} (f : X ⟶ Y)
       (X.presheaf.mapIso (eqToIso (image_morphismRestrict_preimage f U ⊤)).op).isIso_hom
   exact le_biregularLocus hbir hyU
 
-end MMP.Proof_lem_km2a_contraction_exceptional_set_covered_by_curves
+end MMP.ContractionExceptionalSetCurves
 
 end
 
@@ -672,7 +672,7 @@ namespace MMP.Mori
 
 universe u
 
-open MMP.Proof_lem_km2a_contraction_exceptional_set_covered_by_curves in
+open MMP.ContractionExceptionalSetCurves in
 /-- If `f : X ⟶ Y` is a proper birational morphism of `k`-varieties with `f_* 𝒪_X = 𝒪_Y`, then
 every closed point of the exceptional set `MMP.Mori.exceptionalSet f` lies on an irreducible closed
 curve `C ⊆ X` with `f(C)` a point. -/
@@ -719,7 +719,7 @@ open AlgebraicGeometry CategoryTheory MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Proof_lem_km2a_negativity_lemma_fibers
+namespace MMP.FiberNegativity
 
 /-- In a Noetherian quasi-sober space, a closed connected set `F` that meets a closed set `S`
 without lying in it contains a point outside `S` specializing to a point of `S`. -/
@@ -880,7 +880,7 @@ private theorem not_isContractedBy_of_isRelativelyNef_neg.{u} (k : Type u) [Fiel
     (add_neg_cancel B), MMP.Fourfold.intersectionNumber_zero] at hBB
   linarith
 
-end MMP.Proof_lem_km2a_negativity_lemma_fibers
+end MMP.FiberNegativity
 
 end
 
@@ -894,7 +894,7 @@ namespace MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open MMP.Proof_lem_km2a_negativity_lemma_fibers in
+open MMP.FiberNegativity in
 /-- **Negativity lemma over a point.** If `h : Z ⟶ Y` is a proper birational morphism of normal
 varieties over `k` and `B` is an effective `ℚ`-Cartier `ℚ`-divisor on `Z` with `-B` `h`-nef,
 then for every `y : Y` the fibre `h⁻¹(y)` is either contained in `Supp B` or disjoint from it. -/
@@ -941,7 +941,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori
 
 universe v
 
-namespace MMP.Proof_lem_km2b_discrep_minus_infinity_or_totaldiscrep_ge_minus_one
+namespace MMP.DiscrepEqBotOfTotalDiscrepLt
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -2024,7 +2024,7 @@ private theorem exists_stage_zero {sX : X ⟶ Spec (.of k)} {n : ℕ} {K : Divis
 
 end Stage
 
-end MMP.Proof_lem_km2b_discrep_minus_infinity_or_totaldiscrep_ge_minus_one
+end MMP.DiscrepEqBotOfTotalDiscrepLt
 
 end
 
@@ -2036,7 +2036,7 @@ universe u
 
 namespace MMP.Mori
 
-open MMP.Proof_lem_km2b_discrep_minus_infinity_or_totaldiscrep_ge_minus_one in
+open MMP.DiscrepEqBotOfTotalDiscrepLt in
 /-- **Kollár–Mori 2.31(1).** Let `(X, Δ)` be a pair over an algebraically closed field of
 characteristic zero, with canonical divisor `K` of dimension `n ≥ 2`. If
 `totaldiscrep(X, Δ) < -1`, then `discrep(X, Δ) = -∞`. -/
@@ -2070,7 +2070,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace
 
 universe u
 
-namespace MMP.Proof_lem_mmp_foundation_free_system_irreducible_bertini
+namespace MMP.BertiniIrreducibleFreeSystem
 
 open MMP.Threefold.Bridges
 open Stacks.AlgebraicGeometry.ProjectiveSpaceGeneratingSections (globalSectionsModule
@@ -2946,7 +2946,7 @@ private theorem exists_polynomial_isIntegral_zeroScheme [IsAlgClosed k] [CharZer
   exact ⟨geometricallyIrreducible_of_irreducibleSpace_of_isSepClosed k _ _,
     geometricallyReduced_of_isReduced _, isIntegral_of_irreducibleSpace_of_isReduced _⟩
 
-end MMP.Proof_lem_mmp_foundation_free_system_irreducible_bertini
+end MMP.BertiniIrreducibleFreeSystem
 
 end
 
@@ -2972,7 +2972,7 @@ local instance {X : Scheme.{u}} {L : X.Modules} [Stacks.Ample.IsInvertibleModule
 variable {k : Type u} [Field k] {N : ℕ} {X : Scheme.{u}} [X.Over (Spec (.of k))]
   {L : X.Modules} [Stacks.Ample.IsInvertibleModule X L]
 
-open MMP.Proof_lem_mmp_foundation_free_system_irreducible_bertini in
+open MMP.BertiniIrreducibleFreeSystem in
 /-- **Bertini's irreducibility theorem for a free system.** Let `k` be algebraically closed of
 characteristic zero, `X` a variety over `k`, `L` an invertible sheaf on `X` and `s₀, …, s_N`
 global sections of `L` generating it, such that the image of the morphism
@@ -3039,7 +3039,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite
 
 universe u
 
-namespace MMP.Proof_lem_mmp_foundation_km_very_ample_integral_member
+namespace MMP.VeryAmpleIntegralMember
 
 open MMP.Intersection MMP.Threefold.Bridges
 open Stacks.Ample Stacks.ProjectiveFromSections Stacks.AmpleProjectiveImmersion
@@ -3315,7 +3315,7 @@ private theorem exists_polynomial_mem_nonvanishingLocus {N : ℕ} {L : X.Modules
 
 end
 
-end MMP.Proof_lem_mmp_foundation_km_very_ample_integral_member
+end MMP.VeryAmpleIntegralMember
 
 end
 
@@ -3327,7 +3327,7 @@ universe u
 
 namespace MMP.Intersection
 
-open MMP.Threefold.Bridges MMP.Proof_lem_mmp_foundation_km_very_ample_integral_member in
+open MMP.Threefold.Bridges MMP.VeryAmpleIntegralMember in
 /-- **An integral very ample member avoiding finitely many closed subsets.** Let `k` be an
 algebraically closed field of characteristic zero, `X` a projective variety over `k` of dimension
 at least two, `A` a very ample Cartier divisor on `X` and `(Wᵢ)` a finite family of closed

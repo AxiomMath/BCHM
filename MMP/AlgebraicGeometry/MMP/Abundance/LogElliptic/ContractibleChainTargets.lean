@@ -47,7 +47,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.FourfoldProofs.FourfoldFa15ContractibleChainProjectiveTargetsProof
+namespace MMP.FourfoldProofs.FlopChainProjectiveModels
 
 /-- The generic point of a prime divisor lies in no closed set of codimension at least two. -/
 public theorem genericPoint_notMem_of_two_le_closedsCodimension {X : Scheme.{0}}
@@ -160,7 +160,7 @@ public theorem transformDivisor_eq_inverseTransformDivisor {X Y T : Scheme.{0}} 
       inverseTransformDivisor_single_of_eq_some h2]
   exact DFunLike.congr_fun this D
 
-end MMP.FourfoldProofs.FourfoldFa15ContractibleChainProjectiveTargetsProof
+end MMP.FourfoldProofs.FlopChainProjectiveModels
 
 end
 
@@ -172,7 +172,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Flips
 
-open MMP.Mori MMP.Fourfold MMP.FourfoldProofs.FourfoldFa15ContractibleChainProjectiveTargetsProof
+open MMP.Mori MMP.Fourfold MMP.FourfoldProofs.FlopChainProjectiveModels
 
 /-- A scheme separated over `Spec ℂ` is separated over the terminal scheme. -/
 public theorem isSeparated_terminal_from_of_isSeparated {Y : Scheme.{0}} (s : Y ⟶ Spec (.of ℂ))

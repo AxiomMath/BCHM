@@ -698,7 +698,7 @@ theorem localPackage {m : ℕ} (b : Module.Basis (Fin (m + 1)) ℝ H) : LocalPac
     exists_mem_relCocycles_eval_chartSimplexIn b e hy hv hvt⟩
 
 /-- **Poincaré duality in top degree** (Fulton, §19.1, (3); the first clause of
-`thm_ext_c19_poincare_alexander_duality`): on a connected, Hausdorff, second countable real
+Poincaré–Alexander duality): on a connected, Hausdorff, second countable real
 `n`-manifold `Y`, modelled on a Hausdorff real vector space `H` with a basis `b` of `n` vectors
 and oriented in its charts by `b`, every fundamental class `μ_Y` freely generates `H_n Y`:
 `r ↦ r • μ_Y` is a bijection `R ≃ H_n Y`. -/

@@ -97,7 +97,7 @@ universe u
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace Filter Topology MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_lc_radial_null_ray
+namespace RealLcNearbyRaysNull
 
 section ErasedIntegral
 
@@ -181,7 +181,7 @@ private theorem isRIntersectionNumber_sum_degreeOn {D : RDivisor X} {m : ℕ} {r
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 variable [CompactSpace X]
 
@@ -1024,7 +1024,7 @@ private theorem solution :
 
 end ErasedIntegral
 
-end Proof_lem_fourfold_real_lc_radial_null_ray
+end RealLcNearbyRaysNull
 
 end
 
@@ -1064,7 +1064,7 @@ public theorem exists_pos_forall_isExtremalRay_null_of_isRealLcPair
           Divisor.toRDivisor K + B = ∑ i, c i • Divisor.toRDivisor (M i) →
           ∀ u ∈ R, ∑ i, c i * (haveI := (hM i).isInvertibleModule_divisorialSheaf
             RelativeNumericalCurveClasses.degree sX f (M i).divisorialSheaf u) = 0 :=
-              by revert X Z sX sZ hX hZ f hf hXq K hK B E hB hE hD; first | exact Proof_lem_fourfold_real_lc_radial_null_ray.solution | exact Proof_lem_fourfold_real_lc_radial_null_ray.solution _ | exact Proof_lem_fourfold_real_lc_radial_null_ray.solution _ _ | exact Proof_lem_fourfold_real_lc_radial_null_ray.solution _ _ _ | exact Proof_lem_fourfold_real_lc_radial_null_ray.solution _ _ _ _
+              by revert X Z sX sZ hX hZ f hf hXq K hK B E hB hE hD; first | exact RealLcNearbyRaysNull.solution | exact RealLcNearbyRaysNull.solution _ | exact RealLcNearbyRaysNull.solution _ _ | exact RealLcNearbyRaysNull.solution _ _ _ | exact RealLcNearbyRaysNull.solution _ _ _ _
 
 end MMP.Fourfold
 

@@ -85,7 +85,7 @@ open scoped WithZero
 
 universe u
 
-namespace MMP.IndexdFlipDifference
+namespace MMP.FlipDifficultyDifference
 
 /-- The closure of the generic point of a proper curve, as a subspace of `X`, has dimension
 one: it is the image of the closed embedding `C ⟶ X`. -/
@@ -4294,4 +4294,4 @@ theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.sub_eq_finsum_of_isDiff
     hSp
   linear_combination hSm' - hSp' + X1 + X2 - X3 - X4m + X4p + X5 - X6
 
-end MMP.IndexdFlipDifference
+end MMP.FlipDifficultyDifference

@@ -2532,7 +2532,7 @@ private theorem exists_side_data
     have hcomp : (G.f ≫ pT) ≫ j ≫ sX = G.f ≫ jW ≫ sW := by rw [Category.assoc, hTW]
     let GT : DivisorOver ℂ (j ≫ sX) :=
       ⟨G.Y, G.f ≫ pT, hcomp ▸ G.isNormalVariety,
-        MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp G.isBirationalMorphism hpTb, G.E⟩
+        MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp G.isBirationalMorphism hpTb, G.E⟩
     have hGT : GT.valuation = D.valuation := by
       rw [hD]
       refine Valuation.ext fun t => ?_

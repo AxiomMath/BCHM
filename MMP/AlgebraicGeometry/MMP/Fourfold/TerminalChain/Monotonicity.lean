@@ -88,20 +88,20 @@ private theorem exists_isSmoothScheme_common_model {k : Type u} [Field k] [CharZ
       IsProjectiveMorphism g₁ ∧ IsProjectiveMorphism g₂ ∧
       IsBirationalMorphism g₁ ∧ IsBirationalMorphism g₂ := by
   obtain ⟨Z, h₁, h₂, hZ, hh₁, hh₂, hb₁, hb₂, hc⟩ :=
-    Oai4C1.CommonModel.exists_common_model_two sS f₁ hf₁ hX₁ f₂ hf₂ hX₂
+    TerminalChainComparison.CommonModel.exists_common_model_two sS f₁ hf₁ hX₁ f₂ hf₂ hX₂
   haveI : AlgebraicGeometry.IsVariety k (h₁ ≫ f₁ ≫ sS) := hZ.1
   haveI : IsIntegral Z := hZ.1.toIsIntegral
   obtain ⟨W, p, n, i, hi, hip, hWv, hWs, hpp, hpb⟩ :=
-    Oai4C1.CommonModel.exists_isImmersion_isSmoothScheme (h₁ ≫ f₁ ≫ sS)
+    TerminalChainComparison.CommonModel.exists_isImmersion_isSmoothScheme (h₁ ≫ f₁ ≫ sS)
   haveI : IsSeparated (f₁ ≫ sS) := hX₁.1.toIsSeparated
   haveI : IsSeparated (f₂ ≫ sS) := hX₂.1.toIsSeparated
   refine ⟨W, p ≫ h₁ ≫ f₁, p ≫ h₁, p ≫ h₂, ?_, by simpa using hWs, Category.assoc _ _ _,
     by rw [Category.assoc, hc],
-    Oai4C1.CommonModel.isProjectiveMorphism_of_isImmersion i (p ≫ h₁) (f₁ ≫ sS) (by simp [hip]),
-    Oai4C1.CommonModel.isProjectiveMorphism_of_isImmersion i (p ≫ h₂) (f₂ ≫ sS)
+    TerminalChainComparison.CommonModel.isProjectiveMorphism_of_isImmersion i (p ≫ h₁) (f₁ ≫ sS) (by simp [hip]),
+    TerminalChainComparison.CommonModel.isProjectiveMorphism_of_isImmersion i (p ≫ h₂) (f₂ ≫ sS)
       (by simp [hip, reassoc_of% hc]),
-    Oai4C1.CommonModel.isBirationalMorphism_comp hpb hb₁,
-    Oai4C1.CommonModel.isBirationalMorphism_comp hpb hb₂⟩
+    TerminalChainComparison.CommonModel.isBirationalMorphism_comp hpb hb₁,
+    TerminalChainComparison.CommonModel.isBirationalMorphism_comp hpb hb₂⟩
   simp only [Category.assoc]
   exact ⟨hWv, (MMP.Threefold.Resolution.isLocallyNoetherian_and_isNormal_of_isSmoothScheme hWs).2⟩
 
@@ -129,12 +129,12 @@ private theorem isRelativelyNef_neg_sub_of_isPullback {W V Y T : Scheme.{0}} [Is
     {A R : QDivisor W} (hA : DY.IsPullback q hA₀ A) (hR : DV.IsPullback r hR₀ R) :
     (-(A - R)).IsRelativelyNef sW q := by
   have hRq := hR.isQCartier hDV
-  have hnAq := Oai4C1.isQCartier_neg (hA.isQCartier hDY)
+  have hnAq := TerminalChainComparison.isQCartier_neg (hA.isQCartier hDY)
   rw [show -(A - R) = R + -A by abel]
   refine QDivisor.isRelativelyNef_of_intersectionNumber_nonneg sW (hRq.add hnAq) fun C hC => ?_
   rw [QDivisor.intersectionNumber_add' ℂ sW C.ι C.dim_le _ _ hRq hnAq]
-  have hA0 := (Oai4C1.intersectionNumber_isPullback_eq_zero q hq (Oai4C1.isQCartier_neg hDY)
-    (Oai4C1.isPullback_neg hA
+  have hA0 := (TerminalChainComparison.intersectionNumber_isPullback_eq_zero q hq (TerminalChainComparison.isQCartier_neg hDY)
+    (TerminalChainComparison.isPullback_neg hA
       (MMP.Threefold.Resolution.map_componentGenericPoint_notMem_supp_of_isDominant' _ _))
     C hC).ge
   have hgC : ∀ x ∈ closure ({C.point} : Set W), g (r x) = g (r C.point) := fun x hx => by
@@ -144,9 +144,9 @@ private theorem isRelativelyNef_neg_sub_of_isPullback {W V Y T : Scheme.{0}} [Is
     rw [← h1, ← h2, hC x hx]
   rcases hamp with hamp | hinj
   · refine add_nonneg
-      (Oai4C1.intersectionNumber_nonneg_of_isPullback r hr hamp hR hRq C fun x hx => ?_) hA0
+      (TerminalChainComparison.intersectionNumber_nonneg_of_isPullback r hr hamp hR hRq C fun x hx => ?_) hA0
     simpa only [Scheme.Hom.comp_apply] using hgC x hx
-  · exact add_nonneg (Oai4C1.intersectionNumber_isPullback_eq_zero r hr hDV hR C
+  · exact add_nonneg (TerminalChainComparison.intersectionNumber_isPullback_eq_zero r hr hDV hR C
       fun x hx => hinj (hgC x hx)).ge hA0
 
 open MMP.Positivity
@@ -166,9 +166,9 @@ private theorem isEffective_of_isRelativelyNef_neg_of_isExceptional (k : Type u)
     (hB : ∀ P Q, RationalMap.transformPrimeDivisor (X := Y) f.toRationalMap P = some Q → B P = 0) :
     B.IsEffective := by
   have hnefR : MMP.Flips.IsRelativelyNef k sY f (-QDivisor.toRDivisor B) := by
-    simpa using Oai4C1.Negativity.isRelativelyNef_toRDivisor (k := k) hnef
-  have hBc := Oai4C1.Negativity.isCartierCombination_neg
-    (Oai4C1.Negativity.isCartierCombination_of_isRelativelyNef hnefR)
+    simpa using TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor (k := k) hnef
+  have hBc := TerminalChainComparison.Negativity.isCartierCombination_neg
+    (TerminalChainComparison.Negativity.isCartierCombination_of_isRelativelyNef hnefR)
   rw [neg_neg] at hBc
   have h := MMP.Flips.isEffective_of_isRelativelyNef_neg_of_isEffective_transformDivisor k sX sY
     hX hY f hf hfp hfb hBc hnefR (by
@@ -241,7 +241,7 @@ private theorem le_of_comap_eq {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSp
   have hDn : IsNormalVariety ℂ ((D.f ≫ fm) ≫ sZ) := by
     rw [Category.assoc, hfm]; exact D.isNormalVariety
   have hDb : IsBirationalMorphism (D.f ≫ fm) :=
-    Oai4C1.CommonModel.isBirationalMorphism_comp
+    TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       D.isBirationalMorphism hbf
   -- a smooth `W` over `Z` with projective birational morphisms to `D.Y` and to `X⁺`
   obtain ⟨W, w, q, r, hWn, hWs, hq, hr, hqp, hrp, hqb, hrb⟩ :=
@@ -262,7 +262,7 @@ private theorem le_of_comap_eq {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSp
   haveI : IsDominant w := by rw [← hr]; infer_instance
   set u : W ⟶ Xm := q ≫ D.f with hudef
   have hub : IsBirationalMorphism u :=
-    Oai4C1.CommonModel.isBirationalMorphism_comp
+    TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       hqb D.isBirationalMorphism
   haveI : IsProper u := by rw [hudef]; infer_instance
   haveI := hub.isDominant
@@ -285,10 +285,10 @@ private theorem le_of_comap_eq {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSp
     rfl
   haveI : MMP.Mori.IsVariety ℂ (w ≫ sZ) := hWn.1
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme (w ≫ sZ) hWs hdimW
-  obtain ⟨KW, hKW, hKWu⟩ := Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXi hWnu hub
+  obtain ⟨KW, hKW, hKWu⟩ := TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXi hWnu hub
     hTKi (K₀ := K₀) (by rw [hus]; exact hK₀)
   have hKWr : KW.IsCanonicalDivisor (r ≫ sXp) 4 := by rw [hrs, ← hus]; exact hKW
-  have hK'c := Oai4C1.Main.isCanonicalDivisor_transformDivisor hX1 hWnr hrb hTK1 hKWr
+  have hK'c := TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hX1 hWnr hrb hTK1 hKWr
   set K' : Divisor Xp := RationalMap.transformDivisor (X := W) r.toRationalMap KW
     with hK'def
   have hXQ : (Divisor.toQDivisor K' + B').IsQCartier := isQCartier_of_isQFactorial sXp hQ _
@@ -323,7 +323,7 @@ private theorem le_of_comap_eq {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSp
       simp only [Scheme.Hom.comp_apply] at this
       rw [← this, hrP, hQ]
     obtain ⟨P₀, hP₀, -⟩ :=
-      Oai4C1.BridgeComparison.exists_primeDivisor_of_map_eq_genericPoint hbf hzQ
+      TerminalChainComparison.BridgeComparison.exists_primeDivisor_of_map_eq_genericPoint hbf hzQ
     have huP : u P.genericPoint = P₀.genericPoint := hP₀.symm
     have hfP₀ : fm P₀.genericPoint = Q.genericPoint := by rw [hP₀]; exact hzQ
     haveI := isIso_stalkMap_of_map_eq_genericPoint hub huP
@@ -331,16 +331,16 @@ private theorem le_of_comap_eq {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSp
     rw [Finsupp.sub_apply, coeff_eq_of_isPullback_qDivisor P P₀ huP hXiQ hA,
       coeff_eq_of_isPullback_qDivisor P P₁ hrP hXQ hR]
     change ((K P₀ : ℤ) : ℚ) + B P₀ - (((K' P₁ : ℤ) : ℚ) + B' P₁) = 0
-    rw [← hKWu, hK'def, Oai4C1.transformDivisor_apply_of_map_genericPoint hub huP KW,
-      Oai4C1.transformDivisor_apply_of_map_genericPoint hrb hrP KW, hB P₀ P₁ (hfP₀.trans hQ.symm),
+    rw [← hKWu, hK'def, TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hub huP KW,
+      TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hrb hrP KW, hB P₀ P₁ (hfP₀.trans hQ.symm),
       sub_self]
   -- `-(A - R)` is `r`-nef: `R` is trivial on `r`-contracted curves and `-A` is nonnegative on
   -- them
   have hnef' := isRelativelyNef_neg_sub_of_isPullback (sW := r ≫ sXp) (q := r) (r := u)
-    rfl (hus.trans hrs.symm) hcomp (Oai4C1.isQCartier_neg hXQ) (Oai4C1.isQCartier_neg hXiQ) hamp
-    (Oai4C1.isPullback_neg hR
+    rfl (hus.trans hrs.symm) hcomp (TerminalChainComparison.isQCartier_neg hXQ) (TerminalChainComparison.isQCartier_neg hXiQ) hamp
+    (TerminalChainComparison.isPullback_neg hR
       (MMP.Threefold.Resolution.map_componentGenericPoint_notMem_supp_of_isDominant' _ _))
-    (Oai4C1.isPullback_neg hA
+    (TerminalChainComparison.isPullback_neg hA
       (MMP.Threefold.Resolution.map_componentGenericPoint_notMem_supp_of_isDominant' _ _))
   have hnef : (-(A - R)).IsRelativelyNef (r ≫ sXp) r := by
     have e : -(-R - -A) = -(A - R) := by abel
@@ -359,23 +359,23 @@ private theorem le_of_comap_eq {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSp
     refine Valuation.ext fun t => ?_
     change D.E.divisorialValuation (functionFieldMap D.f t) =
       P.divisorialValuation (functionFieldMap u t)
-    rw [← Oai4C1.functionFieldMap_comp_apply q D.f (c := u) rfl]
+    rw [← TerminalChainComparison.functionFieldMap_comp_apply q D.f (c := u) rfl]
     exact (congrArg (fun v => v (functionFieldMap D.f t))
-      (Oai4C1.valuationOver_eq_of_isIso q P D.E hqP)).symm
+      (TerminalChainComparison.valuationOver_eq_of_isIso q P D.E hqP)).symm
   have hv' : D'.valuation = (⟨W, r, hWnr, hrb, P⟩ : DivisorOver ℂ sXp).valuation := by
     rw [hD'v]
-    refine Oai4C1.valuation_eq_of_comap_eq hbfp.functionFieldMap_bijective.2 (hη.trans ?_)
+    refine TerminalChainComparison.valuation_eq_of_comap_eq hbfp.functionFieldMap_bijective.2 (hη.trans ?_)
     rw [← hDv, hv]
     refine Valuation.ext fun t => ?_
     rw [Valuation.comap_apply, Valuation.comap_apply]
     change P.divisorialValuation (functionFieldMap u (functionFieldMap fm t)) =
       P.divisorialValuation (functionFieldMap r (functionFieldMap fp t))
-    rw [Oai4C1.functionFieldMap_comp_apply u fm (c := w) (by rw [← hcomp, hr]),
-      Oai4C1.functionFieldMap_comp_apply r fp (c := w) hr]
+    rw [TerminalChainComparison.functionFieldMap_comp_apply u fm (c := w) (by rw [← hcomp, hr]),
+      TerminalChainComparison.functionFieldMap_comp_apply r fp (c := w) hr]
   -- reading the coefficients of `A` and `R` along `P`
-  have hAP := Oai4C1.BridgeComparison.coeff_isPullback_eq_of_isLogDiscrepancy hXi hTKi hXiQ hub
+  have hAP := TerminalChainComparison.BridgeComparison.coeff_isPullback_eq_of_isLogDiscrepancy hXi hTKi hXiQ hub
     hWnu hKW hKWu hA P hDlog hv
-  have hRP := Oai4C1.BridgeComparison.coeff_isPullback_eq_of_isLogDiscrepancy hX1 hK'c hXQ hrb
+  have hRP := TerminalChainComparison.BridgeComparison.coeff_isPullback_eq_of_isLogDiscrepancy hX1 hK'c hXQ hrb
     hWnr hKWr rfl hR P hD'log hv'
   have h0 : 0 ≤ (A - R) P := heff P
   rw [Finsupp.sub_apply] at h0
@@ -397,7 +397,7 @@ private theorem comap_functionFieldMap_comp {A B C : Scheme.{0}} [IsIntegral A] 
     v.comap (functionFieldMap c) = (v.comap (functionFieldMap a)).comap (functionFieldMap b) :=
   Valuation.ext fun t => by
     rw [Valuation.comap_apply, Valuation.comap_apply, Valuation.comap_apply,
-      Oai4C1.functionFieldMap_comp_apply a b hc]
+      TerminalChainComparison.functionFieldMap_comp_apply a b hc]
 
 /-- If `a ≫ b` induces a surjection of function fields, so does `b`. -/
 private theorem surjective_functionFieldMap_of_comp {A B C : Scheme.{0}} [IsIntegral A]
@@ -405,7 +405,7 @@ private theorem surjective_functionFieldMap_of_comp {A B C : Scheme.{0}} [IsInte
     {c : A ⟶ C} [IsDominant c] (hc : a ≫ b = c) (h : Function.Surjective (functionFieldMap c)) :
     Function.Surjective (functionFieldMap b) := fun y => by
   obtain ⟨x, hx⟩ := h (functionFieldMap a y)
-  exact ⟨x, (functionFieldMap a).injective (by rw [Oai4C1.functionFieldMap_comp_apply a b hc, hx])⟩
+  exact ⟨x, (functionFieldMap a).injective (by rw [TerminalChainComparison.functionFieldMap_comp_apply a b hc, hx])⟩
 
 /-- A composite of dominant morphisms inducing surjections of function fields induces one. -/
 private theorem surjective_functionFieldMap_comp {A B C : Scheme.{0}} [IsIntegral A]
@@ -415,7 +415,7 @@ private theorem surjective_functionFieldMap_comp {A B C : Scheme.{0}} [IsIntegra
   fun z => by
     obtain ⟨y, rfl⟩ := ha z
     obtain ⟨x, rfl⟩ := hb y
-    exact ⟨x, (Oai4C1.functionFieldMap_comp_apply a b hc x).symm⟩
+    exact ⟨x, (TerminalChainComparison.functionFieldMap_comp_apply a b hc x).symm⟩
 
 /-- Along an isomorphism the inverse transform of a divisor has, at `P`, the coefficient of the
 prime divisor under `P`. -/
@@ -423,7 +423,7 @@ private theorem inverseTransformDivisor_apply_of_isIso {X Y : Scheme.{0}} (g : X
     {P : MMP.Mori.PrimeDivisor X} {Q : MMP.Mori.PrimeDivisor Y}
     (h : g P.genericPoint = Q.genericPoint) {R : Type*} [AddCommMonoid R]
     (D : DivisorWithCoeffs R Y) : inverseTransformDivisor g D P = D Q :=
-  Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint h
+  TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint h
     (le_biregularLocus ((isBiregular_top_iff g).mpr inferInstance) trivial) D
 
 /-- At a prime divisor of the target of a small step `f⁻ : X⁻ ⟶ Z ← X⁺ : f⁺`, the strict
@@ -436,22 +436,22 @@ private theorem flipTransform_apply_of_small_of_map_genericPoint {Xm Xp Z : Sche
     (hfp : 2 ≤ closedsCodimension (exceptionalSet fp)) {P₀ : MMP.Mori.PrimeDivisor Xm}
     {P₁ : MMP.Mori.PrimeDivisor Xp} (h : fm P₀.genericPoint = fp P₁.genericPoint)
     (B : QDivisor Xm) : flipTransform fm fp B P₁ = B P₀ := by
-  have hV₁ := Oai4C1.map_genericPoint_mem_biregularLocus hfp P₁
+  have hV₁ := TerminalChainComparison.map_genericPoint_mem_biregularLocus hfp P₁
   have hζ : Order.coheight (fp P₁.genericPoint) = 1 := by
     rw [MMP.Positivity.coheight_map_of_mem_biregularLocus _ hV₁, P₁.coheight_genericPoint]
   set Q : MMP.Mori.PrimeDivisor Z := AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hζ
   have hQ : fp P₁.genericPoint = Q.genericPoint :=
     (AlgebraicGeometry.PrimeDivisor.genericPoint_ofCoheightOne _ hζ).symm
   simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply]
-  rw [Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hQ (hQ ▸ hV₁),
-    Oai4C1.transformDivisor_apply_of_map_genericPoint hfm (h.trans hQ)]
+  rw [TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hQ (hQ ▸ hV₁),
+    TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hfm (h.trans hQ)]
 
 /-- The prime divisors of the target of a small morphism map to points of coheight one. -/
 private theorem coheight_map_genericPoint {X Y : Scheme.{0}} {f : X ⟶ Y}
     (hf : 2 ≤ closedsCodimension (exceptionalSet f)) (P : MMP.Mori.PrimeDivisor X) :
     Order.coheight (f P.genericPoint) = 1 := by
   rw [MMP.Positivity.coheight_map_of_mem_biregularLocus _
-    (Oai4C1.map_genericPoint_mem_biregularLocus hf P), P.coheight_genericPoint]
+    (TerminalChainComparison.map_genericPoint_mem_biregularLocus hf P), P.coheight_genericPoint]
 
 /-- A canonical divisor of a normal fourfold has dimension index four. -/
 private theorem isCanonicalDivisor_four {X : Scheme.{0}} [IsLocallyNoetherian X] [IsNormal X]
@@ -484,7 +484,7 @@ private theorem corresponds_unique {ξ : Valuation (T.X 0).functionField ℤᵐ�
   | i + 1, _, _, ⟨ζ, hζ, h⟩, ⟨ζ', hζ', h'⟩ => by
     obtain rfl := corresponds_unique hζ hζ'
     haveI := (T.isFourfoldStepDiagram i).isBirationalMorphism_plus.isDominant
-    exact Oai4C1.valuation_eq_of_comap_eq
+    exact TerminalChainComparison.valuation_eq_of_comap_eq
       (T.isFourfoldStepDiagram i).isBirationalMorphism_plus.functionFieldMap_bijective.2
       (h.trans h'.symm)
 
@@ -498,7 +498,7 @@ private theorem isDominant_toBase (i : ℕ) :
       Function.Surjective (functionFieldMap ((C.bridge i).P.toBase k))
   | 0, _ => by
     haveI := (T.isFourfoldStepDiagram i).isNormalVariety_target.1.toIsIntegral
-    have hb := Oai4C1.CommonModel.isBirationalMorphism_comp
+    have hb := TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       (C.junction i).isBirationalMorphism (T.isFourfoldStepDiagram i).isBirationalMorphism_minus
     haveI := hb.isDominant
     exact ⟨hb.isDominant, hb.functionFieldMap_bijective.2⟩
@@ -569,7 +569,7 @@ private theorem le_of_decrease (ξ : Valuation (T.X 0).functionField ℤᵐ⁰)
   obtain rfl := corresponds_unique hw' hw
   obtain ⟨_, hs⟩ := isDominant_toBase C i 0 (Nat.zero_le _)
   have hvv : v' = v := by
-    refine Oai4C1.valuation_eq_of_comap_eq hs (hvw'.trans ?_)
+    refine TerminalChainComparison.valuation_eq_of_comap_eq hs (hvw'.trans ?_)
     rw [← hvw]
     exact (comap_functionFieldMap_comp (C.junction i).p (T.f i) rfl v).symm
   subst hvv
@@ -601,11 +601,11 @@ private theorem le_of_end_zero (ξ : Valuation (T.X 0).functionField ℤᵐ⁰)
   obtain ⟨b, hb⟩ := exists_isValuationLogDiscrepancy (isPair_decreased C i) ha
   have h1 := (C.bridge i).isDecreasedBoundary.le_of_isValuationLogDiscrepancy ha hb
   -- the identification `e` carries `v` to `v'`
-  have hb' := Oai4C1.CommonModel.isBirationalMorphism_comp
+  have hb' := TerminalChainComparison.CommonModel.isBirationalMorphism_comp
     (C.junction (i + 1)).isBirationalMorphism (T.isFourfoldStepDiagram i).isBirationalMorphism_plus
   haveI := hb'.isDominant
   have hev : v.comap (functionFieldMap e.hom) = v' := by
-    refine Oai4C1.valuation_eq_of_comap_eq hb'.functionFieldMap_bijective.2 ?_
+    refine TerminalChainComparison.valuation_eq_of_comap_eq hb'.functionFieldMap_bijective.2 ?_
     calc (v.comap (functionFieldMap e.hom)).comap
           (functionFieldMap ((C.junction (i + 1)).p ≫ T.fp i))
         = v.comap (functionFieldMap (e.hom ≫ (C.junction (i + 1)).p ≫ T.fp i)) :=
@@ -677,7 +677,7 @@ private theorem le_of_flip (ξ : Valuation (T.X 0).functionField ℤᵐ⁰)
   have hh := surjective_functionFieldMap_of_comp _ _ he.symm hs
   have hη : v'.comap (functionFieldMap (X := (C.bridge i).P.model (k + 1)) ((C.bridge i).P.gp k)) =
       v.comap (functionFieldMap ((C.bridge i).P.g k)) := by
-    refine Oai4C1.valuation_eq_of_comap_eq hh ?_
+    refine TerminalChainComparison.valuation_eq_of_comap_eq hh ?_
     calc (v'.comap
           (functionFieldMap (X := (C.bridge i).P.model (k + 1)) ((C.bridge i).P.gp k))).comap
           (functionFieldMap ((C.bridge i).P.h k))
@@ -759,7 +759,7 @@ private theorem le_of_flip_end
   have hc : fp ≫ (C.bridge i).P.h k = (C.junction (i + 1)).p ≫ T.fp i := by
     rw [hfpdef, Category.assoc, ← hp, hπ, e.inv_hom_id_assoc]
   have hη : v'.comap (functionFieldMap fp) = v.comap (functionFieldMap ((C.bridge i).P.g k)) := by
-    refine Oai4C1.valuation_eq_of_comap_eq hh ?_
+    refine TerminalChainComparison.valuation_eq_of_comap_eq hh ?_
     calc (v'.comap (functionFieldMap fp)).comap (functionFieldMap ((C.bridge i).P.h k))
         = v'.comap (functionFieldMap ((C.junction (i + 1)).p ≫ T.fp i)) :=
           (comap_functionFieldMap_comp fp ((C.bridge i).P.h k) hc v').symm
@@ -794,7 +794,7 @@ private theorem le_of_flip_end
     hS.isBirationalMorphism_minus
     (by
       rw [hfpdef]
-      exact Oai4C1.CommonModel.isBirationalMorphism_comp
+      exact TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         (isBirationalMorphism_of_isIso e.inv) hS.isBirationalMorphism_plus)
     (fun P₁ => by
       have hg : (AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ (hP' P₁) :

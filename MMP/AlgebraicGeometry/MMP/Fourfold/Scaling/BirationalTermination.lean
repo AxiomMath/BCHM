@@ -90,7 +90,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_thm_fourfold_real_birational_fourfold_scaling_termination
+namespace BirationalBaseScalingTermination
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -357,7 +357,7 @@ private theorem rationalMap_eq_of_compHom_eq {X₁ X₂ S : Scheme.{0}} [IsInteg
   haveI : IsDominant ((X₁.homOfLE hl ≫ g.hom) ≫ π₂) := by
     rw [Category.assoc, e₁]; infer_instance
   have key : X₁.homOfLE hl ≫ g.hom = X₁.homOfLE hr ≫ g'.hom :=
-    MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hπ₂ (by rw [Category.assoc, Category.assoc, e₁, e₂])
+    MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hπ₂ (by rw [Category.assoc, Category.assoc, e₁, e₂])
   exact key
 
 /-- A scheme separated over a field is separated over the terminal scheme. -/
@@ -436,8 +436,8 @@ private theorem compHom_eq_of_isInverse_of_isOver {X₁ X₂ W S : Scheme.{0}} [
     {h : X₁.RationalMap W} (hinv : MMP.Mori.RationalMap.IsInverse q₁.toRationalMap h)
     {φ : X₁.RationalMap X₂} (hφ : MMP.Flips.RationalMap.IsOver π₁ π₂ φ) : h.compHom q₂ = φ := by
   refine rationalMap_eq_of_compHom_eq hπ₂ (π₁ := π₁) ?_ hφ
-  rw [MMP.Fourfold.Oai4C1.Main.compHom_compHom, ← hcomm,
-    ← MMP.Fourfold.Oai4C1.Main.compHom_compHom, MMP.Fourfold.Crepant.compHom_eq_of_isInverse hinv,
+  rw [MMP.Fourfold.TerminalChainComparison.Main.compHom_compHom, ← hcomm,
+    ← MMP.Fourfold.TerminalChainComparison.Main.compHom_compHom, MMP.Fourfold.Crepant.compHom_eq_of_isInverse hinv,
     toRationalMap_compHom, Category.id_comp]
 
 /-- **Nefness over the base survives a step.** Let `φ : X₁ ⤏ X₂` be a modification of
@@ -625,9 +625,9 @@ private theorem linearlyEquivalent_transformDivisor_of_isCanonicalDivisor
   obtain rfl : m = n := by exact_mod_cast hK₂.1.symm.trans hd₂
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme (p ≫ s₁) hWsm hdW
   obtain ⟨KW, hKW, hKWe⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hX₁ hWn hpb hK₁ hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hX₁ hWn hpb hK₁ hK₀
   have hKW' : KW.IsCanonicalDivisor (q ≫ s₂) m := hpq ▸ hKW
-  have hq' := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hX₂ hWn' hqb hK₂ hKW'
+  have hq' := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hX₂ hWn' hqb hK₂ hKW'
   rw [← hKWe, transformDivisor_transformDivisor_of_isInverse hX₁ hX₂ hWn hpq hpb hqb hψinv hψ hφE]
   exact MMP.Threefold.Mori.linearlyEquivalent_of_isCanonicalDivisor s₂ hX₂ hq' hK₂
 
@@ -1132,11 +1132,11 @@ private theorem transformDivisor_comp_of_isBirationalMorphism {X W V : Scheme.{0
   haveI := isSeparated_terminal_of (p ≫ sX)
   haveI : IsProper (r ≫ p) := inferInstance
   have hrpb : IsBirationalMorphism (r ≫ p) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hrb hpb
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hrb hpb
   set h := hrb.inverse
   have hinv : MMP.Mori.RationalMap.IsInverse r.toRationalMap h := hrb.isInverse_inverse
   have hψ : h.compHom (r ≫ p) = p.toRationalMap := by
-    rw [← MMP.Fourfold.Oai4C1.Main.compHom_compHom, MMP.Fourfold.Crepant.compHom_eq_of_isInverse
+    rw [← MMP.Fourfold.TerminalChainComparison.Main.compHom_compHom, MMP.Fourfold.Crepant.compHom_eq_of_isInverse
         hinv,
       toRationalMap_compHom, Category.id_comp]
   have hE : ∀ F : MMP.Mori.PrimeDivisor X,
@@ -1240,9 +1240,9 @@ private theorem isRealKltPair_transformDivisor_of_isNefWeakModel
     haveI := hrb.isDominant
     set α : V ⟶ X := p' ≫ p with hαdef
     set β : V ⟶ Y := p' ≫ q with hβdef
-    have hαb : IsBirationalMorphism α := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    have hαb : IsBirationalMorphism α := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         hp'b hpb
-    have hβb : IsBirationalMorphism β := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    have hβb : IsBirationalMorphism β := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         hp'b hqb
     haveI := hαb.isDominant
     haveI := hβb.isDominant
@@ -1253,7 +1253,7 @@ private theorem isRealKltPair_transformDivisor_of_isNefWeakModel
     haveI : LocallyOfFiniteType (α ≫ sX) := hVα.1.toLocallyOfFiniteType
     haveI : LocallyOfFiniteType (β ≫ sY) := hVβ.1.toLocallyOfFiniteType
     -- the strict transform of `E` on `V`
-    obtain ⟨E'', hE''⟩ := MMP.Fourfold.Oai4C1.CommonModel.exists_primeDivisor_valuation_eq E β hVβ
+    obtain ⟨E'', hE''⟩ := MMP.Fourfold.TerminalChainComparison.CommonModel.exists_primeDivisor_valuation_eq E β hVβ
       hβb r hrb (by rw [hcomm])
     -- compatible canonical divisors on `V`
     obtain ⟨n₀, hK⟩ := N.isCanonicalDivisor
@@ -1265,7 +1265,7 @@ private theorem isRealKltPair_transformDivisor_of_isNefWeakModel
     have hsmα : IsSmoothScheme (α ≫ sX) := by rw [hαs]; exact hVsm
     obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme (α ≫ sX) hsmα hdV
     obtain ⟨KV, hKV, hKVα⟩ :=
-      MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hVα hαb hK hK₀
+      MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hVα hαb hK hK₀
     -- `β_* K_V = φ_* K`
     have hp'n : IsNormalVariety ℂ (p' ≫ p ≫ sX) := by rw [← Category.assoc]; exact hVα
     have hp'q : IsNormalVariety ℂ (p' ≫ q ≫ sY) := hVn
@@ -1287,7 +1287,7 @@ private theorem isRealKltPair_transformDivisor_of_isNefWeakModel
     have hKV' : KV.IsCanonicalDivisor (β ≫ sY) m := by
       have e : β ≫ sY = α ≫ sX := by rw [hαs, hβdef, Category.assoc]
       rw [e]; exact hKV
-    have hKYc := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hYn hVβ hβb hKY hKV'
+    have hKYc := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYn hVβ hβb hKY hKV'
     obtain ⟨ωY, hωY0, hωYK, hωYV⟩ := MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq
       hYn hVβ hβb hKYc hKV' rfl
     -- pull-backs of the adjoints to `V`
@@ -1410,8 +1410,8 @@ private theorem IsNefWeakModel.isBirationalMorphism_base {X Y Z : Scheme.{0}} [I
   haveI : LocallyOfFiniteType sY := N.isNormalVariety_target.1.toLocallyOfFiniteType
   haveI : LocallyOfFiniteType (πY ≫ sZ) := by rw [N.comp_eq_target]; infer_instance
   haveI : LocallyOfFiniteType πY := LocallyOfFiniteType.of_comp (f := πY) (g := sZ) inferInstance
-  exact MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left q πY hqb
-    (e ▸ MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hpb hπb)
+  exact MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left q πY hqb
+    (e ▸ MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hpb hπb)
 
 /-- **Two log minimal models of one pair, one with ample adjoint, are isomorphic over the base.**
 Let `φ₁ : X ⤏ Y₁` and `φ₂ : X ⤏ Y₂` be log minimal models of `(X/Z, Δ)` extracting no divisor,
@@ -1502,7 +1502,7 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
     | (true, true) => hπb
     | (true, false) => hπ₁b
     | (false, true) => hπ₂b
-    | (false, false) => MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    | (false, false) => MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         hR₂.isBirationalMorphism_left hπb
   have hFn : ∀ s, IsNormalVariety ℂ (F s ≫ sZ) := fun s => match s with
     | (true, true) => by change IsNormalVariety ℂ (π ≫ sZ); rw [hπs]; exact hXn
@@ -1511,7 +1511,7 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
     | (false, false) => by
         change IsNormalVariety ℂ ((p₂ ≫ π) ≫ sZ); rw [Category.assoc]; exact hW₂n
   obtain ⟨W, w, hWn, hwb, g, -, hwp, hg, -, -⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_smooth_projective_model sZ F hFb hFn
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_smooth_projective_model sZ F hFb hFn
       (κ := Empty) Empty.elim (fun j => j.elim)
   set g₀ : W ⟶ X := g (true, true) with hg₀def
   set g₁ : W ⟶ Y₁ := g (true, false) with hg₁def
@@ -1591,8 +1591,8 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
       rintro _ ⟨a, ha, rfl⟩ _ ⟨b, hb, rfl⟩
       rw [← hxC] at ha hb
       exact (hc a ha).trans (hc b hb).symm)
-    let Γ₂ : ProperCurve s₂ := ⟨g₂ x, MMP.Fourfold.Oai4C1.isProperCurve_map g₂ hg₂s Γ hΓ₂⟩
-    have hΓ₂c : Γ₂.IsContractedBy π₂ := MMP.Fourfold.Oai4C1.isContractedBy_map g₂ hg₂s π₂ Γ hΓ₂
+    let Γ₂ : ProperCurve s₂ := ⟨g₂ x, MMP.Fourfold.TerminalChainComparison.isProperCurve_map g₂ hg₂s Γ hΓ₂⟩
+    have hΓ₂c : Γ₂.IsContractedBy π₂ := MMP.Fourfold.TerminalChainComparison.isContractedBy_map g₂ hg₂s π₂ Γ hΓ₂
       (fun y hy => by
         rw [Scheme.Hom.comp_apply, Scheme.Hom.comp_apply, ← Scheme.Hom.comp_apply,
           ← Scheme.Hom.comp_apply, ← hcomm₁₂', Scheme.Hom.comp_apply, Scheme.Hom.comp_apply,
@@ -1616,7 +1616,7 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
     have hx₁ := MMP.Flips.isRIntersectionNumber_sum_degreeOn ℂ (w ≫ sZ) Γ c₁ L₁' hL₁'c
     rw [← hDL₁, hDD] at hx₁
     have h0 : ∀ j, (L₁' j).degreeOn ℂ (w ≫ sZ) Γ.ι Γ.dim_le (hL₁'c j) = 0 := fun j =>
-      MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_zero g₁ hg₁s (hL₁ j) (hpb₁ j).2 Γ hΓ₁
+      MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_zero g₁ hg₁s (hL₁ j) (hpb₁ j).2 Γ hΓ₁
     have heq := (IsRIntersectionNumber.eq_and_linear ℂ (w ≫ sZ) Γ).1 _ _ _ _ _ _ _ hx₁ hx₂
     simp only [h0, Int.cast_zero, mul_zero, Finset.sum_const_zero, hmul] at heq
     have hpos : 0 < ∑ j, c j * ((residueFieldDegree g₂ Γ.point : ℝ) *
@@ -1635,7 +1635,7 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
   haveI : IsProper (gg ≫ s₂) := by rw [hggs]; infer_instance
   haveI : IsProper gg := IsProper.of_comp gg s₂
   have hggb : IsBirationalMorphism gg :=
-    MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left g₁ gg hg₁b (hgg ▸ hg₂b)
+    MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left g₁ gg hg₁b (hgg ▸ hg₂b)
   haveI := hggb.isDominant
   -- `gg` contracts no prime divisor
   have hWg₀ : IsNormalVariety ℂ (g₀ ≫ sX) := by rw [hg₀s]; exact hWn
@@ -1683,7 +1683,7 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
     -- transfer to `W` through `r : W ⟶ W₂`
     have hrp : r ≫ p₂ = g₀ := by
       haveI : IsDominant ((r ≫ p₂) ≫ π) := by rw [Category.assoc, hrw]; infer_instance
-      exact MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hπb (by rw [Category.assoc, hrw, hg₀w])
+      exact MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hπb (by rw [Category.assoc, hrw, hg₀w])
     haveI := hR₂.isBirationalMorphism_left.isDominant
     haveI := isSeparated_terminal_of sZ
     have hpq₂ : p₂ ≫ π = q₂ ≫ π₂ := MMP.Fourfold.comp_eq_comp_of_isOver π π₂ h₂.isOver p₂ q₂ h₂'
@@ -1691,7 +1691,7 @@ private theorem exists_iso_of_isRealLogMinimalModel_of_isRelativelyAmple
     have hrq : r ≫ q₂ = g₂ := by
       haveI : IsDominant ((r ≫ q₂) ≫ π₂) := by
         rw [Category.assoc, ← hpq₂, hrw]; infer_instance
-      exact MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hπ₂b
+      exact MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hπ₂b
         (by rw [Category.assoc, ← hpq₂, hrw, hg₂w])
     haveI : IsDominant (r ≫ p₂) := by rw [hrp]; infer_instance
     haveI : IsDominant (r ≫ q₂) := by rw [hrq]; infer_instance
@@ -2579,10 +2579,10 @@ private theorem isBirationalMorphism_modelMap
         inferInstance
     have hfg := (hS j hj).2.2.1
     have hg : IsBirationalMorphism (g j) :=
-      MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left (f j) (g j) hf (hfg ▸ ih hj.le)
+      MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left (f j) (g j) hf (hfg ▸ ih hj.le)
     change IsBirationalMorphism (πY j)
     rw [← (hS j hj).2.2.2.1]
-    exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfp hg
+    exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfp hg
 
 /-- The scaling thresholds are nonincreasing. -/
 private theorem lam_succ_le
@@ -2920,7 +2920,7 @@ private theorem step_g_spec
   haveI : IsSeparated sZ := hZ.toIsVariety.toIsSeparated
   haveI : IsProper (g j ≫ sZ) := by rw [hgs]; infer_instance
   refine ⟨IsProper.of_comp _ sZ, ?_⟩
-  exact MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left (f j) (g j) hf
+  exact MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left (f j) (g j) hf
     ((hS j hj).2.2.1 ▸ isBirationalMorphism_modelMap hM hS hZn hπb j hj.le)
 
 /-- **A common model of the first `n + 1` models.** There is a smooth projective model
@@ -2960,7 +2960,7 @@ private theorem exists_chainModel
   have hnv : ∀ j : ℕ, j ≤ n → IsNormalVariety ℂ (modelStr sX sY j) :=
     fun j hj => ⟨(hM j (coe_le_of_le_of_le hj hn)).2.1.toIsVariety, inferInstance⟩
   obtain ⟨Wm, w, hWn, hwb, q, hsm, -, hq, -, -⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_smooth_projective_model sZ
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_smooth_projective_model sZ
       (fun j : Fin (n + 1) => modelMap π πY j.val)
       (fun j => isBirationalMorphism_modelMap hM hS hZn hπb j.val (hjN j))
       (fun j => by rw [(hM j.val (hjN j)).1]; exact hnv j.val (Nat.lt_succ_iff.mp j.2)) (κ :=
@@ -2996,7 +2996,7 @@ private theorem exists_chainModel
     haveI := (hS j hjN').2.2.2.2.1.isNormalVariety_target.1.toIsIntegral
     haveI : IsDominant ((qq j (Nat.le_of_succ_le hj) ≫ f j) ≫ g j) := by
       rw [Category.assoc, (hS j hjN').2.2.1, hqq j (Nat.le_of_succ_le hj)]; infer_instance
-    refine MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hgb ?_
+    refine MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hgb ?_
     rw [Category.assoc, (hS j hjN').2.2.1, hqq j (Nat.le_of_succ_le hj)]
     calc w = (show Wm ⟶ Y j from qq (j + 1) hj) ≫ (fp j ≫ g j) := by
           rw [(hS j hjN').2.2.2.1]; exact (hqq (j + 1) hj).symm
@@ -3220,7 +3220,7 @@ private theorem isNefWeakModel_composite
     rw [e]; exact hsm
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme (q₀ ≫ sX) hsm₀ hdW
   haveI : LocallyOfFiniteType (q₀ ≫ sX) := (hWj 0 (Nat.zero_le n)).1.toLocallyOfFiniteType
-  obtain ⟨KW, -, hKW⟩ := MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn
+  obtain ⟨KW, -, hKW⟩ := MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn
     (hWj 0 (Nat.zero_le n)) hq₀b hK hK₀
   obtain ⟨BW, hBW, -⟩ := MMP.Flips.existsUnique_isRCartierPullback q₀
     (isCartierCombination_of_isQFactorial hXq B)
@@ -3438,7 +3438,7 @@ private theorem false_of_iso_modelSeq
   have hnv : ∀ j : ℕ, IsNormalVariety ℂ (modelStr sX sY j) :=
     fun j => ⟨(hM j).2.1.toIsVariety, inferInstance⟩
   obtain ⟨Wm, w, hWn, hwb, q, -, -, hq, -, -⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_smooth_projective_model sZ
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_smooth_projective_model sZ
       (fun j : Fin (i' + 1) => modelMap π πY j.val)
       (fun j => isBirationalMorphism_modelMap hMb hSb hZn hπb j.val le_top)
       (fun j => by rw [(hM j.val).1]; exact hnv j.val) (κ := Empty) Empty.elim
@@ -3481,7 +3481,7 @@ private theorem false_of_iso_modelSeq
     haveI := (hS j).2.2.2.2.1.isNormalVariety_target.1.toIsIntegral
     haveI : IsDominant ((qq j (Nat.le_of_succ_le hj) ≫ f j) ≫ g j) := by
       rw [Category.assoc, (hS j).2.2.1, hqq j (Nat.le_of_succ_le hj)]; infer_instance
-    refine MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hgb ?_
+    refine MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hgb ?_
     rw [Category.assoc, (hS j).2.2.1, hqq j (Nat.le_of_succ_le hj)]
     calc w = (show Wm ⟶ Y j from qq (j + 1) hj) ≫ (fp j ≫ g j) := by
           rw [(hS j).2.2.2.1]; exact (hqq (j + 1) hj).symm
@@ -3572,7 +3572,7 @@ private theorem false_of_iso_modelSeq
       haveI := isProper_modelMap hMb hZ i' le_top
       haveI : IsDominant ((qq i hii'.le ≫ e.hom) ≫ modelMap π πY i') := by
         rw [Category.assoc, he, hqq i hii'.le]; infer_instance
-      refine MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq
+      refine MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq
         (isBirationalMorphism_modelMap hMb hSb hZn hπb i' le_top) ?_
       rw [Category.assoc, he, hqq i hii'.le, Category.comp_id, hqq i' le_rfl]
     have hGi : IsRCartierPullback (qq i hii'.le) (-D i) (-G i hii'.le) := by
@@ -4264,7 +4264,7 @@ private theorem isCanonicalDivisor_transformDivisor_of_isContraction {X W : Sche
   have hsrc : IsNormalVariety ℂ (f ≫ sW) := hc.comp_eq ▸ hXn
   haveI : LocallyOfFiniteType (f ≫ sW) := by rw [hc.comp_eq]; infer_instance
   have hK' : K.IsCanonicalDivisor (f ≫ sW) n := hc.comp_eq ▸ hK
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hWn hsrc hfb hK₀ hK'
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hWn hsrc hfb hK₀ hK'
 
 /-- A step of an extremal real flip sequence is a flip `φ = (f⁺)⁻¹ ∘ f` of `f` with respect to
 `K + B`, which transforms divisors as `(f⁺)⁻¹_* f_*`. -/
@@ -4495,7 +4495,7 @@ private theorem exists_stepOut {Z : Scheme.{0}} {sZ : Z ⟶ Spec (.of ℂ)}
   haveI : LocallyOfFiniteType (h ≫ sZ) := by rw [hhs]; infer_instance
   haveI : LocallyOfFiniteType h := LocallyOfFiniteType.of_comp (f := h) (g := sZ) inferInstance
   have hhb : IsBirationalMorphism h :=
-    MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left f h hfb (hcomm ▸ hπb)
+    MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left f h hfb (hcomm ▸ hπb)
   -- curves contracted by `f` are contracted by `π`, with class in `R`
   have hRf : ∀ Γ : ProperCurve M.s, Γ.IsContractedBy f →
       ∃ hΓ : Γ.IsContractedBy M.π, Γ.relativeClass M.π hΓ ∈ R := by
@@ -4580,7 +4580,7 @@ private theorem exists_stepOut {Z : Scheme.{0}} {sZ : Z ⟶ Spec (.of ℂ)}
       fun P => transformDivisor_nonneg φ hC P, hl0, hX'dlt, hlc', hnef', ?_⟩
     · change (fp ≫ h) ≫ sZ = sX'
       rw [Category.assoc, hhs, hsm'.comp_eq]
-    · exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfpb hhb
+    · exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfpb hhb
   · -- the divisorial contraction
     haveI : IsProper f := hnegext.isContraction.isProper
     haveI : MMP.Mori.IsVariety ℂ sW := hWn.1
@@ -5022,7 +5022,7 @@ private theorem solution
   ⟨exists_scalingProgram sX sZ π hπ hX hZ hZn hπp hπb hXq K hK B C hB hC hBc hCc hklt hnef,
     finite_of_isScalingProgram sX sZ π hπ hX hZ hZn hπp hπb hXq K hK B C hB hC hBc hCc hklt hnef⟩
 
-end Proof_thm_fourfold_real_birational_fourfold_scaling_termination
+end BirationalBaseScalingTermination
 
 end
 
@@ -5116,7 +5116,7 @@ public theorem exists_scalingProgram_and_finite_of_isBirationalMorphism
         BY i = MMP.Mori.RationalMap.transformDivisor (φ i) (divisorSeq B BY i) ∧
         CY i = MMP.Mori.RationalMap.transformDivisor (φ i) (divisorSeq C CY i)) →
       n ≠ ⊤ :=
-        by revert X Z sX sZ π hπ hX hZ hZn hπp hπb hXq K hK B C hB hC hBc hCc hklt hnef; first | exact Proof_thm_fourfold_real_birational_fourfold_scaling_termination.solution | exact Proof_thm_fourfold_real_birational_fourfold_scaling_termination.solution _ | exact Proof_thm_fourfold_real_birational_fourfold_scaling_termination.solution _ _ | exact Proof_thm_fourfold_real_birational_fourfold_scaling_termination.solution _ _ _ | exact Proof_thm_fourfold_real_birational_fourfold_scaling_termination.solution _ _ _ _
+        by revert X Z sX sZ π hπ hX hZ hZn hπp hπb hXq K hK B C hB hC hBc hCc hklt hnef; first | exact BirationalBaseScalingTermination.solution | exact BirationalBaseScalingTermination.solution _ | exact BirationalBaseScalingTermination.solution _ _ | exact BirationalBaseScalingTermination.solution _ _ _ | exact BirationalBaseScalingTermination.solution _ _ _ _
 
 end MMP.Fourfold
 

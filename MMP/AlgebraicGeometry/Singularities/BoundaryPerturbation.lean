@@ -328,7 +328,7 @@ end MMP.Mori.DivisorWithCoeffs
 
 /-! ### Deprecated names -/
 
-namespace Helpers_lem_bcv_model_dlt_perturbation
+namespace MMP.DltSmallPerturbationLc
 
 @[deprecated MMP.Flips.IsCartierCombination.smul_add_smul (since := "2026-11-28")]
 alias isCartierCombination_smul_add := MMP.Flips.IsCartierCombination.smul_add_smul
@@ -344,4 +344,4 @@ alias exists_pos_forall_isDiscrepancy_add_smul :=
 alias exists_pos_forall_isBoundary_add_smul :=
   MMP.Flips.IsBoundary.exists_pos_forall_isBoundary_add_smul
 
-end Helpers_lem_bcv_model_dlt_perturbation
+end MMP.DltSmallPerturbationLc

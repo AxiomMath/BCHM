@@ -40,7 +40,7 @@ divisor is Cartier, so `L` is a `MMP.Mori.Divisor`. The canonical divisor `K_Y` 
 
 section
 
-namespace MMP.FourfoldProofs.Km3aVanishingRoundupProof
+namespace MMP.FourfoldProofs.KawamataViehwegRoundUp
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -71,7 +71,7 @@ private lemma nonempty_divisorialSheaf_iso_exteriorPower {k : Type} [Field k] {X
       (Scheme.Modules.exteriorPowerFunctor _ n).mapIso
         (Scheme.Hom.etaleRelativeDifferentialsIso (smoothLocus f).ι f _ rfl)).symm)
 
-end MMP.FourfoldProofs.Km3aVanishingRoundupProof
+end MMP.FourfoldProofs.KawamataViehwegRoundUp
 
 end
 
@@ -102,7 +102,7 @@ public theorem subsingleton_derivedCohomologyOverField_divisorialSheaf_canonical
         (K + (Divisor.toQDivisor L + Δ).roundUp).divisorialSheaf) i) := by
   have : CompactSpace Y := QuasiCompact.compactSpace_of_compactSpace f
   obtain ⟨eK⟩ :=
-    FourfoldProofs.Km3aVanishingRoundupProof.nonempty_divisorialSheaf_iso_exteriorPower hsm hK
+    FourfoldProofs.KawamataViehwegRoundUp.nonempty_divisorialSheaf_iso_exteriorPower hsm hK
   set R := (Divisor.toQDivisor L + Δ).roundUp
   let e := ((MMP.Fourfold.isCartier_of_isSmoothScheme hsm K).divisorialSheafTensorIso
       (MMP.Fourfold.isCartier_of_isSmoothScheme hsm R)).symm ≪≫
@@ -112,7 +112,7 @@ public theorem subsingleton_derivedCohomologyOverField_divisorialSheaf_canonical
     |>.subsingleton_congr.mpr ?_
   exact subsingleton_derivedCohomologyOverField_exteriorPower_tensor_divisorialSheaf_roundUp f hsm
     hK.topologicalKrullDim_eq _ hnef hbig
-    (hΔ.of_support_subset (FourfoldProofs.Km3aVanishingRoundupProof.support_fract_toQDivisor_add_subset
+    (hΔ.of_support_subset (FourfoldProofs.KawamataViehwegRoundUp.support_fract_toQDivisor_add_subset
       L Δ)) i hi
 
 end MMP.Mori

@@ -51,7 +51,7 @@ source makes the common model projective over `S` by the relative Chow lemma; si
 is only projective in the sense of EGA, the common model is instead compactified and made
 projective over `k`, so that the smooth model is quasi-projective over `k`, and H-projectivity over
 `S` and over each `X_i` follows by cancellation. The auxiliary lemmas live in the namespace
-`Proof_lem_mmp_common_projective_resolution_with_valuations`.
+`CommonProjectiveResolution`.
 
 ## References
 
@@ -92,7 +92,7 @@ public theorem exists_strongResolution_of_isQuasiProjectiveVariety {k : Type u} 
 
 end MMP.Resolution
 
-namespace Proof_lem_mmp_common_projective_resolution_with_valuations
+namespace CommonProjectiveResolution
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
@@ -466,12 +466,12 @@ private theorem exists_primeDivisor_valuation_eq {k : Type u} [Field k] {S : Sch
     MMP.Positivity.DivisorOver.functionFieldMap_functionFieldMap_apply,
     MMP.Positivity.DivisorOver.functionFieldMap_congr hg]
 
-end Proof_lem_mmp_common_projective_resolution_with_valuations
+end CommonProjectiveResolution
 
 namespace MMP.Resolution
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
-  Proof_lem_mmp_common_projective_resolution_with_valuations
+  CommonProjectiveResolution
 open scoped WithZero
 
 /-- **A common smooth model, projective over `S`, retaining finitely many valuations.**

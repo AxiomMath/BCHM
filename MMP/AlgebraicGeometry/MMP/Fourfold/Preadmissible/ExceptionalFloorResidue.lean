@@ -1033,7 +1033,7 @@ theorem coeff_eq_neg_ordForm_of_isPullback_of_map_notMem_supp {k : Type} [Field 
   rw [DivisorWithCoeffs.coeff_add, Divisor.coeff_toQDivisor, coeff_divisorOfForm] at h0
   linarith
 
-open MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing exteriorPower in
+open MMP.StratumDiscrepancyNondecreasing exteriorPower in
 /-- **Floor points of a curve pair read on a smooth model.** Let `(T, B_T)` be a pair on a proper
 normal curve, `p_V : Y ⟶ T` a proper birational morphism from a smooth proper curve, and `R` the
 crepant boundary of `(T, B_T)` on `Y`. If `R = -div(dζ/ζ)` for the pull-back `ζ = p_V^* z` of a
@@ -1142,7 +1142,7 @@ theorem coeff_eq_one_of_ord_ne_zero_of_coeff_eq_neg_ordForm_dlog {k : Type} [Fie
   have he : (e.toHom) z = ζ := hζ
   rwa [← hQ z hz0, he]
 
-open MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing exteriorPower TopologicalSpace in
+open MMP.StratumDiscrepancyNondecreasing exteriorPower TopologicalSpace in
 /-- **The different along an exceptional floor curve.** In the situation of
 `exists_forall_isPoincareResidue_smul_formPow_dlog_of_isExceptional`, `(T, B_T)` is a pair, a
 point `q ∈ T` has coefficient one in `B_T` exactly when `z̄` has a zero or a pole at `q` (and

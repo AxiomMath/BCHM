@@ -86,7 +86,7 @@ descends along the generically finite `S ⟶ V`.
 
 section
 
-namespace Proof_thm_fourfold_complemented_threefold_horizontal_floor_good
+namespace HorizontalFloorThreefoldGood
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Fourfold
 
@@ -402,7 +402,7 @@ private theorem transformDivisor_linearlyEquivalent_canonical {X S : Scheme.{0}}
     subst hn
     refine ⟨n₀, ?_⟩
     rw [hφ]
-    exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hYn (hgs ▸ hX0n) hgb hK₁
+    exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYn (hgs ▸ hX0n) hgb hK₁
       (hgs ▸ hK₀)
   · obtain ⟨V, hfV, hfpV, hXV, hX'V⟩ := MMP.Mori.exists_opens_isIso_of_isSmall
       hflip.isSmall_source hflip.isSmall
@@ -2046,9 +2046,9 @@ private theorem isLogCanonicalPair_succ {X S : Scheme.{0}} [IsIntegral X] [Compa
   obtain ⟨KZ, hKZ⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (P.sZ i) hZn hdZ
   obtain ⟨ωZ, hωZ0, hωZ⟩ := MMP.Positivity.IsCanonicalDivisor.exists_ordForm_eq hZn hKZ
   have hdivZ : divisorOfForm ωZ = KZ := Finsupp.ext fun Q => hωZ Q
-  have hω0 := MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero (P.f i)
+  have hω0 := MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero (P.f i)
     hfb.functionFieldMap_bijective htrZ hωZ0
-  have hω0' := MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero (P.fp i)
+  have hω0' := MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero (P.fp i)
     hfpb.functionFieldMap_bijective htrZ hωZ0
   set KW := divisorOfForm (pullbackRationalPluriForms (P.sZ i) (P.f i) ωZ) with hKW
   set KW' := divisorOfForm (pullbackRationalPluriForms (P.sZ i) (P.fp i) ωZ) with hKW'
@@ -2724,7 +2724,7 @@ private theorem floor_free {Y Z T V S : Scheme.{0}}
   obtain ⟨ωY, hωY0, hωY⟩ := MMP.Positivity.IsCanonicalDivisor.exists_ordForm_eq hYn hKY
   have hdivY : divisorOfForm ωY = KY := Finsupp.ext fun Q => hωY Q
   have htrY := MMP.Mori.toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sY) hY3
-  have hωV0 := MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero e
+  have hωV0 := MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero e
     he.functionFieldMap_bijective htrY hωY0
   obtain ⟨KV₀, hKV₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (e ≫ sY) hVn hV3
   have hKV : (divisorOfForm (pullbackRationalPluriForms sY e ωY)).IsCanonicalDivisor
@@ -3305,7 +3305,7 @@ private theorem solution
   push_cast
   rfl
 
-end Proof_thm_fourfold_complemented_threefold_horizontal_floor_good
+end HorizontalFloorThreefoldGood
 
 end
 
@@ -3345,5 +3345,5 @@ public theorem exists_isRelativelyFreeDivisor_of_isDltPair_of_add_qLinearlyEquiv
     ∃ m : ℕ, 0 < m ∧ ∃ L : Divisor X,
       Divisor.toQDivisor L = (m : ℤ) • (Divisor.toQDivisor K + B) ∧ L.IsCartier ∧
         IsRelativelyFreeDivisor f L :=
-          by revert X Z sX sZ hXp hX hX3 K B hB hKB hZ hZ2 f hf hfp hconn hO hnef A hA hAq hlc G hDG M hGM hE; first | exact Proof_thm_fourfold_complemented_threefold_horizontal_floor_good.solution | exact Proof_thm_fourfold_complemented_threefold_horizontal_floor_good.solution _ | exact Proof_thm_fourfold_complemented_threefold_horizontal_floor_good.solution _ _ | exact Proof_thm_fourfold_complemented_threefold_horizontal_floor_good.solution _ _ _ | exact Proof_thm_fourfold_complemented_threefold_horizontal_floor_good.solution _ _ _ _
+          by revert X Z sX sZ hXp hX hX3 K B hB hKB hZ hZ2 f hf hfp hconn hO hnef A hA hAq hlc G hDG M hGM hE; first | exact HorizontalFloorThreefoldGood.solution | exact HorizontalFloorThreefoldGood.solution _ | exact HorizontalFloorThreefoldGood.solution _ _ | exact HorizontalFloorThreefoldGood.solution _ _ _ | exact HorizontalFloorThreefoldGood.solution _ _ _ _
 

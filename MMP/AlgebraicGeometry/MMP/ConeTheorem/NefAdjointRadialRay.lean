@@ -81,7 +81,7 @@ private theorem isCartierIntersectionNumber_degreeOn {X : Scheme.{0}} [IsLocally
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 end Normalization
 

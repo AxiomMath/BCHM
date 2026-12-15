@@ -172,7 +172,7 @@ private theorem exists_curveNormalization (C : ProperCurve sX) :
     { isIntegral := inferInstance
       isNormal := Scheme.isNormal_normalizationScheme C.scheme hX
       isFinite := inferInstance
-      isBirationalMorphism := Oai4C1.CommonModel.isBirationalMorphism_of_isBirational _
+      isBirationalMorphism := TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational _
         (Scheme.isBirational_normalization C.scheme hX) }
   exact ⟨_, _, hν, (topologicalKrullDim_normalizationSchemeOverField k p).le.trans C.dim_le⟩
 
@@ -190,7 +190,7 @@ private theorem isRIntersectionNumber_sum_degreeOn {D : RDivisor X} {m : ℕ} {r
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 variable [CompactSpace X]
 
@@ -1220,7 +1220,7 @@ private theorem isExceptionalPrimeDivisor_iff_two_le_coheight {k : Type} [Field 
   have : LocallyOfFiniteType sX := hX.1.toLocallyOfFiniteType
   have : QuasiCompact sX := hX.1.toQuasiCompact
   have : CompactSpace X := QuasiCompact.compactSpace_of_compactSpace sX
-  obtain ⟨n, hn⟩ := Oai4C1.Negativity.exists_topologicalKrullDim_eq_natCast sX
+  obtain ⟨n, hn⟩ := TerminalChainComparison.Negativity.exists_topologicalKrullDim_eq_natCast sX
   have hd := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sX (g F.genericPoint)
   rw [hn] at hd
   constructor
@@ -1228,13 +1228,13 @@ private theorem isExceptionalPrimeDivisor_iff_two_le_coheight {k : Type} [Field 
     unfold ProperDivisorOver.IsExceptional at hexc
     rw [ProperDivisorOver.center_eq_toDivisorOver_center,
       DivisorOver.center_eq_closure_genericPoint, hn] at hexc
-    exact (Oai4C1.Negativity.withBot_add_two_le_iff hd).mp hexc
+    exact (TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mp hexc
   · intro h2
     refine ⟨hY, hg, ‹_›, ?_⟩
     unfold ProperDivisorOver.IsExceptional
     rw [ProperDivisorOver.center_eq_toDivisorOver_center,
       DivisorOver.center_eq_closure_genericPoint, hn]
-    exact (Oai4C1.Negativity.withBot_add_two_le_iff hd).mpr h2
+    exact (TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mpr h2
 
 end NegHelpers
 
@@ -1247,8 +1247,8 @@ section CommonModel
 private theorem exists_isBirational_compHom_eq {X X' Y : Scheme.{0}} {f : X ⟶ Y} {f' : X' ⟶ Y}
     (hf : IsBirationalMorphism f) (hf' : IsBirationalMorphism f') :
     ∃ φ : MMP.Mori.RationalMap X X', φ.IsBirational ∧ φ.compHom f' = f.toRationalMap := by
-  obtain ⟨e₁, h₁⟩ := Oai4C1.CommonModel.exists_partialIso_isOver hf
-  obtain ⟨e₂, h₂⟩ := Oai4C1.CommonModel.exists_partialIso_isOver hf'
+  obtain ⟨e₁, h₁⟩ := TerminalChainComparison.CommonModel.exists_partialIso_isOver hf
+  obtain ⟨e₂, h₂⟩ := TerminalChainComparison.CommonModel.exists_partialIso_isOver hf'
   set e := e₁.trans e₂.symm
   have h : e.IsOver f f' := h₁.trans h₂.symm
   refine ⟨e.toRationalMap, RationalMap.isBirational_toRationalMap e, ?_⟩
@@ -2059,7 +2059,7 @@ variable {k : Type} [Field k] {V T : Scheme.{0}} {sV : V ⟶ Spec (.of k)}
 point. -/
 private theorem residueFieldDegree_pos (u : V ⟶ T) (hu : u ≫ sT = sV) (Γ : ProperCurve sV)
     (h : ¬ Γ.IsContractedBy u) : 0 < residueFieldDegree u Γ.point := by
-  have hnc := Oai4C1.not_exists_range_eq_singleton u Γ h
+  have hnc := TerminalChainComparison.not_exists_range_eq_singleton u Γ h
   set φ := Γ.ι ≫ u with hφdef
   have hφ : φ ≫ sT = Γ.ι ≫ sV := by rw [hφdef, Category.assoc, hu]
   have : IsProper (φ ≫ sT) := hφ ▸ inferInstance
@@ -2449,10 +2449,10 @@ private theorem sum_degreeOn_pullback_nonneg {X Z X' S : Scheme.{0}}
       Divisor.degreeOn_pullback_eq_zero_of_isContractedBy fp rfl (hEc i) (hfpE i) A' hc
     simp [h0]
   obtain ⟨AZ, hAZpt⟩ : ∃ AZ : ProperCurve sZ, AZ.point = fp A'.point :=
-    ⟨⟨_, Oai4C1.isProperCurve_map fp rfl A' hc⟩, rfl⟩
+    ⟨⟨_, TerminalChainComparison.isProperCurve_map fp rfl A' hc⟩, rfl⟩
   have hAZ : AZ.IsContractedBy h := by
-    have h1 := Oai4C1.isContractedBy_map fp rfl h A' hc hA'
-    have h2 : AZ = ⟨fp A'.point, Oai4C1.isProperCurve_map fp rfl A' hc⟩ := ProperCurve.ext hAZpt
+    have h1 := TerminalChainComparison.isContractedBy_map fp rfl h A' hc hA'
+    have h2 : AZ = ⟨fp A'.point, TerminalChainComparison.isProperCurve_map fp rfl A' hc⟩ := ProperCurve.ext hAZpt
     rw [h2]; exact h1
   obtain ⟨A, hApt, hAimg⟩ := ProperCurve.exists_map_eq (f ≫ sZ) sZ f rfl AZ
   have hAc : A.IsContractedBy (f ≫ h) := by

@@ -24,16 +24,16 @@ public import MMP.AlgebraicGeometry.Chow.CycleClassGenericPoint
 public import MMP.AlgebraicGeometry.Divisor.CartierDivisorSheafSections
 
 /-!
-# thm mmp conductor threefold divisor index
+# The Hodge index inequality on a threefold
 
-Chain fold of: `thm_mmp_conductor_threefold_divisor_index`.
+The Hodge index inequality on a smooth projective threefold.
 -/
 
-/-! ### `thm_mmp_conductor_threefold_divisor_index` -/
+/-! ### The Hodge index inequality on a threefold -/
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.Fold06.ThmMmpConductorThreefoldDivisorIndex
+namespace MMP.ThreefoldHodgeIndex
 
 open MMP.Mori MMP.Analytic
 
@@ -807,11 +807,11 @@ private theorem equality_case [IsProper (W ↘ Spec (.of ℂ))] [Smooth (W ↘ S
 
 end Equality
 
-end MMP.Fold06.ThmMmpConductorThreefoldDivisorIndex
+end MMP.ThreefoldHodgeIndex
 
 namespace MMP.Mori
 
-open MMP.Analytic MMP.Fold06.ThmMmpConductorThreefoldDivisorIndex
+open MMP.Analytic MMP.ThreefoldHodgeIndex
   Stacks.SheafOfModules.Invertible
 
 /-- **The Hodge index inequality on a threefold.** Let `W` be a smooth projective complex

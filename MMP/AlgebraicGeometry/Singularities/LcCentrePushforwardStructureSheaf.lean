@@ -1316,7 +1316,7 @@ private theorem isPullback_id {X : Scheme.{0}} [IsIntegral X] [IsLocallyNoetheri
   intro U φ hφ E hE
   have hffm : ∀ t : X.functionField, functionFieldMap (𝟙 X) t = t := fun t =>
     (functionFieldMap (𝟙 X)).injective
-      (MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply (𝟙 X) (𝟙 X) (Category.id_comp _) t)
+      (MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply (𝟙 X) (𝟙 X) (Category.id_comp _) t)
   have hfm : ∀ x, MMP.Fourfold.fieldMap (𝟙 X) E.component E.component x = x := by
     intro x
     rw [MMP.Fourfold.fieldMap_eq, RingHom.comp_apply, RingHom.comp_apply, hffm,
@@ -1520,14 +1520,14 @@ private theorem exists_crepantModel_snc_preimage
   obtain ⟨K₀, hK₀⟩ :=
     MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme (g ≫ sX) hgres.isSmoothScheme hn
   obtain ⟨KV, hKV, hKVt⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hX hY hgb hB.1.2.1 hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hX hY hgb hB.1.2.1 hK₀
   obtain ⟨⟨BV, hBV, -⟩, -⟩ := IsPair.existsUnique_isCrepantBoundary hP hB.1.2.1 g hY hgb
   have hpull := IsPair.isPullback_of_isCrepantBoundary hP g hY hgb hB.1.2.1 hKV
     (Or.inr ⟨inferInstance, hKVt⟩) hBV
   -- the strict transforms on `V` of the divisors `E' Z`
   have hT : ∀ j : S', ∃ T : MMP.Mori.PrimeDivisor Y,
       (⟨Y, g, hY, hgb, T⟩ : DivisorOver ℂ sX).valuation = (E j).valuation := fun j => by
-    obtain ⟨T, hT⟩ := MMP.Fourfold.Oai4C1.CommonModel.exists_primeDivisor_valuation_eq
+    obtain ⟨T, hT⟩ := MMP.Fourfold.TerminalChainComparison.CommonModel.exists_primeDivisor_valuation_eq
       (⟨W₀, w, hW₀, hwb, E' j⟩ : DivisorOver ℂ sX) g hY hgb h hres.isBirationalMorphism rfl
     exact ⟨T, hT.trans (hE'v j)⟩
   choose Tj hTj using hT
@@ -1562,14 +1562,14 @@ private theorem exists_crepantModel_snc_preimage
     intro P; ext x
     change P.divisorialValuation (functionFieldMap g x) =
       P.divisorialValuation (functionFieldMap h (functionFieldMap w x))
-    rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply h w hg.symm]
+    rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply h w hg.symm]
   have hval₀ : ∀ P₀ : MMP.Mori.PrimeDivisor W₀,
       (⟨W₀, w, hW₀, hwb, P₀⟩ : DivisorOver ℂ sX).valuation =
         (DivisorOver.ofPrimeDivisor ℂ hW₀ P₀).valuation.comap (functionFieldMap w) := by
     intro P₀; ext x
     change P₀.divisorialValuation (functionFieldMap w x) =
       P₀.divisorialValuation (functionFieldMap (𝟙 W₀) (functionFieldMap w x))
-    rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply (𝟙 W₀) w (Category.id_comp w)]
+    rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply (𝟙 W₀) w (Category.id_comp w)]
   have hsupp : ∀ P ∈ BV.support, P.genericPoint ∈ ((exceptionalSet h : Set Y) ∪
       h ⁻¹' ((B₀.support ∪ Finset.univ.image E').sup
         fun E => (E.idealSheaf.support : Set W₀))) := by

@@ -81,7 +81,7 @@ section
 open CategoryTheory AlgebraicGeometry
 open scoped WithZero
 
-namespace Proof_thm_fourfold_real_klt_crepant_terminal_model
+namespace ThreefoldCrepantTerminalModel
 
 section
 
@@ -300,7 +300,7 @@ private theorem exists_genericPoint_eq_of_not_isExceptionalPrimeDivisor {W Y : S
     rwa [P.coheight_genericPoint] at this
   have h2 : Order.coheight (p P.genericPoint) ≤ 1 := by
     by_contra! h2
-    exact hP (MMP.Fourfold.Oai4C1.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hY p hW
+    exact hP (MMP.Fourfold.TerminalChainComparison.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hY p hW
       hp P (Order.add_one_le_of_lt h2))
   have hco : Order.coheight (p P.genericPoint) = 1 := le_antisymm h2 h1
   exact ⟨AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hco,
@@ -338,12 +338,12 @@ private theorem valuation_eq_of_map_genericPoint_eq {Y Y' : Scheme.{0}} [IsInteg
   haveI := hh.isDominant
   haveI := hπ.isDominant
   haveI := hπh.isDominant
-  have hval := MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint π
+  have hval := MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint π
     hπ.functionFieldMap_bijective.2 F G hFG
   refine Valuation.ext fun t => ?_
   change F.valuationOver (π ≫ h) t = G.valuationOver h t
   rw [PrimeDivisor.valuationOver_apply, PrimeDivisor.valuationOver_apply,
-    ← MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply π h rfl t,
+    ← MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply π h rfl t,
     ← PrimeDivisor.valuationOver_apply, hval]
 
 /-- Conversely, equal valuations over `X` force `π(η_F) = η_G`. -/
@@ -369,7 +369,7 @@ private theorem map_genericPoint_eq_of_valuation_eq {Y Y' : Scheme.{0}} [IsInteg
     change F.valuationOver π (functionFieldMap h s) =
       G.valuationOver (𝟙 Y) (functionFieldMap h s)
     rw [PrimeDivisor.valuationOver_apply, PrimeDivisor.valuationOver_apply,
-      ← MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply π h rfl s] at *
+      ← MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply π h rfl s] at *
     rw [functionFieldMap_id_apply]
     exact h1
   exact MMP.Positivity.DivisorOver.map_genericPoint_eq_of_valuation_eq hY.1 hv'
@@ -390,13 +390,13 @@ private theorem two_le_coheight_of_isExceptionalPrimeDivisor {W Y : Scheme.{0}}
     (hP : MMP.Flips.IsExceptionalPrimeDivisor sY p P) :
     2 ≤ Order.coheight (p P.genericPoint) := by
   obtain ⟨_, _, _, hexc⟩ := hP
-  obtain ⟨n, hYdim⟩ := MMP.Fourfold.Oai4C1.Negativity.exists_topologicalKrullDim_eq_natCast sY
+  obtain ⟨n, hYdim⟩ := MMP.Fourfold.TerminalChainComparison.Negativity.exists_topologicalKrullDim_eq_natCast sY
   unfold MMP.Flips.ProperDivisorOver.IsExceptional at hexc
   rw [MMP.Flips.ProperDivisorOver.center_eq_toDivisorOver_center,
     DivisorOver.center_eq_closure_genericPoint, hYdim] at hexc
   have hd := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sY (p P.genericPoint)
   rw [hYdim] at hd
-  exact (MMP.Fourfold.Oai4C1.Negativity.withBot_add_two_le_iff hd).mp hexc
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mp hexc
 
 /-- The pull-back of a nonzero rational form along a birational morphism is nonzero. -/
 private theorem pullbackRationalPluriForms_ne_zero {Y : Scheme.{0}} [IsIntegral Y]
@@ -405,7 +405,7 @@ private theorem pullbackRationalPluriForms_ne_zero {Y : Scheme.{0}} [IsIntegral 
     haveI := hf.isDominant
     pullbackRationalPluriForms sX f ω ≠ 0 := by
   haveI := hf.isDominant
-  exact MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero f
+  exact MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero f
     hf.functionFieldMap_bijective (toNat_trdeg_functionField_of_topologicalKrullDim_eq hdim) hω
 
 section DisjointTransforms
@@ -1387,7 +1387,7 @@ private theorem exists_isRelativelyNef_model {Y : Scheme.{0}} [IsIntegral Y]
       haveI := hfb.isDominant
       haveI := hfpb.isDominant
       have hgb : IsBirationalMorphism (g i) :=
-        MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left (f i) (g i) hfb
+        MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left (f i) (g i) hfb
           (hcontr.comp_eq ▸ hbi)
       refine ⟨?_, ?_, fun (P' : MMP.Mori.PrimeDivisor (Yi i)) G hG => ?_⟩
       · show IsProjectiveMorphism (πY i)
@@ -1395,21 +1395,21 @@ private theorem exists_isRelativelyNef_model {Y : Scheme.{0}} [IsIntegral Y]
         exact hfpp.comp hcontr.isProjectiveMorphism
       · show IsBirationalMorphism (πY i)
         rw [← hfpg]
-        exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfpb hgb
+        exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfpb hgb
       have hG' : g i (fp i P'.genericPoint) = G.genericPoint := by
         have hG0 : πY i P'.genericPoint = G.genericPoint := hG
         rw [← hfpg, Scheme.Hom.comp_apply] at hG0
         exact hG0
       obtain ⟨Q, hQ, -⟩ :=
-        MMP.Fourfold.Oai4C1.BridgeComparison.exists_primeDivisor_of_map_eq_genericPoint hgb hG'
+        MMP.Fourfold.TerminalChainComparison.BridgeComparison.exists_primeDivisor_of_map_eq_genericPoint hgb hG'
       obtain ⟨Pm, -, hPm⟩ := MMP.Flips.exists_inverseTransformPrimeDivisor_eq_some (g := f i) Q
-        (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus (f i) hfb Q)
+        (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus (f i) hfb Q)
       have := Q.isDiscreteValuationRing_localRing
       have hcoef : (CY i).coeff P' = (divisorSeq C CY i).coeff Pm := by
         rw [hCY]
         exact MMP.Fourfold.flipTransform_apply_of_map_genericPoint
           hfb.functionFieldMap_bijective (fp i).surjective hPm hQ.symm
-          (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus (fp i) hfpb Q) _
+          (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus (fp i) hfpb Q) _
       have hPmG : modelMap p πY i Pm.genericPoint = G.genericPoint := by
         rw [← hcontr.comp_eq, Scheme.Hom.comp_apply, hPm, hQ, hG']
       obtain ⟨P, hP, hPc⟩ := htri Pm G hPmG
@@ -1503,8 +1503,8 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
   set C₀ : RDivisor U := inverseTransformDivisor p BY with hC₀def
   have hC₀ : ∀ (P : MMP.Mori.PrimeDivisor U) (Q : MMP.Mori.PrimeDivisor Y),
       p P.genericPoint = Q.genericPoint → C₀.coeff P = BY.coeff Q := fun P Q hPQ =>
-    MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hPQ
-      (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hpb Q) BY
+    MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hPQ
+      (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hpb Q) BY
   have hC₀ne : ∀ P : MMP.Mori.PrimeDivisor U, C₀.coeff P ≠ 0 →
       ∃ Q ∈ BY.support, inverseTransformPrimeDivisor p Q = some P := by
     intro P hP
@@ -1516,7 +1516,7 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
       rw [hC₀ P Q hQP] at hP
       exact Finsupp.mem_support_iff.mpr hP
     · push Not at hex
-      exact absurd (MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero hex BY) hP
+      exact absurd (MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero hex BY) hP
   have hC₀Q : ∀ P : MMP.Mori.PrimeDivisor U, C₀.coeff P ≠ 0 →
       ∃ Q ∈ BY.support, inverseTransformPrimeDivisor p Q = some P ∧ C₀.coeff P = BY.coeff Q :=
     fun P hP => by
@@ -1558,7 +1558,7 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
   haveI : IsProper π := isProper_of_isProjectiveMorphism π hπp
   haveI : IsDominant π := hπb.isDominant
   have hh' : IsBirationalMorphism h' :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hπb hh
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hπb hh
   haveI : IsDominant h' := hh'.isDominant
   have hh'p : IsProjectiveMorphism h' := hπp.comp hc.1
   haveI : IsProper h' := isProper_of_isProjectiveMorphism h' hh'p
@@ -1663,7 +1663,7 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
     ?_, ?_⟩
   · rintro v ⟨G, rfl⟩
     obtain ⟨F, -, hF⟩ := MMP.Flips.exists_inverseTransformPrimeDivisor_eq_some
-      (g := π) G (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus π hπb G)
+      (g := π) G (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus π hπb G)
     exact ⟨F, valuation_eq_of_map_genericPoint_eq hY hh hπb hY'n hh' F G hF⟩
   by_cases hEq : ∀ P, BY'.coeff P = C'.coeff P
   · left
@@ -1733,7 +1733,7 @@ private theorem solution
 
 end
 
-end Proof_thm_fourfold_real_klt_crepant_terminal_model
+end ThreefoldCrepantTerminalModel
 
 end
 
@@ -1761,6 +1761,6 @@ public theorem IsRealKltPair.exists_isRealTerminalPair_crepant
       (∀ F : MMP.Mori.PrimeDivisor Y,
         MMP.Intersection.IsLogDiscrepancy sX 3 B ⟨Y, h, hY.1, hh, F⟩ (1 - BY.coeff F)) ∧
       IsRealTerminalPair (h ≫ sX) BY :=
-  Proof_thm_fourfold_real_klt_crepant_terminal_model.solution hX hdim hB0 hB
+  ThreefoldCrepantTerminalModel.solution hX hdim hB0 hB
 
 end MMP.Fourfold

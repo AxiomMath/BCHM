@@ -73,7 +73,7 @@ section
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_thm_fourfold_projective_real_threefold_log_model
+namespace ThreefoldRealKltLogTerminalModel
 
 open MMP.Fourfold MMP.Mori MMP.Flips
 
@@ -2624,7 +2624,7 @@ private theorem solution : ∀ {X S : Scheme.{0}} [IsIntegral X] [CompactSpace X
     hWsm, hp0.1, hpn.1, hp0.2.1, hpn.2.1, hp0.2.2, hpn.2.2, hh₀, rfl, G 0, G n,
     hG 0 (Nat.zero_le n), hGY, hEff, hExc, hPos⟩
 
-end Proof_thm_fourfold_projective_real_threefold_log_model
+end ThreefoldRealKltLogTerminalModel
 
 end
 
@@ -2676,6 +2676,6 @@ public theorem IsRealKltPair.exists_isNefWeakModel_of_isRelativelyPseudoEffectiv
                 0 < (GX - GY).coeff P' :=
                   by
                     revert X S sX sS g K B hX hS hg hXQ hdim hK hB0 hB hpsef
-                    exact Proof_thm_fourfold_projective_real_threefold_log_model.solution
+                    exact ThreefoldRealKltLogTerminalModel.solution
 
 end MMP.Fourfold

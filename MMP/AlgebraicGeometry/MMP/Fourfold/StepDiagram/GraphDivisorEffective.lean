@@ -35,7 +35,7 @@ divisors `q_k^* D_k - q_{k+1}^* D_{k+1}`, each effective by the same negativity 
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result. The source lifts `(q_k, q_{k+1})` to the normalized graph `G_k` of
 the `k`-th step and pulls back the graph divisor `H_k ≥ 0`; the proof here runs the negativity
 argument proving `H_k ≥ 0` on `W` itself, which yields `q_k^* D_k - q_{k+1}^* D_{k+1} ≥ 0`
@@ -55,7 +55,7 @@ open CategoryTheory AlgebraicGeometry
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_mmp_indexc_graph_h_effective
+namespace ThreefoldGraphDivisorNonneg
 
 open MMP.Mori MMP.Fourfold
 
@@ -82,11 +82,11 @@ private theorem isQCartier_of_isQCartier_neg {X : Scheme.{0}} [IsLocallyNoetheri
   obtain ⟨n, hn, E, hE, hEc⟩ := h
   exact ⟨-n, neg_ne_zero.mpr hn, E, by rw [hE, smul_neg, neg_smul], hEc⟩
 
-end Proof_lem_mmp_indexc_graph_h_effective
+end ThreefoldGraphDivisorNonneg
 
 namespace MMP.Fourfold
 
-open Proof_lem_mmp_indexc_graph_h_effective
+open ThreefoldGraphDivisorNonneg
 
 open MMP.Mori
 
@@ -124,7 +124,7 @@ public theorem IsThreefoldGraphDivisor.nonneg
 
 end MMP.Fourfold
 
-namespace Proof_lem_mmp_indexc_finite_program_comparison
+namespace ThreefoldStepPullbackComparison
 
 open MMP.Mori MMP.Fourfold
 
@@ -549,7 +549,7 @@ private theorem nonneg_sub_of_isThreefoldStepDiagram
   exact DivisorWithCoeffs.isEffective_iff_nonneg.mp
     (QDivisor.isEffective_of_isEffective_transformDivisor_of_isRelativelyNef_neg ℂ sXp sW
       hD.isNormalVariety_plus hWn p hp hpb
-      (Proof_lem_mmp_indexc_graph_h_effective.isQCartier_of_isQCartier_neg hnef.1) hnef heff)
+      (ThreefoldGraphDivisorNonneg.isQCartier_of_isQCartier_neg hnef.1) hnef heff)
 
 /-- A birational morphism of integral schemes maps the generic point of every component of the
 source off the support of every divisor of the target. -/
@@ -570,11 +570,11 @@ private theorem isPullback_of_eq_left {X Y : Scheme.{0}} [IsLocallyNoetherian X]
   subst e
   exact h
 
-end Proof_lem_mmp_indexc_finite_program_comparison
+end ThreefoldStepPullbackComparison
 
 namespace MMP.Fourfold
 
-open Proof_lem_mmp_indexc_finite_program_comparison
+open ThreefoldStepPullbackComparison
 
 open MMP.Mori
 

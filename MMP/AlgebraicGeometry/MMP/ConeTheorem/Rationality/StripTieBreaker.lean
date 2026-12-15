@@ -34,7 +34,7 @@ unique minimiser.
 open CategoryTheory TopologicalSpace
 open AlgebraicGeometry hiding PrimeDivisor
 
-namespace MMP.FourfoldProofs.Km3bStripTieBreakingProof
+namespace MMP.FourfoldProofs.StripTieBreaking
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -241,7 +241,7 @@ private theorem sum_single_add_piSingle {ι : Type*} [Fintype ι] [DecidableEq �
   · subst hE; simp [DivisorWithCoeffs.coeff_single_self]
   · simp [DivisorWithCoeffs.coeff_single_of_ne hE]
 
-end MMP.FourfoldProofs.Km3bStripTieBreakingProof
+end MMP.FourfoldProofs.StripTieBreaking
 
 end
 
@@ -285,7 +285,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bStripTieBreakingProof in
+open MMP.FourfoldProofs.StripTieBreaking in
 /-- **Tie-breakers exist for the rationality theorem** (Kollár–Mori 3.4, Step 8). Let
 `(X, Δ, a, H)` be a rationality datum with nef threshold `r` of `H` with respect to `K_X + Δ`,
 `p, q > 0` integers with `0 < aq - rp < 1`, and `(f; F_•; a_•; p_•; r_•)` a `(p, q)`-adapted

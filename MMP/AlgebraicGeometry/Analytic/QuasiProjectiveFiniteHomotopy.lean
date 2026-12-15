@@ -46,7 +46,7 @@ finiteness.
 open AlgebraicGeometry
 open MMP.Analytic.ComplexPoints
 
-namespace MMP.Proof_lem_fourfold_smooth_quasiprojective_finite_homotopy
+namespace MMP.QuasiProjectiveFiniteHomotopy
 
 open Topology CategoryTheory
 
@@ -288,11 +288,11 @@ private theorem exists_projective_closure {X : Scheme.{0}} (sX : X ⟶ Spec (.of
     obtain ⟨a, ha⟩ := i.toImage.denseRange.exists_mem_open ho hne
     exact hZS (hoZ ha) ⟨a, rfl⟩
 
-end MMP.Proof_lem_fourfold_smooth_quasiprojective_finite_homotopy
+end MMP.QuasiProjectiveFiniteHomotopy
 
 namespace MMP.Analytic
 
-open MMP.Proof_lem_fourfold_smooth_quasiprojective_finite_homotopy
+open MMP.QuasiProjectiveFiniteHomotopy
 
 /-- **Finite homotopy type of a smooth quasi-projective complex scheme.** Let `X` be smooth and
 quasi-projective over `ℂ`. Then its space of complex points `X^an` is homotopy equivalent to a

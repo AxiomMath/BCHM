@@ -96,7 +96,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Mori
 
-namespace Proof_lem_fourfold_mori_threefold_two_floor_section_descent
+namespace TwoFloorMoriSectionDescent
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -133,7 +133,7 @@ private theorem isRIntersectionNumber_cartierIndex {k : Type} [Field k] {X : Sch
     field_simp [show ((D.cartierIndex hD : ℚ) : ℝ) ≠ 0 by exact_mod_cast hNpos.ne']
     exact (mul_div_cancel_right₀ _ (by exact_mod_cast hNpos.ne')).symm
   · rw [Fin.sum_univ_one,
-      ← MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber h1]
+      ← MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber h1]
 
 /-- **Nef on both signs is numerically trivial.** A `ℚ`-divisor `D` with `D` and `-D` both
 relatively nef over `f` is, as an `ℝ`-divisor, numerically trivial over `f`. -/
@@ -2672,7 +2672,7 @@ private theorem isPoincareResidue_functionFieldMap_smul {k : Type} [Field k] {Y 
   rw [Scheme.Hom.stalkMap_comp]
   exact MMP.CyclicChartDifferent.Aux.algebraMap_stalk_genericPoint T _
 
-end Proof_lem_fourfold_mori_threefold_two_floor_section_descent
+end TwoFloorMoriSectionDescent
 
 end
 
@@ -2682,7 +2682,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP Proof_lem_fourfold_mori_threefold_two_floor_section_descent in
+open MMP TwoFloorMoriSectionDescent in
 /-- **Admissible floor sections descend through a two-floor Mori curve fibration.** Let
 `r : Y ⟶ V` be a Mori fibre space (`MMP.Fourfold.IsMoriFibreSpace`) from a `ℚ`-factorial
 projective threefold onto a normal projective surface, with `-(K + Γ)` `r`-ample for a klt

@@ -46,7 +46,7 @@ Cartier criterion.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][FA], 2.13
 -/
 
-namespace MMP.FourfoldProofs.MmpFoundationRelativeRealKleimanCharZeroProof
+namespace MMP.FourfoldProofs.RelativeRealKleiman
 
 open AlgebraicGeometry CategoryTheory TensorProduct MMP.Mori
 
@@ -379,7 +379,7 @@ private theorem exists_sum_tmul_of_forall_pos
 
 end Pairing
 
-end MMP.FourfoldProofs.MmpFoundationRelativeRealKleimanCharZeroProof
+end MMP.FourfoldProofs.RelativeRealKleiman
 
 end
 
@@ -393,7 +393,7 @@ namespace MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open MMP.FourfoldProofs.MmpFoundationRelativeRealKleimanCharZeroProof in
+open MMP.FourfoldProofs.RelativeRealKleiman in
 /-- **Relative Kleiman criterion for real Cartier divisors.** Let `k` be algebraically closed of
 characteristic zero and `f : Y ⟶ X` a projective morphism of `k`-varieties. Then:
 1. a real Cartier divisor `B` is a finite positive real combination of `f`-ample Cartier divisors

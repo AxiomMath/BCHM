@@ -46,7 +46,7 @@ proper birational `q` is an isomorphism in codimension one over the normal `V`.
 
 ## Implementation notes
 
-* The auxiliary lemmas live in the namespace `Proof_lem_oai4_c3_ample_model_comparison`, opened
+* The auxiliary lemmas live in the namespace `AmpleModelDiscrepancyComparison`, opened
   only for the main result.
 * The canonical divisors are compatible on `W` but not on `W'`: a canonical divisor `K_{W'}`
   with `g₂_* K_{W'} = K_M` pushes forward to `K_W + div ρ` on `W`. Twisting `K_X`, `K_V` and both
@@ -65,7 +65,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_oai4_c3_ample_model_comparison
+namespace AmpleModelDiscrepancyComparison
 
 open MMP.Mori MMP.Fourfold
 
@@ -812,11 +812,11 @@ private theorem nonneg_sub_and_forall_of_coeff_eq {W W' : Scheme.{u}} (g : W' �
     rw [DivisorWithCoeffs.coeff_sub, QDivisor.coeff_toRDivisor, QDivisor.coeff_toRDivisor]
     exact_mod_cast hP
 
-end Proof_lem_oai4_c3_ample_model_comparison
+end AmpleModelDiscrepancyComparison
 
 namespace MMP.Fourfold
 
-open Proof_lem_oai4_c3_ample_model_comparison
+open AmpleModelDiscrepancyComparison
 
 open MMP.Mori
 

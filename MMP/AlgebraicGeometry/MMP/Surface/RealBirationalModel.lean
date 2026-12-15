@@ -43,16 +43,16 @@ import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContractionKlt
 public import MMP.AlgebraicGeometry.Chow.FieldSituation
 
 /-!
-# thm mmp surface real birational model
+# Real birational models of surfaces
 
-Chain fold of: `thm_mmp_surface_real_birational_model`.
+The MMP for real klt surface pairs (`exists_surface_divisorial_chain_isRealKltPair`).
 -/
 
-/-! ### `thm_mmp_surface_real_birational_model` -/
+/-! ### Real birational models of surfaces -/
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace MMP.Fold06.ThmMmpSurfaceRealBirationalModel
+namespace MMP.SurfaceRealBirationalModel
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -142,14 +142,14 @@ private theorem isExceptionalPrimeDivisor_iff [IsIntegral X] [IsLocallyNoetheria
     rw [MMP.Flips.ProperDivisorOver.center_eq_toDivisorOver_center,
       MMP.Mori.DivisorOver.center_eq_closure_genericPoint, hYd,
       show (2 : WithBot ℕ∞) = ((2 : ℕ) : WithBot ℕ∞) from rfl] at hexc
-    exact (Oai4C1.Negativity.withBot_add_two_le_iff hd).mp hexc
+    exact (TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mp hexc
   · intro h
     refine ⟨hX, hφ, inferInstance, ?_⟩
     unfold MMP.Flips.ProperDivisorOver.IsExceptional
     rw [MMP.Flips.ProperDivisorOver.center_eq_toDivisorOver_center,
       MMP.Mori.DivisorOver.center_eq_closure_genericPoint, hYd,
       show (2 : WithBot ℕ∞) = ((2 : ℕ) : WithBot ℕ∞) from rfl]
-    exact (Oai4C1.Negativity.withBot_add_two_le_iff hd).mpr h
+    exact (TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mpr h
 
 /-- For a proper birational morphism `f` of normal varieties with `f(η_P) = η_Q`, the coefficient
 of `Q` in `f_* D` is the coefficient of `P` in `D`. -/
@@ -506,7 +506,7 @@ private theorem degreeOn_normalization (C : ProperCurve sX) {C' : Scheme.{0}}
   haveI : IsDominant ν := hν.isBirationalMorphism.isDominant
   have key := curveDegree_pullback_eq_degreeOver_mul k (ν ≫ C.ι ≫ sX) (C.ι ≫ sX) ν rfl
     (not_const_of_isCurveNormalization C hν) ((Scheme.Modules.pullback C.ι).obj M) 1
-  rw [Oai4C1.Negativity.degreeOver_eq_one ν hν.isBirationalMorphism, Nat.cast_one, one_mul] at key
+  rw [TerminalChainComparison.Negativity.degreeOver_eq_one ν hν.isBirationalMorphism, Nat.cast_one, one_mul] at key
   let e : (Scheme.Modules.pullback (ν ≫ C.ι)).obj M ≅
       (Scheme.Modules.pullback ν).obj ((Scheme.Modules.pullback C.ι).obj M) :=
     ((Scheme.Modules.pullbackComp ν C.ι).app M).symm
@@ -1531,7 +1531,7 @@ private theorem exists_divisorialContraction_of_not_isRelativelyNef {X : Scheme.
       ?_, (hkW i₀).1.2.1, ?_, ?_⟩
     · have : LocallyOfFiniteType (h ≫ sZ) := by rw [hhs]; infer_instance
       have : LocallyOfFiniteType h := locallyOfFiniteType_of_comp h sZ
-      exact MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left ψ h hψb (hh ▸ hM.birat)
+      exact MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left ψ h hψb (hh ▸ hM.birat)
     · intro Q
       obtain ⟨P, hP⟩ := hcoefW Δ Q
       rw [DivisorWithCoeffs.coeff_apply, hP, ← DivisorWithCoeffs.coeff_apply]
@@ -1703,7 +1703,7 @@ private theorem concl_of_step {X X₁ : Scheme.{0}} [IsIntegral X] [CompactSpace
   have hXn' : IsNormalVariety ℂ ((g ≫ φ') ≫ modelStr sX₁ sY' n) := by
     rwa [Category.assoc]
   have hXg : IsNormalVariety ℂ (g ≫ sX₁) := by rw [hgs]; exact hM.normal
-  have hgφ := Oai4C1.CommonModel.isBirationalMorphism_comp hgb hφ'b
+  have hgφ := TerminalChainComparison.CommonModel.isBirationalMorphism_comp hgb hφ'b
   have : (g ≫ φ') ≫ modelStr sX₁ sY' n = sX := by rw [Category.assoc, hφ's, hgs]
   have : IsProper (g ≫ φ') := inferInstance
   -- the dimension of the final model
@@ -1847,7 +1847,7 @@ private theorem hasRealKltModel_of_ncard_excPrimes_eq (N : ℕ) : ∀ {X : Schem
 
 end Main
 
-end MMP.Fold06.ThmMmpSurfaceRealBirationalModel
+end MMP.SurfaceRealBirationalModel
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -1919,7 +1919,7 @@ public theorem exists_surface_divisorial_chain_isRealKltPair
             (∃ Bq : QDivisor (modelSeq X Y n), QDivisor.toRDivisor Bq = divisorSeq Δ ΔY n) ∧
             ∃ Eq : QDivisor X,
               QDivisor.toRDivisor Eq = MMP.Flips.logCanonicalDivisor K Δ - G) :=
-  MMP.Fold06.ThmMmpSurfaceRealBirationalModel.hasRealKltModel_of_ncard_excPrimes_eq sZ hZ hZn hZd _
+  MMP.SurfaceRealBirationalModel.hasRealKltModel_of_ncard_excPrimes_eq sZ hZ hZn hZd _
     ⟨hX, hXn, hXd, hXq, hf, hfp, hfb, hK, hΔ, hklt⟩ rfl
 
 end MMP.Fourfold

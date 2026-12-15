@@ -58,7 +58,7 @@ effective; the second first reduces to `f` projective by the Chow lemma.
 
 ## Implementation notes
 
-The auxiliary lemmas of each proof live in the namespace `Proof_<tag>` named after its label. The
+The auxiliary lemmas of each proof live in a namespace of its own, named after the result. The
 first proof carries its own form of the negativity lemma over an arbitrary field (with `f`
 projective in the sense of `IsProjective`), as its statement has no characteristic hypothesis;
 the push-forward `f_*B` is `MMP.Mori.RationalMap.transformDivisor` of `B` along
@@ -79,7 +79,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_fa2_negativity_coefficients_nonneg
+namespace NegativityCoefficientsNonneg
 
 section Helpers
 
@@ -933,11 +933,11 @@ private theorem isEffective_of_isRelativelyNef_neg_of_forall_isProjectiveMorphis
 
 end Negativity
 
-end Proof_lem_fa2_negativity_coefficients_nonneg
+end NegativityCoefficientsNonneg
 
 namespace MMP.Flips
 
-open Proof_lem_fa2_negativity_coefficients_nonneg
+open NegativityCoefficientsNonneg
 
 /-- **Exceptional coefficients are nonnegative** (a form of the negativity lemma). Let
 `f : Y ⟶ X` be a proper birational morphism of normal varieties over `k`, `L` an `ℝ`-Cartier

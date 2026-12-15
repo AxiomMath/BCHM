@@ -62,7 +62,7 @@ section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_oai4_c3_junction_strict_drop
+namespace BadSurfaceDifficultyStrictDrop
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -86,7 +86,7 @@ private theorem comap_functionFieldMap_comp {A B Z : Scheme.{0}} [IsIntegral A] 
     u.comap (functionFieldMap c) = (u.comap (functionFieldMap a)).comap (functionFieldMap b) := by
   ext t
   simp only [Valuation.comap_apply]
-  rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply a b hc t]
+  rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply a b hc t]
 
 /-- Two valuations whose pull-backs along `f ≫ h` and `f' ≫ h` agree have the same pull-backs
 along `f` and `f'`, when `h` induces a surjection of function fields. -/
@@ -99,7 +99,7 @@ private theorem comap_eq_of_comap_comp_eq {A A' B Z : Scheme.{0}} [IsIntegral A]
     (u' : Valuation A'.functionField (WithZero (Multiplicative ℤ)))
     (heq : u.comap (functionFieldMap c) = u'.comap (functionFieldMap c')) :
     u.comap (functionFieldMap f) = u'.comap (functionFieldMap f') := by
-  refine MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hh ?_
+  refine MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hh ?_
   rw [← comap_functionFieldMap_comp f h hc, ← comap_functionFieldMap_comp f' h hc', heq]
 
 section
@@ -473,7 +473,7 @@ private theorem isLogDiscrepancy_compDivisorOver (J : FourfoldCrepantJunction sX
   obtain ⟨m₀, hm₀, DX, hDX, hDXc⟩ := hQX.exists_pos
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX) J.dim_base
   have hω' : pullbackRationalPluriForms sX J.p ω ≠ 0 :=
-    MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero J.p
+    MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero J.p
       J.isBirationalMorphism.functionFieldMap_bijective hd hω
   have hKYle : (divisorOfForm (pullbackRationalPluriForms sX J.p ω)).LinearlyEquivalent KY := by
     have := MMP.Positivity.linearlyEquivalent_divisorOfForm_zsmul hY hKY hω'
@@ -649,7 +649,7 @@ private theorem flip_end_lt (Q : PreparedChain T) {i k : ℕ} (hi : Q.start ≤ 
 
 end
 
-end Proof_lem_oai4_c3_junction_strict_drop
+end BadSurfaceDifficultyStrictDrop
 
 end
 
@@ -660,7 +660,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 variable {T : StabilizedSmallKltTail} (Q : PreparedChain T)
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral in
-open Proof_lem_oai4_c3_junction_strict_drop in
+open BadSurfaceDifficultyStrictDrop in
 /-- On a prepared chain, let `i ≥ i₀` and let `V ⊆ X_{i+1}` be an irreducible surface contained
 in the positive-side bad locus `W_i⁺` of the `i`-th step, such that `X_{i+1}` is smooth at its
 generic point `η_V` and `mld_{η_V}(X_{i+1}, B_{i+1}) > 1`. If `D = 𝒟(Y_i, Θ_i)` and
@@ -683,12 +683,12 @@ public theorem difficulty_succ_lt_of_subset_badLocusPlusAt {i : ℕ} (hi : Q.sta
   -- `v` read on `k(Z_i)`
   set θ := v.comap (functionFieldMap (T.fp i))
   have hπ : MMP.Mori.IsBirationalMorphism ((Q.chain.junction i).p ≫ T.f i) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       (Q.chain.junction i).isBirationalMorphism
       (T.isFourfoldStepDiagram i).isBirationalMorphism_minus
   have hb : ∀ k ≤ (Q.chain.bridge i).P.m,
       MMP.Mori.IsBirationalMorphism ((Q.chain.bridge i).P.toBase k) :=
-    fun k hk => MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_toBase _ hπ hk
+    fun k hk => MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_toBase _ hπ hk
   -- the incarnations of `v` on the models `V_k` of the bridge
   have hu : ∀ k (hk : k ≤ (Q.chain.bridge i).P.m),
       ∃ u : Valuation ((Q.chain.bridge i).P.model k).functionField
@@ -759,7 +759,7 @@ public theorem difficulty_succ_lt_of_subset_badLocusPlusAt {i : ℕ} (hi : Q.sta
         (hwk k hk') (hwk (k + 1) hk) hlt (hDk k hk') (hDk (k + 1) hk)⟩
     have hS := (Q.chain.bridge i).P.isFourfoldStepDiagram k hk'
     haveI : IsIntegral ((Q.chain.bridge i).P.T k) := hS.isNormalVariety_target.1.toIsIntegral
-    have hh := MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_h _ hk' (hb k hk'.le)
+    have hh := MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_h _ hk' (hb k hk'.le)
     exact comap_eq_of_comap_comp_eq (Q.chain.flipTargetMapOf i ⟨k, hk'⟩ (isTrue hk))
       ((Q.chain.bridge i).P.g k) ((Q.chain.bridge i).P.h k)
       ((Q.chain.bridge i).P.toBase (k + 1)) ((Q.chain.bridge i).P.toBase k)
@@ -779,7 +779,7 @@ public theorem difficulty_succ_lt_of_subset_badLocusPlusAt {i : ℕ} (hi : Q.sta
         (hwk k hk) hw' hlt (hDk k hk) hD'⟩
     have hS := (Q.chain.bridge i).P.isFourfoldStepDiagram k hk
     haveI : IsIntegral ((Q.chain.bridge i).P.T k) := hS.isNormalVariety_target.1.toIsIntegral
-    have hh := MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_h _ hk (hb k hk.le)
+    have hh := MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_h _ hk (hb k hk.le)
     have hc : Q.chain.flipTargetMapOf i ⟨k, hk⟩ (isFalse hk1) ≫ (Q.chain.bridge i).P.h k =
         (Q.chain.junction (i + 1)).p ≫ T.fp i :=
       bridge_end_comp (Q.chain.bridge i) k (by omega)
@@ -787,7 +787,7 @@ public theorem difficulty_succ_lt_of_subset_badLocusPlusAt {i : ℕ} (hi : Q.sta
       ((Q.chain.bridge i).P.g k) ((Q.chain.bridge i).P.h k)
       ((Q.chain.junction (i + 1)).p ≫ T.fp i) ((Q.chain.bridge i).P.toBase k)
       (Q.chain.isDominant_flipTargetMapOf _ _ _) hS.isBirationalMorphism_minus.isDominant
-      hh.isDominant (MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+      hh.isDominant (MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         (Q.chain.junction (i + 1)).isBirationalMorphism
         (T.isFourfoldStepDiagram i).isBirationalMorphism_plus).isDominant (hb _ hk.le).isDominant
       (by haveI := hh.isDominant; exact hh.functionFieldMap_bijective.2) hc

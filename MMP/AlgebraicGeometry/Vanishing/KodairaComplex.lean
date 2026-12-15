@@ -63,7 +63,7 @@ coherent sheaf `ω_X`, choosing `k` with `1 + mk` beyond its bound.
   Theorem 2.47
 -/
 
-namespace MMP.FourfoldProofs.Km2cKodairaVanishingProof
+namespace MMP.FourfoldProofs.KodairaVanishingComplex
 
 open CategoryTheory AlgebraicGeometry
 open scoped Stacks.SmallDerivedModel
@@ -283,7 +283,7 @@ private theorem subsingleton_dualSheaf_of_isAmple
       ((Stacks.Ample.tensorPowModuleOneIso X L).symm ≪≫
         Stacks.RelativeVeryAmple.tensorPowModuleCongr X L (by norm_num))) i).1 hsurj.subsingleton
 
-end MMP.FourfoldProofs.Km2cKodairaVanishingProof
+end MMP.FourfoldProofs.KodairaVanishingComplex
 
 section
 
@@ -304,7 +304,7 @@ public theorem subsingleton_derivedCohomologyOverField_dualSheaf_of_isAmple_comp
     Subsingleton (Stacks.Duality.derivedCohomologyOverField f
       ((DerivedCategory.singleFunctor X.Modules 0).obj
         (Stacks.AlgebraicGeometry.ReflexiveModules.dualSheaf L)) i) :=
-  MMP.FourfoldProofs.Km2cKodairaVanishingProof.subsingleton_dualSheaf_of_isAmple f hsm n hn L hL i hi
+  MMP.FourfoldProofs.KodairaVanishingComplex.subsingleton_dualSheaf_of_isAmple f hsm n hn L hL i hi
 
 end MMP.Mori
 

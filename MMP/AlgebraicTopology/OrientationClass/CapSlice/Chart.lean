@@ -10,7 +10,7 @@ public import Mathlib.Geometry.Manifold.IsManifold.Basic
 For a complex manifold `P` (Mathlib's `IsManifold 𝓘(ℂ, E) 1 P`) and charts `e`, `e₂` of `P`
 defined at `p`, the transition `v ↦ e₂ (e⁻¹ v)` is `C¹` over `ℂ` at `e p`, with invertible
 derivative. These are the facts about the ambient manifold used by the slice parametrization of a
-complex submanifold (step (A) of `lem_ext_c19_orientation_class_cap_fundamental`).
+complex submanifold (step (A) of capping the orientation class with the fundamental class).
 
 ## Main results
 

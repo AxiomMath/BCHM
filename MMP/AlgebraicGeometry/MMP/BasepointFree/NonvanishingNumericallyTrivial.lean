@@ -27,7 +27,7 @@ which is positive because `⌈G⌉` is effective.
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.Km3aNonvanishingNumericallyTrivialProof
+namespace MMP.FourfoldProofs.NonvanishingNumericallyTrivial
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -141,7 +141,7 @@ private theorem eulerCharacteristic_eq_finrank_zero_smul_add_roundUp {k : Type} 
   rw [hround] at this
   exact eulerCharacteristic_eq_finrank_zero sX _ this
 
-end MMP.FourfoldProofs.Km3aNonvanishingNumericallyTrivialProof
+end MMP.FourfoldProofs.NonvanishingNumericallyTrivial
 
 end
 
@@ -182,7 +182,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3aNonvanishingNumericallyTrivialProof in
+open MMP.FourfoldProofs.NonvanishingNumericallyTrivial in
 /-- **Non-vanishing in the numerically trivial case** (Kollár–Mori 3.5, Step 1). If
 `(X, D, G, a)` is a smooth non-vanishing datum with `D ≡ 0`, then `H⁰(X, mD + ⌈G⌉) ≠ 0` for every
 integer `m ≥ 0`. -/

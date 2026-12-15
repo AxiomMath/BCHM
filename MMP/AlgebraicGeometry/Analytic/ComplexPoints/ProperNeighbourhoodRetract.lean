@@ -7,7 +7,7 @@ public import MMP.AlgebraicGeometry.Analytic.ComplexPoints.LocallyContractible
 # Proper neighbourhood retractions in complex schemes
 
 The underlying space of a complex scheme has a closed imbedding in some `ℝᴺ`
-(`lem_ext_c19_complex_scheme_locally_contractible`), so a closed, locally contractible subset of
+(Fulton, Chapter 19), so a closed, locally contractible subset of
 it has a closed neighbourhood with a proper retraction onto it.
 
 ## Main results

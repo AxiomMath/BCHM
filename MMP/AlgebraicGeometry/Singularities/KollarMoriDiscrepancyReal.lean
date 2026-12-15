@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_bcv_add_divisor_avoiding_centres
+public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidingCentresLcAux
 
 /-!
 # Kollár–Mori discrepancies as real discrepancies
@@ -136,7 +136,7 @@ theorem IsDiscrepancy.isDiscrepancy_toRDivisor [PerfectField k] {n : ℕ} {K : D
     simpa only [map_add, QDivisor.toRDivisor_toQDivisor] using
       hQ.isCartierCombination_toRDivisor
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK hKc E₀
   obtain ⟨E', hE'v, hE'⟩ := ha.exists_isLogDiscrepancy
   obtain ⟨a', ha'⟩ := MMP.Positivity.IsPair.exists_isDiscrepancy hq.isPair hK E'.toDivisorOver

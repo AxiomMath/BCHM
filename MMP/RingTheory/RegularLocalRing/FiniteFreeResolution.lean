@@ -768,7 +768,7 @@ universe u
 
 open CategoryTheory Limits AlgebraicGeometry
 
-namespace MMP.Internal.IndexbProductIrreducible
+namespace MMP.Internal.ProductLineIrreducibleComponents
 
 /-- The map of function fields of a dominant morphism sends the germ of a section to the germ of
 its pull-back. -/
@@ -993,11 +993,11 @@ private theorem isVariety_pullback_line {k : Type u} [Field k] [IsAlgClosed k] {
     exact hvL
   · rw [hdL, hL]
 
-end MMP.Internal.IndexbProductIrreducible
+end MMP.Internal.ProductLineIrreducibleComponents
 
 namespace MMP
 
-open MMP.Internal.IndexbProductIrreducible in
+open MMP.Internal.ProductLineIrreducibleComponents in
 /-- For a complex variety `Z` and `L` the affine or projective line, `Z ×_ℂ L` is a variety of
 dimension `dim Z + 1` whose function field is `ℂ(Z)(s)`, `s` the affine coordinate; and for a
 reduced complex scheme `G` of finite type, the irreducible components of `G ×_ℂ Spec ℂ(s)` are the
@@ -1076,7 +1076,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold TopologicalSpace
 variable {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSpace Xm] [IsLocallyNoetherian Xm]
   [IsNormal Xm] [IsIntegral Xp] [CompactSpace Xp] [IsLocallyNoetherian Xp] [IsNormal Xp]
 
-namespace MMP.Fourfold.Internal.IndexcNotSmallLosesDivisor
+namespace MMP.Fourfold.Internal.NotSmallStepLosesDivisor
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1401,11 +1401,11 @@ private theorem two_le_coheight_of_two_le_coheight_map {sZ : Z ⟶ Spec (.of ℂ
   · rw [mem_exceptionalSet, not_not] at hE
     rwa [← MMP.Positivity.coheight_map_of_mem_biregularLocus fp hE]
 
-end MMP.Fourfold.Internal.IndexcNotSmallLosesDivisor
+end MMP.Fourfold.Internal.NotSmallStepLosesDivisor
 
 namespace MMP.Fourfold.IsThreefoldStepDiagram
 
-open MMP.Fourfold.Internal.IndexcNotSmallLosesDivisor in
+open MMP.Fourfold.Internal.NotSmallStepLosesDivisor in
 /-- In a threefold step diagram `X⁻ → Z ← X⁺` in which `f⁻` is not small, there is a prime
 divisor `E` of `X⁻` whose valuation `ord_E`, transported to `k(X⁺)` (the valuation `v` of
 `k(X⁺)` with the same restriction to `k(Z)`), is exceptional over `X⁺`. -/
@@ -1467,7 +1467,7 @@ open CategoryTheory AlgebraicGeometry MMP MMP.Analytic
 variable {X Y : Scheme.{0}} [X.Over (Spec (.of ℂ))] [Y.Over (Spec (.of ℂ))]
   [IsComplexScheme X] [IsComplexScheme Y]
 
-namespace MMP.Analytic.Internal.IndexdCycleRankIsomorphism
+namespace MMP.Analytic.Internal.CycleRankOfIso
 
 /-- The push-forward along a map with a two-sided inverse is bijective, with inverse the
 push-forward along the inverse. -/
@@ -1517,11 +1517,11 @@ private lemma relativeDimension_iso (φ : X ≅ Y)
   conv_rhs => rw [← hφ]
   exact (Stacks.Chow.relativeDimension_comp_isOpenImmersion _ _ _ _).symm
 
-end MMP.Analytic.Internal.IndexdCycleRankIsomorphism
+end MMP.Analytic.Internal.CycleRankOfIso
 
 namespace MMP.Analytic
 
-open MMP.Analytic.Internal.IndexdCycleRankIsomorphism in
+open MMP.Analytic.Internal.CycleRankOfIso in
 /-- An isomorphism `φ : X ≅ Y` of complex schemes over `ℂ` induces, by proper push-forward
 along its realization `X^an → Y^an`, an isomorphism `H^BM_k(X, ℚ) → H^BM_k(Y, ℚ)` in every
 degree `k`, sending the fundamental class `[A]` of each `r`-dimensional subvariety

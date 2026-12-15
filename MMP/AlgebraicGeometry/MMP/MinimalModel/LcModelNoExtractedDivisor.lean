@@ -81,7 +81,7 @@ open scoped WithZero
 
 universe u
 
-namespace MMP.Flips.Fa2NoExtractedDivisors
+namespace MMP.Flips.LcModelNoExtractedDivisors
 
 section TwoStructures
 
@@ -831,7 +831,7 @@ private theorem isRIntersectionNumber_sum_degreeOn (C : ProperCurve sX) {m : ℕ
 
 end Intersection
 
-end MMP.Flips.Fa2NoExtractedDivisors
+end MMP.Flips.LcModelNoExtractedDivisors
 
 namespace MMP.Flips
 
@@ -839,7 +839,7 @@ namespace MMP.Flips
 
 section LinearEquivalence
 
-open Fa2NoExtractedDivisors
+open LcModelNoExtractedDivisors
 
 variable {k : Type u} [Field k]
 
@@ -948,7 +948,7 @@ end LinearEquivalence
 
 end MMP.Flips
 
-namespace MMP.Flips.Fa2NoExtractedDivisors
+namespace MMP.Flips.LcModelNoExtractedDivisors
 
 /-- **Projection formula** for a pull-back `L₁ = h^*D` of a Cartier divisor `D` along
 `h : Y' ⟶ Y`: on a proper curve `C' ⊆ Y'` whose image is the proper curve `C ⊆ Y`,
@@ -2458,7 +2458,7 @@ private theorem exists_isDiscrepancy {k : Type u} [Field k] [PerfectField k] {X 
   obtain ⟨Gp, hGp, -⟩ := existsUnique_isRCartierPullback p hKD
   exact ⟨_, isDiscrepancy_ordPullback_sub_coeff_pullback hX ω hω hK hKD p hW hp hGp P⟩
 
-end MMP.Flips.Fa2NoExtractedDivisors
+end MMP.Flips.LcModelNoExtractedDivisors
 
 namespace MMP.Flips
 
@@ -2482,9 +2482,9 @@ public theorem IsLogCanonicalModelOf.not_isInverseExceptional_and_eq_transformDi
   have hno : ∀ F : Mori.PrimeDivisor Y, ¬ RationalMap.IsInverseExceptional φ F := by
     intro F hF
     obtain ⟨E, hE⟩ := hreal F ((hFs F).2 hF)
-    obtain ⟨a, ha⟩ := Fa2NoExtractedDivisors.exists_isDiscrepancy hXv hK hKD E
+    obtain ⟨a, ha⟩ := LcModelNoExtractedDivisors.exists_isDiscrepancy hXv hK hKD E
     have h1 := hX.2.2.2 E.valuation ha.2.2.1 a ha
-    have h2 := Fa2NoExtractedDivisors.lt_neg_one_of_isInverseExceptional hM hF hE ha
+    have h2 := LcModelNoExtractedDivisors.lt_neg_one_of_isInverseExceptional hM hF hE ha
     linarith
   have hFs0 : Fs = ∅ := Finset.eq_empty_of_forall_notMem fun F hF => hno F ((hFs F).1 hF)
   exact ⟨hno, by rw [hG, hFs0, Finset.sum_empty, add_zero]⟩

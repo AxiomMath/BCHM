@@ -77,7 +77,7 @@ universe u
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Fourfold
 open scoped WithZero
 
-namespace Proof_lem_fourfold_preadmissible_stratum_restrictions_fixed
+namespace PreadmissibleStratumRestrictionsFixed
 
 section
 
@@ -12871,7 +12871,7 @@ private theorem solution :
 
 end
 
-end Proof_lem_fourfold_preadmissible_stratum_restrictions_fixed
+end PreadmissibleStratumRestrictionsFixed
 
 @[expose] public section
 
@@ -12912,6 +12912,6 @@ public theorem exists_preadmissibleSections_update_pluriformPullback_of_isCrepan
           ∀ {S : Scheme.{0}} {ι : S ⟶ X i} {BS : QDivisor S}
             (F : StratumAdjunctionData (sX i) (B i) ι BS) (e : ℕ), 0 < F.length →
             topologicalKrullDim S = e → R.toFun i F e (t i) = R.toFun i F e (s i)) :=
-  Proof_lem_fourfold_preadmissible_stratum_restrictions_fixed.solution B hn
+  PreadmissibleStratumRestrictionsFixed.solution B hn
 
 end MMP.Fourfold

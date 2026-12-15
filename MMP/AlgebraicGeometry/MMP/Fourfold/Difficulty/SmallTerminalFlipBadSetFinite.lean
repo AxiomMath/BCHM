@@ -21,7 +21,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_oai4_c3_flip_bad_set_finite
+namespace WeightedFlipBadSetFinite
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -454,7 +454,7 @@ private theorem solution {T : MMP.Fourfold.StabilizedSmallKltTail}
   · obtain ⟨hexc, a, ⟨n, D, -, hDv, hl⟩, hwa⟩ := hw
     exact Or.inl ⟨hexc, a, hlt hw0 hwa, n, D, hDv, hl⟩
 
-end Proof_lem_oai4_c3_flip_bad_set_finite
+end WeightedFlipBadSetFinite
 
 end
 
@@ -465,6 +465,6 @@ finite. -/
 @[mmp "lem_oai4_c3_flip_bad_set_finite"]
 public theorem finite_flipBadSet {T : StabilizedSmallKltTail} (Q : PreparedChain T)
     (μ : Q.FlipMove) : (Q.flipBadSet μ).Finite :=
-      by revert T Q μ; exact Proof_lem_oai4_c3_flip_bad_set_finite.solution
+      by revert T Q μ; exact WeightedFlipBadSetFinite.solution
 
 end MMP.Fourfold.StabilizedSmallKltTail.PreparedChain

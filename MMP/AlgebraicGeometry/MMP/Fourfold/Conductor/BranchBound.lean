@@ -66,7 +66,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_thm_mmp_conductor_branch_bound_without_weights
+namespace BranchBoundWithoutWeights
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -2445,7 +2445,7 @@ private lemma exists_reducedDivisor_supp_eq_exceptionalSet {Y Z : Scheme.{0}}
       hres.2.2.2.1 hres.2.2.2.2) Set.subset_union_right
   exact ⟨F, hFred, hcompr ▸ hFsnc, hFsupp⟩
 
-end Proof_thm_mmp_conductor_branch_bound_without_weights
+end BranchBoundWithoutWeights
 
 end
 
@@ -2455,7 +2455,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open Proof_thm_mmp_conductor_branch_bound_without_weights MMP MMP.Fourfold.ConductorBlowup
+open BranchBoundWithoutWeights MMP MMP.Fourfold.ConductorBlowup
   MMP.UnderlyingSpace in
 open scoped MMP.SubschemeOver in
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral in

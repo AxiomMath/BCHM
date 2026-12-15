@@ -76,7 +76,7 @@ derived category.
   Theorem 5.22.
 -/
 
-namespace MMP.FourfoldProofs.Km5dKltPullbackInjectiveProof
+namespace MMP.FourfoldProofs.KltPullbackInjective
 
 open CategoryTheory CategoryTheory.Limits MMP.Mori
 open AlgebraicGeometry hiding IsProjectiveVariety
@@ -269,7 +269,7 @@ private theorem isIso_comparison_tensorRightInvertible_pullback {X Y : Scheme.{0
       inferInstance⟩) _
     fun q hq => isZero_rightDerived_tensorRightInvertible_pullback f N _ q (hvan q hq)
 
-end MMP.FourfoldProofs.Km5dKltPullbackInjectiveProof
+end MMP.FourfoldProofs.KltPullbackInjective
 
 end
 
@@ -282,7 +282,7 @@ open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km5dKltPullbackInjectiveProof in
+open MMP.FourfoldProofs.KltPullbackInjective in
 /-- Let `(X, Δ)` be a klt pair with `X` projective over an algebraically closed field `k` of
 characteristic zero and `Δ` effective, and let `f : Y ⟶ X` be a projective log resolution of
 `(X, Δ)`. Then for every Cartier divisor `D` on `X` and every `i`, the pull-back

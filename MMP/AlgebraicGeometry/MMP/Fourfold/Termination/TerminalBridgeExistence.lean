@@ -36,7 +36,7 @@ so the conclusion that the new junction extracts `I_∞` is part of the bridge.
 
 section
 
-namespace Proof_lem_oai4_c1_bridge_exists
+namespace TerminalBridgeExists
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold MMP.Fourfold.StabilizedSmallKltTail
 
@@ -111,9 +111,9 @@ private theorem solution (T : StabilizedSmallKltTail) (i : ℕ)
   refine ⟨I', J', ⟨⟨hI, hI', K, Θ', hΘ', P,
     fun k hk ↦ IsDecreasedBoundary.isSmallMorphism_of_isRelativelyNef hΘ' P hnef hk,
     e, hsY, hΘ, ?_⟩⟩⟩
-  rw [MMP.Fourfold.Oai4C1.Main.compHom_compHom P.compositeMap e.hom J'.p, he, hq]
+  rw [MMP.Fourfold.TerminalChainComparison.Main.compHom_compHom P.compositeMap e.hom J'.p, he, hq]
 
-end Proof_lem_oai4_c1_bridge_exists
+end TerminalBridgeExists
 
 end
 
@@ -130,7 +130,7 @@ public theorem exists_terminalBridge (T : StabilizedSmallKltTail) (i : ℕ)
     ∃ (I' : Finset (Valuation (T.X (i + 1)).functionField (WithZero (Multiplicative ℤ))))
       (J' : FourfoldCrepantJunction (T.sX (i + 1)) (T.B (i + 1)) I'),
       Nonempty (TerminalBridge i J J') :=
-        by revert T i I J hI; first | exact Proof_lem_oai4_c1_bridge_exists.solution | exact Proof_lem_oai4_c1_bridge_exists.solution _ | exact Proof_lem_oai4_c1_bridge_exists.solution _ _ | exact Proof_lem_oai4_c1_bridge_exists.solution _ _ _ | exact Proof_lem_oai4_c1_bridge_exists.solution _ _ _ _
+        by revert T i I J hI; first | exact TerminalBridgeExists.solution | exact TerminalBridgeExists.solution _ | exact TerminalBridgeExists.solution _ _ | exact TerminalBridgeExists.solution _ _ _ | exact TerminalBridgeExists.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedSmallKltTail
 

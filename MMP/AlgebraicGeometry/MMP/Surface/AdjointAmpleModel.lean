@@ -68,7 +68,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace Proof_lem_mmp_surface_projective_adjoint_ample_model
+namespace SurfaceAdjointAmpleModel
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -836,7 +836,7 @@ private theorem isLcPair_transformDivisor
     exact hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor sV' hV' hdim
   have hK'c : K'.IsCanonicalDivisor sV' 2 :=
-    MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hV' hVn hb hK₀ hK
+    MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hV' hVn hb hK₀ hK
   -- `K' + B'` is `ℚ`-Cartier
   have hQ : (Divisor.toQDivisor K' + B').IsQCartier :=
     ⟨k, by exact_mod_cast hk.ne', L, by rw [hLM, ← Int.cast_smul_eq_zsmul ℚ]; push_cast; rfl, hL⟩
@@ -871,7 +871,7 @@ private theorem isLcPair_transformDivisor
   obtain ⟨E, hE⟩ := MMP.Mori.exists_divisorOver_comap_eq hVn hb D
   exact neg_one_le_of_isDiscrepancy hlc le_rfl ((hcrep.2 E D hE a).mpr ha)
 
-end Proof_lem_mmp_surface_projective_adjoint_ample_model
+end SurfaceAdjointAmpleModel
 
 end
 
@@ -879,7 +879,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_surface_projective_adjoint_ample_model in
+open SurfaceAdjointAmpleModel in
 /-- **The adjoint ample model of a projective lc surface.** Let `(V, B)` be an lc pair, `B ≥ 0`,
 with canonical divisor `K` on a normal projective complex surface, and `f : V ⟶ Z` a morphism to a
 projective variety such that `K + B` is `f`-nef and `f`-big. Then there are a normal projective

@@ -525,7 +525,7 @@ private theorem isRelativelyNef_sub_of_isCrepantBoundary {k : Type u} [Field k] 
   have hpb' := MMP.Mori.IsCrepantBoundary.isPullback_divisorOfForm_add hX' hZ' hg' hK' hΔZ' hω0'
     hωK' hLB'
   have hQ : (Divisor.toQDivisor KX + Δ).IsQCartier := by
-    simpa using MMP.Fourfold.Oai4C1.isQCartier_neg hN.1
+    simpa using MMP.Fourfold.TerminalChainComparison.isQCartier_neg hN.1
   have hQ' : (Divisor.toQDivisor KX' + Δ').IsQCartier := hN'.1
   have hB := hpb.isQCartier hQ
   have hA := hpb'.isQCartier hQ'
@@ -540,7 +540,7 @@ private theorem isRelativelyNef_sub_of_isCrepantBoundary {k : Type u} [Field k] 
       exact linearlyEquivalent_divisorOfForm hZ hnZ hτ hne
     exact key _ hsZ _ hne'
   have hA2 : (Divisor.toQDivisor KZ + ΔZ').IsQCartier := hA.add_of_linearlyEquivalent hlin
-  have hBn : (-(Divisor.toQDivisor KZ + ΔZ)).IsQCartier := MMP.Fourfold.Oai4C1.isQCartier_neg hB
+  have hBn : (-(Divisor.toQDivisor KZ + ΔZ)).IsQCartier := MMP.Fourfold.TerminalChainComparison.isQCartier_neg hB
   have hH : ΔZ' - ΔZ = (Divisor.toQDivisor KZ + ΔZ') + -(Divisor.toQDivisor KZ + ΔZ) := by abel
   have hHq : (ΔZ' - ΔZ).IsQCartier := hH ▸ hA2.add hBn
   refine MMP.Fourfold.QDivisor.isRelativelyNef_of_intersectionNumber_nonneg (g ≫ sX) hHq
@@ -746,8 +746,8 @@ private theorem exists_primeDivisor_of_map_genericPoint {X U U' Z : Scheme.{0}} 
   haveI := hiso'
   haveI := isIso_stalkMap_of_map_eq_genericPoint hf hQ
   refine ⟨F', hF', valuation_eq_of_valuationOver_eq f fp g hπ hπ' hU hU' hb hb' ?_⟩
-  rw [MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso f F Q hQ,
-    MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso fp F' Q hF']
+  rw [MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso f F Q hQ,
+    MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso fp F' Q hF']
 
 /-- **The strict transform of a canonical divisor across a small morphism is canonical.** For
 `f : U ⟶ Z` proper birational and `f⁺ : U' ⟶ Z` small, `(f⁺)⁻¹_* f_* K` is a canonical divisor
@@ -788,9 +788,9 @@ private theorem isCanonicalDivisor_flipTransform {U U' Z : Scheme.{0}}
   haveI : LocallyOfFiniteType (fp ≫ sZ) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sZ) n := by rw [hfs]; exact hK
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sZ) n := by rw [hfp.comp_eq]; exact hK₀
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZ hXn hf hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZ hXn hf hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n
       hfp.isBirationalMorphism h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
@@ -911,7 +911,7 @@ private theorem Model.isCrepantBoundary_of_isNef (hΔ : IsKltPair sX Δ)
     linarith
   haveI : QuasiCompact (πU ≫ sX) := hUnv.1.toQuasiCompact
   have hN : QDivisor.IsRelativelyNef sX (𝟙 X) (-(Divisor.toQDivisor K + Δ)) :=
-    ⟨MMP.Fourfold.Oai4C1.isQCartier_neg (isPairWith_of_isPair hPB hK).2.2,
+    ⟨MMP.Fourfold.TerminalChainComparison.isQCartier_neg (isPairWith_of_isPair hPB hK).2.2,
       fun C hC => absurd hC (MMP.Mori.ProperCurve.not_isContractedBy_id C)⟩
   have hnefG := isRelativelyNef_sub_of_isCrepantBoundary (X := X) (X' := U) (Y := X) (Z := U)
     hX hUnv hX (f := 𝟙 X) (f' := πU) (Category.id_comp _) rfl
@@ -1138,11 +1138,11 @@ private theorem Model.exists_remainder (hΔ : IsKltPair sX Δ) (M : Model sX Δ 
     have heq : M.Γ - ΔU =
         (Divisor.toQDivisor M.K + M.Γ) + -(Divisor.toQDivisor M.K + ΔU) := by abel
     rw [MMP.Fourfold.intersectionNumber_congr _ C.ι C.dim_le (hQ _)
-        ((hQ _).add (MMP.Fourfold.Oai4C1.isQCartier_neg (hQ _))) heq,
+        ((hQ _).add (MMP.Fourfold.TerminalChainComparison.isQCartier_neg (hQ _))) heq,
       QDivisor.intersectionNumber_add' ℂ _ C.ι C.dim_le _ _ (hQ _)
-        (MMP.Fourfold.Oai4C1.isQCartier_neg (hQ _)),
+        (MMP.Fourfold.TerminalChainComparison.isQCartier_neg (hQ _)),
       MMP.Mori.QDivisor.intersectionNumber_neg ℂ _ C.ι C.dim_le (hQ _)
-        (MMP.Fourfold.Oai4C1.isQCartier_neg (hQ _)), h0]
+        (MMP.Fourfold.TerminalChainComparison.isQCartier_neg (hQ _)), h0]
     ring
 
 /-- The birational transform of an effective divisor is effective: it keeps or drops each
@@ -1237,9 +1237,9 @@ private theorem pos_coeff_of_forall_ne {U Z : Scheme.{0}} [IsIntegral U] [Compac
   have hBC : (-B).intersectionNumber ℂ sU C₀.ι C₀.dim_le (hQ _) = -a + t * e := by
     rw [MMP.Fourfold.intersectionNumber_congr _ C₀.ι C₀.dim_le _ ((hQ _).add (hQ _)) hBeq,
       QDivisor.intersectionNumber_add' ℂ _ C₀.ι C₀.dim_le _ _
-        (MMP.Fourfold.Oai4C1.isQCartier_neg (hQ G)) (hQ _),
+        (MMP.Fourfold.TerminalChainComparison.isQCartier_neg (hQ G)) (hQ _),
       MMP.Mori.QDivisor.intersectionNumber_neg ℂ _ C₀.ι C₀.dim_le (hQ G)
-        (MMP.Fourfold.Oai4C1.isQCartier_neg (hQ G)),
+        (MMP.Fourfold.TerminalChainComparison.isQCartier_neg (hQ G)),
       MMP.Fourfold.intersectionNumber_smul sU C₀.ι C₀.dim_le E (hQ E) t (hQ _)]
   have hnef : (-B).IsRelativelyNef sU f :=
     MMP.Fourfold.QDivisor.isRelativelyNef_of_intersectionNumber_nonneg sU (hQ _) fun C hC => by
@@ -2125,8 +2125,8 @@ private theorem exists_primeDivisor_valuation_eq_of_isProper {N N' : Scheme.{0}}
   obtain ⟨F', hF', hiso⟩ := MMP.Flips.exists_primeDivisor_isIso_stalkMap q hq F
   haveI := hiso
   refine ⟨F', valuation_eq_of_valuationOver_eq q (𝟙 N) p rfl (Category.id_comp p) hN' hN hqp hp ?_⟩
-  rw [MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso q F' F hF',
-    MMP.Fourfold.Oai4C1.valuationOver_eq_of_isIso (𝟙 N) F F rfl]
+  rw [MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso q F' F hF',
+    MMP.Fourfold.TerminalChainComparison.valuationOver_eq_of_isIso (𝟙 N) F F rfl]
 
 /-- **A normal projective model carrying given divisors.** For finitely many divisorial
 valuations of `k(X)`, each the valuation of a proper divisor over the projective normal variety

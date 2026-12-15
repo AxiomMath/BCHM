@@ -88,7 +88,7 @@ divisor of `X`.
 
 section
 
-namespace Proof_thm_fourfold_projective_complemented_lc_threefold_good
+namespace ComplementedLcThreefoldGood
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Mori
 
@@ -3120,7 +3120,7 @@ private theorem solution :
   exact isRelativelySemiample_of_isRelativelyFreeDivisor f _
     (reduction sX sZ hX hX3 hK hlcB hZ f hf hnef hA0 hAq hlc hDG M hGM)
 
-end Proof_thm_fourfold_projective_complemented_lc_threefold_good
+end ComplementedLcThreefoldGood
 
 end
 
@@ -3154,7 +3154,7 @@ public theorem isRelativelySemiample_of_isLogCanonicalPair_add_of_qLinearlyEquiv
     (hGM : ∃ m : ℕ, 0 < m ∧ ∃ L : Divisor X, Divisor.toQDivisor L = (m : ℤ) • G ∧
       Nonempty (L.divisorialSheaf ≅ (Scheme.Modules.pullback f).obj M)) :
     QDivisor.IsRelativelySemiample f (Divisor.toQDivisor K + B) :=
-      by revert X Z sX sZ hX hX3 K hK B hlcB hZ f hf hnef A hA0 hAq hlc G hDG M hGM; first | exact Proof_thm_fourfold_projective_complemented_lc_threefold_good.solution | exact Proof_thm_fourfold_projective_complemented_lc_threefold_good.solution _ | exact Proof_thm_fourfold_projective_complemented_lc_threefold_good.solution _ _ | exact Proof_thm_fourfold_projective_complemented_lc_threefold_good.solution _ _ _ | exact Proof_thm_fourfold_projective_complemented_lc_threefold_good.solution _ _ _ _
+      by revert X Z sX sZ hX hX3 K hK B hlcB hZ f hf hnef A hA0 hAq hlc G hDG M hGM; first | exact ComplementedLcThreefoldGood.solution | exact ComplementedLcThreefoldGood.solution _ | exact ComplementedLcThreefoldGood.solution _ _ | exact ComplementedLcThreefoldGood.solution _ _ _ | exact ComplementedLcThreefoldGood.solution _ _ _ _
 
 end MMP.Fourfold
 

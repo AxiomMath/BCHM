@@ -3,7 +3,7 @@ module
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 import MMP.AlgebraicGeometry.Singularities.DivisorOfFunctionFieldTransport
-import MMP.Helpers.lem_bcv_scaling_centre_projective
+import MMP.AlgebraicGeometry.Singularities.Discrepancy.CentreExistsProperAux
 
 /-!
 # Identifications of function fields
@@ -102,8 +102,8 @@ private theorem map_algebraMap_of_specMap_comp_eq {X Y : Scheme.{u}} {sX : X ⟶
     θ (algebraMap k Y.functionField c) = algebraMap k X.functionField c := by
   letI := Mori.functionFieldAlgebra sX
   letI := Mori.functionFieldAlgebra sY
-  rw [Helpers_lem_bcv_scaling_centre_projective.fromSpecStalk_genericPoint_comp sY,
-    Helpers_lem_bcv_scaling_centre_projective.fromSpecStalk_genericPoint_comp sX,
+  rw [MMP.CentreExistsProper.fromSpecStalk_genericPoint_comp sY,
+    MMP.CentreExistsProper.fromSpecStalk_genericPoint_comp sX,
     ← Spec.map_comp, ← CommRingCat.ofHom_comp] at hover
   exact RingHom.congr_fun (congrArg CommRingCat.Hom.hom (Spec.map_injective hover)) c
 

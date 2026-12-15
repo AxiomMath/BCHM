@@ -60,7 +60,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Filter
 
-namespace Proof_thm_mmp_fourfold_special_termination
+namespace DltFourfoldSpecialTermination
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1502,7 +1502,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X] 
     (S.isCanonicalDivisor_model i (hlt i)) (hdltm i) (hdltm (i + 1)) (isFlipOf_step S hbase i hi)
     (model_boundary_eq_flipTransform S i hi) hstr hstr' (hfix hi).1 (hfix hi).2
 
-end Proof_thm_mmp_fourfold_special_termination
+end DltFourfoldSpecialTermination
 
 end
 
@@ -1532,6 +1532,6 @@ public theorem SequenceOfFlips.eventually_disjoint_exceptionalSet_supp_roundDown
         Disjoint (MMP.Flips.exceptionalSet (S.flip i))
           ((DivisorWithCoeffs.roundDown (S.model (i + 1)).2.2.2).supp :
             Set (S.model (i + 1)).1) :=
-              by revert X sX K B hX hdim hQ hdlt S hinf hbase; first | exact Proof_thm_mmp_fourfold_special_termination.solution | exact Proof_thm_mmp_fourfold_special_termination.solution _ | exact Proof_thm_mmp_fourfold_special_termination.solution _ _ | exact Proof_thm_mmp_fourfold_special_termination.solution _ _ _ | exact Proof_thm_mmp_fourfold_special_termination.solution _ _ _ _
+              by revert X sX K B hX hdim hQ hdlt S hinf hbase; first | exact DltFourfoldSpecialTermination.solution | exact DltFourfoldSpecialTermination.solution _ | exact DltFourfoldSpecialTermination.solution _ _ | exact DltFourfoldSpecialTermination.solution _ _ _ | exact DltFourfoldSpecialTermination.solution _ _ _ _
 
 end MMP.Fourfold

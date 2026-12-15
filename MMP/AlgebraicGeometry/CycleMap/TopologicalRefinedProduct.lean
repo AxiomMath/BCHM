@@ -27,7 +27,7 @@ the classes dual to `a` and `b` (`c ∩ μ_M = a`), the *refined product* is
 
 The dual class is the predicate `MMP.borelMooreHomology.IsDualClassWithSupports`
 (the graph of `a ↦ cl^M(a)`): that there is exactly one dual class
-(`lem_c19_topological_dual_class_well_defined`) is a separate statement, resting on
+(that the dual class is well defined) is a separate statement, resting on
 Poincaré–Alexander duality. Accordingly the refined product is the relation
 `{(a, b, (c ∪ d) ∩ μ) : c dual to a, d dual to b}`; once dual classes exist and are unique it is
 the graph of `(a, b) ↦ a · b` (`IsTopologicalRefinedProduct.right_unique`,

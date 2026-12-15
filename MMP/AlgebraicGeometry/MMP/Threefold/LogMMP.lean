@@ -73,7 +73,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_thm_mmp_threefold_log_mmp
+namespace ThreefoldLogMinimalModelProgram
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1604,7 +1604,7 @@ private theorem solution : MMP.Fourfold.ProjectiveLowerLogMMP 3 := by
   obtain ⟨X', _, _, _, _, sX', fp, φ, hX', hflip, -⟩ := h.exists_flip hc hs
   exact ⟨X', _, _, _, sX', fp, φ, hX', hflip⟩
 
-end Proof_thm_mmp_threefold_log_mmp
+end ThreefoldLogMinimalModelProgram
 
 end
 
@@ -1616,6 +1616,6 @@ projective rational `ℚ`-factorial dlt pairs have contractions and, when small,
 projective elementary dlt program terminates. -/
 @[mmp "thm_mmp_threefold_log_mmp"]
 public theorem projectiveLowerLogMMP_three : ProjectiveLowerLogMMP 3 :=
-  by first | exact Proof_thm_mmp_threefold_log_mmp.solution | exact Proof_thm_mmp_threefold_log_mmp.solution _ | exact Proof_thm_mmp_threefold_log_mmp.solution _ _ | exact Proof_thm_mmp_threefold_log_mmp.solution _ _ _ | exact Proof_thm_mmp_threefold_log_mmp.solution _ _ _ _
+  by first | exact ThreefoldLogMinimalModelProgram.solution | exact ThreefoldLogMinimalModelProgram.solution _ | exact ThreefoldLogMinimalModelProgram.solution _ _ | exact ThreefoldLogMinimalModelProgram.solution _ _ _ | exact ThreefoldLogMinimalModelProgram.solution _ _ _ _
 
 end MMP.Fourfold

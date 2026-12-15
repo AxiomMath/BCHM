@@ -121,7 +121,7 @@ private theorem MMP.Mori.ProperCurve.topologicalKrullDim_closure_point {k : Type
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes` -/
+/-! ### Finitely many non-echoes below log discrepancy two -/
 
 section
 
@@ -130,7 +130,7 @@ open scoped WithZero
 
 universe u
 
-namespace MMP.IndexdStrict.Card_echoes
+namespace MMP.MoveDifficultyStrictDecrease.NonEchoesFinite
 
 open MMP.Mori MMP.Fourfold MMP.Resolution
 
@@ -1577,17 +1577,17 @@ private theorem _root_.MMP.Fourfold.finite_setOf_not_isEcho
         exact Finset.sum_le_sum fun j _ => hle1 j
       linarith
 
-end MMP.IndexdStrict.Card_echoes
+end MMP.MoveDifficultyStrictDecrease.NonEchoesFinite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes_generic` -/
+/-! ### Valuations centred on a general curve are echoes -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 
-namespace MMP.IndexdStrict.Card_echoes_generic
+namespace MMP.MoveDifficultyStrictDecrease.GeneralCurveValuationsAreEchoes
 
 /-- In `WithBot ℕ∞`, `d + c = 3` with `d = 1` forces `c = 2`. -/
 private theorem eq_two_of_one_add_eq_three {c : ℕ∞}
@@ -1705,17 +1705,17 @@ private theorem _root_.MMP.Fourfold.exists_finite_forall_isEcho_of_isCentre
     he.2.2.2.2.2.2.1, he,
     he.hasLogDiscrepancy hΘ.1.1 hsupp fun S' _ => coeff_lt_one_of_isKltPair hΘ.1 S'⟩
 
-end MMP.IndexdStrict.Card_echoes_generic
+end MMP.MoveDifficultyStrictDecrease.GeneralCurveValuationsAreEchoes
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes_curve` -/
+/-! ### Finitely many valuations centred on a curve -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace MMP.IndexdStrict.Card_echoes_curve
+namespace MMP.MoveDifficultyStrictDecrease.CurveCentredValuationsFinite
 
 variable {Y : Scheme.{0}} {sY : Y ⟶ Spec (.of ℂ)} [IsIntegral Y] [IsLocallyNoetherian Y]
   [IsNormal Y]
@@ -1819,17 +1819,17 @@ private theorem _root_.MMP.Fourfold.finite_setOf_isCentre
   · obtain ⟨D, hp, hD, -⟩ := id hC
     exact Or.inl ⟨⟨D, hp, hD⟩, isExceptionalValuation_of_isCentre hvar hdim hV hC, hξa, he⟩
 
-end MMP.IndexdStrict.Card_echoes_curve
+end MMP.MoveDifficultyStrictDecrease.CurveCentredValuationsFinite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes_points` -/
+/-! ### Finitely many valuations centred on a closed point -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace MMP.IndexdStrict.Card_echoes_points
+namespace MMP.MoveDifficultyStrictDecrease.PointCentredValuationsFinite
 
 /-- A one-point subspace has Krull dimension zero. -/
 private theorem topologicalKrullDim_singleton {X : Type*} [TopologicalSpace X] (y : X) :
@@ -1876,17 +1876,17 @@ private theorem _root_.MMP.Fourfold.finite_setOf_isCentre_singleton
     rw [← hc, hZy, topologicalKrullDim_singleton] at hV1
     exact absurd hV1 (by decide)
 
-end MMP.IndexdStrict.Card_echoes_points
+end MMP.MoveDifficultyStrictDecrease.PointCentredValuationsFinite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_point_support_finite` -/
+/-! ### Finitely many weighted point valuations -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace MMP.IndexdStrict.Card_point_support_finite
+namespace MMP.MoveDifficultyStrictDecrease.WeightedPointValuationsFinite
 
 /-- **Finitely many weighted point valuations.** On a model `(Y, Θ)` of a prepared chain, the
 normalized divisorial valuations `v` of `ℂ(Y)` whose centre on `Y` is a closed point and whose
@@ -1908,17 +1908,17 @@ private theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.finite_setOf_is
   exact ⟨hc, a, lt_of_not_ge fun ha ↦ hw (MMP.Fourfold.difficultyWeight_of_nonpos
     (sub_nonpos.2 ha)), n, D, hDv, hD⟩
 
-end MMP.IndexdStrict.Card_point_support_finite
+end MMP.MoveDifficultyStrictDecrease.WeightedPointValuationsFinite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_curve_support_finite` -/
+/-! ### Finitely many weighted valuations at a curve -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace MMP.IndexdStrict.Card_curve_support_finite
+namespace MMP.MoveDifficultyStrictDecrease.WeightedCurveValuationsFinite
 
 /-- **Finitely many weighted valuations at a curve.** On a model `(Y, Θ)` of a prepared chain,
 for an irreducible closed curve `C ⊆ Y` with generic point `γ.point`, the normalized divisorial
@@ -1945,17 +1945,17 @@ private theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.finite_setOf_is
   exact ⟨hc, a, lt_of_not_ge fun ha =>
     hw (MMP.Fourfold.difficultyWeight_of_nonpos (sub_nonpos.mpr ha)), n, D, hDv, hD⟩
 
-end MMP.IndexdStrict.Card_curve_support_finite
+end MMP.MoveDifficultyStrictDecrease.WeightedCurveValuationsFinite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_brackets_cofinite` -/
+/-! ### The brackets of the difficulty have finite support -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 
-namespace MMP.IndexdStrict.Card_brackets_cofinite
+namespace MMP.MoveDifficultyStrictDecrease.BracketsFiniteSupport
 
 /-! ### Valuations -/
 
@@ -2565,17 +2565,17 @@ private theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.finite_setOf_is
   by_contra hγ
   exact hβ0 (key γ hγ β hβ)
 
-end MMP.IndexdStrict.Card_brackets_cofinite
+end MMP.MoveDifficultyStrictDecrease.BracketsFiniteSupport
 
 end
 
-/-! ### Port of `lem_mmp_indexd_coefficient_move_echo_unchanged` -/
+/-! ### A coefficient move leaves the weights at almost all curves unchanged -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 
-namespace MMP.IndexdStrict.Card_coefficient_move_echo_unchanged
+namespace MMP.MoveDifficultyStrictDecrease.CoefficientMoveWeightsUnchanged
 
 /-! ### Weights of the orders of a default -/
 
@@ -2727,7 +2727,7 @@ private theorem coeff_inverseTransformDivisor_iso {V W : Scheme.{0}} (e : V ≅ 
     (inverseTransformDivisor e.hom D).coeff P = D.coeff (primeDivisorEquivOfIso e P) := by
   have htop : biregularLocus e.hom = ⊤ :=
     top_le_iff.mp (le_biregularLocus ((isBiregular_top_iff e.hom).mpr inferInstance))
-  exact MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint
+  exact MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint
     (genericPoint_mapOfIso e P).symm (by rw [htop]; trivial) D
 
 /-! ### Label centres on the decreased pair -/
@@ -2790,7 +2790,7 @@ private theorem eq_of_isLabelCentre_some_zero {S : C.Label} {i : ℕ} (hm : 0 < 
   obtain ⟨w', hw', _, hP'⟩ := h'
   obtain rfl := isTransportedValuationFrom_unique hw hw'
   have hb : IsBirationalMorphism ((C.junction i).p ≫ T.f i) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
       (T.isThreefoldStepDiagram i).isBirationalMorphism_minus
   exact eq_of_valuationOver_eq hX ((C.junction i).p ≫ T.f i) hb.functionFieldMap_bijective.2
     (hP.trans hP'.symm)
@@ -2838,7 +2838,7 @@ end LabelCentre
 
 section IsoTransport
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 /-- **Pull-back of Cartier divisors along a composite**: `g^*(f^*L) = (f ∘ g)^*L`. -/
 private theorem isPullback_comp {X Y Z : Scheme.{0}} [IsIntegral X] [IsLocallyNoetherian X]
@@ -3298,19 +3298,19 @@ private theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.exists_finite_i
       exact hecho S j hS hj he
     rw [difficultyWeight_of_nonpos (by linarith), difficultyWeight_of_nonpos (by linarith)]
 
-end MMP.IndexdStrict.Card_coefficient_move_echo_unchanged
+end MMP.MoveDifficultyStrictDecrease.CoefficientMoveWeightsUnchanged
 
 end
 
-/-! ### Port of `lem_mmp_indexd_coefficient_move_difference` -/
+/-! ### The difference of difficulties under a coefficient move -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 
-namespace MMP.IndexdStrict.Card_coefficient_move_difference
+namespace MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference
 
-open MMP.IndexdStrict.Card_coefficient_move_echo_unchanged
+open MMP.MoveDifficultyStrictDecrease.CoefficientMoveWeightsUnchanged
 
 /-! ### Transport along an isomorphism of normal varieties -/
 
@@ -4233,13 +4233,13 @@ private theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.exists_finite_i
     obtain ⟨hs, hB, hc⟩ := transport_of_m_eq_zero Q hi h φ hφ'
     exact main Q hi ⟨_, hy0⟩ φ hs hB hpair hc
 
-end MMP.IndexdStrict.Card_coefficient_move_difference
+end MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference
 
 end
 
 /-! ### The strict decrease -/
 
-namespace MMP.IndexdStrict
+namespace MMP.MoveDifficultyStrictDecrease
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Fourfold.StabilizedTail
   MMP.Fourfold.StabilizedTail.PreparedChain
@@ -4303,13 +4303,13 @@ private theorem lt_of_coefficient_move {T : StabilizedTail} (Q : PreparedChain T
   have hcomap : ∀ u : Valuation (Q.chain.model ⟨i, none⟩).functionField
       (WithZero (Multiplicative ℤ)),
       (u.comap (functionFieldMap φ.inv)).comap (functionFieldMap φ.hom) = u := fun u =>
-    MMP.IndexdStrict.Card_coefficient_move_difference.comap_inv_comap_hom φ.symm u
+    MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference.comap_inv_comap_hom φ.symm u
   have hinj : ∀ (u : Valuation (Q.chain.model ⟨i, none⟩).functionField
       (WithZero (Multiplicative ℤ)))
       (u' : Valuation (Q.chain.model y.1).functionField (WithZero (Multiplicative ℤ))),
       u'.comap (functionFieldMap φ.hom) = u → u' = u.comap (functionFieldMap φ.inv) := by
     rintro u u' rfl
-    exact (MMP.IndexdStrict.Card_coefficient_move_difference.comap_inv_comap_hom φ u').symm
+    exact (MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference.comap_inv_comap_hom φ u').symm
   let wx : Valuation (Q.chain.model ⟨i, none⟩).functionField (WithZero (Multiplicative ℤ)) →
       ℕ := fun u => if h : ∃ n, Q.chain.IsValuationWeight Q.scale ⟨i, none⟩ u n then h.choose
         else 0
@@ -4324,7 +4324,7 @@ private theorem lt_of_coefficient_move {T : StabilizedTail} (Q : PreparedChain T
       (u.comap (functionFieldMap φ.inv)) (wy u) := fun u hu => by
     have h : ∃ n, Q.chain.IsValuationWeight Q.scale y.1 (u.comap (functionFieldMap φ.inv)) n :=
       exists_isValuationWeight Q y
-        (MMP.IndexdStrict.Card_coefficient_move_difference.isExceptionalValuation_comap φ.symm hs'
+        (MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference.isExceptionalValuation_comap φ.symm hs'
           (hFex u hu))
     simp only [wy, dif_pos h]
     exact h.choose_spec
@@ -4397,13 +4397,13 @@ private theorem functionFieldMap_targetMap_surjective {T : StabilizedTail} {Q : 
     (μ : Q.FlipMove) : Function.Surjective (functionFieldMap μ.targetMap) :=
   functionFieldMap_flipTargetMapOf_surjective Q.chain μ.1.1 μ.1.2 _
 
-end MMP.IndexdStrict
+end MMP.MoveDifficultyStrictDecrease
 
 namespace MMP.Fourfold.StabilizedTail.PreparedChain
 
 variable {T : StabilizedTail}
 
-open MMP.IndexdStrict in
+open MMP.MoveDifficultyStrictDecrease in
 /-- On a prepared chain, let `(Y, Θ) ⤏ (Y', Θ')` be a move from the model `x` to the model `x'`,
 and suppose some normalized divisorial valuation `v` exceptional over `Y` and `Y'` has
 `w_v(Y', Θ') < w_v(Y, Θ)`. Then `𝒟(Y', Θ') < 𝒟(Y, Θ)`. -/
@@ -4454,10 +4454,10 @@ public theorem difficulty_lt_of_valuationWeight_lt (Q : PreparedChain T) {x x' :
         eqToHom (congrArg (modelSeq (Q.chain.junction i).Y (Q.chain.bridge i).P.Y) h) :=
       rfl
     obtain ⟨hs, -, -⟩ :=
-      MMP.IndexdStrict.Card_coefficient_move_difference.transport_of_m_eq_zero Q hi h φ hφ'
+      MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference.transport_of_m_eq_zero Q hi h φ hφ'
     refine lt_of_coefficient_move Q hi ⟨⟨i + 1, none⟩, hi.trans i.le_succ⟩ φ
       (Or.inr ⟨h, rfl, by rw [eqToHom_refl, Category.id_comp]; exact hφ'⟩)
-      (MMP.IndexdStrict.Card_coefficient_move_difference.inv_comp_eq_of_hom_comp_eq φ hs)
+      (MMP.MoveDifficultyStrictDecrease.CoefficientMoveDifficultyDifference.inv_comp_eq_of_hom_comp_eq φ hs)
       (fun u n n' hn hn' => ?_) hw hw' hlt hD hD'
     exact (le_of_isValuationWeight_of_move Q).2.1 i hi h u _ n n' rfl hn hn'
   · -- a small terminal flip

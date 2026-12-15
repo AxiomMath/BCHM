@@ -51,7 +51,7 @@ The sections of `V` over an affine open are a `k`-algebra through `MMP.Mori.sect
 closed subscheme `V_T` enters only through its sections `Γ(V_T, V_T ∩ W)`, a quotient of
 `Γ(V, W)` by `(⨆_{j ∈ T} J j)(W)` (`Scheme.IdealSheafData.ker_subschemeι_app`), so no
 presentation of `V_T ∩ W` as a spectrum is needed. The independence condition is stated in the
-form taken by `Proof_lem_mmp_lc_bpf_log_cartier.solution`.
+form taken by `exists_logInverseCartier`.
 
 ## References
 

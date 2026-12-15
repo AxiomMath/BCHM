@@ -78,7 +78,7 @@ theorem IsCartierCombination.isRelativelyNef_of_isIso {D : RDivisor X}
 
 end MMP.Flips
 
-namespace Helpers_lem_bnv_negative_perturbation
+namespace MMP.NegativityNefPerturbation
 
 open MMP.Flips MMP.Mori
 
@@ -94,4 +94,4 @@ theorem exists_isRIntersectionNumber' {D : RDivisor X} {m : ℕ} (r : Fin m → 
     ∃ x, IsRIntersectionNumber k sX D r L C x :=
   ⟨_, isRIntersectionNumber_sum_mul_degreeOn D r L hL hD C⟩
 
-end Helpers_lem_bnv_negative_perturbation
+end MMP.NegativityNefPerturbation

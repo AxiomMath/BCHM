@@ -95,7 +95,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Filter Topology MMP.Fourfold MMP.Mori MMP.Flips
 
-namespace Proof_lem_fourfold_terminal_limit_nef_reduction
+namespace ThreefoldTerminalLimitNefReduction
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -321,7 +321,7 @@ private theorem residueFieldDegree_pos_ph {V T : Scheme.{0}} {sV : V ⟶ Spec (.
     {sT : T ⟶ Spec (.of ℂ)} [IsSeparated sT] [LocallyOfFiniteType sT] (u : V ⟶ T)
     (hu : u ≫ sT = sV) (Γ : ProperCurve sV) (h : ¬ Γ.IsContractedBy u) :
     0 < residueFieldDegree u Γ.point := by
-  have hnc := Oai4C1.not_exists_range_eq_singleton u Γ h
+  have hnc := TerminalChainComparison.not_exists_range_eq_singleton u Γ h
   set φ := Γ.ι ≫ u with hφdef
   have hφ : φ ≫ sT = Γ.ι ≫ sV := by rw [hφdef, Category.assoc, hu]
   have : IsProper (φ ≫ sT) := hφ ▸ inferInstance
@@ -1747,24 +1747,24 @@ private theorem isContractedBy_of_numericalClass_eq {X S : Scheme.{0}} {sX : X �
   by_contra hnc
   obtain ⟨H, hH⟩ := MMP.Mori.IsProjectiveVariety.exists_isAmple_cartierDivisorSheaf (sX := sS)
   have hpos := MMP.Threefold.Mori.degreeOn_cartierSheaf_pos_of_isAmple hS.toIsVariety H hH
-    ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+    ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
   have heq := (OneCycle.numericalClass_eq_iff.mp hCZ)
     ((Scheme.Modules.pullback π).obj (MMP.CartierDivisor.sheaf H))
   rw [← OneCycle.degree_pushforward π hπ, ← OneCycle.degree_pushforward π hπ,
     pushforward_eq_zero_of_mem_relativeOneCycles π hπ hZ, map_zero, OneCycle.pushforward_cycle,
-    cyclePushforwardOfPoint, dif_pos (Oai4C1.isProperCurve_map π hπ C hnc)] at heq
+    cyclePushforwardOfPoint, dif_pos (TerminalChainComparison.isProperCurve_map π hπ C hnc)] at heq
   have hd := residueFieldDegree_pos_ph π hπ C hnc
   have : OneCycle.degree ℝ sS (MMP.CartierDivisor.sheaf H)
-      (Finsupp.single ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+      (Finsupp.single ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
         (residueFieldDegree π C.point : ℝ)) =
       (residueFieldDegree π C.point : ℝ) *
-        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
           (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) := by
     rw [OneCycle.degree, Finsupp.linearCombination_single, smul_eq_mul]
     rfl
   rw [this] at heq
   have : (0 : ℝ) < (residueFieldDegree π C.point : ℝ) *
-      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
         (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) :=
     mul_pos (by exact_mod_cast hd) (by exact_mod_cast hpos)
   linarith
@@ -2958,7 +2958,7 @@ private theorem exists_isGoodStep (hS : MMP.Mori.IsProjectiveVariety ℂ sS)
       haveI : LocallyOfFiniteType sZs := hZv.1.toLocallyOfFiniteType
       haveI : LocallyOfFiniteType (f ≫ sZs) := by rw [hfs]; exact hXQ.1.1.toLocallyOfFiniteType
       haveI : IsDominant f := hbir.isDominant
-      exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZv
+      exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZv
         (by rw [hfs]; exact hXQ.1) hbir hK₀ (by rw [hfs]; exact hKm)
     let t : Stage S Z := ⟨Zs, sZs, g,
       RationalMap.transformDivisor (stepIso f (𝟙 Zs) hd1 hd2).toRationalMap s.K,
@@ -3413,7 +3413,7 @@ private theorem solution
     | zero => exact h
     | succ m => exact h
 
-end Proof_lem_fourfold_terminal_limit_nef_reduction
+end ThreefoldTerminalLimitNefReduction
 
 end
 
@@ -3526,6 +3526,6 @@ public theorem IsRealTerminalPair.exists_isRelativelyNef_of_tendsto_of_isNefWeak
                 ∀ P ∈ F', ∀ P' : MMP.Mori.PrimeDivisor W,
                   RationalMap.transformPrimeDivisor h P = some P' → (GY - GZ).coeff P' = 0 := by
   revert Y S Z sY sS sZ π πZ K C B F φ hY hS hπ hYQ hdim hK hC hF hB hlim hZ hZQ hcomp
-  exact Proof_lem_fourfold_terminal_limit_nef_reduction.solution
+  exact ThreefoldTerminalLimitNefReduction.solution
 
 end MMP.Fourfold

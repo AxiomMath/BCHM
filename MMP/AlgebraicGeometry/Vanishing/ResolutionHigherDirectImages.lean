@@ -66,7 +66,7 @@ open Stacks.RelativeVeryAmple (tensorModules tensorModulesMapIso)
 open Stacks.AmpleLocallyClosed (pullbackModule)
 open Stacks.AlgebraicGeometry.HyperplaneTwistSequence (twistModule tensorRightModules)
 
-namespace MMP.FourfoldProofs.Km2cKvResolutionHigherDirectImagesProof
+namespace MMP.FourfoldProofs.ResolutionHigherDirectImagesVanish
 
 /-- Tensoring with an invertible module reflects vanishing. -/
 private theorem isZero_of_isZero_tensorModules {X : Scheme.{0}} (L : X.Modules)
@@ -174,9 +174,9 @@ private theorem isZero_rightDerived_pushforward_of_isZero_tensor_pullback {X Y :
       (Stacks.ProjectionFormula.higherDirectImageProjectionFormulaIso f L M j).symm)).of_iso
     ((Stacks.DerivedIndexing.rightDerivedIso _ j).app M)
 
-end MMP.FourfoldProofs.Km2cKvResolutionHigherDirectImagesProof
+end MMP.FourfoldProofs.ResolutionHigherDirectImagesVanish
 
-open MMP.FourfoldProofs.Km2cKvResolutionHigherDirectImagesProof
+open MMP.FourfoldProofs.ResolutionHigherDirectImagesVanish
 
 namespace MMP.Mori
 

@@ -79,7 +79,7 @@ subset `Z = W` of the definition, since every log discrepancy of a terminal pair
 
 section
 
-namespace Proof_lem_mmp_indexb_relative_terminal_programme
+namespace RelativeTerminalProgramTermination
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
@@ -1183,7 +1183,7 @@ private theorem exists_model_of_not_isSmallMorphism
     haveI : LocallyOfFiniteType (q ≫ sV) := by
       rw [hq.comp_eq]
       exact hWn.1.toLocallyOfFiniteType
-    exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hVn
+    exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hVn
       (by rwa [hq.comp_eq]) hqb hK₀ (by rwa [hq.comp_eq])
   have hQ' : (Divisor.toQDivisor (flipTransform q (𝟙 V) K) +
       flipTransform q (𝟙 V) (0 : QDivisor W)).IsQCartier := isQCartier_of_isQFactorial sV hQV _
@@ -1728,7 +1728,7 @@ private theorem exists_step (X : Model sS) (hS : MMP.Mori.IsProjectiveVariety �
         (({P | MMP.Flips.IsExceptionalPrimeDivisor sS p.1.μ P}).ncard =
           ({P | MMP.Flips.IsExceptionalPrimeDivisor sS X.μ P}).ncard → p.2.IsFlipStep) := by
   have hnef : ¬ QDivisor.IsRelativelyNef X.sW X.μ (Divisor.toQDivisor X.K) := fun h =>
-    hX (MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor h)
+    hX (MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor h)
   obtain ⟨R, hR, ⟨C₀, hC₀, hRC⟩, V, sV, q, hq, hVp, -, hρ, hamp, ⟨h, hqh, hhS⟩, -⟩ :=
     exists_isContractionOfRay_comp_eq_of_not_isRelativelyNef X.sW X.isProjectiveVariety (B := 0)
       X.isTerminalVariety.1 X.isCanonicalDivisor hS X.comp_eq (by rwa [add_zero])
@@ -1852,7 +1852,7 @@ private theorem solution : ∀
     (fun X => ({P | MMP.Flips.IsExceptionalPrimeDivisor sS X.μ P}).ncard)
     (fun X hX => exists_step X hS hX)
 
-end Proof_lem_mmp_indexb_relative_terminal_programme
+end RelativeTerminalProgramTermination
 
 end
 
@@ -1924,7 +1924,7 @@ public theorem exists_relativeDltProgram_isRelativelyNef_of_isTerminalVariety
       MMP.Flips.IsRelativelyNef ℂ (modelStr sW P.sY P.n.toNat) (modelMap μ P.πY P.n.toNat)
         (MMP.Mori.QDivisor.toRDivisor
           (MMP.Mori.Divisor.toQDivisor (divisorSeq K P.KY P.n.toNat))) :=
-  Proof_lem_mmp_indexb_relative_terminal_programme.solution W S sW sS μ hW hWQ hdim hWt hS hμ
+  RelativeTerminalProgramTermination.solution W S sW sS μ hW hWQ hdim hWt hS hμ
     hμb K hK
 
 end MMP.Fourfold

@@ -5,12 +5,12 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.Conductor.DualityAntiampleFibre
 import MMP.AlgebraicTopology.PoincareDuality.EmbeddingIndependence.Iterate
 
 /-!
-# thm mmp conductor threefold local odd form
+# The local odd intersection form at an isolated threefold point
 
-Chain fold of: `thm_mmp_conductor_threefold_local_odd_form`.
+Proof of `MMP.Fourfold.bijective_toCohomology_comp_rationalCohomologyMap_three`.
 -/
 
-/-! ### `thm_mmp_conductor_threefold_local_odd_form` -/
+/-! ### The local odd intersection form at an isolated threefold point -/
 
 open CategoryTheory Opposite Simplicial AlgebraicGeometry MMP
   MMP.BorelMooreCross MMP.BorelMooreCap MMP.BorelMooreCap
@@ -20,7 +20,7 @@ open scoped MMP.SubschemeOver
 
 attribute [local instance] AlgebraicGeometry.isFiniteLocallyFreeOfRank_pullback
 
-namespace MMP.Fold06.ThmMmpConductorThreefoldLocalOddForm
+namespace MMP.ThreefoldLocalOddForm
 
 /-! ### Linear algebra -/
 
@@ -6028,7 +6028,7 @@ private theorem solution {W S : Scheme.{0}}
     hsm hdim hWqp D hD hsnc hprop hamp hμ c hc P).trans (map_zero _).symm)
   simp [hc0]
 
-end MMP.Fold06.ThmMmpConductorThreefoldLocalOddForm
+end MMP.ThreefoldLocalOddForm
 
 open CategoryTheory AlgebraicGeometry MMP
 open scoped MMP.SubschemeOver
@@ -6064,6 +6064,6 @@ public theorem bijective_toCohomology_comp_rationalCohomologyMap_three {W S : Sc
           (Set.range (UnderlyingSpace.map (K := ℂ) D.suppIdeal.subschemeι)) 3 ≫
         rationalCohomologyMap
           (TopCat.ofHom (UnderlyingSpace.map (K := ℂ) D.suppIdeal.subschemeι)) 3).hom :=
-  MMP.Fold06.ThmMmpConductorThreefoldLocalOddForm.solution hsm hdim hWqp hSdim hSqp f hf x hx hiso D hD hsnc hfibre hample
+  MMP.ThreefoldLocalOddForm.solution hsm hdim hWqp hSdim hSqp f hf x hx hiso D hD hsnc hfibre hample
 
 end MMP.Fourfold

@@ -12,7 +12,7 @@ charts by a basis `b`, two fundamental classes are equal: by Poincaré duality i
 (`MMP.PoincareDuality.topHomologyFreeOnFundamentalClass_of_manifold`) the second
 is `r • μ`, and pairing with a relative cocycle of `(Y, Y - y)` which is `1` on an oriented chart
 simplex at `y` gives `r = 1`. This is the step "`(f^* μ_P)|_Ω = (μ_U × μ_F)|_Ω`" of
-`lem_ext_c19_orientation_class_cap_fundamental`.
+the proof that capping with the orientation class takes fundamental class to fundamental class.
 
 ## Main results
 

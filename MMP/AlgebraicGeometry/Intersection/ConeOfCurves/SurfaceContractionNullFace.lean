@@ -55,7 +55,7 @@ generic point. The entry `(Cᵢ · Cⱼ)` is the intersection number
 The source works over `ℂ`. The statement is made over any algebraically closed field of
 characteristic zero.
 
-The auxiliary lemmas live in the namespace `Proof_lem_mmp_surface_positive_base_null_face`,
+The auxiliary lemmas live in the namespace `SurfacePositiveBaseNullFace`,
 opened only for the main result. If `dim T = 2` the contraction is birational and the cone is
 spanned by its finitely many exceptional curves
 (`MMP.Mori.relativeClosedConeOfCurves_eq_hull_of_isBirationalMorphism`). If `dim T = 1`, `T` is
@@ -130,7 +130,7 @@ theorem IsContraction.isBirationalMorphism_of_topologicalKrullDim_eq {k : Type u
 
 end MMP.Fourfold
 
-namespace Proof_lem_mmp_surface_positive_base_null_face
+namespace SurfacePositiveBaseNullFace
 
 open TopologicalSpace Opposite
 
@@ -2781,11 +2781,11 @@ private theorem cone_and_posDef_of_dim_one
 
 end Cases
 
-end Proof_lem_mmp_surface_positive_base_null_face
+end SurfacePositiveBaseNullFace
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_surface_positive_base_null_face
+open SurfacePositiveBaseNullFace
 
 /-- **The finite relative cone and the null matrix of a surface contraction.** Let `f : S ⟶ T` be
 a projective contraction of normal projective varieties over an algebraically closed field `k`

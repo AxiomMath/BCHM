@@ -11,7 +11,7 @@ public import MMP.AlgebraicTopology.ThomClass.Basic
 Let `Y` be a real `n`-manifold: a Hausdorff, second countable space modelled on a Hausdorff real
 topological vector space `H` with a basis of `n` vectors. Then `H_i Y = 0` for `i > n`. This is
 the case `X = Y` of Poincaré–Alexander duality in the degrees above `n`
-(`thm_ext_c19_poincare_alexander_duality`: `H_i Y ≅ H^{n-i} Y = 0`), proved directly by the
+(`H_i Y ≅ H^{n-i} Y = 0`), proved directly by the
 local-to-global argument of Hatcher (Lemma 3.27) and the passage from local homology to
 Borel–Moore homology:
 
@@ -32,7 +32,7 @@ of connected open subsets is not needed.
 
 * `MMP.borelMooreHomology.isZero_of_dim_lt`: `H_i Y = 0` for `i > n`.
 
-The complex case (`lem_c19_manifold_homology_vanishing`) is
+The complex case (vanishing of the homology of a complex manifold) is
 `MMP.borelMooreHomology.isZero_of_complexManifold` in
 `MMP.AlgebraicTopology.FundamentalClass.ComplexOrientation`.
 

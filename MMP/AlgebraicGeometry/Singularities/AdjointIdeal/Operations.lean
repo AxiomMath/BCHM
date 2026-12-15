@@ -68,7 +68,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise
 
 universe u
 
-namespace Proof_lem_fourfold_adjoint_ideal_operations
+namespace AdjointIdealOperations
 
 open MMP.Mori MMP.Fourfold
 
@@ -1820,12 +1820,12 @@ private theorem adjointSet_eq_range_iff [IsAlgClosed k] [CharZero k] {Δ : Divis
 
 end Main
 
-end Proof_lem_fourfold_adjoint_ideal_operations
+end AdjointIdealOperations
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_adjoint_ideal_operations
+open AdjointIdealOperations
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

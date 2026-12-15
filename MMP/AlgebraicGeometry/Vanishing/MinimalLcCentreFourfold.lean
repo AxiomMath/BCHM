@@ -99,7 +99,7 @@ normality of `W`.
 
 section
 
-namespace Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold
+namespace MinimalLcCentreVanishing
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori (Divisor QDivisor DivisorOver)
@@ -1515,7 +1515,7 @@ private theorem solution : ∀ {X : Scheme.{0}}
   exact (cohomologyOverFieldLinearEquivOfIso (ι ≫ sX)
     (rightDerivedZeroPushforwardIso h M.divisorialSheaf) i).symm.injective.subsingleton
 
-end Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold
+end MinimalLcCentreVanishing
 
 end
 
@@ -1551,7 +1551,7 @@ public theorem isZero_Hgroup_lineBundle_of_minimal_lcCentre {X : Scheme.{0}}
         Nonempty (MMP.CartierDivisor.sheaf (m • N - A) ≅ (Scheme.Modules.pullback ι).obj
             E.divisorialSheaf)) :
     ∀ i : ℕ, 0 < i → Limits.IsZero (Hgroup W.ringCatSheaf ⊤ i (MMP.CartierDivisor.sheaf N)) :=
-      by revert X sX hdim K hK B hB W ι hW hmin N hgap; first | exact Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold.solution | exact Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold.solution _ | exact Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold.solution _ _ | exact Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold.solution _ _ _ | exact Proof_lem_mmp_lc_bpf_minimal_centre_vanishing_fourfold.solution _ _ _ _
+      by revert X sX hdim K hK B hB W ι hW hmin N hgap; first | exact MinimalLcCentreVanishing.solution | exact MinimalLcCentreVanishing.solution _ | exact MinimalLcCentreVanishing.solution _ _ | exact MinimalLcCentreVanishing.solution _ _ _ | exact MinimalLcCentreVanishing.solution _ _ _ _
 
 end MMP.Fourfold
 

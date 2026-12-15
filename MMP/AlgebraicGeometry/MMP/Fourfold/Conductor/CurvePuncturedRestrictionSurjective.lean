@@ -37,7 +37,7 @@ the connected curve `T°` by parallel transport of local systems.
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Opposite
 
-namespace MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSurjective
+namespace MMP.CurvePuncturedRestrictionSurjective
 
 open MMP.Fourfold MMP.Mori MMP.Analytic MMP.Analytic.ComplexPoints
 
@@ -1528,7 +1528,7 @@ private theorem exists_surjective_localSystemRestrictionFibre {Y Yt : Scheme.{0}
   exact exists_restrict_eq_of_slice hLS.isBiregular t hX f iT UX hUX hfsm sP hsP' hsnc' hstr hreg
     hsing hτ b xX hxT rfl (t.fiberι b') sXb H S xS hxS V rfl hVT f₀ s₀ hs₀ κ hκ hsurj O hO γ
 
-end MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSurjective
+end MMP.CurvePuncturedRestrictionSurjective
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -1564,9 +1564,9 @@ public theorem surjective_localSystemRestrictionFibre {Y Yt : Scheme.{0}}
     locallyPathConnectedSpace_analyticSpace _
   haveI := PathConnectedSpace.of_locallyPathConnectedSpace
     (X := analyticSpace (To.ι ≫ curveι T ≫ sY))
-  open MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSurjective in
+  open MMP.CurvePuncturedRestrictionSurjective in
   obtain ⟨t₀, ht₀⟩ := exists_surjective_localSystemRestrictionFibre hLS hTo
-  open MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSurjective in
+  open MMP.CurvePuncturedRestrictionSurjective in
   exact surjective_stalk_of_isLocalSystem hTo.isLocalSystem_resolution hTo.isLocalSystem
     (localSystemRestriction sY hLS.isBiregular To) t₀ t ht₀
 

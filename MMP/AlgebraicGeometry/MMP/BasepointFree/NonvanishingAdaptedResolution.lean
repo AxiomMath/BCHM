@@ -40,7 +40,7 @@ these give `r_0 ≥ mult_x M`.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.MmpFoundationKm3aNonvanishingAdaptedResolutionExistsWithSncContainmentProof
+namespace MMP.FourfoldProofs.NonvanishingAdaptedResolution
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -901,7 +901,7 @@ private theorem exists_isNonvanishingAdaptedResolution_of_multiplicityAt_gt
     rw [hF₀x] at this
     exact_mod_cast this
 
-end MMP.FourfoldProofs.MmpFoundationKm3aNonvanishingAdaptedResolutionExistsWithSncContainmentProof
+end MMP.FourfoldProofs.NonvanishingAdaptedResolution
 
 end
 
@@ -940,7 +940,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.MmpFoundationKm3aNonvanishingAdaptedResolutionExistsWithSncContainmentProof in
+open MMP.FourfoldProofs.NonvanishingAdaptedResolution in
 /-- **Adapted resolutions exist** (Kollár–Mori 3.5, Steps 2–4). Every smooth non-vanishing datum
 `(X, D, G, a)` of dimension `n ≥ 1` over an algebraically closed field of characteristic `0`
 whose `D` is not numerically trivial has an adapted resolution

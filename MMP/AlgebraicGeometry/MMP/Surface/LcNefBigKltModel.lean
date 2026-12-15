@@ -85,7 +85,7 @@ pull-back of its push-forward. The Picard number drops, so the program stops.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.MmpSurfaceProjectiveLcNefBigEpsilonModelProof
+namespace MMP.FourfoldProofs.SurfaceLcNefBigEpsilonModel
 
 /-- A nonnegative combination of relatively nef divisors on a `ℚ`-factorial variety is
 relatively nef. -/
@@ -476,7 +476,7 @@ private theorem eq_zero_of_transformDivisor_eq_zero_of_null {X V : Scheme.{0}} [
     (hnull : ∀ Γ : ProperCurve sX, Γ.IsContractedBy g →
       H.intersectionNumber ℂ sX Γ.ι Γ.dim_le hH = 0) : H = 0 := by
   have : CompactSpace X := QuasiCompact.compactSpace_of_compactSpace sX
-  have hHn := MMP.Fourfold.Oai4C1.isQCartier_neg hH
+  have hHn := MMP.Fourfold.TerminalChainComparison.isQCartier_neg hH
   have e : -H = (-1 : ℚ) • H := (neg_one_smul ℚ H).symm
   have hnull' : ∀ Γ : ProperCurve sX, Γ.IsContractedBy g →
       (-H).intersectionNumber ℂ sX Γ.ι Γ.dim_le hHn = 0 := fun Γ hΓ => by
@@ -527,7 +527,7 @@ private theorem isPullback_transformDivisor_of_null {X V : Scheme.{0}} [IsIntegr
   have hpush : RationalMap.transformDivisor g.toRationalMap G = DV :=
     MMP.Positivity.transformDivisor_of_isPullback hV (by rw [hgs]; exact hX) hg hDV hB hG
   have hGn : ((-1 : ℚ) • G).IsQCartier := (neg_one_smul ℚ G).symm ▸
-    MMP.Fourfold.Oai4C1.isQCartier_neg hGq
+    MMP.Fourfold.TerminalChainComparison.isQCartier_neg hGq
   have e : D - G = D + (-1 : ℚ) • G := by rw [neg_one_smul, sub_eq_add_neg]
   have hHq : (D - G).IsQCartier := e ▸ hD.add hGn
   have hzero : D - G = 0 := eq_zero_of_transformDivisor_eq_zero_of_null hX hV hgs hg hHq
@@ -535,7 +535,7 @@ private theorem isPullback_transformDivisor_of_null {X V : Scheme.{0}} [IsIntegr
       rw [MMP.Fourfold.intersectionNumber_congr sX Γ.ι Γ.dim_le hHq (hD.add hGn) e,
         QDivisor.intersectionNumber_add' ℂ sX Γ.ι Γ.dim_le _ _ hD hGn _,
         MMP.Fourfold.intersectionNumber_smul sX Γ.ι Γ.dim_le G hGq (-1) hGn, hnull Γ hΓ,
-        MMP.Fourfold.Oai4C1.intersectionNumber_isPullback_eq_zero g hgs hDV hG Γ hΓ]
+        MMP.Fourfold.TerminalChainComparison.intersectionNumber_isPullback_eq_zero g hgs hDV hG Γ hΓ]
       ring
   rw [sub_eq_zero] at hzero
   exact ⟨hB, hzero ▸ hG⟩
@@ -563,7 +563,7 @@ private theorem isRelativelyNef_of_isPullback {X V Z : Scheme.{0}} [IsIntegral X
     rw [hC' _ hgx, ← hCpt]
   have h1 := MMP.Fourfold.QDivisor.IsRelativelyNef.intersectionNumber_nonneg sX hnef
     (hP.isQCartier hDV) C hCc
-  rw [MMP.Fourfold.Oai4C1.intersectionNumber_isPullback_eq_mul g hgs hDV hP C C'
+  rw [MMP.Fourfold.TerminalChainComparison.intersectionNumber_isPullback_eq_mul g hgs hDV hP C C'
     hCpt.symm] at h1
   have hpos : (0 : ℚ) < residueFieldDegree g C.point := by
     have hcod : Order.coheight C'.point ≤ 1 := by
@@ -844,11 +844,11 @@ private theorem exists_isStage_of_not_isRelativelyNef {Z W Y : Scheme.{0}}
   have hBV1 : ∀ P, BV.coeff P ≤ 1 := transformDivisor_coeff_le hVn hYn hgb hS.coeff_le_one
   -- the composite `W ⟶ V`
   have hqVb : IsBirationalMorphism (q ≫ g) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hS.isBirationalMorphism hgb
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hS.isBirationalMorphism hgb
   have : IsDominant (q ≫ g) := hqVb.isDominant
   obtain ⟨hBq, hPq⟩ := hS.isPullback
   have hpullV : ∃ hB, (Divisor.toQDivisor KV + BV).IsPullback (q ≫ g) hB DW :=
-    MMP.Fourfold.Oai4C1.TwoEnds.qDivisor_isPullback_comp g q hPg hPq
+    MMP.Fourfold.TerminalChainComparison.TwoEnds.qDivisor_isPullback_comp g q hPg hPq
   have hρ : picardNumber sV + 1 = picardNumber sY :=
     picardNumber_add_one_eq_of_isContractionOfFace hkltη
       (DivisorWithCoeffs.isEffective_iff_nonneg.mpr (hBδ η hη0.le (by linarith))) hRext
@@ -1072,7 +1072,7 @@ private theorem exists_isStage_dltModification {X Z : Scheme.{0}} [IsIntegral X]
     exact hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor (p ≫ sX) hWn hdimW
   obtain ⟨KW, hKW, hpush⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hX hWn hp hK hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hX hWn hp hK hK₀
   obtain ⟨ω, hω0, hωK, hωKW⟩ :=
     MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq hX hWn hp hK hKW hpush
   -- crepancy: `p^*(K + B) = K_W + Δ`
@@ -1127,14 +1127,14 @@ private theorem exists_isStage_dltModification {X Z : Scheme.{0}} [IsIntegral X]
       isKltPair := hkltW
       isRelativelyNef := MMP.Fourfold.QDivisor.isRelativelyNef_of_intersectionNumber_nonneg
         (p ≫ sX) (hqW _) fun Γ hΓ =>
-          MMP.Fourfold.Oai4C1.intersectionNumber_isPullback_nonneg p rfl f hKBq hnef hpull Γ hΓ
+          MMP.Fourfold.TerminalChainComparison.intersectionNumber_isPullback_nonneg p rfl f hKBq hnef hpull Γ hΓ
       isRelativelyBig := isRelativelyBig_of_isPullback hX hWp inferInstance rfl hp hf hpull hbig
       isBirationalMorphism := isBirationalMorphism_of_isIso (𝟙 W)
       comp_eq_pf := Category.id_comp _
       isPullback := ⟨_, MMP.Mori.qDivisor_isPullback_id _
         (MMP.Fourfold.map_componentGenericPoint_notMem_supp_of_isQCartier (𝟙 W) (hqW _))⟩ }
 
-end MMP.FourfoldProofs.MmpSurfaceProjectiveLcNefBigEpsilonModelProof
+end MMP.FourfoldProofs.SurfaceLcNefBigEpsilonModel
 
 end
 
@@ -1221,14 +1221,14 @@ public theorem IsLcPair.exists_isKltPair_sub_smul_roundDown_of_isRelativelyNef_o
         (Divisor.toQDivisor K' + (B' - δ • Divisor.toQDivisor B'.roundDown)).IsRelativelyBig
           f' := by
   obtain ⟨W, _, _, _, p, sW, _, _, KW, BW, hpW, hpb, ⟨hp, hpD⟩, hS⟩ :=
-    MMP.FourfoldProofs.MmpSurfaceProjectiveLcNefBigEpsilonModelProof.exists_isStage_dltModification
+    MMP.FourfoldProofs.SurfaceLcNefBigEpsilonModel.exists_isStage_dltModification
       hf hlc hB hnef hbig
   obtain ⟨n, hn⟩ : ∃ n : ℕ, picardNumber sW = n :=
     ⟨(picardNumber sW).toNat,
       (ENat.coe_toNat (picardNumber_lt_top_of_isProjectiveVariety sW).ne).symm⟩
   obtain ⟨X', _, _, _, sX', _, _, K', B', f', hf', hQ, hlc', hB', ⟨q, hqb, hqf, hq, hqD⟩,
     hε⟩ :=
-    MMP.FourfoldProofs.MmpSurfaceProjectiveLcNefBigEpsilonModelProof.conclusion_of_isStage n hS hn
+    MMP.FourfoldProofs.SurfaceLcNefBigEpsilonModel.conclusion_of_isStage n hS hn
   have hWp : AlgebraicGeometry.IsProjectiveVariety ℂ (p ≫ sX) := by
     rw [hpW]
     infer_instance

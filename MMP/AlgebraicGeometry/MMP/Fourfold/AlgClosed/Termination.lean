@@ -33,7 +33,7 @@ choices. The boundary is a `ℚ`-divisor, so it is rational, and "fourfold" is
 
 section
 
-namespace Proof_thm_oai4_main
+namespace AlgClosedProgramTermination
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold
 
@@ -46,7 +46,7 @@ private theorem solution {k : Type} [Field k] [IsAlgClosed k] [CharZero k]
     Program.exists_complex_of_n_eq_top hdim P hP
   exact Program.n_ne_top hdim' P' hP'
 
-end Proof_thm_oai4_main
+end AlgClosedProgramTermination
 
 end
 
@@ -64,7 +64,7 @@ public theorem Program.n_ne_top_of_isAlgClosed {k : Type} [Field k] [IsAlgClosed
     {X : Scheme.{0}} {sX : X ⟶ Spec (.of k)} [IsIntegral X] [CompactSpace X]
     [IsLocallyNoetherian X] [IsNormal X] {K : Divisor X} {B : QDivisor X}
     (hdim : topologicalKrullDim X = 4) (P : Program sX K B) : P.n ≠ ⊤ :=
-      by revert k X sX K B hdim P; first | exact Proof_thm_oai4_main.solution | exact Proof_thm_oai4_main.solution _ | exact Proof_thm_oai4_main.solution _ _ | exact Proof_thm_oai4_main.solution _ _ _ | exact Proof_thm_oai4_main.solution _ _ _ _
+      by revert k X sX K B hdim P; first | exact AlgClosedProgramTermination.solution | exact AlgClosedProgramTermination.solution _ | exact AlgClosedProgramTermination.solution _ _ | exact AlgClosedProgramTermination.solution _ _ _ | exact AlgClosedProgramTermination.solution _ _ _ _
 
 end MMP.Fourfold
 

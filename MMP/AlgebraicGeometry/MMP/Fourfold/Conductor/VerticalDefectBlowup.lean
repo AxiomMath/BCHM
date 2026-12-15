@@ -145,7 +145,7 @@ closed `Q ⊆ Y`.
   the strict transform of `P`. The source instead adds `a [C]` on a chosen component containing
   a surface centre; the induced map on `D_v` is the same and no choice is made. Injectivity comes
   from the threefold blow-up kernels and the exceptional Gysin step.
-* The auxiliary results are in `Proof_thm_mmp_conductor_vertical_defect_blowup_transfer`.
+* The auxiliary results are in `VerticalDefectBlowupTransfer`.
 -/
 
 @[expose] public section
@@ -166,7 +166,7 @@ local notation:max "ratPush" f:max k:max =>
   Chow.rationalProperPushforward (Stacks.Chow.fieldChowSituation ℂ) _ _ ((k : ℕ) : ℤ) f
     (comp_over f (Spec (CommRingCat.of ℂ)))
 
-namespace Proof_thm_mmp_conductor_vertical_defect_blowup_transfer
+namespace VerticalDefectBlowupTransfer
 
 open MMP MMP.Fourfold MMP.Mori
 
@@ -5679,12 +5679,12 @@ private theorem exists_injective_verticalDefect_congr {W Z Y : Scheme.{0}}
 
 end Step
 
-end Proof_thm_mmp_conductor_vertical_defect_blowup_transfer
+end VerticalDefectBlowupTransfer
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_thm_mmp_conductor_vertical_defect_blowup_transfer
+open VerticalDefectBlowupTransfer
 
 /-- A morphism in the least class containing `𝟙 Z` and closed under `p ↦ blowUpToBase I ≫ p`
 (under any side conditions `A p I`, `B p I`) is proper, for `Z` locally Noetherian: blow-ups of

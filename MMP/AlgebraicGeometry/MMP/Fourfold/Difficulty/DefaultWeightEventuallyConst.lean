@@ -38,7 +38,7 @@ the result is stated for every natural number `N`.
 
 section
 
-namespace Proof_lem_oai4_difficulty_preparation
+namespace EchoWeightEventuallyConst
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Fourfold.StabilizedSmallKltTail
   MMP.Fourfold.StabilizedSmallKltTail.TerminalChain
@@ -145,7 +145,7 @@ private theorem solution :
     (isLabelCentre_of_isPrimeDivisorCentre C ((he m S.1 _).mpr rfl)),
     hn S m ((hi₀ S).trans (hx.trans (modelIndexSeq_fst_le C m)))⟩
 
-end Proof_lem_oai4_difficulty_preparation
+end EchoWeightEventuallyConst
 
 end
 
@@ -163,6 +163,6 @@ bridge. -/
 public theorem exists_isLabelDefault_const (N : ℕ) :
     ∃ i₀ : ℕ, ∀ S : C.Label, ∃ d : ℕ,
       ∀ x : C.ModelIndex, i₀ ≤ x.1 → C.IsLabelDefault N S x d :=
-  Proof_lem_oai4_difficulty_preparation.solution C N
+  EchoWeightEventuallyConst.solution C N
 
 end MMP.Fourfold.StabilizedSmallKltTail.TerminalChain

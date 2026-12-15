@@ -20,7 +20,7 @@ Then the relative Picard number `ρ(X/S) = dim N¹(X/S)` is finite.
 `ℝ`-Cartier divisors modulo numerical equivalence over `S`. A divisor that is numerically trivial
 on `X` is numerically trivial over `S`, so `N¹(X/S)` is a quotient of `N¹(X)`. `N¹(X)` is finite
 dimensional by `MMP.Fourfold.exists_finset_cartierDivisor_degree_eq_sum_and_finiteDimensional`
-(lem_mmp_projective_numerical_divisors_finite).
+(finite dimensionality of numerical divisor classes on a projective variety).
 
 ## References
 

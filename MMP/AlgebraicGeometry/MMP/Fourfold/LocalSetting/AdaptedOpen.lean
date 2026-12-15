@@ -33,7 +33,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MMP.Mori MMP.Analytic
   MMP.Analytic.ComplexPoints MMP.Fourfold
 
-namespace Proof_lem_oai4_c2_adapted_open_exists
+namespace AdaptedOpenExists
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -350,7 +350,7 @@ private theorem exists_isAdaptedOpen [IsIntegral Y] [IsLocallyNoetherian Y] [IsN
 
 end Existence
 
-end Proof_lem_oai4_c2_adapted_open_exists
+end AdaptedOpenExists
 
 end
 
@@ -368,7 +368,7 @@ public theorem exists_isAdaptedOpen_and_isAdaptedOpen_of_le
     (∃ To : (curveScheme T).Opens, IsAdaptedOpen sY π To) ∧
       ∀ To U : (curveScheme T).Opens, IsAdaptedOpen sY π To → U ≤ To → ConnectedSpace U →
         Dense (U : Set (curveScheme T)) → IsAdaptedOpen sY π U :=
-  ⟨Proof_lem_oai4_c2_adapted_open_exists.exists_isAdaptedOpen h,
-    fun _ _ => Proof_lem_oai4_c2_adapted_open_exists.isAdaptedOpen_of_le⟩
+  ⟨AdaptedOpenExists.exists_isAdaptedOpen h,
+    fun _ _ => AdaptedOpenExists.isAdaptedOpen_of_le⟩
 
 end MMP.Fourfold.IsLocalSetting

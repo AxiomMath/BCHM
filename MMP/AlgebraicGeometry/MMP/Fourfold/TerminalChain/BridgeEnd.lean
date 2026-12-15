@@ -58,7 +58,7 @@ birational map `ψ : Y_i ⤏ V_m`, and suppose that `K_{V_m} + Θ_m` is nef over
 * The general lemmas on curves, prime divisors, negativity, common models and finite programs
   that these proofs share with the decrease and terminal results are in
   `MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas`, in the namespace
-  `MMP.Fourfold.Oai4C1`.
+  `MMP.Fourfold.TerminalChainComparison`.
 
 ## References
 
@@ -71,7 +71,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Fourfold.StabilizedSmallKltTail
 
-open MMP.Mori MMP.Fourfold.Oai4C1
+open MMP.Mori MMP.Fourfold.TerminalChainComparison
 
 /-! ### The end morphism -/
 
@@ -133,7 +133,7 @@ universe u
 
 namespace TwoEnds
 
-open MMP.Fourfold.Oai4C1.TwoEnds
+open MMP.Fourfold.TerminalChainComparison.TwoEnds
 
 /-- One half of the comparison: `q₂^* D₂ ≤ q₁^* D₁`. -/
 private theorem le_of_isPullback (k : Type u) [Field k] {Z V₁ V₂ W : Scheme.{u}}
@@ -225,7 +225,7 @@ universe u
 
 namespace TwoEnds
 
-open MMP.Fourfold.Oai4C1.TwoEnds
+open MMP.Fourfold.TerminalChainComparison.TwoEnds
 
 /-! ### Curves contracted by one end are contracted by the other -/
 
@@ -490,7 +490,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
 namespace ProgramComparison
 
-open MMP.Fourfold.Oai4C1.ProgramComparison
+open MMP.Fourfold.TerminalChainComparison.ProgramComparison
 
 /-- **Finite programs: effective comparison**, for morphisms `q_k : W ⟶ V_k` given for
 `k ≤ m`. -/
@@ -551,7 +551,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
 namespace BridgeComparison
 
-open MMP.Fourfold.Oai4C1.BridgeComparison
+open MMP.Fourfold.TerminalChainComparison.BridgeComparison
 
 section DecreasedBoundary
 
@@ -1814,8 +1814,8 @@ public theorem IsDecreasedBoundary.isSmallMorphism_of_isRelativelyNef
 
 section EndJunction
 
-open MMP.Fourfold.Oai4C1.CommonModel MMP.Fourfold.Oai4C1.Main
-open MMP.Fourfold.Oai4C1.BridgeComparison
+open MMP.Fourfold.TerminalChainComparison.CommonModel MMP.Fourfold.TerminalChainComparison.Main
+open MMP.Fourfold.TerminalChainComparison.BridgeComparison
 
 universe u
 

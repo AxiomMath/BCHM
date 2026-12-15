@@ -82,7 +82,7 @@ section
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace Pointwise Topology MMP.Mori MMP.Fourfold
 
-namespace Proof_thm_mmp_projective_fourfold_lc_cone
+namespace LcFourfoldCone
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1160,7 +1160,7 @@ private theorem solution :
     obtain ⟨-, v, -, hRv⟩ := (hRw i).1
     exact hno (Rs i) ⟨hD, (hRw i).1, neg_of_mem_ray ℓ hRv (hRw i).2 hi⟩
 
-end Proof_thm_mmp_projective_fourfold_lc_cone
+end LcFourfoldCone
 
 end
 
@@ -1226,7 +1226,7 @@ public theorem exists_relativeClosedConeOfCurves_eq_add_hull_of_isLogCanonicalPa
       (¬ QDivisor.IsRelativelyNef sX h (Divisor.toQDivisor K + B) →
         ∃ R : Set (RelativeNumericalCurveClasses sX h),
           IsNegativeRelativeExtremalRayOf sX h (Divisor.toQDivisor K + B) R) :=
-            by revert X S sX sS hX hS h hh hdim K hK B hB; first | exact Proof_thm_mmp_projective_fourfold_lc_cone.solution | exact Proof_thm_mmp_projective_fourfold_lc_cone.solution _ | exact Proof_thm_mmp_projective_fourfold_lc_cone.solution _ _ | exact Proof_thm_mmp_projective_fourfold_lc_cone.solution _ _ _ | exact Proof_thm_mmp_projective_fourfold_lc_cone.solution _ _ _ _
+            by revert X S sX sS hX hS h hh hdim K hK B hB; first | exact LcFourfoldCone.solution | exact LcFourfoldCone.solution _ | exact LcFourfoldCone.solution _ _ | exact LcFourfoldCone.solution _ _ _ | exact LcFourfoldCone.solution _ _ _ _
 
 end MMP.Fourfold
 

@@ -18,7 +18,7 @@ every finite `(m + 1)`-chain `c` whose boundary is off `K_j` agrees modulo bound
 off `K_j` with a chain `e` whose boundary is off `K_{j+1}`. The vanishing `RelVanishingBM m K_j`
 is the case `e = 0`.
 
-This is a step of the proof of `lem_ext_c19_borel_moore_independent`:
+This is a step of the proof that Borel–Moore homology does not depend on the embedding:
 the convex case of Poincaré duality needs `H_q ℝⁿ = 0` for `q < n`
 (`PoincareDuality/EmbeddingIndependence/Euclidean.lean`).
 

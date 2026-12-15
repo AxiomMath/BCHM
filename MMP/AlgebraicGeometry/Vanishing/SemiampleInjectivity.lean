@@ -83,7 +83,7 @@ is Cartier.
 * [F. Ambro, *Quasi-log varieties*][Ambro2003]
 -/
 
-namespace MMP.FourfoldProofs.MmpLcBpfSemiampleInjectivityProof
+namespace MMP.FourfoldProofs.SemiampleInjectivity
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -2281,7 +2281,7 @@ private theorem exists_resolution_data {V : Scheme.{0}}
     obtain ⟨P', hFP', -⟩ := hnexc F hFne
     rw [hEcoeff, hFP', max_eq_right (by linarith [hB0 P']), Int.ceil_zero]
 
-end MMP.FourfoldProofs.MmpLcBpfSemiampleInjectivityProof
+end MMP.FourfoldProofs.SemiampleInjectivity
 
 end
 
@@ -2330,7 +2330,7 @@ open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.MmpLcBpfSemiampleInjectivityProof in
+open MMP.FourfoldProofs.SemiampleInjectivity in
 /-- **Injectivity with a semiample adjoint difference** (Ambro, Fujino). Let `V` be a smooth
 projective complex variety with canonical
 divisor `K`, and `B` a `ℚ`-divisor with simple normal crossing support and coefficients in

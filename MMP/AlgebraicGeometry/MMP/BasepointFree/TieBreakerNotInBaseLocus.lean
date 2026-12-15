@@ -32,7 +32,7 @@ its restriction to `F` is then zero, a contradiction.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3aBpfDivisorNotInBaseLocusProof
+namespace MMP.FourfoldProofs.BasepointFreeTieBreakerNotInBaseLocus
 
 /-- **Restriction to a prime divisor kills the sections vanishing along it.** On a smooth variety
 `Y`, a global section of `𝒪_Y(N + F)` that is a section of `𝒪_Y(N)` restricts to zero in
@@ -161,11 +161,11 @@ private theorem isDivisorialSection_sub_single_of_mem_baseLocus {k : Type} [Fiel
       sub_zero]
     exact τ.2 R hR
 
-end MMP.FourfoldProofs.Km3aBpfDivisorNotInBaseLocusProof
+end MMP.FourfoldProofs.BasepointFreeTieBreakerNotInBaseLocus
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3aBpfDivisorNotInBaseLocusProof in
+open MMP.FourfoldProofs.BasepointFreeTieBreakerNotInBaseLocus in
 /-- **The image of the tie-breaking divisor is not in the base locus** (Kollár–Mori 3.2, Step 5).
 Let `(f; F_•; a_•; p_•; r_•)` be an `m`-adapted resolution of a basepoint-free datum
 `(X, Δ, D, a)` with a tie-breaker `(j', c)`. Then there is an integer `b₂` such that for every

@@ -71,7 +71,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_mmp_conductor_generic_curve_snc_data
+namespace GenericCurveRelativeSNCData
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1435,7 +1435,7 @@ private theorem exists_relativeSNC_resolution_of_principalization
   rw [hrange] at key
   exact ⟨key.1, key.2.2.1, key.2.2.2.2.2.2⟩
 
-end Proof_lem_mmp_conductor_generic_curve_snc_data
+end GenericCurveRelativeSNCData
 
 end
 
@@ -1481,6 +1481,6 @@ public theorem IsLocalSetting.exists_relativeSNC_resolution
           IsProper ((Scheme.IdealSheafData.vanishingIdeal
             ⟨f ⁻¹' (TX : Set (X : Scheme.{0})),
               TX.isClosed.preimage f.continuous⟩).subschemeι ≫ f ≫ t) :=
-  Proof_lem_mmp_conductor_generic_curve_snc_data.exists_relativeSNC_resolution_of_principalization h
+  GenericCurveRelativeSNCData.exists_relativeSNC_resolution_of_principalization h
 
 end MMP.Fourfold

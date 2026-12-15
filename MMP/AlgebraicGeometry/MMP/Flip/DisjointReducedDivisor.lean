@@ -523,7 +523,7 @@ private theorem intersectionNumber_neg_of_isFlipOf [QuasiCompact sX] (C : Proper
     (hC : C.IsContractedBy f) : L.intersectionNumber k sX C.ι C.dim_le hflip.isQCartier < 0 := by
   have hLn : (-L).IsQCartier := by
     simpa using MMP.Flips.QDivisor.IsQCartier.qsmul hflip.isQCartier (-1)
-  have := Oai4C1.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple _ hLn
+  have := TerminalChainComparison.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple _ hLn
     hflip.hasRelativelyAmpleMultiple C hC
   rw [QDivisor.intersectionNumber_neg k sX C.ι C.dim_le hflip.isQCartier hLn] at this
   linarith
@@ -604,7 +604,7 @@ private theorem exists_isQCartier_flipTransform_intersectionNumber_neg [QuasiCom
       ((QDivisor.isPullback_pullback hM hfpM).isQCartier hM) C,
     intersectionNumber_pullback_eq_zero_of_isContractedBy hsp.isNormalVariety_source.1 hZn.1
       hsp.comp_eq hM hfpM C hC]
-  have := Oai4C1.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple _ hL'
+  have := TerminalChainComparison.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple _ hL'
     hflip.hasRelativelyAmpleMultiple_flip C hC
   nlinarith
 

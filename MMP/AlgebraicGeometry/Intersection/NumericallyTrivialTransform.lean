@@ -43,7 +43,7 @@ import StacksFrontier.AlgebraicGeometry.Curves.ModelNormalization
 
 `q^*` is `QDivisor.IsPullback`, unique on `ℚ`-Cartier divisors, and `q_*`, `ψ_*` are the
 birational transforms `RationalMap.transformDivisor`. The auxiliary lemmas of each proof live in
-the namespace `Proof_<tag>` named after its label.
+the namespace of its own, named after the result.
 
 ## References
 
@@ -58,7 +58,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_oai4_c3_ample_model_adjoint_pullback
+namespace AmpleModelAdjointPullback
 
 open MMP.Mori MMP.Fourfold
 
@@ -88,11 +88,11 @@ private theorem QDivisor.isQCartier_and_isPullback_of_zsmul {X Y : Scheme.{0}}
     exact (mul_left_cancel₀ (by exact_mod_cast hn') this).symm
   exact this ▸ hG
 
-end Proof_lem_oai4_c3_ample_model_adjoint_pullback
+end AmpleModelAdjointPullback
 
 namespace MMP.Fourfold
 
-open Proof_lem_oai4_c3_ample_model_adjoint_pullback
+open AmpleModelAdjointPullback
 
 open MMP.Mori
 
@@ -138,7 +138,7 @@ public theorem IsAmpleModelDatum.isPullback_logCanonicalDivisor
 
 end MMP.Fourfold
 
-namespace Proof_lem_fa18_numerically_trivial_transform
+namespace TransformNumericallyTrivial
 
 open MMP.Mori MMP.Flips
 
@@ -1192,11 +1192,11 @@ private theorem sum_smul_toRDivisor_eq_zero {Y' V : Scheme.{u}} (sY' : Y' ⟶ Sp
 
 end Negativity
 
-end Proof_lem_fa18_numerically_trivial_transform
+end TransformNumericallyTrivial
 
 namespace MMP.Flips
 
-open Proof_lem_fa18_numerically_trivial_transform
+open TransformNumericallyTrivial
 
 open MMP.Mori
 

@@ -860,7 +860,7 @@ end Centre
 
 /-! ### The coefficient comparison -/
 
-open MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing in
+open MMP.StratumDiscrepancyNondecreasing in
 /-- **Matched points carry the same coefficient of the differents.** In the situation of
 `exists_primeDivisor_coeff_eq_residue_of_isCrepantBirationalMap`, if `ord_Q ∘ σ_T = ord_{Q'}`
 then `B_T(Q) = B_{T'}(Q')`. On a common log resolution `p : W ⟶ X_i`, `q : W ⟶ X_j` of `σ`, the

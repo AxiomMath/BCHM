@@ -64,7 +64,7 @@ open CategoryTheory AlgebraicGeometry
 open MMP.Mori hiding IsProjectiveVariety
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.Km2cKvResolutionTwistedVanishingProof
+namespace MMP.FourfoldProofs.ResolutionTwistedVanishing
 
 /-- An ample invertible sheaf has nonnegative degree along every proper curve mapping to `T`. -/
 private theorem degreeOn_nonneg_of_isAmple {k : Type} [Field k] {C T : Scheme.{0}}
@@ -166,7 +166,7 @@ private theorem subsingleton_divisorialSheaf_neg_iff {k : Type} [Field k] {X : S
   exact ((derivedGlobalSectionsOver f ⋙ DerivedCategory.homologyFunctor (ModuleCat k) i).mapIso
     ((DerivedCategory.singleFunctor X.Modules 0).mapIso e)).toLinearEquiv.toEquiv.subsingleton_congr
 
-end MMP.FourfoldProofs.Km2cKvResolutionTwistedVanishingProof
+end MMP.FourfoldProofs.ResolutionTwistedVanishing
 
 end
 
@@ -176,7 +176,7 @@ public section
 
 open CategoryTheory AlgebraicGeometry
 open scoped Stacks.SmallDerivedModel
-open MMP.FourfoldProofs.Km2cKvResolutionTwistedVanishingProof
+open MMP.FourfoldProofs.ResolutionTwistedVanishing
 
 namespace MMP.Mori
 

@@ -39,7 +39,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace TensorProduct Pointwise MMP.Mori
   MMP.Positivity
 
-namespace MMP.FourfoldProofs.Km3bConeTheoremRationalCurvesProof
+namespace MMP.FourfoldProofs.ConeTheoremRationalCurves
 
 /-- The curve form of a nef `ℚ`-Cartier `ℚ`-divisor is nonnegative on `NE̅(X)`. -/
 private theorem curveForm_nonneg_of_isNef {k : Type} [Field k] {X : Scheme.{0}}
@@ -150,7 +150,7 @@ theorem isNegativeExtremalRayOf_image_of_mem_negativeRationalRays {k : Type} [Fi
     rw [← hψK, map_smul, smul_eq_mul]
     exact mul_neg_of_pos_of_neg hc0 hξ
 
-end MMP.FourfoldProofs.Km3bConeTheoremRationalCurvesProof
+end MMP.FourfoldProofs.ConeTheoremRationalCurves
 
 end
 
@@ -160,7 +160,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bConeTheoremRationalCurvesProof MMP.Positivity TensorProduct in
+open MMP.FourfoldProofs.ConeTheoremRationalCurves MMP.Positivity TensorProduct in
 /-- **Cone theorem** (Kollár–Mori 3.7(1)). Let `X` be a projective variety over an algebraically
 closed field `k` of characteristic zero, and `(X, Δ)` a klt pair of dimension `n` with canonical
 divisor `K` and `Δ` effective. Then there is a countable set `S` of curves on `X`, each a rational

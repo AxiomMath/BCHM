@@ -32,7 +32,7 @@ on `F` kills `Hⁱ(F, 𝒪_F(P_F + ⌈A'|_F⌉))` for `i > 0`. So the Euler char
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bStripRestrictedEulerEqualsH0Proof
+namespace MMP.FourfoldProofs.StripEulerCharacteristicEqH0
 
 section Restricts
 
@@ -400,7 +400,7 @@ private theorem eulerPolynomial_pair_eq_finrank {k : Type} [Field k] {Z : Scheme
     finsum_eq_single _ 0 (fun j hj => by rw [hvan j hj]; simp), pow_zero, one_mul,
     (cohomologyOverFieldIso k sZ e 0).toLinearEquiv.finrank_eq]
 
-end MMP.FourfoldProofs.Km3bStripRestrictedEulerEqualsH0Proof
+end MMP.FourfoldProofs.StripEulerCharacteristicEqH0
 
 end
 
@@ -453,7 +453,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bStripRestrictedEulerEqualsH0Proof in
+open MMP.FourfoldProofs.StripEulerCharacteristicEqH0 in
 /-- **In the strip, the restricted Euler characteristic is `h⁰`** (Kollár–Mori 3.4, Step 9).
 Let `(X, Δ, a, H)` be a rationality datum with nef threshold `r` of `H` with respect to
 `K_X + Δ`, `p, q > 0` integers with `0 < aq - rp`, `(j₀, c)` a tie-breaker of a `(p, q)`-adapted

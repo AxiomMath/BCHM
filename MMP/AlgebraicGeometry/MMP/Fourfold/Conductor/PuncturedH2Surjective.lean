@@ -42,7 +42,7 @@ open CategoryTheory AlgebraicGeometry MMP MMP.Analytic MMP.Analytic.ComplexPoint
   MMP.Fourfold MMP.Mori
 open scoped MMP.SubschemeOver
 
-namespace MMP.Fold06.ThmMmpConductorThreefoldPuncturedH2Surjective
+namespace MMP.ThreefoldPuncturedH2Surjective
 
 /-! ### Extending classes across a closed set -/
 
@@ -1273,7 +1273,7 @@ private theorem lift_of_lift_id {S W₀ : Scheme.{0}}
 
 end Stalk
 
-end MMP.Fold06.ThmMmpConductorThreefoldPuncturedH2Surjective
+end MMP.ThreefoldPuncturedH2Surjective
 
 open CategoryTheory AlgebraicGeometry MMP.Analytic MMP.Analytic.ComplexPoints
 
@@ -1281,7 +1281,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP.Fold06.ThmMmpConductorThreefoldPuncturedH2Surjective in
+open MMP.ThreefoldPuncturedH2Surjective in
 /-- **Degree-two punctured restriction at an isolated threefold singularity.** Let `S` be a
 normal quasi-projective complex threefold, `x` a `ℂ`-point of `S` with an open neighbourhood `U`
 such that `V = U ∖ {x}` is smooth, and `f₀ : W₀ ⟶ S` a projective resolution which is an

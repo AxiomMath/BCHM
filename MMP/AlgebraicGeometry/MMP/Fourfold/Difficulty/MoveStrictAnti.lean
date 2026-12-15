@@ -57,7 +57,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_prop_oai4_difficulty_iii
+namespace MoveDifficultyStrictAnti
 
 open MMP.Mori MMP.Fourfold StabilizedSmallKltTail
 
@@ -544,7 +544,7 @@ private theorem difficulty_lt_of_flipMove :
 
 end StrictDecrease
 
-end Proof_prop_oai4_difficulty_iii
+end MoveDifficultyStrictAnti
 
 end
 
@@ -593,7 +593,7 @@ public theorem difficulty_lt_of_valuationWeight_lt :
         ∀ w w' : ℕ, Q.chain.IsValuationWeight Q.scale μ.source.1 v w →
           Q.chain.IsValuationWeight Q.scale μ.target.1 v' w' → w' < w →
           ∀ D D' : ℤ, Q.IsDifficulty μ.source D → Q.IsDifficulty μ.target D' → D' < D) :=
-  open Proof_prop_oai4_difficulty_iii in
+  open MoveDifficultyStrictAnti in
   ⟨difficulty_lt_of_coefficientMove_of_pos Q, difficulty_lt_of_coefficientMove_of_eq_zero Q,
     difficulty_lt_of_flipMove Q⟩
 

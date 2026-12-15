@@ -13,7 +13,7 @@ public import MMP.AlgebraicGeometry.Analytic.ComplexPoints.UnderlyingSpaceProper
 * `MMP.pushforward_productClass`: for proper morphisms `f : V → X`, `g : W → Y`
   over `ℂ` and a morphism `F : V × W → X × Y` over `f` and `g`,
   `F_*(a × b) = f_* a × g_* b`, the exterior products being read on `(V × W)(ℂ)` and
-  `(X × Y)(ℂ)` (`lem_ext_c19_exterior_product_natural`).
+  `(X × Y)(ℂ)` (naturality of the exterior product).
 -/
 
 @[expose] public noncomputable section

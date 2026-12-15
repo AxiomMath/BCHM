@@ -59,7 +59,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 open MMP.Fourfold MMP.Mori MMP.Analytic MMP.Analytic.ComplexPoints MMP.Resolution
 
-namespace Proof_thm_mmp_curvels_generic_local_systems
+namespace GenericLocalSystemsAlongCurve
 
 section SheafLemmas
 
@@ -1374,7 +1374,7 @@ private theorem regular_clause {Y Yt : Scheme.{0}} [IsIntegral Y]
     ((pullbackCompIso g (i ≫ eM)).app _ ≪≫ eqToIso (by rw [hfac]) ≪≫
       (pullbackCompIso e (curveOpenInclusion sY U)).symm.app _)
 
-end Proof_thm_mmp_curvels_generic_local_systems
+end GenericLocalSystemsAlongCurve
 
 end
 
@@ -1417,11 +1417,11 @@ public theorem IsLocalSetting.exists_isLocalSystem_higherDirectImage {Y Yt : Sch
         IsLocalSystem ((TopCat.Sheaf.pullback (ModuleCat.{0} ℚ) (curveOpenInclusion sY U)).obj
           (regularHigherDirectImage sY q)) := by
   obtain ⟨X, hX⟩ := h.exists_generic_trivializations
-  have hX' : Proof_thm_mmp_curvels_generic_local_systems.GenericTrivializationData
+  have hX' : GenericLocalSystemsAlongCurve.GenericTrivializationData
       (sY := sY) (π := π) (T := T) X := hX
   obtain ⟨B, sB, t, ht, β, -, -, ⟨hne, hsm, -⟩, -⟩ := hX
   exact ⟨curveι T ⁻¹ᵁ X, hne, hsm, fun U hU q ↦
-    ⟨Proof_thm_mmp_curvels_generic_local_systems.resolution_clause h X hX' U hU q,
-      Proof_thm_mmp_curvels_generic_local_systems.regular_clause h X hX' U hU q⟩⟩
+    ⟨GenericLocalSystemsAlongCurve.resolution_clause h X hX' U hU q,
+      GenericLocalSystemsAlongCurve.regular_clause h X hX' U hU q⟩⟩
 
 end MMP.Fourfold

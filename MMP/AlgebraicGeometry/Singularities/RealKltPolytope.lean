@@ -133,7 +133,7 @@ subspace through `Δ`, whose rational vertices give klt pairs.
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result. Openness is proved on a log resolution of the support of `∑ pᵢ`
 (`MMP.Mori.exists_isLogResolution`): the log discrepancies of the components of its snc divisor,
 and of the blow-ups of their pairwise intersections, are affine functions of the coefficient
@@ -156,7 +156,7 @@ open CategoryTheory AlgebraicGeometry Filter Topology
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_fourfold_real_klt_terminal_open
+namespace RealKltTerminalOpen
 
 open MMP.Mori MMP.Fourfold
 
@@ -846,12 +846,12 @@ theorem _root_.MMP.Fourfold.exists_resolution_data [IsAlgClosed k] [CharZero k]
 
 end Resolution
 
-end Proof_lem_fourfold_real_klt_terminal_open
+end RealKltTerminalOpen
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_real_klt_terminal_open
+open RealKltTerminalOpen
 
 /-- **Klt and terminal real boundaries on a fixed support are relatively open.** Let `X` be a
 normal `ℚ`-factorial quasi-projective variety over an algebraically closed field `k` of
@@ -968,7 +968,7 @@ public theorem eventually_isRealKltPair_and_isRealTerminalPair {k : Type u} [Fie
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_klt_rational_polytope
+namespace RealKltRationalPolytope
 
 open Set MMP.Fourfold MMP.Mori
 
@@ -1138,12 +1138,12 @@ theorem _root_.MMP.Fourfold.eq_sum_single_coeff {R : Type*} [AddCommMonoid R] {Y
     (fun _ _ => Finsupp.single_zero _), Finset.sum_image fun i _ j _ h => hp h]
   rfl
 
-end Proof_lem_fourfold_real_klt_rational_polytope
+end RealKltRationalPolytope
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_real_klt_rational_polytope
+open RealKltRationalPolytope
 
 /-- **A rational klt polytope through a real klt boundary.** Let `Y` be a normal `ℚ`-factorial
 projective variety over an algebraically closed field of characteristic zero, `Δ` an effective

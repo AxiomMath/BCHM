@@ -41,7 +41,7 @@ codimension one, such that `D' + E_μ` has simple normal crossing support for a 
 ## Implementation notes
 
 The auxiliary lemmas live in the namespace
-`Proof_thm_mmp_lazarsfeld_embedded_resolution_dictionary`, named after the label and
+`EmbeddedResolutionDictionary`, named after the result and
 opened only for the main result.
 
 Chow's lemma gives a proper morphism `r : X₁ ⟶ X` from a variety quasi-projective over `k` which
@@ -70,7 +70,7 @@ which is the generality of Hironaka's theorem. The resolution `X'` lives in the 
 
 universe u
 
-namespace Proof_thm_mmp_lazarsfeld_embedded_resolution_dictionary
+namespace EmbeddedResolutionDictionary
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori MMP.Intersection
 
@@ -935,12 +935,12 @@ private theorem isEmbeddedResolution_of_subset_isSNCSubset {k : Type u} [Field k
     isSNCDivisor_reducedDivisorOf_of_isSNC hsnc
       (support_add_sum_filter_subset hD' hwD' fun y hy => hs ▸ hDS hy)⟩
 
-end Proof_thm_mmp_lazarsfeld_embedded_resolution_dictionary
+end EmbeddedResolutionDictionary
 
 namespace MMP.Intersection
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori MMP.Intersection
-open Proof_thm_mmp_lazarsfeld_embedded_resolution_dictionary
+open EmbeddedResolutionDictionary
 
 /-- **Hironaka's embedded resolution** (Lazarsfeld Thm. 4.1.3): an effective Cartier divisor `D`
 on a variety `X` over a field of characteristic zero has an embedded resolution

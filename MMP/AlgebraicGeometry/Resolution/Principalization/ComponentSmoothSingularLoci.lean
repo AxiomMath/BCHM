@@ -46,7 +46,7 @@ and `g` its `toBase`. `C_j ∩ Ex_tot(Π_j)` is the preimage of `(𝐁.truncate 
 under the closed immersion `(𝐁.truncate j).restrictHom C : C_j → P_j`. Each statement asserts
 that `(P, I, ∅)` lies in `MMP.Resolution.triples`, the domain of
 `MMP.Resolution.canonicalPrincipalization`. The auxiliary lemmas of each proof live in the
-namespace `Proof_<tag>` named after its label.
+namespace of its own, named after the result.
 
 ## References
 
@@ -61,7 +61,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_kr3f_strong_resolution_iso_over_smooth_locus
+namespace IsoOverSmoothLocus
 
 open MMP.Resolution
 
@@ -97,11 +97,11 @@ private theorem isIso_toBase_restrict_of_centersLieOver {X X₀ : Scheme.{u}}
     rw [morphismRestrict_comp]
     exact IsIso.comp_isIso' (ih (blowUpToBase Z ≫ f) V hB.2) h
 
-end Proof_lem_kr3f_strong_resolution_iso_over_smooth_locus
+end IsoOverSmoothLocus
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3f_strong_resolution_iso_over_smooth_locus
+open IsoOverSmoothLocus
 
 /-- **Kollár, p. 139.** Let `P` be a smooth equidimensional scheme of finite type over a field
 `k` of characteristic `0`, and `X = I.subscheme ⊆ P` a closed subscheme all of whose
@@ -139,7 +139,7 @@ public theorem exists_isIso_morphismRestrict_toBase_restrict_canonicalPrincipali
 
 end MMP.Resolution
 
-namespace Proof_lem_kr3f_smooth_locus_off_exceptional
+namespace SmoothLocusOffExceptional
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Resolution
 
@@ -155,11 +155,11 @@ private theorem image_totalExceptionalSet_subset_of_centersLieOver :
     · exact hZ ⟨_, hz, rfl⟩
     · exact image_totalExceptionalSet_subset_of_centersLieOver B _ S hB ⟨z, hz, rfl⟩
 
-end Proof_lem_kr3f_smooth_locus_off_exceptional
+end SmoothLocusOffExceptional
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3f_smooth_locus_off_exceptional
+open SmoothLocusOffExceptional
 
 /-- **Kollár, p. 140.** Let `P` be a smooth equidimensional scheme of finite type over a field
 `k` of characteristic `0`, and `X = I.subscheme ⊆ P` a closed subscheme all of whose
@@ -202,7 +202,7 @@ public theorem exists_disjoint_preimage_totalExceptionalSet_truncate_canonicalPr
 
 end MMP.Resolution
 
-namespace Proof_lem_kr3f_sing_preimage_snc
+namespace SingularPreimageSnc
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Resolution
   MMP.Resolution.ClosedBlowupSequence
@@ -518,11 +518,11 @@ private theorem isSNCClosedSubset_restrictHom_preimage_of_eq_connectedComponentI
       (isClosed_totalExceptionalSet _)
       (eq_iUnion_support_componentsFamily (isClosed_totalExceptionalSet _)) ι hKsnc hcomp _
 
-end Proof_lem_kr3f_sing_preimage_snc
+end SingularPreimageSnc
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3f_sing_preimage_snc
+open SingularPreimageSnc
 open ClosedBlowupSequence
 
 /-- **Kollár, p. 140.** Let `P` be a smooth equidimensional scheme of finite type over a field
@@ -597,7 +597,7 @@ public theorem isSNCClosedSubset_restrictHom_preimage_totalExceptionalSet_canoni
 
 end MMP.Resolution
 
-namespace Proof_lem_kr3f_strong_resolution_sing_preimage
+namespace SingularLocusPreimage
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Resolution
 
@@ -829,11 +829,11 @@ private theorem mem_triples_of_two_le_closedsCodimension {k : Type u} [Field k] 
   rw [hst] at htop
   exact bot_ne_top htop
 
-end Proof_lem_kr3f_strong_resolution_sing_preimage
+end SingularLocusPreimage
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3f_sing_preimage_snc Proof_lem_kr3f_strong_resolution_sing_preimage
+open SingularPreimageSnc SingularLocusPreimage
 
 /-- **Kollár, p. 140.** Let `P` be a smooth equidimensional scheme of finite type over a field
 `k` of characteristic `0`, and `X = I.subscheme ⊆ P` a reduced closed subscheme all of whose

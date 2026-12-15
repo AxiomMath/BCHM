@@ -65,7 +65,7 @@ open AlgebraicGeometry CategoryTheory CategoryTheory.Limits TopologicalSpace MMP
 open MMP.Fourfold MMP.Mori MMP.Analytic MMP.Analytic.ComplexPoints
 open scoped MMP.SubschemeOver
 
-namespace Proof_thm_mmp_conductor_generic_defect_injective
+namespace GenericDefectInjective
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -343,7 +343,7 @@ private theorem finrank_algebraicDefect_le
         rw [hfin]
         exact finsum_congr hrank
 
-end Proof_thm_mmp_conductor_generic_defect_injective
+end GenericDefectInjective
 
 end
 
@@ -391,7 +391,7 @@ public theorem IsCurvePointExceptionalModel.mem_orientedSurfaceClasses_and_finra
         topologicalKrullDim (T : Set Y) = 1}, (curveScheme T.1).Opens,
       (∀ T, IsAdaptedOpen sY r (To T)) →
       Module.finrank ℚ (AlgebraicDefect F) ≤ ∑ᶠ T, curveLocalSystemRank sY (To T) := by
-  open Proof_thm_mmp_conductor_generic_defect_injective in
+  open GenericDefectInjective in
   exact ⟨hr.mem_orientedSurfaceClasses_of_fibre_vanishing, finrank_algebraicDefect_le hr⟩
 
 end MMP.Fourfold

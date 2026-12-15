@@ -447,7 +447,7 @@ variable {k : Type u} [Field k] {X : Scheme.{u}} (sX : X ⟶ Spec (.of k)) [IsIn
   [IsLocallyNoetherian X] [IsNormal X] [CompactSpace X] [LocallyOfFiniteType sX]
 
 /-- Let `X₀` be a normal `ℚ`-factorial threefold (every Weil divisor has a positive multiple which
-is Cartier, as in `def_mmp_q_factorial`) with canonical divisor `K₀`, and `B₀` an effective
+is Cartier, as in `MMP.Fourfold.IsQFactorial`) with canonical divisor `K₀`, and `B₀` an effective
 `ℚ`-divisor on `X₀` with `(X₀, B₀)` lc. A *sequence of log flips starting from `(X₀, B₀)`* consists
 of `L ∈ {1, 2, 3, …} ∪ {∞}`, normal threefolds `X_i` (with canonical divisors `K_i`) with
 `ℚ`-divisors `B_i` for `0 ≤ i < L`, and for every `i` with `i + 1 < L`:

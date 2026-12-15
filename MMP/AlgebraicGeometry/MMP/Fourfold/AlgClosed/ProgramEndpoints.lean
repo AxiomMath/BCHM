@@ -44,7 +44,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_thm_main
+namespace MaximalProgramEndpoints
 
 universe u
 
@@ -259,7 +259,7 @@ private theorem solution {k : Type} [Field k]
     exact Or.inr ⟨hfin, IsContractionOfRay.isMoriFibreSpace_of_isFibreType hproj hdn hlc hK hR hg
       hdimT⟩
 
-end Proof_thm_main
+end MaximalProgramEndpoints
 
 end
 
@@ -290,7 +290,7 @@ public theorem Program.IsMaximal.isNefOnCurves_or_isMoriFibreSpace {k : Type} [F
         (P.hasFinal ∧
           IsMoriFibreSpace (modelStr sX P.sY P.n.toNat) P.sT (divisorSeq K P.KY P.n.toNat)
             (divisorSeq B P.BY P.n.toNat) P.g)) :=
-              by revert k X sX K B hdim P hP; first | exact Proof_thm_main.solution | exact Proof_thm_main.solution _ | exact Proof_thm_main.solution _ _ | exact Proof_thm_main.solution _ _ _ | exact Proof_thm_main.solution _ _ _ _
+              by revert k X sX K B hdim P hP; first | exact MaximalProgramEndpoints.solution | exact MaximalProgramEndpoints.solution _ | exact MaximalProgramEndpoints.solution _ _ | exact MaximalProgramEndpoints.solution _ _ _ | exact MaximalProgramEndpoints.solution _ _ _ _
 
 end MMP.Fourfold
 

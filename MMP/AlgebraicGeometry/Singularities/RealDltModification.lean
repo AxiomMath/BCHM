@@ -420,7 +420,7 @@ private theorem sum_sub_ordForm_eq_coeff (hX : IsNormalVariety ℂ sX) {n : ℕ}
   haveI : IsSeparated (p ≫ sX) := hV.1.toIsSeparated
   haveI : IsSeparated p := IsSeparated.of_comp p sX
   have hEF : E = F := AlgebraicGeometry.PrimeDivisor.genericPoint_injective
-    (MMP.Fourfold.Oai4C1.eq_of_map_eq_genericPoint hp hE hFQ)
+    (MMP.Fourfold.TerminalChainComparison.eq_of_map_eq_genericPoint hp hE hFQ)
   subst hEF
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX)
     hK.topologicalKrullDim_eq
@@ -958,7 +958,7 @@ public theorem _root_.MMP.Fourfold.exists_isQFactorial_dltModification_of_isReal
     exact_mod_cast this
   subst hn'
   obtain ⟨KV, hKV, hKVt⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXv hV'n hpV hK hK'
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXv hV'n hpV hK hK'
   obtain ⟨ω', hω'0, hω'K, hω'KV⟩ :=
     MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq hXv hV'n hpV hK hKV hKVt
   have hKω' : ∀ Γ, K.coeff Γ = Γ.ordForm ω' := fun Γ => by rw [← hω'K]; rfl
@@ -1065,8 +1065,8 @@ public theorem _root_.MMP.Fourfold.exists_isQFactorial_dltModification_of_isReal
   · intro F hF
     obtain ⟨Q, hFQ, hBVF, -⟩ := hnexc F hF
     rw [hBVF, DivisorWithCoeffs.coeff_apply, DivisorWithCoeffs.coeff_apply,
-      MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hFQ
-        (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus pV hpV Q) B]
+      MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hFQ
+        (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus pV hpV Q) B]
   · obtain ⟨-, -, Z, hZsm, hZsnc, hZpos⟩ := hdlt
     have hle1 : ∀ F, BV.coeff F ≤ 1 := fun F => by
       have := hlog _ _ _ (hC1B F)

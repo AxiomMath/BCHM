@@ -33,7 +33,7 @@ some positive multiple is a Cartier divisor with `φ`-ample invertible sheaf.
 
 open AlgebraicGeometry CategoryTheory MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3cRayContractionAntiAmpleProof
+namespace MMP.FourfoldProofs.RayContractionAntiAmple
 
 section Helpers
 
@@ -164,11 +164,11 @@ private theorem intersectionNumber_ofCartier_eq_neg_degree [QuasiCompact sX]
 
 end Helpers
 
-end MMP.FourfoldProofs.Km3cRayContractionAntiAmpleProof
+end MMP.FourfoldProofs.RayContractionAntiAmple
 
 @[expose] public section
 
-open AlgebraicGeometry CategoryTheory MMP.FourfoldProofs.Km3cRayContractionAntiAmpleProof
+open AlgebraicGeometry CategoryTheory MMP.FourfoldProofs.RayContractionAntiAmple
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

@@ -474,7 +474,7 @@ end MMP.Mori.CanonicalDivisorExistence
 
 /-! ## Log discrepancies along étale maps -/
 
-namespace Proof_lem_oai4_c2_etale_discrepancy
+namespace LogDiscrepancyAlongEtale
 
 open CategoryTheory MMP.Mori
 open AlgebraicGeometry hiding PrimeDivisor IsVariety
@@ -1793,7 +1793,7 @@ private theorem isPullback_divisorOfForm_pullbackRationalPluriForms {k : Type u}
   rw [one_mul]
   exact_mod_cast hMK
 
-end Proof_lem_oai4_c2_etale_discrepancy
+end LogDiscrepancyAlongEtale
 
 namespace MMP.Intersection
 
@@ -1821,7 +1821,7 @@ public theorem isLogDiscrepancy_iff_of_etale {k : Type u} [Field k] [CharZero k]
           D₀.valuation = w.comap (functionFieldMap q) →
           ∀ (n : ℕ) (a : ℝ), IsLogDiscrepancy (q ≫ s₀) n 0 Dₑ a ↔
             IsLogDiscrepancy s₀ n 0 D₀ a := by
-  open MMP.Mori Proof_lem_oai4_c2_etale_discrepancy MMP.Mori.CanonicalDivisorExistence in
+  open MMP.Mori LogDiscrepancyAlongEtale MMP.Mori.CanonicalDivisorExistence in
   · have hX₀ : MMP.Mori.IsNormalVariety k s₀ := h₀.1
     obtain ⟨n₀, K₀, hK₀, hQ₀⟩ := h₀.2
     haveI : LocallyOfFiniteType s₀ := hX₀.1.toLocallyOfFiniteType
@@ -1881,7 +1881,7 @@ end MMP.Intersection
 
 /-! ## The product of a terminal variety with the projective line -/
 
-namespace Proof_lem_mmp_indexb_product_terminal
+namespace TerminalProductProjectiveLine
 
 open CategoryTheory AlgebraicGeometry Limits MMP.Mori
 
@@ -2015,7 +2015,7 @@ private theorem span_singleton_wedgeLeft_topFormsMap_eq_top {n : ℕ} {e : Fin n
         exact Submodule.smul_mem _ _ hx
     · rw [Set.mem_singleton_iff] at h
       exact Submodule.subset_span ⟨0, by simp [v, h]⟩
-  have h1 := Proof_lem_oai4_c2_etale_discrepancy.span_singleton_ιMulti_eq_top _ hv
+  have h1 := LogDiscrepancyAlongEtale.span_singleton_ιMulti_eq_top _ hv
   obtain ⟨c, hc⟩ := Submodule.mem_span_singleton.mp
     (hσ ▸ Submodule.mem_top (x := exteriorPower.ιMulti O n e))
   have hιv : exteriorPower.ιMulti O' (n + 1) v = algebraMap O O' c •
@@ -4021,7 +4021,7 @@ private theorem isLogDiscrepancy_of_isPullback {k : Type u} [Field k] [PerfectFi
 
 end Product
 
-end Proof_lem_mmp_indexb_product_terminal
+end TerminalProductProjectiveLine
 
 namespace MMP.Fourfold
 
@@ -4039,9 +4039,9 @@ public theorem IsTerminalVariety.pullback_projectiveLine {Y : Scheme.{0}}
     ∃ (_ : IsIntegral (pullback sY (projectiveLine ℂ ↘ Spec (.of ℂ))))
       (_ : IsNormal (pullback sY (projectiveLine ℂ ↘ Spec (.of ℂ)))),
       IsTerminalVariety (pullback.fst sY (projectiveLine ℂ ↘ Spec (.of ℂ)) ≫ sY) := by
-  open MMP.Mori Proof_lem_mmp_indexb_product_terminal
-    Proof_lem_mmp_indexb_product_terminal.ExteriorForms
-    Proof_lem_mmp_indexb_product_terminal.ProductLine MMP.Mori.CanonicalDivisorExistence in
+  open MMP.Mori TerminalProductProjectiveLine
+    TerminalProductProjectiveLine.ExteriorForms
+    TerminalProductProjectiveLine.ProductLine MMP.Mori.CanonicalDivisorExistence in
   · obtain ⟨⟨⟨halg, hchar, hpY, -⟩, -⟩, hterm⟩ := hY
     have hYv : IsNormalVariety ℂ sY := hpY.1
     haveI : AlgebraicGeometry.IsVariety ℂ sY := hYv.1

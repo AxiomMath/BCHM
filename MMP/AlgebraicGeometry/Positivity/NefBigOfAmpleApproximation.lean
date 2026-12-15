@@ -20,7 +20,7 @@ ample. Ample divisors have `h⁰(mH) > c mᵈ` for `m ≫ 0`. Sections of `j(G +
 `h⁰(mD) ≥ h⁰((q - a) G)` for `m = qN + r`, which grows like `mᵈ`.
 -/
 
-namespace MMP.FourfoldProofs.Km2cNefBigOfAmpleApproximationProof
+namespace MMP.FourfoldProofs.NefBigOfAmpleApproximation
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -416,7 +416,7 @@ private theorem isBig_of_nsmul_eq_add [MMP.Mori.IsProjectiveVariety k sX] [Compa
 
 end Big
 
-end MMP.FourfoldProofs.Km2cNefBigOfAmpleApproximationProof
+end MMP.FourfoldProofs.NefBigOfAmpleApproximation
 
 section
 
@@ -446,7 +446,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori.Divisor
 
-open MMP.FourfoldProofs.Km2cNefBigOfAmpleApproximationProof in
+open MMP.FourfoldProofs.NefBigOfAmpleApproximation in
 /-- **Kollár–Mori 2.61 (3) ⇒ (1).** Let `X` be a normal projective variety over a field `k`, `D`
 a Cartier divisor, `E` an effective `ℚ`-Cartier `ℚ`-divisor and `A n` ample `ℚ`-divisors with
 `D ≡ A n + (1/n) E` for infinitely many `n`. Then `D` is nef (`Divisor.IsNef`) and big

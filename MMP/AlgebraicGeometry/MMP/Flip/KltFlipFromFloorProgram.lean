@@ -524,8 +524,8 @@ private theorem coeff_transformDivisor_of_procedureDatum
     intro Q
     by_cases h : ∃ E : MMP.Mori.PrimeDivisor X, f E.genericPoint = Q.genericPoint
     · obtain ⟨E, hE⟩ := h
-      exact Or.inr ⟨E, hE, MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hfb hE B⟩
-    · refine Or.inl (MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero (fun E hE => h ⟨E, ?_⟩) B)
+      exact Or.inr ⟨E, hE, MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hfb hE B⟩
+    · refine Or.inl (MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero (fun E hE => h ⟨E, ?_⟩) B)
       exact (MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff f E Q).mp hE
   refine ⟨fun Q => ?_, fun Q hQ => ?_⟩
   · rcases key Q with h | ⟨E, -, h⟩
@@ -776,7 +776,7 @@ private theorem exists_initialStage
       rw [← hK.topologicalKrullDim_eq]
       exact (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (g ≫ sX) hgb).symm)
   obtain ⟨KY, hKY, hKYg⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hYn hgb hK hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hYn hgb hK hK₀
   -- the boundaries `D = h⁻¹_* B_Z + ∑ E` and `G = h⁻¹_* H'`
   set h := g ≫ f with hh
   have hsupp : ∀ E : MMP.Mori.PrimeDivisor Y,
@@ -808,7 +808,7 @@ private theorem exists_initialStage
       Finsupp.sup_apply] at hinv
     rcases hE with hb | hq
     · rw [DivisorWithCoeffs.coeff_apply,
-        MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hfb hPXQ B] at hb
+        MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hfb hPXQ B] at hb
       have hB0 := (coeff_mem_Ico_of_isKltPair hklt PX).1
       have hpos : (0 : ℝ) < (B.coeff PX : ℝ) := by
         exact_mod_cast lt_of_le_of_ne hB0 (Ne.symm hb)
@@ -843,7 +843,7 @@ private theorem exists_initialStage
       fun Q => (P.H'.coeff Q : ℚ)) fun E hE => hsupp E (Or.inr hE)
   haveI := isSeparated_toTerminal_of_isNormalVariety hZn
   haveI : IsProper g := hgP
-  have hhb : IsBirationalMorphism h := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hgb hfb
+  have hhb : IsBirationalMorphism h := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hgb hfb
   have hhp : IsProjectiveMorphism h := hgp.comp hf.isProjectiveMorphism
   haveI : IsProper h := isProper_of_isProjectiveMorphism _ hhp
   haveI : IsDominant h := hhb.isDominant
@@ -892,9 +892,9 @@ private theorem exists_initialStage
     obtain ⟨PX, hPX, hPXQ⟩ := hunder E Q hPQ
     change RationalMap.transformDivisor h.toRationalMap KY Q = _
     haveI := isSeparated_toTerminal_of_isNormalVariety hXn
-    rw [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hhb hPQ,
-      MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hfb hPXQ, ← hKYg,
-      MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hgb hPX]
+    rw [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hhb hPQ,
+      MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hfb hPXQ, ← hKYg,
+      MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hgb hPX]
   · -- `(Y, D + G)` is dlt: `Y` is smooth and `D + G` is supported on the snc divisor `G_s`
     have hΘ01 : ∀ E : MMP.Mori.PrimeDivisor Y,
         0 ≤ (D₀ + G₀).coeff E ∧ (D₀ + G₀).coeff E ≤ 1 := by
@@ -1329,10 +1329,10 @@ private theorem Stage.IsAdmissible.of_step {Z : Scheme.{0}} {sZ : Z ⟶ Spec (.o
   haveI : LocallyOfFiniteType (hW ≫ sZ) := hhW ▸ inferInstance
   haveI : LocallyOfFiniteType hW := LocallyOfFiniteType.of_comp (g := sZ) ‹_›
   have hhWb : IsBirationalMorphism hW :=
-    MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left c hW hcb
+    MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left c hW hcb
       (hch ▸ hs.isBirationalMorphism)
   have hh'b : IsBirationalMorphism (c' ≫ hW) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hc'.isBirationalMorphism hhWb
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hc'.isBirationalMorphism hhWb
   have hcomp : (c' ≫ hW) ≫ sZ = sY' := by rw [Category.assoc, hhW, hc'.comp_eq]
   haveI : IsSeparated sZ := hZn.1.toIsSeparated
   have hh'p : IsProjectiveMorphism (c' ≫ hW) :=
@@ -1381,9 +1381,9 @@ private theorem Stage.IsAdmissible.of_step {Z : Scheme.{0}} {sZ : Z ⟶ Spec (.o
     obtain ⟨P', hP'⟩ := exists_primeDivisor_map_genericPoint_eq hZn hh'b Q
     obtain ⟨P, hP, hD⟩ := hcorr P'
     change RationalMap.transformDivisor (c' ≫ hW).toRationalMap (flipTransform c c' s.K) Q = KZ Q
-    rw [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hh'b hP', hD,
+    rw [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hh'b hP', hD,
       ← hs.transformDivisor_K,
-      MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hs.isBirationalMorphism
+      MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hs.isBirationalMorphism
         (hP.symm.trans hP')]
   · obtain ⟨P, hP, hD⟩ := hcorr P'
     change flipTransform c c' s.D P' = _
@@ -1948,7 +1948,7 @@ private theorem isSecondProgramStage_of_step {Z : Scheme.{0}} {sZ : Z ⟶ Spec (
   -- `f⁺^* N` is nef over `Z`
   have hR := MMP.Fourfold.isRelativelyNef_of_isRCartierPullback (k := ℂ) (sZ := sW) (𝟙 Z) hW
     (fp ≫ hW) fp (by rw [Category.comp_id])
-    (MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor hNnef)
+    (MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor hNnef)
     (isRCartierPullback_toRDivisor fp hN hNf)
   exact isRelativelyNef_of_isRelativelyNef_toRDivisor (fp ≫ sW)
     (QDivisor.IsPullback.isQCartier (QDivisor.isPullback_pullback hN hNf) hN) hR
@@ -2068,7 +2068,7 @@ private theorem exists_secondStep_of_ray
       isRelativelyNef_of_qLinearlyEquivalent s.sY hLeN.symm hnefe
     have hR := MMP.Fourfold.IsRelativelyNef.of_isRCartierPullback_of_surjective (k := ℂ) c
       hc.comp_eq hW' (isRCartierPullback_toRDivisor c hN hNc)
-      (by rw [hgh]; exact MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor hpb)
+      (by rw [hgh]; exact MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor hpb)
     exact isRelativelyNef_of_isRelativelyNef_toRDivisor sW hN hR
   by_cases hsm : IsSmallMorphism s.sY sW c
   · -- the flip, by `P(n)`
@@ -2682,7 +2682,7 @@ private theorem exists_thresholdRay {Z : Scheme.{0}} (sZ : Z ⟶ Spec (.of ℂ))
         rw [hG₁, smul_smul]; congr 2; ring
       rw [heq]
       exact hdlt _ (by nlinarith [ha1', hc0, hc1]) (by nlinarith [ha1', hc0, hc1])
-    · have := MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor hnefa
+    · have := MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor hnefa
       rw [hG₁, add_assoc]
       exact this
     · exact fun h => hnef (isRelativelyNef_of_isRelativelyNef_toRDivisor s.sY (hQc _) h)
@@ -2695,7 +2695,7 @@ private theorem exists_thresholdRay {Z : Scheme.{0}} (sZ : Z ⟶ Spec (.of ℂ))
   -- `0 ≤ e'`, as `K + D + G₁` is nef over `Z`
   have h0S : (0 : ℝ) ∈ S := by
     refine ⟨⟨le_rfl, zero_le_one⟩, ?_⟩
-    have := MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor hnefa
+    have := MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor hnefa
     convert this using 1
     rw [sub_zero, one_smul, ← map_add, hG₁, add_assoc]
   have hSbdd : BddAbove S := ⟨1, fun c hc => hc.1.2⟩
@@ -2938,7 +2938,7 @@ private theorem transformPrimeDivisor_ne_none_of_isRelativelyNef {X Y Z : Scheme
   haveI : IsIntegral D₀.Y := D₀.isIntegral
   let D₀Z : MMP.Mori.DivisorOver ℂ sZ :=
     ⟨D₀.Y, D₀.f ≫ f, by rw [Category.assoc]; exact D₀.isNormalVariety,
-      MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp D₀.isBirationalMorphism hfb, D₀.E⟩
+      MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp D₀.isBirationalMorphism hfb, D₀.E⟩
   have hEZ : RationalMap.IsExceptional (X := D₀.Y) (D₀.f ≫ f).toRationalMap D₀.E :=
     (MMP.Mori.DivisorOver.isExceptional_iff_two_le_coheight
       hZn D₀Z).mpr (by
@@ -3023,7 +3023,7 @@ private theorem exists_smallNefModel_of_stage
       RationalMap.transformDivisor (X := s.Y) s.h.toRationalMap s.D := by
     refine Finsupp.ext fun Q => ?_
     obtain ⟨P, hPQ⟩ := exists_primeDivisor_map_genericPoint_eq hZn hhb Q
-    rw [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hhb hPQ]
+    rw [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hhb hPQ]
     change _ = s.D.coeff P
     rw [hs.coeff_D,
       (MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff s.h P Q).mpr hPQ]
@@ -3053,8 +3053,8 @@ private theorem exists_smallNefModel_of_stage
     refine Finsupp.ext fun P' => ?_
     obtain ⟨Pm, Q, hPmQ, hP'Q, hD⟩ := hcorr P'
     rw [hD]
-    have e1 := MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hfb hPmQ K
-    have e2 := MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hhb hP'Q s.K
+    have e1 := MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hfb hPmQ K
+    have e2 := MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hhb hP'Q s.K
     rw [hs.transformDivisor_K] at e2
     rw [← e1, e2]
   have hBV : flipTransform f s.h B = s.D := by
@@ -3065,7 +3065,7 @@ private theorem exists_smallNefModel_of_stage
     rw [hs.coeff_D,
       (MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff s.h P' Q).mpr hP'Q]
     change B Pm = RationalMap.transformDivisor (X := X) f.toRationalMap B Q
-    rw [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hfb hPmQ B]
+    rw [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hfb hPmQ B]
   have hD01 : ∀ P : MMP.Mori.PrimeDivisor s.Y, 0 ≤ s.D.coeff P ∧ s.D.coeff P < 1 := by
     intro P
     obtain ⟨Pm, -, -, -, hD⟩ := hcorr P

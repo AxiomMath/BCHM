@@ -195,7 +195,7 @@ theorem multAt_eq_one_of_finrank_cotangentSpace_lt (w : W.subscheme)
     omega
   exact le_antisymm (by simpa using not_le.mp h2) h1
 
-/- Kollár §3.9, opening (`lem_kr3d_order_le_order_restriction`): for a smooth closed
+/- Kollár §3.9, opening: for a smooth closed
 subscheme `S` of a smooth `X`, `ord_p I ≤ ord_p (I|_S)` (with `ord_p 0 = ∞`). This is the case of
 a smooth `S` of `multAt_le_multAt_comap_subschemeι`, which holds for every closed subscheme. -/
 attribute [mmp "lem_kr3d_order_le_order_restriction"] multAt_le_multAt_comap_subschemeι

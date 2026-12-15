@@ -2,8 +2,8 @@ module
 
 public import Mathlib
 public import MMP.AlgebraicGeometry.Resolution.CommonNormalModel
-public import MMP.Formalized.def_bfd_divisor_restriction
-public import MMP.Formalized.def_bfd_geometric_generic_fibre
+public import MMP.AlgebraicGeometry.Divisor.RestrictAlongDominant
+public import MMP.AlgebraicGeometry.GenericFibre.GeometricGenericFibre
 
 /-!
 # Restriction of divisors to the geometric generic fibre
@@ -188,5 +188,5 @@ end RingHom
 end
 
 @[deprecated AlgebraicGeometry.isDominant_of_map_genericPoint_eq (since := "2026-11-28")]
-public alias Helpers_lem_bfd_geometric_generic_fibre_klt.isDominant_of_map_genericPoint_eq :=
+public alias MMP.GeometricGenericFibreKlt.isDominant_of_map_genericPoint_eq :=
   AlgebraicGeometry.isDominant_of_map_genericPoint_eq

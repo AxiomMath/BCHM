@@ -858,12 +858,12 @@ private theorem coeff_inverseTransformDivisor_iso {V W : Scheme.{0}} (e : V ≅ 
     (inverseTransformDivisor e.hom D).coeff P = D.coeff (primeDivisorEquivOfIso e P) := by
   have htop : biregularLocus e.hom = ⊤ :=
     top_le_iff.mp (le_biregularLocus ((isBiregular_top_iff e.hom).mpr inferInstance))
-  exact MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint
+  exact MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint
     (genericPoint_mapOfIso e P).symm (by rw [htop]; trivial) D
 
 section IsoTransport
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 /-- **Pull-back of Cartier divisors along a composite**: `g^*(f^*L) = (f ∘ g)^*L`. -/
 private theorem isPullback_comp {X Y Z : Scheme.{0}} [IsIntegral X] [IsLocallyNoetherian X]

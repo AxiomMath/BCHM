@@ -62,7 +62,7 @@ All names below are in the namespace `MMP.Fourfold`.
 
 section
 
-namespace Proof_thm_fourfold_projective_complemented_sdlt_threefold_good
+namespace ComplementedSdltThreefoldGood
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Mori MMP.Flips
 
@@ -136,7 +136,7 @@ private theorem solution :
     hproj (hK i).1 (hK i) hlcΘ hZ (N.n i ≫ f) (by rw [Category.assoc, hf]) (hnef i) (hA i)
     (hAq i) (hlc i) (hDG i) M ⟨m₀, hm₀, hL₀ i⟩
 
-end Proof_thm_fourfold_projective_complemented_sdlt_threefold_good
+end ComplementedSdltThreefoldGood
 
 end
 
@@ -187,7 +187,7 @@ public theorem
           IsAdjointGeneratorOn N 3 m Θ U g ∧ (y = x → IsUnit a) ∧
           ∀ i (_ : Nonempty (N.n i ⁻¹ᵁ U)),
             t i = ((N.X i).germToFunctionField (N.n i ⁻¹ᵁ U)).hom ((N.n i).app U a) • g i :=
-              by revert T sT hT N Δ Θ h Z sZ hZ f hf K hK hnef A hA hAq hAC hlc G hDG M hGM; first | exact Proof_thm_fourfold_projective_complemented_sdlt_threefold_good.solution | exact Proof_thm_fourfold_projective_complemented_sdlt_threefold_good.solution _ | exact Proof_thm_fourfold_projective_complemented_sdlt_threefold_good.solution _ _ | exact Proof_thm_fourfold_projective_complemented_sdlt_threefold_good.solution _ _ _ | exact Proof_thm_fourfold_projective_complemented_sdlt_threefold_good.solution _ _ _ _
+              by revert T sT hT N Δ Θ h Z sZ hZ f hf K hK hnef A hA hAq hAC hlc G hDG M hGM; first | exact ComplementedSdltThreefoldGood.solution | exact ComplementedSdltThreefoldGood.solution _ | exact ComplementedSdltThreefoldGood.solution _ _ | exact ComplementedSdltThreefoldGood.solution _ _ _ | exact ComplementedSdltThreefoldGood.solution _ _ _ _
 
 end MMP.Fourfold
 

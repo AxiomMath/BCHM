@@ -28,7 +28,7 @@ proper birational morphism `(f⁺)⁻¹ ∘ f`, again canonical.
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace MMP.FourfoldProofs.Oai4DltElementaryCProof
+namespace MMP.FourfoldProofs.ElementaryDltStepPreserved
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -141,19 +141,19 @@ private theorem isCanonicalDivisor_flipTransform_of_isIso {k : Type} [Field k] [
   haveI : IsProper f := isProper_of_isProjectiveMorphism f hc.isProjectiveMorphism
   haveI : IsDominant f := h.isBirationalMorphism.isDominant
   haveI : LocallyOfFiniteType (f ≫ sV) := hfcomp ▸ hXn.1.toLocallyOfFiniteType
-  have hpush := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hVn
+  have hpush := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hVn
     (hfcomp ▸ hXn) h.isBirationalMorphism hKV (hfcomp ▸ hK)
   -- and its push-forward along the isomorphism `(f⁺)⁻¹` is a canonical divisor of `X'`
   obtain ⟨KX', hKX'⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sX' hX'n hdimX'
   have hinv : inv fp ≫ sX' = sV := by rw [← h.comp_eq, IsIso.inv_hom_id_assoc]
   haveI : LocallyOfFiniteType (inv fp ≫ sX') := hinv ▸ inferInstance
-  have := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hX'n
+  have := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hX'n
     (hinv ▸ hVn) (isBirationalMorphism_of_isIso (inv fp)) hKX' (hinv ▸ hpush)
   change Divisor.IsCanonicalDivisor sX' m
     (inverseTransformDivisor fp (RationalMap.transformDivisor f.toRationalMap K))
   rwa [inverseTransformDivisor_eq_transformDivisor_inv]
 
-end MMP.FourfoldProofs.Oai4DltElementaryCProof
+end MMP.FourfoldProofs.ElementaryDltStepPreserved
 
 end
 
@@ -200,7 +200,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
-open MMP.FourfoldProofs.Oai4DltElementaryCProof in
+open MMP.FourfoldProofs.ElementaryDltStepPreserved in
 /-- **Elementary dlt steps preserve projective `ℚ`-factorial dlt pairs.** Let `(X, Δ)` be a
 projective `ℚ`-factorial dlt pair with canonical divisor `K` over an algebraically closed field of
 characteristic zero, and let `(X', Δ')` be the output of the elementary step of a

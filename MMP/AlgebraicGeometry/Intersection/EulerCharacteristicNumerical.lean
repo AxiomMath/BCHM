@@ -49,7 +49,7 @@ polynomials `v ↦ χ(D' + vH)` and `v ↦ χ(D + vH)` agree for `v ≫ 0`, so t
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], Prop. 2.57
 -/
 
-namespace MMP.FourfoldProofs.Km2cEulerCharacteristicNumericalProof
+namespace MMP.FourfoldProofs.EulerCharacteristicNumerical
 
 open CategoryTheory AlgebraicGeometry
 open scoped Stacks.SmallDerivedModel
@@ -284,13 +284,13 @@ private theorem eulerSum_add_eq_of_isAmple (hsm : MMP.Mori.IsSmoothScheme f)
 
 end Constancy
 
-end MMP.FourfoldProofs.Km2cEulerCharacteristicNumericalProof
+end MMP.FourfoldProofs.EulerCharacteristicNumerical
 
 end
 
 section
 
-open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.Km2cEulerCharacteristicNumericalProof
+open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.EulerCharacteristicNumerical
 
 namespace MMP.Mori
 

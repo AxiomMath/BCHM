@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_bcv_poly_contracted_curves
+public import MMP.AlgebraicGeometry.MMP.BoundaryPolytope.CartierDegreeRelativeCurveClass
 public import MMP.AlgebraicGeometry.MMP.Fourfold.RelativeCurveFormDegree
 
 /-!

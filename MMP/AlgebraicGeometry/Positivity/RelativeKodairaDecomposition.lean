@@ -107,7 +107,7 @@ public theorem exists_isCartier_isEffective_isAmple {k : Type v} [Field k] {Y : 
 
 end MMP.Mori
 
-namespace Proof_lem_fourfold_relative_kodaira_core
+namespace RelativelyBigKodairaDecomposition
 
 /-- The Weil divisor `[D]` of a Cartier divisor. -/
 private lemma isWeilDivisorOfCartier_cartierWeilDivisor {S : Scheme.{v}} [IsIntegral S]
@@ -1050,11 +1050,11 @@ private theorem isEffective_add_smul {X : Scheme.{v}} (D w : Divisor X) (hw : w.
   · push Not at hDP
     positivity
 
-end Proof_lem_fourfold_relative_kodaira_core
+end RelativelyBigKodairaDecomposition
 
 namespace MMP.Mori
 
-open Proof_lem_fourfold_relative_kodaira_core
+open RelativelyBigKodairaDecomposition
 
 /-- **Relative Kodaira decomposition.** Let `f : Y ⟶ S` be a morphism of projective varieties
 over an algebraically closed field `k` of characteristic zero, with `Y` normal and
@@ -1106,9 +1106,9 @@ end MMP.Mori
 section BirationalImage
 
 open Limits Stacks.SheafOfModules.Invertible MMP.CartierDivisorSheaf MMP.Intersection
-open Proof_lem_fourfold_relative_kodaira_core
+open RelativelyBigKodairaDecomposition
 
-namespace MMP.Proof_lem_fourfold_birational_relative_pseudoeffective
+namespace MMP.BirationalRelativePseudoeffective
 
 section GenericFibre
 
@@ -2504,11 +2504,11 @@ private theorem pm_relativeNumericalDivisorClass_ofCartier_mem {Y S : Scheme.{0}
   rw [← class_ofCartier_neg f L]
   exact class_ofCartier_mem sY sS f hY hS hf hbir (-L)
 
-end MMP.Proof_lem_fourfold_birational_relative_pseudoeffective
+end MMP.BirationalRelativePseudoeffective
 
 namespace MMP.Mori
 
-open MMP.Proof_lem_fourfold_birational_relative_pseudoeffective
+open MMP.BirationalRelativePseudoeffective
 
 /-- If `f : Y ⟶ S` is a morphism of projective complex varieties, `Y` normal, which is birational
 onto its image, then every Cartier divisor `D` on `Y` is `f`-big: `dim Y = dim f(Y)`, so the
@@ -2551,7 +2551,7 @@ end MMP.Mori
 
 namespace MMP.Fourfold
 
-open MMP.Proof_lem_fourfold_birational_relative_pseudoeffective
+open MMP.BirationalRelativePseudoeffective
 
 /-- Let `f : Y ⟶ S` be a morphism of normal projective complex varieties with `Y` `ℚ`-factorial
 and `f` birational onto its image. Every `ℝ`-Cartier divisor on `Y` is pseudo-effective over `S`,

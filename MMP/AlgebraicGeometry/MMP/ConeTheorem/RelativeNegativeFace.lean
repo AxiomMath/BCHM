@@ -50,7 +50,7 @@ of a relative 1-cycle with a divisor is that of the underlying 1-cycle.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bRelativeNegativeFaceIsAbsoluteProof
+namespace MMP.FourfoldProofs.RelativeNegativeFaceIsAbsolute
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -293,7 +293,7 @@ private theorem mem_image_relativeConeOfCurves_of_pushforward_add_eq_zero {k : T
   exact ⟨mem_image_relativeConeOfCurves_of_pushforward_eq_zero f hf L hL hY T hb hb0,
     mem_image_relativeConeOfCurves_of_pushforward_eq_zero f hf L hL hY T hb' h0⟩
 
-end MMP.FourfoldProofs.Km3bRelativeNegativeFaceIsAbsoluteProof
+end MMP.FourfoldProofs.RelativeNegativeFaceIsAbsolute
 
 end
 
@@ -305,7 +305,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bRelativeNegativeFaceIsAbsoluteProof
+open MMP.FourfoldProofs.RelativeNegativeFaceIsAbsolute
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

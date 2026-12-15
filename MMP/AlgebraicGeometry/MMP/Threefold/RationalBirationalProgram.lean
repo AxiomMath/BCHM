@@ -207,7 +207,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace Proof_thm_fourfold_rational_birational_program_q3
+namespace ThreefoldRationalBirationalProgram
 
 open TopologicalSpace MMP.Mori MMP.Fourfold
 
@@ -1013,7 +1013,7 @@ private theorem solution : MMP.Fourfold.RationalBirationalProgramProperty 3 := b
 
 end Main
 
-end Proof_thm_fourfold_rational_birational_program_q3
+end ThreefoldRationalBirationalProgram
 
 end
 
@@ -1027,6 +1027,6 @@ coefficients less than one admits a finite projective negative program over the 
 extracts no prime divisor. -/
 @[mmp "thm_fourfold_rational_birational_program_q3"]
 public theorem rationalBirationalProgramProperty_three : RationalBirationalProgramProperty 3 :=
-  by first | exact Proof_thm_fourfold_rational_birational_program_q3.solution | exact Proof_thm_fourfold_rational_birational_program_q3.solution _ | exact Proof_thm_fourfold_rational_birational_program_q3.solution _ _ | exact Proof_thm_fourfold_rational_birational_program_q3.solution _ _ _ | exact Proof_thm_fourfold_rational_birational_program_q3.solution _ _ _ _
+  by first | exact ThreefoldRationalBirationalProgram.solution | exact ThreefoldRationalBirationalProgram.solution _ | exact ThreefoldRationalBirationalProgram.solution _ _ | exact ThreefoldRationalBirationalProgram.solution _ _ _ | exact ThreefoldRationalBirationalProgram.solution _ _ _ _
 
 end MMP.Fourfold

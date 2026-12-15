@@ -31,7 +31,7 @@ assembles the chain.
 
 section
 
-namespace Proof_prop_oai4_terminal_chain
+namespace FourfoldTerminalChainExistence
 
 open AlgebraicGeometry CategoryTheory MMP.Mori MMP.Fourfold MMP.Fourfold.StabilizedSmallKltTail
 
@@ -76,7 +76,7 @@ private theorem solution (T : StabilizedSmallKltTail) : Nonempty (TerminalChain 
   ⟨⟨fun i => (junctionSeq T i).1, fun i => (junctionSeq T i).2.1,
     fun i => (terminalBridgeFrom T i (junctionSeq T i)).2.2⟩⟩
 
-end Proof_prop_oai4_terminal_chain
+end FourfoldTerminalChainExistence
 
 end
 
@@ -86,7 +86,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail
 @[mmp "prop_oai4_terminal_chain"]
 public theorem nonempty_terminalChain (T : StabilizedSmallKltTail) :
     Nonempty (TerminalChain T) :=
-      by revert T; first | exact Proof_prop_oai4_terminal_chain.solution | exact Proof_prop_oai4_terminal_chain.solution _ | exact Proof_prop_oai4_terminal_chain.solution _ _ | exact Proof_prop_oai4_terminal_chain.solution _ _ _ | exact Proof_prop_oai4_terminal_chain.solution _ _ _ _
+      by revert T; first | exact FourfoldTerminalChainExistence.solution | exact FourfoldTerminalChainExistence.solution _ | exact FourfoldTerminalChainExistence.solution _ _ | exact FourfoldTerminalChainExistence.solution _ _ _ | exact FourfoldTerminalChainExistence.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedSmallKltTail
 

@@ -360,7 +360,7 @@ variable {R : Type u} [CommRing R]
 /-- **`u_t ∩ μ = [t]`.** On a Hausdorff manifold `M` (charts in a finite-dimensional real
 space `H`, oriented by the basis `b`), the cap product of the local orientation class
 `u_t ∈ H^n(M, M - t)` at a point `t` with a fundamental class `μ_M ∈ H_n M` is the class of the
-point in `H_0 {t}`. This is the case of a point of `lem_ext_c19_orientation_class_cap_fundamental`
+point in `H_0 {t}`. This is the case of a point of the cap-product identity
 (`u_{M,P} ∩ μ_P = μ_M`). -/
 theorem isLocallyClassOf_capProductSupport_of_isLocalOrientationClass {M : Type u}
     [TopologicalSpace M] [T2Space M] {H : Type*} [NormedAddCommGroup H] [NormedSpace ℝ H]

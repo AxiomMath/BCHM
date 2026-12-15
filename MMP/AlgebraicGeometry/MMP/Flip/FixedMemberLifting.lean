@@ -38,7 +38,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
-open MMP.Mori MMP.Proof_thm_fourfold_asymptotic_section_lifting
+open MMP.Mori MMP.AsymptoticSectionLifting
 
 /-- **Lifting below the asymptotic restricted fixed divisor, for a fixed ample member.** Let
 `f : X ⟶ Z` be a projective morphism to a normal affine scheme from a smooth variety `X` of

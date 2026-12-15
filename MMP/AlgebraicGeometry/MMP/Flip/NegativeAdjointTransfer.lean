@@ -164,7 +164,7 @@ private theorem isQCartier_and_hasRelativelyAmpleMultiple_of_qLinearlyEquivalent
     (hE'pb.zsmul hEc _ hBn) (hE'c.zsmul _)
   have hDamp : Dint.IsRelativelyAmple g hDc := by
     refine isRelativelyAmple_of_linearlyEquivalent hDc _ ⟨φ ^ (N * m' * b), ?_⟩ h1
-    rw [Oai4C1.Main.principalDivisor_pow, add_sub_cancel_left, natCast_zsmul]
+    rw [TerminalChainComparison.Main.principalDivisor_pow, add_sub_cancel_left, natCast_zsmul]
   exact ⟨⟨T, by exact_mod_cast hT.ne', Dint, hDeq, hDc⟩, T, hT, Dint, hDc, hDeq, hDamp⟩
 
 end Ample
@@ -449,7 +449,7 @@ private theorem numericalClass_ne_zero_of_hasRelativelyAmpleMultiple {S : Scheme
     {f : X ⟶ S} {D : QDivisor X} (hD : D.IsQCartier) (ha : D.HasRelativelyAmpleMultiple f)
     (A : ProperCurve sX) (hA : A.IsContractedBy f) :
     OneCycle.numericalClass sX (A.cycle ℝ) ≠ 0 := fun h0 => by
-  have hpos := MMP.Fourfold.Oai4C1.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple
+  have hpos := MMP.Fourfold.TerminalChainComparison.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple
     sX hD ha A hA
   have := MMP.ProgramBaseChange.curveForm_numericalClass_cycle sX D hD A
   rw [h0, map_zero] at this

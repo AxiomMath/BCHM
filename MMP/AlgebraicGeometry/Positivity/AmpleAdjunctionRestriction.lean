@@ -49,7 +49,7 @@ the closed subscheme `F` is ample.
 open CategoryTheory MMP.Mori
 open AlgebraicGeometry hiding PrimeDivisor IsProjectiveVariety
 
-namespace MMP.FourfoldProofs.Km3aRestrictedAmpleAdjunctionProof
+namespace MMP.FourfoldProofs.AmpleAdjunctionRestriction
 
 section Restricts
 
@@ -155,7 +155,7 @@ private theorem Restricts.adjoint {k : Type} [Field k] {Y : Scheme.{0}}
   convert h.cancel hcY hcF hinv (hadj.nsmul hcY hcF hm) using 1
   module
 
-end MMP.FourfoldProofs.Km3aRestrictedAmpleAdjunctionProof
+end MMP.FourfoldProofs.AmpleAdjunctionRestriction
 
 open CategoryTheory AlgebraicGeometry
 
@@ -203,7 +203,7 @@ public theorem isAmple_add_restrictPrimeDivisor_sub_of_isAmple {k : Type} [Field
   obtain ⟨hcF, -⟩ :=
     Divisor.cartier_weil_dictionary_of_isSmoothVariety k (F.idealSheaf.subschemeι ≫ sY)
   refine ⟨m, hm, m • (PF - KF) + E.restrictPrimeDivisor F, ?_, hcF _,
-    (MMP.FourfoldProofs.Km3aRestrictedAmpleAdjunctionProof.Restricts.adjoint sY F hKY hKF hP ePF hEF
+    (MMP.FourfoldProofs.AmpleAdjunctionRestriction.Restricts.adjoint sY F hKY hKF hP ePF hEF
       hm).isAmple _ hDa⟩
   rw [map_add, ← Divisor.restrictPrimeDivisor_toQDivisor E F hEF, hE,
     ← Int.cast_natCast (R := ℚ) m, Int.cast_smul_eq_zsmul,

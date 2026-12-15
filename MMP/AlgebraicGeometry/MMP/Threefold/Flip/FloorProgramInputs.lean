@@ -18,7 +18,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Fold06.ThmFourfoldProjectiveFloorProgramInputs3
+namespace MMP.ThreefoldFloorProgramInputs
 
 /-- A floor flipping contraction of a threefold floor pair has a flip with projective flipped
 model. -/
@@ -154,11 +154,11 @@ private theorem exists_coeff_eq_one_not_disjoint_exceptionalSet {X Z : Scheme.{0
     point_mem_support_of_curveForm_neg S hSc C (hneg _ hCmem hCne),
     point_mem_exceptionalSet C ((hf.isContractionOfRay.isContractedBy_iff C).mpr hCmem)⟩⟩
 
-end MMP.Fold06.ThmFourfoldProjectiveFloorProgramInputs3
+end MMP.ThreefoldFloorProgramInputs
 
 namespace MMP.Fourfold
 
-open MMP.Fold06.ThmFourfoldProjectiveFloorProgramInputs3 in
+open MMP.ThreefoldFloorProgramInputs in
 /-- **The projective floor-program inputs hold in dimension three.** Every floor flipping
 contraction of a rational `ℚ`-factorial projective dlt complex threefold has a projective flip.
 Every sequence of such flips of a fixed pair, with each boundary the strict transform of the

@@ -78,7 +78,7 @@ section
 
 universe u
 
-namespace Proof_prop_oai4_local_valuations
+namespace LocalCohomologyValuationCount
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MMP.Fourfold MMP.Mori
 
@@ -743,7 +743,7 @@ private theorem solution
     simp only [genericPoint_closurePoint] at h12
     exact ProperCurve.ext ((IsPreimmersion.isEmbedding (g.fiberι E.point)).injective h12)
 
-end Proof_prop_oai4_local_valuations
+end LocalCohomologyValuationCount
 
 end
 
@@ -773,7 +773,7 @@ public theorem IsKltTerminalPair.curveLocalSystemRank_le_encard
         MMP.Intersection.IsCentre ℂ sY v T ∧
         IsValuationLogDiscrepancy sY (0 : QDivisor Y) v 2 ∧
         ∃ a : ℝ, IsValuationLogDiscrepancy sY Θ v a ∧ a < 2}.encard :=
-          by revert hQ hproj hdim hΘ hT hTsing D hD hTD To hTo; first | exact Proof_prop_oai4_local_valuations.solution | exact Proof_prop_oai4_local_valuations.solution _ | exact Proof_prop_oai4_local_valuations.solution _ _ | exact Proof_prop_oai4_local_valuations.solution _ _ _ | exact Proof_prop_oai4_local_valuations.solution _ _ _ _
+          by revert hQ hproj hdim hΘ hT hTsing D hD hTD To hTo; first | exact LocalCohomologyValuationCount.solution | exact LocalCohomologyValuationCount.solution _ | exact LocalCohomologyValuationCount.solution _ _ | exact LocalCohomologyValuationCount.solution _ _ _ | exact LocalCohomologyValuationCount.solution _ _ _ _
 
 end MMP.Fourfold
 

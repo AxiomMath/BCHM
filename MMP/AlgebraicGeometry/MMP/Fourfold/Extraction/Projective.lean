@@ -51,7 +51,7 @@ contain it.
 
 section
 
-namespace Proof_thm_fourfold_projective_specified_extraction_4
+namespace ProjectiveKltSpecifiedExtraction
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Mori
 
@@ -197,7 +197,7 @@ private theorem solution
   · obtain rfl := hn n K hK
     exact hcrep K hK
 
-end Proof_thm_fourfold_projective_specified_extraction_4
+end ProjectiveKltSpecifiedExtraction
 
 end
 
@@ -225,7 +225,7 @@ public theorem exists_fourfoldCrepantJunction_of_isKltPair
       0 ≤ J.Θ ∧ IsKltPair J.sY J.Θ ∧
         ∀ (n : ℕ) (K : Divisor X), K.IsCanonicalDivisor sX n →
           IsCrepantBoundary sX n K Δ J.p J.isQFactorial.1 J.isBirationalMorphism J.Θ :=
-            by revert X sX hX hdim Δ hΔ hklt I hI; first | exact Proof_thm_fourfold_projective_specified_extraction_4.solution | exact Proof_thm_fourfold_projective_specified_extraction_4.solution _ | exact Proof_thm_fourfold_projective_specified_extraction_4.solution _ _ | exact Proof_thm_fourfold_projective_specified_extraction_4.solution _ _ _ | exact Proof_thm_fourfold_projective_specified_extraction_4.solution _ _ _ _
+            by revert X sX hX hdim Δ hΔ hklt I hI; first | exact ProjectiveKltSpecifiedExtraction.solution | exact ProjectiveKltSpecifiedExtraction.solution _ | exact ProjectiveKltSpecifiedExtraction.solution _ _ | exact ProjectiveKltSpecifiedExtraction.solution _ _ _ | exact ProjectiveKltSpecifiedExtraction.solution _ _ _ _
 
 end MMP.Fourfold
 

@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 public import MMP.AlgebraicGeometry.Resolution.Surface.NegativeDefinite.LogDiscrepancyVector
 
 /-!
-Helpers of card `lem_bsl_snc_terminal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_snc_terminal` is a card.
+Codimension of the centres of exceptional divisors and Cartier combinations of divisors, used for a
+criterion for terminal snc pairs.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_snc_terminal
+namespace MMP.SncTerminalCriterion
 
 universe u
 
@@ -93,4 +93,4 @@ theorem isCartierCombination_of_forall_isCartier {X : Scheme.{u}}
       simp [DivisorWithCoeffs.coeff]
     · simp [DivisorWithCoeffs.coeff, Finsupp.single_apply, hQ]
 
-end Helpers_lem_bsl_snc_terminal
+end MMP.SncTerminalCriterion

@@ -8,7 +8,7 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.ElementaryAlgebra
 public import MMP.AlgebraicGeometry.MMP.BasepointFree.UniformRelativeFreeness
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.RealKltCompactification
 public import MMP.AlgebraicGeometry.Singularities.RealKltPolytope
-public import MMP.Helpers.thm_bqp_klt_compactification
+public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 public import MMP.AlgebraicGeometry.SpreadingOut.CartesianFibres
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 public import MMP.AlgebraicGeometry.Morphisms.Birational.PartialMapComp
@@ -27,13 +27,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 
 /-!
-Helpers of card `lem_bqp_affine_birational_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_affine_birational_model` is a card.
+Restriction of models, divisors and relative freeness from a compactified base to an open affine
+base, used for log terminal models over an affine base.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_affine_birational_model
+namespace MMP.LogTerminalModelAffineBase
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips MMP.Fourfold
@@ -862,4 +862,4 @@ theorem primeDivisorMap_comp_eq {A B C : Scheme.{0}} (e : A ⟶ B) [IsOpenImmers
 end AssemblyHelpers
 
 
-end Helpers_lem_bqp_affine_birational_model
+end MMP.LogTerminalModelAffineBase

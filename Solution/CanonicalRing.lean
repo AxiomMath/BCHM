@@ -1,5 +1,5 @@
 import Mathlib
-import MMP.Formalized.thm_iit_canonical_ring_fg
+import MMP.AlgebraicGeometry.MMP.FiniteGeneration.CanonicalRingFG
 import MMP.AlgebraicGeometry.Divisor.Canonical.PluricanonicalForms
 import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfForm
 import MMP.AlgebraicGeometry.Singularities.LocalGenerator
@@ -13,7 +13,7 @@ import MMP.AlgebraicGeometry.DeRham.RationalForms.Hartogs
 import MMP.AlgebraicGeometry.Divisor.AlgebraicHartogs
 import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 import MMP.AlgebraicGeometry.Intersection.ProperCurveDegree
-import MMP.Helpers.lem_voc_sections_non_positive
+import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 import MMP.AlgebraicGeometry.Divisor.DivisorialSheafIso
 import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParameters
 import MMP.AlgebraicGeometry.Divisor.Canonical.TopFormGenerator
@@ -995,9 +995,9 @@ private theorem crP3_mem_divisorialSubmodule_top_iff [IsLocallyNoetherian X] [Is
   rw [MMP.Mori.Divisor.mem_divisorialSubmodule]
   constructor
   · intro h Γ
-    exact (Helpers_lem_voc_sections_non_positive.ordGE_iff Γ _ ψ).1 (h Γ (hne Γ))
+    exact (MMP.NonPositiveSections.ordGE_iff Γ _ ψ).1 (h Γ (hne Γ))
   · intro h Γ _
-    exact (Helpers_lem_voc_sections_non_positive.ordGE_iff Γ _ ψ).2 (h Γ)
+    exact (MMP.NonPositiveSections.ordGE_iff Γ _ ψ).2 (h Γ)
 
 /-- **(P4) Constants.** A constant `z ∈ ℂ`, as a global section of `𝒪_X` read in `K(X)` through
 `𝒦_X`, is `algebraMap ℂ K(X) z`. -/

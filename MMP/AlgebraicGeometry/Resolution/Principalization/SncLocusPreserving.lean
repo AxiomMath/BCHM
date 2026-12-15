@@ -49,7 +49,7 @@ on which every `I_j` is invertible, and on which the union of the `V(I_j)` and t
 an snc divisor; such opens are exactly the opens contained in that locus.
 
 The proof's auxiliary lemmas live in the namespace
-`Proof_thm_mmp_strong_simultaneous_snc_principalization`, opened only for the main result.
+`StrongSimultaneousSNCPrincipalization`, opened only for the main result.
 
 The morphism is a composite of four steps.
 
@@ -82,7 +82,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Resolution
 
 universe u
 
-namespace Proof_thm_mmp_strong_simultaneous_snc_principalization
+namespace StrongSimultaneousSNCPrincipalization
 
 /-! ### Isomorphisms over opens -/
 
@@ -815,13 +815,13 @@ private theorem isIso_restrict_comp_of_isSNCSubset {k : Type u} [Field k] [Perfe
     rwa [e1, e2] at h2
   exact isIso_restrict_comp f h U
 
-end Proof_thm_mmp_strong_simultaneous_snc_principalization
+end StrongSimultaneousSNCPrincipalization
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Resolution
 
-open Proof_thm_mmp_strong_simultaneous_snc_principalization
+open StrongSimultaneousSNCPrincipalization
 
 /-- **Simultaneous principalization preserving the joint snc locus.** Let `X` be a variety over
 an algebraically closed field `k` of characteristic zero, `D_i` finitely many divisors and `I_j`

@@ -58,7 +58,7 @@ fibre `f⁻¹(b)`, that fibre is disjoint from `Supp F` (*Flips and abundance*, 
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result. Effectivity is the negativity lemma
 `MMP.Flips.isEffective_of_isNumericallyEquivalentOver_pullback` applied with `L = 0`; the fibre
 alternative is `MMP.Flips.preimage_singleton_subset_supp_or_disjoint_of_isRelativelyNef_neg`.
@@ -87,7 +87,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_mmp_foundation_fa17_real_negativity_fibres
+namespace RealNegativityFibres
 
 open MMP MMP.Mori MMP.Flips
 
@@ -96,12 +96,12 @@ private lemma isCartierCombination_zero {X : Scheme.{u}} [IsLocallyNoetherian X]
     IsCartierCombination (0 : RDivisor X) :=
   ⟨0, Fin.elim0, Fin.elim0, fun j => j.elim0, by simp⟩
 
-end Proof_lem_mmp_foundation_fa17_real_negativity_fibres
+end RealNegativityFibres
 
 namespace MMP.Flips
 
 open MMP.Mori
-open Proof_lem_mmp_foundation_fa17_real_negativity_fibres
+open RealNegativityFibres
 
 /-- **Negativity lemma for exceptional `ℝ`-Cartier divisors.** Let `f : Y ⟶ X` be a proper
 birational morphism of normal varieties over `k`, and `F` an `ℝ`-Cartier divisor on `Y` supported
@@ -137,7 +137,7 @@ public theorem isEffective_and_preimage_singleton_subset_supp_or_disjoint_of_isR
 
 end MMP.Flips
 
-namespace Proof_lem_fa2_negativity_equality_criterion
+namespace NegativityEqualityCriterion
 
 open MMP MMP.Mori MMP.Flips
 
@@ -1568,12 +1568,12 @@ private theorem eqCrit (k : Type u) [Field k] (d : WithBot ℕ∞) : EqCrit k d 
 
 end Main
 
-end Proof_lem_fa2_negativity_equality_criterion
+end NegativityEqualityCriterion
 
 namespace MMP.Flips
 
 open MMP.Mori
-open Proof_lem_fa2_negativity_equality_criterion
+open NegativityEqualityCriterion
 
 /-- **Numerical triviality over a point and the negativity lemma**, over an arbitrary field. Let
 `h : W ⟶ Z` be a proper birational morphism of normal varieties over a field `k`, and `F` an

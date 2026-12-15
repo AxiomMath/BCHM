@@ -45,7 +45,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_thm_oai4_main_i
+namespace ProgramRayContinuable
 
 universe u
 
@@ -224,7 +224,7 @@ private theorem solution {k : Type} [Field k] [IsAlgClosed k] [CharZero k]
   exact ⟨hproj, hlc, hK, hR, Z, sZ, f, hf, hZ, hρ, hamp, fun hbir =>
     hf.exists_isPermittedStep_of_isAlgClosed hproj hdi hlc hK hR hbir⟩
 
-end Proof_thm_oai4_main_i
+end ProgramRayContinuable
 
 end
 
@@ -246,7 +246,7 @@ public theorem Program.isContinuableRay {k : Type} [Field k] [IsAlgClosed k] [Ch
     (hR : IsNegativeExtremalRayOf (modelStr sX P.sY i)
       (Divisor.toQDivisor (divisorSeq K P.KY i) + divisorSeq B P.BY i) R) :
     IsContinuableRay (modelStr sX P.sY i) (divisorSeq K P.KY i) (divisorSeq B P.BY i) R :=
-      by revert k X sX K B hdim P i hi R hR; first | exact Proof_thm_oai4_main_i.solution | exact Proof_thm_oai4_main_i.solution _ | exact Proof_thm_oai4_main_i.solution _ _ | exact Proof_thm_oai4_main_i.solution _ _ _ | exact Proof_thm_oai4_main_i.solution _ _ _ _
+      by revert k X sX K B hdim P i hi R hR; first | exact ProgramRayContinuable.solution | exact ProgramRayContinuable.solution _ | exact ProgramRayContinuable.solution _ _ | exact ProgramRayContinuable.solution _ _ _ | exact ProgramRayContinuable.solution _ _ _ _
 
 end MMP.Fourfold
 

@@ -159,7 +159,7 @@ locus of the flipping contraction.
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace MMP.Fold06.ThmFourfoldProjectiveDltThreefoldSpecialTermination
+namespace MMP.DltThreefoldSpecialTermination
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -423,7 +423,7 @@ private theorem transformDivisor_eq_flipTransform_of_isModificationOf {Xm Xp Z :
     intro P
     have hcoh : Order.coheight (fm P.genericPoint) = 1 := by
       rw [MMP.Positivity.coheight_map_of_mem_biregularLocus fm
-        (MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus hm2 P),
+        (MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus hm2 P),
         P.coheight_genericPoint]
     set Q : Mori.PrimeDivisor Z := AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hcoh
     have hQ : fm P.genericPoint = Q.genericPoint :=
@@ -479,7 +479,7 @@ private theorem transformDivisor_eq_flipTransform_of_isModificationOf {Xm Xp Z :
         rw [hηE]
         exact (hom_apply_eq_of_comp_eq (hom_comp_eq_of_isOver hφ.2 ψ hψ)
           ⟨P.genericPoint, hPψ⟩).trans hQ
-      exact hV (h1 ▸ MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus
+      exact hV (h1 ▸ MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus
         hp2 E)
   change DivisorWithCoeffs.mapPrimeDivisors _ D = inverseTransformDivisor fp
     (Mori.RationalMap.transformDivisor (X := Xm) fm.toRationalMap D)
@@ -659,7 +659,7 @@ there is a prime divisor `P'` of `X⁺` over the same point of `Z`. -/
 private theorem exists_primeDivisor_map_genericPoint_eq (hs : IsSmallMorphism sX sZ f)
     (hs' : IsSmallMorphism sX' sZ fp) (P : MMP.Mori.PrimeDivisor X) :
     ∃ P' : MMP.Mori.PrimeDivisor X', fp.base P'.genericPoint = f.base P.genericPoint := by
-  have hV := MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus hs.two_le_codimension P
+  have hV := MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus hs.two_le_codimension P
   have hco : Order.coheight (f.base P.genericPoint) = 1 := by
     rw [MMP.Positivity.coheight_map_of_mem_biregularLocus f hV, P.coheight_genericPoint]
   have hV' := mem_biregularLocus_of_isSmallMorphism hs' hco.le
@@ -682,8 +682,8 @@ private theorem flipTransform_flipTransform [IsIntegral X] [IsLocallyNoetherian 
   have hX'v : IsNormalVariety k (fp ≫ sZ) := hs'.comp_eq ▸ hs'.isNormalVariety_source
   ext P
   obtain ⟨P', hP'⟩ := exists_primeDivisor_map_genericPoint_eq hs hs' P
-  have hV := MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus hs.two_le_codimension P
-  have hV' := MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus hs'.two_le_codimension P'
+  have hV := MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus hs.two_le_codimension P
+  have hV' := MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus hs'.two_le_codimension P'
   change flipTransform fp f (flipTransform f fp D) P = D P
   rw [flipTransform_apply_of_mem (k := k) hZ hX'v hs'.isBirationalMorphism hV' hV hP',
     flipTransform_apply_of_mem (k := k) hZ hXv hs.isBirationalMorphism hV hV' hP'.symm]
@@ -712,7 +712,7 @@ private theorem IsFlipOf.symm [IsIntegral X] [IsLocallyNoetherian X] [IsNormal X
   have happ := (MMP.Resolution.Bridges.isIso_app_and_isConnected_of_isBirationalMorphism sX' sZ
     hsp.isNormalVariety_source.1 hc.isNormalVariety_target fp hsp.isBirationalMorphism).1
   exact
-    { isQCartier := Oai4C1.isQCartier_neg h.isQCartier_flip
+    { isQCartier := TerminalChainComparison.isQCartier_neg h.isQCartier_flip
       isContraction :=
         { isNormalVariety_source := hsp.isNormalVariety_source
           isNormalVariety_target := hsp.isNormalVariety_target
@@ -724,7 +724,7 @@ private theorem IsFlipOf.symm [IsIntegral X] [IsLocallyNoetherian X] [IsNormal X
       hasRelativelyAmpleMultiple := by rw [neg_neg]; exact h.hasRelativelyAmpleMultiple_flip
       isSmallMorphism_flip := hs
       isProjectiveMorphism_flip := hc.isProjectiveMorphism
-      isQCartier_flip := by rw [hround]; exact Oai4C1.isQCartier_neg h.isQCartier
+      isQCartier_flip := by rw [hround]; exact TerminalChainComparison.isQCartier_neg h.isQCartier
       hasRelativelyAmpleMultiple_flip := by rw [hround]; exact h.hasRelativelyAmpleMultiple }
 
 /-- **A flip and its flipping contraction have the same biregular locus.** -/
@@ -1474,7 +1474,7 @@ private theorem eventually_not_isExceptionalCurve {k : Type} [Field k] [CharZero
     (fun t _ => ⟨hSv _, hdim _⟩) (fun t _ => by
       obtain ⟨h1, h2, h3⟩ := hG (p t) (nxt (p t + 1) - p t)
       haveI := h2
-      refine ⟨h1, h2, Oai4C1.CommonModel.isBirationalMorphism_of_isBirational _ h3, ?_⟩
+      refine ⟨h1, h2, TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational _ h3, ?_⟩
       obtain ⟨C, hCt⟩ := hpC t
       obtain ⟨m, hm⟩ : ∃ m, nxt (p t + 1) - p t = m + 1 :=
         ⟨nxt (p t + 1) - p t - 1, by have := hnxt (p t + 1); omega⟩
@@ -1912,7 +1912,7 @@ private theorem valuation_comap_stalkMap_eq_of_iso {k : Type} [Field k] {S S' Z 
   have hgen : φ.hom (genericPoint S) = genericPoint S' := genericPoint_eq_of_isOpenImmersion φ.hom
   have htr : ∀ t : S'.functionField,
       P.divisorialValuation (functionFieldMap φ.hom t) = P'.divisorialValuation t := fun t => by
-    have := Oai4C1.valuationOver_eq_of_isIso φ.hom P P' hP
+    have := TerminalChainComparison.valuationOver_eq_of_isIso φ.hom P P' hP
     rw [← this]; rfl
   refine Valuation.ext fun x => ?_
   simp only [Valuation.comap_apply]
@@ -2193,7 +2193,7 @@ private theorem exists_isTail {k : Type} [Field k]
   exact ⟨M, hX, hdlt, hK, hflip, hB, fun i hi => (hM i hi (ENat.coe_lt_top _)).1,
     fun i hi => (hM i hi (ENat.coe_lt_top _)).2.1, fun i hi => (hM i hi (ENat.coe_lt_top _)).2.2⟩
 
-end MMP.Fold06.ThmFourfoldProjectiveDltThreefoldSpecialTermination
+end MMP.DltThreefoldSpecialTermination
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -2203,7 +2203,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP.Fold06.ThmFourfoldProjectiveDltThreefoldSpecialTermination in
+open MMP.DltThreefoldSpecialTermination in
 /-- **Special termination for projective dlt threefolds.** Let `X 0` be a `ℚ`-factorial
 projective threefold over an algebraically closed field of characteristic zero with a dlt boundary
 `B 0`, and for every `i` let `f i : X i ⟶ Z i` be the contraction of a `(K i + B i)`-negative

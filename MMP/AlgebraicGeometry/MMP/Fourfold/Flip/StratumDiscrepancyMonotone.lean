@@ -71,12 +71,12 @@ import MMP.AlgebraicGeometry.Resolution.Surface.PointBlowupCurvePullback
 import MMP.AlgebraicGeometry.Intersection.Surface.Symmetry
 
 /-!
-# lem mmp stratum discrepancy nondecreasing
+# Discrepancies of strata do not decrease under a flip
 
-Chain fold of: `lem_mmp_stratum_discrepancy_nondecreasing`.
+Discrepancies on corresponding strata do not decrease under a flip.
 -/
 
-namespace MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing
+namespace MMP.StratumDiscrepancyNondecreasing
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Topology MMP.Mori
 
@@ -3118,7 +3118,7 @@ private theorem isDiscrepancy_le_of_isStratumAdjunctionPair
       MMP.Positivity.coheight_map_of_mem_biregularLocus f (hVf (hV₀ hpG))
     rw [Scheme.Hom.comp_apply, h2, h1]
 
-end MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing
+end MMP.StratumDiscrepancyNondecreasing
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -3163,7 +3163,7 @@ public theorem IsFlip.isDiscrepancy_le_of_isStratumAdjunctionPair {k : Type} [Fi
     (ha : IsDiscrepancy (ι ≫ sX) n KS BS D a)
     (ha' : IsDiscrepancy (ι' ≫ sX') n' KS' BS' D' a') :
     a ≤ a' :=
-  MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing.isDiscrepancy_le_of_isStratumAdjunctionPair hX
+  MMP.StratumDiscrepancyNondecreasing.isDiscrepancy_le_of_isStratumAdjunctionPair hX
     hX' hB hB' hflip hstrata hstrata' hS hS' hcorr D D' hv ha ha'
 
 end MMP.Mori

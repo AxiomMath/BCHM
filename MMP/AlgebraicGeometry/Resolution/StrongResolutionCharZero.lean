@@ -43,7 +43,7 @@ of the vanishing ideal of `g⁻¹(Sing X)`. When `X` is smooth that ideal is the
 (`MMP.Resolution.vanishingIdeal_preimage_singularLocus_eq_top_of_isSmoothScheme`), the empty
 divisor, which covers the "empty or SNC" alternative. The source `Y` lives in the universe of
 `X`. The auxiliary lemmas of the proof live in the namespace
-`Proof_lem_mmp_characteristic_zero_strong_resolution_dictionary`.
+`StrongResolutionExistsCharZero`.
 
 ## References
 
@@ -59,7 +59,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_mmp_characteristic_zero_strong_resolution_dictionary
+namespace StrongResolutionExistsCharZero
 
 open TopologicalSpace MMP.Resolution
 
@@ -243,11 +243,11 @@ private theorem isSNCAt_of_isSNCClosedSubset {k : Type u} [Field k] {Y : Scheme.
     exact ⟨n, z, ∅, hz, by simp <;> rfl⟩
   · exact IsSNCClosedSubset.isSNCAt_of_nonempty hD hfam y
 
-end Proof_lem_mmp_characteristic_zero_strong_resolution_dictionary
+end StrongResolutionExistsCharZero
 
 namespace MMP.Resolution
 
-open Proof_lem_mmp_characteristic_zero_strong_resolution_dictionary
+open StrongResolutionExistsCharZero
 
 /-- Every variety over a field of characteristic zero has a strong resolution: a projective
 birational morphism `g : Y ⟶ X` from a smooth variety, an isomorphism over the smooth locus of

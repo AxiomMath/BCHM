@@ -155,7 +155,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Opposite MMP.Mori
 
-namespace Proof_lem_mmp_surface_projective_floor_section_extension
+namespace SurfaceFloorSectionExtension
 
 /-- **A section and its pull-back vanish at the same points** (Stacks, Tag 0H78, over an open):
 the germ of `i^* u` at `x'` lies in `𝔪_{x'} (i^* M)_{x'}` exactly when the germ of `u` at `i x'`
@@ -2926,7 +2926,7 @@ private theorem mem_nonvanishingLocus_of_map_eq
   exact MMP.Mori.mem_nonvanishingLocus_pullback_of_map_eq h' (isIso_morphismRestrict_app h hhO U') A
     _ hxy' hx
 
-end Proof_lem_mmp_surface_projective_floor_section_extension
+end SurfaceFloorSectionExtension
 
 end
 
@@ -3019,7 +3019,7 @@ public theorem IsLcPair.exists_restrict_eq_pow_of_isRelativelyAmple
                     (homOfLE le_top).op s - τ) = 0) ∧
           x ∈ Stacks.Ample.nonvanishingLocus (Divisor.restrictSheaf (f ⁻¹ᵁ U) (r • E)) s := by
   open Limits TopologicalSpace MMP.Flips
-    Proof_lem_mmp_surface_projective_floor_section_extension in
+    SurfaceFloorSectionExtension in
   · have core := exists_liftsPow_core hlc hB hV hZ f hf hnef hbig h f' hhf hf' hV'n hV'p hhp hhb
       hhO hlc' hk hL hLamp hMeq hMpb ι hC U hU hm hE hEeq
     refine ⟨fun t P hP hdisj => ?_, fun {A} _ _ t hgen x => ?_⟩
@@ -3036,7 +3036,7 @@ public theorem IsLcPair.exists_restrict_eq_pow_of_isRelativelyAmple
       refine ⟨α, max r₀ 1, fun r hr hd => ?_⟩
       obtain ⟨s, hs, -⟩ := hr₀ r (le_of_max_le_left hr) hd
       refine ⟨s, hs,
-        Proof_lem_mmp_surface_projective_floor_section_extension.mem_nonvanishingLocus_of_map_eq
+        SurfaceFloorSectionExtension.mem_nonvanishingLocus_of_map_eq
         hlc hB hV hZ f hf hnef hbig h f' hhf hf' hV'n hV'p hhp hhb hhO hlc' hk hL hLeq hLamp hMeq
         hMpb ι hC U hU hm hE hEeq hd s (x := (ι ∣_ (f ⁻¹ᵁ U)).base c) ?_ ?_⟩
       · rw [← hv]

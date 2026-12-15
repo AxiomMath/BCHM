@@ -621,7 +621,7 @@ private theorem coeff_inverseTransformDivisor_of_map_genericPoint {R : Type*} [A
     (inverseTransformDivisor p D).coeff P = D.coeff Q := by
   have hQ : inverseTransformPrimeDivisor p Q = some P :=
     (MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q P).2
-      ⟨MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Q, h⟩
+      ⟨MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Q, h⟩
   exact MMP.Positivity.mapPrimeDivisors_apply_of_forall_eq hQ (fun Q' hQ' =>
     AlgebraicGeometry.PrimeDivisor.genericPoint_injective
       (((MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q' P).1 hQ').2.symm.trans
@@ -970,7 +970,7 @@ private theorem multiplierIdealSections_eq_of_coeff (p : W ⟶ X) [IsDominant p]
         rw [hPQ]
         exact genericPoint_mem_of_support_inter_nonempty Q hQ)
     have := hg P hPU
-    rwa [Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint p hbij.2 P Q hPQ,
+    rwa [TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint p hbij.2 P Q hPQ,
       hG2 P Q hPQ] at this
   · rintro ⟨h0, hg⟩
     by_cases hU : U = ⊥
@@ -985,7 +985,7 @@ private theorem multiplierIdealSections_eq_of_coeff (p : W ⟶ X) [IsDominant p]
     have hη : p P.genericPoint ∈ U := genericPoint_mem_of_support_inter_nonempty P hP
     by_cases hex : ∃ Q : MMP.Mori.PrimeDivisor X, p P.genericPoint = Q.genericPoint
     · obtain ⟨Q, hQ⟩ := hex
-      rw [Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint p hbij.2 P Q hQ, hG2 P Q hQ]
+      rw [TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint p hbij.2 P Q hQ, hG2 P Q hQ]
       exact hg Q (support_inter_nonempty_of_genericPoint_mem Q (hQ ▸ hη))
     · push Not at hex
       refine (valuationOver_germ_le_one p r P hη).trans ?_

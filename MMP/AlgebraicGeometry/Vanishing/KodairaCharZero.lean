@@ -105,7 +105,7 @@ theorem IsAmple.stacksIsAmple [LocallyOfFiniteType (X ↘ Spec (.of F))]
 
 end MMP.Intersection
 
-namespace MMP.FourfoldProofs.Km2cKodairaVanishingCharZeroProof
+namespace MMP.FourfoldProofs.KodairaVanishingCharZero
 
 /-- `H^j(X, G)`, the cohomology over the base field of a module placed in degree zero. -/
 private abbrev H {k : Type u} [Field k] {X : Scheme.{u}} (f : X ⟶ Spec (.of k)) (G : X.Modules)
@@ -340,7 +340,7 @@ private theorem subsingleton_H_dualSheaf
   exact (Stacks.Duality.cohomologyOverFieldLinearEquivDerivedCohomologyOverField k f _
     m).toEquiv.symm.subsingleton
 
-end MMP.FourfoldProofs.Km2cKodairaVanishingCharZeroProof
+end MMP.FourfoldProofs.KodairaVanishingCharZero
 
 namespace MMP.Mori
 
@@ -357,7 +357,7 @@ public theorem subsingleton_derivedCohomologyOverField_dualSheaf_of_isAmple
     Subsingleton (Stacks.Duality.derivedCohomologyOverField f
       ((DerivedCategory.singleFunctor X.Modules 0).obj
         (Stacks.AlgebraicGeometry.ReflexiveModules.dualSheaf L)) i) :=
-  MMP.FourfoldProofs.Km2cKodairaVanishingCharZeroProof.subsingleton_H_dualSheaf f hsm n hn L hL i hi
+  MMP.FourfoldProofs.KodairaVanishingCharZero.subsingleton_H_dualSheaf f hsm n hn L hL i hi
 
 end MMP.Mori
 

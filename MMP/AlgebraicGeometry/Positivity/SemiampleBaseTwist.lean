@@ -18,7 +18,7 @@ semiample over `Z`: some positive power `L^{⊗ m}` is `f`-generated, that is, t
 
 ## Implementation notes
 
-The auxiliary lemmas live in the namespace `Proof_lem_fourfold_remove_generated_base_twist`,
+The auxiliary lemmas live in the namespace `RemoveGeneratedBaseTwist`,
 opened only for the main result. Over an open `V ⊆ Z` on which `G^{⊗ m}` is trivial,
 `(L^{⊗ m} ⊗ f^*G^{⊗ m})|_{f⁻¹V} ≅ L^{⊗ m}|_{f⁻¹V}`, so the global generators give sections of
 `L^{⊗ m}` over `f⁻¹V` generating it near every point there; such sections lie in the image of
@@ -33,7 +33,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry MonoidalCategory
 
-namespace Proof_lem_fourfold_remove_generated_base_twist
+namespace RemoveGeneratedBaseTwist
 
 open MMP.Intersection MMP.Intersection.Scheme.Modules
 
@@ -206,12 +206,12 @@ private lemma epi_counit_of_forall_isGeneratedOver {T Z : Scheme.{u}} (f : T ⟶
   simp only [he]
   exact hs.symm
 
-end Proof_lem_fourfold_remove_generated_base_twist
+end RemoveGeneratedBaseTwist
 
 namespace MMP.Fourfold
 
 open MMP.Intersection MMP.Intersection.Scheme.Modules
-open Proof_lem_fourfold_remove_generated_base_twist
+open RemoveGeneratedBaseTwist
 
 /-- **Removing a base twist.** Let `f : T ⟶ Z` be a morphism of Noetherian schemes and `L`, `G`
 invertible sheaves on `T` and `Z`. If `L^{⊗ m} ⊗ f^*(G^{⊗ m})` is globally generated for some

@@ -55,7 +55,7 @@ universe u
 
 section
 
-namespace Proof_thm_fourfold_convergent_klt_weak_models_finite
+namespace ConvergentKltWeakModelsFinite
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace Filter Topology MMP.Mori MMP.Fourfold
 
@@ -530,7 +530,7 @@ private theorem exists_isCanonicalDivisor_crepant {X Y : Scheme.{0}} {sX : X ⟶
       hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor (h ≫ sX) hY hdimY
   obtain ⟨KY, hKY, hKYK⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hY hh hK hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hY hh hK hK₀
   obtain ⟨ω, hω0, hωK, hωKY⟩ :=
     MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq hXn hY hh hK hKY hKYK
   refine ⟨KY, hKY, hKYK, fun P => ?_⟩
@@ -776,7 +776,7 @@ private theorem isExceptional_iff_two_le_coheight {k : Type u} [Field k] {X : Sc
   rw [D.center_eq_toDivisorOver_center, D.toDivisorOver.center_eq_closure_genericPoint, hn]
   have h := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sX (D.f D.E.genericPoint)
   rw [hn] at h
-  exact Oai4C1.Negativity.withBot_add_two_le_iff h
+  exact TerminalChainComparison.Negativity.withBot_add_two_le_iff h
 
 private theorem transformPrimeDivisor_eq_some_of_genericPoint_eq {X Y : Scheme.{u}} [IsReduced X]
     [IsSeparated (Y ↘ ⊤_ Scheme)] {φ : X.RationalMap Y} {P : Mori.PrimeDivisor X}
@@ -898,7 +898,7 @@ private theorem compHom_comp_eq_of_comp_eq_id {Y W W₀ X Z : Scheme.{0}} [IsInt
           (Scheme.RationalMap.comp_assoc _ _ _).symm
       _ = h.toRationalMap.comp h₀ := comp_eq_comp_of_eq hk h₀
   calc hW.compHom (g₀ ≫ q₀) = (hW.compHom g₀).compHom q₀ :=
-        (Oai4C1.Main.compHom_compHom _ _ _).symm
+        (TerminalChainComparison.Main.compHom_compHom _ _ _).symm
     _ = (h.toRationalMap.comp h₀).compHom q₀ := by rw [h1]
     _ = h.toRationalMap.comp (h₀.compHom q₀) := comp_compHom _ _ _
     _ = h.toRationalMap.comp φ := by rw [hh₀]
@@ -916,7 +916,7 @@ private theorem comp_eq_comp_of_comp_eq_id {W₀ X Z S : Scheme.{0}} [IsIntegral
     _ = p₀.toRationalMap.comp πX.toRationalMap :=
         (Scheme.RationalMap.comp_toRationalMap _ _).symm
     _ = p₀.toRationalMap.comp ((h₀.compHom q₀).compHom πZ) := by rw [hh₀, hov]
-    _ = p₀.toRationalMap.comp (h₀.compHom (q₀ ≫ πZ)) := by rw [Oai4C1.Main.compHom_compHom]
+    _ = p₀.toRationalMap.comp (h₀.compHom (q₀ ≫ πZ)) := by rw [TerminalChainComparison.Main.compHom_compHom]
     _ = (p₀.toRationalMap.comp h₀).compHom (q₀ ≫ πZ) := (comp_compHom _ _ _).symm
     _ = (q₀ ≫ πZ).toRationalMap := by rw [hp₀inv, Scheme.RationalMap.id_compHom]
 
@@ -1023,7 +1023,7 @@ private theorem exists_comparisonBoundary
   haveI : IsDominant g₀ := hg₀b.isDominant
   let q : W ⟶ Z := g₀ ≫ q₀
   have hqp : IsProjectiveMorphism q := IsProjectiveMorphism.comp hg₀p hq₀p
-  have hqb : IsBirationalMorphism q := Oai4C1.CommonModel.isBirationalMorphism_comp hg₀b hq₀b
+  have hqb : IsBirationalMorphism q := TerminalChainComparison.CommonModel.isBirationalMorphism_comp hg₀b hq₀b
   haveI : IsProper q := isProper_of_isProjectiveMorphism q hqp
   haveI : IsDominant q := hqb.isDominant
   have hpbij := hpb.functionFieldMap_bijective
@@ -1530,7 +1530,7 @@ private theorem solution
     (fun n => πZ (σ n)) (fun n => φ (σ n)) (fun n => hφ (σ n)) (fun n => hZq (σ n))
     (fun n => hsmall (σ n))
 
-end Proof_thm_fourfold_convergent_klt_weak_models_finite
+end ConvergentKltWeakModelsFinite
 
 end
 
@@ -1572,7 +1572,7 @@ public theorem exists_finset_isNefModelEquivalent_of_tendsto
         (RationalMap.transformDivisor (φ i) K) (RationalMap.transformDivisor (φ i) (B i))
         (RationalMap.transformDivisor (φ j) K) (RationalMap.transformDivisor (φ j) (B j))
         (eᵢ.symm.trans eⱼ).toRationalMap :=
-  Proof_thm_fourfold_convergent_klt_weak_models_finite.solution hX hXq hK hS πX hπX B B₀ hB T hT
+  ConvergentKltWeakModelsFinite.solution hX hXq hK hS πX hπX B B₀ hB T hT
     hlim hklt Z sZ πZ φ hφ hZq hsmall
 
 end MMP.Fourfold

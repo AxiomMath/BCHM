@@ -230,7 +230,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_mmp_indexb_small_q_factorialization
+namespace ThreefoldSmallQFactorialization
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -581,7 +581,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
       isNormal := Scheme.isNormal_normalizationScheme C.scheme hX
       isFinite := inferInstance
       isBirationalMorphism :=
-        MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational _
+        MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational _
           (Scheme.isBirational_normalization C.scheme hX) }
   have hdim := (topologicalKrullDim_normalizationSchemeOverField ℂ p).le.trans C.dim_le
   refine ⟨_, _, hν, hdim, ?_⟩
@@ -589,7 +589,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
     rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 /-- `D · C = ∑ r_j (L_j · C)`, computed from the degrees along `C`, for a presentation
 `D = ∑ r_j L_j` by Cartier divisors. -/
@@ -659,7 +659,7 @@ private theorem isRelativelyNef_neg_of_isPullback {U U' : Scheme.{0}} [IsIntegra
     field_simp
   refine ⟨1, fun _ => -(1 / (m : ℝ)), fun _ => M', fun _ => hM'c, hpres, fun C hC x hx => ?_⟩
   rw [eq_sum_degreeOn_of_isRIntersectionNumber sU' C _ _ (fun _ => hM'c) hpres hx]
-  have h0 := MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_zero (k := ℂ) g hg hMc hMp C hC
+  have h0 := MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_zero (k := ℂ) g hg hMc hMp C hC
   simp [h0]
 
 /-- The coefficient of the restriction `L|_V` of a Cartier divisor along a prime divisor `E` of
@@ -866,7 +866,7 @@ private theorem false_of_two_le_coheight {U U' : Scheme.{0}} [IsIntegral U]
   subst hn
   set K : Divisor U := RationalMap.transformDivisor (X := U') g.toRationalMap K' with hKdef
   have hK : Divisor.IsCanonicalDivisor sU n₁ K :=
-    MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hUn hU'n hgb hK₁ hK'
+    MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hUn hU'n hgb hK₁ hK'
   have hKq : (Divisor.toQDivisor K + 0).IsQCartier :=
     (QDivisor.isQCartier_add_iff_of_linearlyEquivalent
       (MMP.Threefold.Mori.linearlyEquivalent_of_isCanonicalDivisor sU hUn hK₁ hK)).mp hK₁q
@@ -881,7 +881,7 @@ private theorem false_of_two_le_coheight {U U' : Scheme.{0}} [IsIntegral U]
   have hBG : ∀ P' : MMP.Mori.PrimeDivisor U', ¬ MMP.Flips.IsExceptionalPrimeDivisor sU g P' →
       0 ≤ (QDivisor.toRDivisor BQ).coeff P' := fun P' hP' => by
     rw [QDivisor.coeff_toRDivisor]
-    exact_mod_cast MMP.Fourfold.Oai4C1.Negativity.coeff_nonneg_of_not_isExceptionalPrimeDivisor
+    exact_mod_cast MMP.Fourfold.TerminalChainComparison.Negativity.coeff_nonneg_of_not_isExceptionalPrimeDivisor
       hUn g hU'n hgb (by rw [hpush]; intro E; simp) P' hP'
   -- `-B = K_{U'} - g^* K_U` is `g`-nef
   have hnegR := isRelativelyNef_neg_of_isPullback (sU' := g ≫ sU) g rfl hKq hR
@@ -890,7 +890,7 @@ private theorem false_of_two_le_coheight {U U' : Scheme.{0}} [IsIntegral U]
     convert this using 1
     rw [hBQ, map_sub]
     abel
-  have heff := MMP.Fourfold.Oai4C1.Negativity.isEffective_of_isRelativelyNef_neg ℂ sU (g ≫ sU)
+  have heff := MMP.Fourfold.TerminalChainComparison.Negativity.isEffective_of_isRelativelyNef_neg ℂ sU (g ≫ sU)
     hUn hU'n g rfl hgb hnef' hBG
   have hPnn : 0 ≤ (QDivisor.toRDivisor BQ).coeff P := heff P
   -- terminality: `a(P; U, 0) = 1 + coeff_P (K_{U'} - g^* K_U) > 1`
@@ -962,7 +962,7 @@ private theorem isBirationalMorphism_of_comp_eq_ι {U Ub W : Scheme.{0}} [IsInte
     (hμb : IsBirationalMorphism μ) (O : W.Opens) [Nonempty O] {g : O.toScheme ⟶ U}
     (hg : g ≫ ι = O.ι ≫ μ) : IsBirationalMorphism g := by
   obtain ⟨Wμ, hWμ, hWμo⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_isOpenImmersion_of_isBirationalMorphism hμb
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_isOpenImmersion_of_isBirationalMorphism hμb
   let S : O.toScheme.Opens := O.ι ⁻¹ᵁ Wμ
   have hSne : (S : Set O.toScheme).Nonempty := by
     obtain ⟨w, hwO, hwW⟩ := hWμ.inter_open_nonempty _ O.isOpen
@@ -984,7 +984,7 @@ private theorem isBirationalMorphism_of_comp_eq_ι {U Ub W : Scheme.{0}} [IsInte
       exact Set.image_subset_range _ _
     exact Dense.mono h1 ((S.ι ≫ g).isOpenEmbedding.isOpen_range.dense
       (Set.range_nonempty_iff_nonempty.mpr hSne.to_subtype))
-  exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isOpenImmersion g S
+  exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isOpenImmersion g S
     (S.isOpen.dense hSne)
 
 /-- A nonempty open subscheme of a `ℚ`-factorial variety is `ℚ`-factorial. -/
@@ -1099,7 +1099,7 @@ private theorem solution : ∀ {U : Scheme.{0}}
     exists_relativelyNef_terminal_model hW₀t hW₀Q hW₀p hW₀d hUbp hμ₀s hμ₀b
   exact exists_restriction hU hUn hdim ι hιs hWQ hWp hWd hWt hμs hμb hμp hKW hnef
 
-end Proof_lem_mmp_indexb_small_q_factorialization
+end ThreefoldSmallQFactorialization
 
 end
 
@@ -1121,6 +1121,6 @@ public theorem IsTerminalVariety.exists_isSmallMorphism_isQFactorial {U : Scheme
       (sU' : U' ⟶ Spec (.of ℂ)) (g : U' ⟶ U),
       IsProjectiveMorphism g ∧ IsSmallMorphism sU' sU g ∧ IsQFactorial sU' ∧
         IsTerminalVariety sU' :=
-  Proof_lem_mmp_indexb_small_q_factorialization.solution hU hUn hUq hdim
+  ThreefoldSmallQFactorialization.solution hU hUn hUq hdim
 
 end MMP.Fourfold

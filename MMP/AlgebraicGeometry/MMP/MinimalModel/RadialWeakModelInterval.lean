@@ -260,7 +260,7 @@ section
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Flips MMP.Fourfold
 
-namespace Proof_lem_fourfold_radial_weak_model_interval
+namespace RadialNefWeakModelInterval
 
 /-! ### Rational maps, models and pull-backs -/
 
@@ -3086,9 +3086,9 @@ private theorem isCanonicalDivisor_flipTransform (hX : IsNormalVariety ℂ sX)
   haveI : LocallyOfFiniteType (fp ≫ sZ) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sZ) n := by rw [hf.comp_eq]; exact hK
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sZ) n := by rw [hfp.comp_eq]; exact hK₀
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
   have hid : flipTransform fp fp KY = KY := by
@@ -5875,7 +5875,7 @@ private theorem solution :
 
 end Main
 
-end Proof_lem_fourfold_radial_weak_model_interval
+end RadialNefWeakModelInterval
 
 end
 
@@ -5960,6 +5960,6 @@ public theorem exists_pos_forall_isNefWeakModel_of_isNefWeakModel :
               (MMP.Mori.RationalMap.transformDivisor φ K)
               (MMP.Mori.RationalMap.transformDivisor φ ((1 - s') • B + s' • C))
               (𝟙 Z : Z ⟶ Z).toRationalMap) :=
-                by exact Proof_lem_fourfold_radial_weak_model_interval.solution
+                by exact RadialNefWeakModelInterval.solution
 
 end MMP.Fourfold

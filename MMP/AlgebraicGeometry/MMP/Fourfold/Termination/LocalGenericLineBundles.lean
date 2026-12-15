@@ -47,7 +47,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits Opposite
 
-namespace Proof_lem_oai4_local_generic_lines
+namespace LocalPuncturedIndependentFamily
 
 open MMP.Fourfold MMP.Mori MMP.Analytic MMP.Analytic.ComplexPoints
 open Topology MMP MMP.UnderlyingSpace
@@ -2597,7 +2597,7 @@ private theorem solution {Y Yt : Scheme.{0}} [IsIntegral Y] [IsLocallyNoetherian
   exact isPuncturedIndependent_of_linearIndependent hLS hS2 (fun k => N (f k)) tS
     (fun k => n (f k)) (fun k => hnreal (f k)) hf
 
-end Proof_lem_oai4_local_generic_lines
+end LocalPuncturedIndependentFamily
 
 end
 
@@ -2620,6 +2620,6 @@ public theorem IsLocalSetting.exists_isPuncturedIndependent (hLS : IsLocalSettin
       (∀ i, SheafOfModules.IsInvertible (genericFibre π T).presheaf
         (genericFibre π T).ringCatSheaf.2 (L i)) ∧
       IsPuncturedIndependent sY hLS.isBiregular L :=
-  Proof_lem_oai4_local_generic_lines.solution hLS To hTo
+  LocalPuncturedIndependentFamily.solution hLS To hTo
 
 end MMP.Fourfold

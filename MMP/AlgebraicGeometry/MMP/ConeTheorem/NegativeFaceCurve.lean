@@ -29,7 +29,7 @@ criterion, and `F = {0}`.
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Stacks.AmpleProjectiveImmersion MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bNegativeFaceContainsCurveProof
+namespace MMP.FourfoldProofs.NegativeFaceContainsCurve
 
 /-- On a proper `k`-scheme, a globally generated invertible sheaf `L` either has degree zero on
 some proper curve, or is ample. -/
@@ -87,7 +87,7 @@ private theorem intersectionNumber_ofCartier_nsmul {k : Type} [Field k] {X : Sch
   push_cast
   ring
 
-end MMP.FourfoldProofs.Km3bNegativeFaceContainsCurveProof
+end MMP.FourfoldProofs.NegativeFaceContainsCurve
 
 end
 
@@ -122,7 +122,7 @@ dimension one, proper over `k`; on projective `X` every irreducible curve is one
 @[expose] public section
 
 open CategoryTheory AlgebraicGeometry Stacks.AmpleProjectiveImmersion
-  MMP.FourfoldProofs.Km3bNegativeFaceContainsCurveProof
+  MMP.FourfoldProofs.NegativeFaceContainsCurve
 
 namespace MMP.Mori
 

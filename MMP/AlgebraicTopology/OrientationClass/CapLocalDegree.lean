@@ -13,7 +13,7 @@ differentiable at every point with derivative of positive determinant (for the o
 `b`, `b'`) is orientation preserving: the local degree of a map at a point is that of its
 derivative (`MMP.FundamentalClass.isLocallyHomologous_of_hasFDerivAt`), and the
 local class of a chart simplex does not depend on the oriented simplex. This is the orientation
-step of (B2) of `lem_ext_c19_orientation_class_cap_fundamental` (a holomorphic map of complex
+step of (B2) of capping orientation classes with fundamental classes (a holomorphic map of complex
 manifolds with bijective derivative preserves the complex orientations).
 
 ## Main results

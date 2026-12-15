@@ -47,7 +47,7 @@ regular local ring `𝒪_{W,x}` is additive, so this does not depend on `q` or o
 hypothesis asks for one such pair. The pair `(X, B + G)` being lc "over `x`" is lc at `x`,
 `MMP.Mori.IsAt`, that is, on some open neighbourhood of `x`.
 
-The proof (`Proof_lem_mmp_lc_bpf_centre_concentration_valuation`) constructs the valuation
+The proof (`LcCentreConcentrationValuation`) constructs the valuation
 algebraically: for a regular local ring `R` with regular system of parameters `x₀, x₁, …, x_c`
 and weights `α_i ≥ 1`, the chart algebra `R' = R[x_i / x₀^{α_i}]` is presented by the relations
 `x_i - T_i x₀^{α_i}`, so `x₀ R'` is prime and the localization of `R'` at `x₀ R'` is a discrete
@@ -64,7 +64,7 @@ local equation of `E`.
 
 universe u
 
-namespace Proof_lem_mmp_lc_bpf_centre_concentration_valuation
+namespace LcCentreConcentrationValuation
 
 open MvPolynomial
 open scoped WithZero
@@ -2562,10 +2562,10 @@ private theorem exists_open_forall_exists_regular_point {k : Type u} [Field k] [
 
 end Assembly
 
-end Proof_lem_mmp_lc_bpf_centre_concentration_valuation
+end LcCentreConcentrationValuation
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace IsLocalRing
-open Proof_lem_mmp_lc_bpf_centre_concentration_valuation
+open LcCentreConcentrationValuation
 open scoped WithZero
 
 namespace MMP.Mori

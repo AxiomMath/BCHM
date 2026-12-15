@@ -279,7 +279,7 @@ private theorem isCanonicalDivisor_transformDivisor {k : Type} [Field k] [Perfec
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor sV hV
     ((MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sV (f ≫ sV) hfb).trans
       hK.topologicalKrullDim_eq)
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hV hX hfb hK₀ hK
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hV hX hfb hK₀ hK
 
 /-- **The strict transform of a canonical divisor is canonical.** Across `f : X ⟶ V ⟵ X' : f'`,
 with `f` proper birational and `f'` small, `(f')⁻¹_* f_* K` is a canonical divisor of `X'` for
@@ -305,7 +305,7 @@ private theorem isCanonicalDivisor_flipTransform {k : Type} [Field k] [PerfectFi
     ((MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sV (fp ≫ sV)
       hfpb).symm.trans hKV.topologicalKrullDim_eq)
   obtain ⟨K', hK', hK'V⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hV hX' hfpb hKV hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hV hX' hfpb hKV hK₀
   rwa [transformDivisor_injective_of_isSmallMorphism hV hfp
     ((transformDivisor_flipTransform hV hX hfb hfp K).trans hK'V.symm)]
 

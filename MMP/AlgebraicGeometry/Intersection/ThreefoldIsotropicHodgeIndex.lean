@@ -24,7 +24,7 @@ first Chern class of `L - cH` vanishes. The proof goes through the pairing
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.Fold06.LemMmpThreefoldIsotropicDivisorIndex
+namespace MMP.ThreefoldIsotropicDivisorIndex
 
 open MMP.Mori MMP.Analytic
 
@@ -466,13 +466,13 @@ private theorem isotropic_index_pair {V : Scheme.{0}} [V.Over (Spec (.of ℂ))]
   · rw [← sum_finAppend_smul_ratChern hFL hFH]
     exact (hnum h0).2
 
-end MMP.Fold06.LemMmpThreefoldIsotropicDivisorIndex
+end MMP.ThreefoldIsotropicDivisorIndex
 
 open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.Analytic MMP.Fold06.LemMmpThreefoldIsotropicDivisorIndex
+open MMP.Analytic MMP.ThreefoldIsotropicDivisorIndex
 
 /-- **The intersection form perpendicular to an isotropic class on a threefold.** Let `V` be a
 smooth projective complex threefold, `A` an ample invertible sheaf, and `H = ∑ⱼ hⱼ Hⱼ`,

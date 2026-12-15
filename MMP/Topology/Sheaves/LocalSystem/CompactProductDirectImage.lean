@@ -45,7 +45,7 @@ finite-dimensional, `R^q p_* ℚ` is a local system.
   `(constantSheafAdj _ _ Limits.isTerminalTop).homEquiv`, read backwards.
 
 The comparison is made on resolutions rather than on stalks
-(`Proof_lem_mmp_curvels_compact_product`). The square `F × D ⟶ F`, `F × D ⟶ D` over the point
+(`CompactProductHigherDirectImage`). The square `F × D ⟶ F`, `F × D ⟶ D` over the point
 is cartesian and `F ⟶ pt` is proper, so proper base change shows that `p_* pr_F⁻¹ G` is the
 constant sheaf `Γ(F, G)_D` and that the higher direct images of `pr_F⁻¹ G` vanish for injective
 `G`. For an injective resolution `I` of `ℚ_F`, `pr_F⁻¹ I` is then a `p_*`-acyclic resolution of
@@ -59,7 +59,7 @@ this isomorphism of complexes.
 
 @[expose] public section
 
-namespace Proof_lem_mmp_curvels_compact_product
+namespace CompactProductHigherDirectImage
 
 open CategoryTheory TopologicalSpace Opposite Limits MMP.Fourfold
 
@@ -952,10 +952,10 @@ private theorem isIso_comparison (F : TopCat.{0}) [CompactSpace F] [T2Space F] (
     (RightDerivedEdge.edge prF_ ΓF q).app ℚX ≫ t)))
       (Category.id_comp ((RightDerivedCoEdge.secondEdge p_ ΓD q).app ℚX))).mp key
 
-end Proof_lem_mmp_curvels_compact_product
+end CompactProductHigherDirectImage
 
 open CategoryTheory TopologicalSpace Opposite Limits
-open Proof_lem_mmp_curvels_compact_product
+open CompactProductHigherDirectImage
 
 namespace MMP.Fourfold
 

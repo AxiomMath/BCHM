@@ -94,7 +94,7 @@ open MvPowerSeries
 open scoped TensorProduct
 open Order CategoryTheory
 
-namespace MMP.Proofs.lem_mmp_formal_cyclic_quotient_character_classes
+namespace MMP.Proofs.CyclicQuotientCharacterClasses
 
 /-- An invariant series with nonzero constant term has an invariant inverse, so the invariant
 ring is local. -/
@@ -2196,12 +2196,12 @@ private theorem cyclicInvariants_characterClasses
     (NoZeroDivisors.to_isDomain (cyclicInvariants K m q) : _)
   exact exists_addEquiv_weilDivisorClassGroup_spec h
 
-end MMP.Proofs.lem_mmp_formal_cyclic_quotient_character_classes
+end MMP.Proofs.CyclicQuotientCharacterClasses
 
 namespace MMP.Flips
 
 open scoped Classical in
-open MMP.Proofs.lem_mmp_formal_cyclic_quotient_character_classes in
+open MMP.Proofs.CyclicQuotientCharacterClasses in
 /-- **Characters classify the divisor classes of a formal cyclic quotient.** In the setting of
 `MMP.Flips.IsCyclicQuotientSetting`, the invariant ring `R = K[[x, y]]^{μ_m}` is a normal
 Noetherian local domain of dimension two over which `K[[x, y]]` is finite; over the punctured
@@ -2377,7 +2377,7 @@ end ReflexivePowers
 /-- The invariant ring `K[[x, y]]^{μ_m}` is Noetherian. -/
 public theorem isNoetherianRing_cyclicInvariants {K : Type u} [Field K] {m : ℕ} {q : ℤ}
     (h : IsCyclicQuotientSetting K m q) : IsNoetherianRing (cyclicInvariants K m q) :=
-  MMP.Proofs.lem_mmp_formal_cyclic_quotient_character_classes.isNoetherianRing_cyclicInvariants h
+  MMP.Proofs.CyclicQuotientCharacterClasses.isNoetherianRing_cyclicInvariants h
 
 /-- **The class group of `T_{m,q}` is killed by `m`.** -/
 public theorem nsmul_eq_zero_weilDivisorClassGroup_cyclicQuotientModel {K : Type u} [Field K]
@@ -2509,7 +2509,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori MMP.Resoluti
 
 variable {k : Type u} [Field k] {Y : Scheme.{u}}
 
-namespace MMP.Proofs.lem_mmp_threefold_smooth_blowup_generic_snc
+namespace MMP.Proofs.SmoothBlowupGenericSNC
 
 /-- The generic point of an irreducible closed set lies on a closed set exactly when the whole
 set does. -/
@@ -3218,12 +3218,12 @@ private theorem isSNC_blowUp_of_forall_subset
   refine ⟨exceptionalPrimeDivisor (U.ι ≫ sY) (I.comap U.ι) (isSmoothBlowup_comap sY I h U)
     hirr' hc1, rfl, isSNC_single_add_inverseTransformDivisor sY hY I h hirr hc hD U hUD _ rfl⟩
 
-end MMP.Proofs.lem_mmp_threefold_smooth_blowup_generic_snc
+end MMP.Proofs.SmoothBlowupGenericSNC
 
 namespace MMP.Threefold.Resolution
 
 open Classical in
-open MMP.Proofs.lem_mmp_threefold_smooth_blowup_generic_snc in
+open MMP.Proofs.SmoothBlowupGenericSNC in
 /-- **Generic snc compatibility for a smooth-centre blow-up.** Let `Y` be a smooth variety over
 `k`, `D` an snc divisor on `Y`, and `Z = V(I)` a smooth irreducible closed subscheme of
 codimension `c ≥ 2`. There is an open `U` meeting `Z` such that every component of `D` meeting

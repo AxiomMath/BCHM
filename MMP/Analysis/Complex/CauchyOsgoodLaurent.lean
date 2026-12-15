@@ -2446,7 +2446,7 @@ universe u
 
 open CategoryTheory Limits AlgebraicGeometry TopologicalSpace MMP
 
-namespace MMP.Internal.IndexbProductPrimeDivisors
+namespace MMP.Internal.ProductLinePrimeDivisors
 
 section Topology
 
@@ -2719,11 +2719,11 @@ private theorem primeDivisor_pullback_eq_preimage_or_dense_of_isVariety_pullback
 
 end Line
 
-end MMP.Internal.IndexbProductPrimeDivisors
+end MMP.Internal.ProductLinePrimeDivisors
 
 namespace MMP
 
-open MMP.Internal.IndexbProductPrimeDivisors in
+open MMP.Internal.ProductLinePrimeDivisors in
 /-- For a variety `Z` over a field `k` and a smooth geometrically irreducible curve `L` over `k`,
 with first projection `pr : Z ×_k L ⟶ Z`: the preimage of every prime divisor of `Z` is a prime
 divisor of `Z ×_k L`, and every prime divisor `D` of `Z ×_k L` is either the preimage of the
@@ -2744,7 +2744,7 @@ public theorem primeDivisor_pullback_eq_preimage_or_dense_of_smooth {k : Type u}
   primeDivisor_pullback_eq_preimage_or_dense_of_isVariety_pullback f l fun g _ =>
     isVariety_and_topologicalKrullDim_pullback_line g l hL
 
-open MMP.Internal.IndexbProductPrimeDivisors in
+open MMP.Internal.ProductLinePrimeDivisors in
 /-- For a variety `Z` over a field `k` and `L` the affine or the projective line, with first
 projection `pr : Z ×_k L ⟶ Z`: the preimage of every prime divisor of `Z` is a prime divisor of
 `Z ×_k L`; every prime divisor `D` of `Z ×_k L` is either the preimage of the prime divisor
@@ -2838,7 +2838,7 @@ section
 open CategoryTheory AlgebraicGeometry
 open MMP MMP.Fourfold MMP.Mori
 
-namespace MMP.Fourfold.Internal.IndexcSmallStepsAreFaFlips
+namespace MMP.Fourfold.Internal.SmallStepDiagramsAreFlips
 
 section Divisors
 
@@ -3119,11 +3119,11 @@ private theorem partialMapOverBiregularLocus_hom_mem [IrreducibleSpace X] (f : X
 
 end Transforms
 
-end MMP.Fourfold.Internal.IndexcSmallStepsAreFaFlips
+end MMP.Fourfold.Internal.SmallStepDiagramsAreFlips
 
 namespace MMP.Fourfold
 
-open MMP.Fourfold.Internal.IndexcSmallStepsAreFaFlips
+open MMP.Fourfold.Internal.SmallStepDiagramsAreFlips
 
 section General
 
@@ -3422,7 +3422,7 @@ end Step
 
 end MMP.Fourfold
 
-namespace MMP.Fourfold.Internal.IndexcSmallStepsAreFaFlips
+namespace MMP.Fourfold.Internal.SmallStepDiagramsAreFlips
 
 /-- The clamping index: `ι k = k` below the length, and constant from the last index on. -/
 private theorem exists_clamp (L : ℕ∞) (hL : 1 ≤ L) :
@@ -3437,11 +3437,11 @@ private theorem exists_clamp (L : ℕ∞) (hL : 1 ≤ L) :
   simp only [ENat.toNat_natCast]
   split_ifs <;> omega
 
-end MMP.Fourfold.Internal.IndexcSmallStepsAreFaFlips
+end MMP.Fourfold.Internal.SmallStepDiagramsAreFlips
 
 namespace MMP.Fourfold
 
-open MMP.Fourfold.Internal.IndexcSmallStepsAreFaFlips in
+open MMP.Fourfold.Internal.SmallStepDiagramsAreFlips in
 /-- Threefold step diagrams `(V_k, Θ_k) → T_k ← (V_{k+1}, Θ_{k+1})`, `k + 1 < L`, whose negative
 sides `g_k` are small contractions of `(K_{V_k} + Θ_k)`-negative extremal rays `R_k` of
 `NE̅(V_k)` spanned by integral curves, form a sequence of flips for `(V_0, Θ_0)` of length `L`,

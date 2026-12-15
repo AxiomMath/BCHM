@@ -46,7 +46,7 @@ being a disjoint union of varieties are part of `IsAdmissibleEmbedding`. For a d
 varieties `X = ⨆_C C` the components `C` are open, so `⨆_C Sing C` and `⨆_C C^ns` are the
 singular and smooth loci `MMP.Mori.singularLocus (i ≫ s_A)` and `MMP.Mori.smoothLocus (i ≫ s_A)`
 of `X` over `k`; these are the loci used here. The auxiliary lemmas of the proof live in the
-namespace `Proof_lem_kr3f_embedded_resolution_strong`.
+namespace `EmbeddedResolutionStrong`.
 
 ## References
 
@@ -61,7 +61,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_kr3f_embedded_resolution_strong
+namespace EmbeddedResolutionStrong
 
 open MMP.Resolution
 
@@ -936,11 +936,11 @@ private theorem isIso_morphismRestrict_of_forall_exists {Y Z : Scheme.{u}} (f : 
   rw [this]
   exact hWiso z
 
-end Proof_lem_kr3f_embedded_resolution_strong
+end EmbeddedResolutionStrong
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3f_embedded_resolution_strong
+open EmbeddedResolutionStrong
 
 /-- **Strong resolution of an admissibly embedded affine disjoint union of varieties**
 (Kollár p. 146, Thm. 3.36(1)–(3) for affine schemes). If `i : X ⟶ A` is an admissible embedding

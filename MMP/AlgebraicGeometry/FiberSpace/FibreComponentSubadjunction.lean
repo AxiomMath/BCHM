@@ -926,7 +926,7 @@ private theorem degreeOn_comap_eq_of_finite {k : Type} [Field k] {X : Scheme.{0}
     rw [reassoc_of% hπ]
   have key := curveDegree_pullback_eq_degreeOver_mul k ((A.comap ν).subschemeι ≫ ν ≫ i ≫ sX)
     (A.subschemeι ≫ i ≫ sX) π hstr hnc ((Scheme.Modules.pullback (A.subschemeι ≫ i)).obj L) 1
-  rw [MMP.Fourfold.Oai4C1.Negativity.degreeOver_eq_one π hbir, Nat.cast_one, one_mul] at key
+  rw [MMP.Fourfold.TerminalChainComparison.Negativity.degreeOver_eq_one π hbir, Nat.cast_one, one_mul] at key
   let e : (Scheme.Modules.pullback ((A.comap ν).subschemeι ≫ ν ≫ i)).obj L ≅
       (Scheme.Modules.pullback π).obj ((Scheme.Modules.pullback (A.subschemeι ≫ i)).obj L) :=
     eqToIso (by rw [← Category.assoc, ← hπ, Category.assoc]) ≪≫

@@ -6,7 +6,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
-namespace MMP.FourfoldProofs.FourfoldFa15ProjectiveHFlopIsLogFlipProof
+namespace MMP.FourfoldProofs.ProjectiveHFlopIsLogFlip
 
 attribute [local instance] AlgebraicGeometry.IsVariety.toIsIntegral
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -408,7 +408,7 @@ private theorem isSeparated_terminal {k : Type} [Field k] {Z : Scheme.{0}}
     Limits.terminal.hom_ext _ _]
   infer_instance
 
-end MMP.FourfoldProofs.FourfoldFa15ProjectiveHFlopIsLogFlipProof
+end MMP.FourfoldProofs.ProjectiveHFlopIsLogFlip
 
 end
 
@@ -458,7 +458,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Flips
 
-open MMP.Mori MMP.FourfoldProofs.FourfoldFa15ProjectiveHFlopIsLogFlipProof
+open MMP.Mori MMP.FourfoldProofs.ProjectiveHFlopIsLogFlip
 
 /-- **`H`-flops of a projective contraction are log flips of the perturbed pair.** Let `(X, B)` be
 klt (`MMP.Flips.IsKawamataLogTerminal`) on a projective variety over an algebraically closed field

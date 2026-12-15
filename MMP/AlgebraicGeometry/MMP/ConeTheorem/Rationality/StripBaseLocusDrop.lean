@@ -36,7 +36,7 @@ As `F` does not occur in `⌈A'⌉`, the section `τ` vanishes along `F`, that i
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bStripBaseLocusDropsProof
+namespace MMP.FourfoldProofs.StripBaseLocusDrop
 
 /-- **Restriction to a prime divisor kills the sections vanishing along it.** On a smooth variety
 `Y`, a global section of `𝒪_Y(N + F)` that is a section of `𝒪_Y(N)` restricts to zero in
@@ -197,7 +197,7 @@ private theorem isCartier_stripDivisor {k : Type} [Field k]
   rw [stripDivisor, hr0]
   exact (h.isCartier_H.zsmul p').add (hD₀c.zsmul q')
 
-end MMP.FourfoldProofs.Km3bStripBaseLocusDropsProof
+end MMP.FourfoldProofs.StripBaseLocusDrop
 
 end
 
@@ -225,7 +225,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bStripBaseLocusDropsProof in
+open MMP.FourfoldProofs.StripBaseLocusDrop in
 /-- **The strip base locus drops** (Kollár–Mori 3.4, Step 10).
 Let `(X, Δ, a, H)` be a rationality datum with nef threshold `r` of `H` with respect to
 `K_X + Δ`, `p, q > 0` integers with `0 < aq - rp`, `(j₀, c)` a tie-breaker of a `(p, q)`-adapted

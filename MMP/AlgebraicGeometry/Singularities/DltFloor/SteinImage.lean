@@ -69,7 +69,7 @@ section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori Opposite TopologicalSpace
 
-namespace Proof_lem_fourfold_vertical_dlt_floor_stein_image
+namespace VerticalDltFloorSteinImage
 
 section Image
 
@@ -468,7 +468,7 @@ private theorem ord_functionFieldMap_of_map_genericPoint (p : W ⟶ X) [IsDomina
     (h : p P.genericPoint = Q.genericPoint) {g : X.functionField} (hg : g ≠ 0) :
     W.ord (functionFieldMap p g) P.genericPoint = X.ord g Q.genericPoint := by
   have hv := congrArg (fun v => v g)
-    (MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint p hp P Q h)
+    (MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint p hp P Q h)
   simp only [PrimeDivisor.valuationOver_apply] at hv
   have hg' : functionFieldMap p g ≠ 0 := (map_ne_zero_iff _ (functionFieldMap p).injective).2 hg
   rw [PrimeDivisor.divisorialValuation_eq_exp_neg_ord _ hg',
@@ -718,7 +718,7 @@ model. -/
 private theorem exists_map_genericPoint_eq (p : W ⟶ X) [IsProper p] (hb : IsBirationalMorphism p)
     (Q : MMP.Mori.PrimeDivisor X) :
     ∃ P : MMP.Mori.PrimeDivisor W, p P.genericPoint = Q.genericPoint := by
-  have hQ := MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Q
+  have hQ := MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Q
   haveI := hb.isDominant
   obtain ⟨y, hy⟩ := p.surjective Q.genericPoint
   have hc : Order.coheight y = 1 := by
@@ -763,15 +763,15 @@ private theorem coeff_crepantBoundary_of_map_genericPoint {sX : X ⟶ Spec (.of 
   have h1 := congrArg (fun G : QDivisor W => G P) heq
   simp only [Finsupp.add_apply, Finsupp.filter_apply, if_neg hnex, add_zero] at h1
   rw [DivisorWithCoeffs.coeff_apply, h1,
-    MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint h
-      (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Q)]
+    MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint h
+      (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Q)]
   rfl
 
 /-- The strict transform has no component over a point of codimension at least two. -/
 private theorem inverseTransformDivisor_apply_of_two_le_coheight {R : Type*} [AddCommMonoid R]
     (p : W ⟶ X) (D : DivisorWithCoeffs R X) {P : MMP.Mori.PrimeDivisor W}
     (h : 2 ≤ Order.coheight (p P.genericPoint)) : inverseTransformDivisor p D P = 0 :=
-  MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero (φ := inverseTransformPrimeDivisor p)
+  MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero (φ := inverseTransformPrimeDivisor p)
     (fun Q hQ => by
     rw [((MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q P).1 hQ).2,
       AlgebraicGeometry.PrimeDivisor.coheight_genericPoint] at h
@@ -1253,8 +1253,8 @@ private theorem exists_shortExact_pushforward {X R : Scheme.{0}} (sX : X ⟶ Spe
       p P.genericPoint = Q.genericPoint →
       ΔW.coeff P = B.coeff Q ∧ T.coeff P = B.roundDown.coeff Q := fun P Q h =>
     ⟨coeff_crepantBoundary_of_map_genericPoint hPW.isPair hcb h,
-      MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint h
-        (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Q) _⟩
+      MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint h
+        (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Q) _⟩
   have hBc : ∀ P : MMP.Mori.PrimeDivisor W, 2 ≤ Order.coheight (p P.genericPoint) →
       ΔW.coeff P < 1 ∧ T.coeff P = 0 := fun P h2 =>
     ⟨coeff_crepantBoundary_lt_one hdisc hcb P h2,
@@ -1380,7 +1380,7 @@ private theorem epi_pushforward_map_unitHom {S X R W : Scheme.{0}} [IsReduced S]
 
 end Assembly
 
-end Proof_lem_fourfold_vertical_dlt_floor_stein_image
+end VerticalDltFloorSteinImage
 
 end
 
@@ -1388,7 +1388,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori
 
 namespace MMP.Fourfold
 
-open Proof_lem_fourfold_vertical_dlt_floor_stein_image in
+open VerticalDltFloorSteinImage in
 /-- **The image of a vertical dlt floor.** Let `(X, B)` be a `ℚ`-factorial projective dlt pair
 (canonical divisor `K`, dimension `n`) over `ℂ`,
 and `f : X ⟶ R` a projective morphism to a normal projective variety with `f_* 𝒪_X = 𝒪_R` and

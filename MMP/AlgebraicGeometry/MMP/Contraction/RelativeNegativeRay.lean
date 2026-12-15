@@ -50,7 +50,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori
 open scoped Pointwise
 
-namespace MMP.FourfoldProofs.MmpProjectiveRelativeKltNegativeStepProof
+namespace MMP.FourfoldProofs.RelativeKltNegativeStep
 
 variable {k : Type} [Field k] {X : Scheme.{0}} {sX : X ⟶ Spec (.of k)}
 
@@ -196,7 +196,7 @@ private theorem relativePicardNumber_eq_one [IsIntegral X] [CompactSpace X]
   rw [hker, (LinearMap.quotKerEquivOfSurjective ψ hsurj).rank_eq, Module.rank_self]
   simp
 
-end MMP.FourfoldProofs.MmpProjectiveRelativeKltNegativeStepProof
+end MMP.FourfoldProofs.RelativeKltNegativeStep
 
 end
 
@@ -206,7 +206,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori
 
 namespace MMP.Fourfold
 
-open MMP.FourfoldProofs.MmpProjectiveRelativeKltNegativeStepProof in
+open MMP.FourfoldProofs.RelativeKltNegativeStep in
 /-- **A negative step over a projective base from the absolute cone.** Let `(X, B)` be a
 projective klt pair, `K` a canonical divisor and `f : X ⟶ S` a morphism to a projective variety
 such that `K + B` is not `f`-nef. Then there is a `(K + B)`-negative extremal ray `R` of `NE̅(X)`

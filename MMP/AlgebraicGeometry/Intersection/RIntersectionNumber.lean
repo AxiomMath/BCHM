@@ -474,9 +474,9 @@ theorem exists_partialMap_of_isIso_morphismRestrict {X Y Z : Scheme.{u}} [Irredu
 end AlgebraicGeometry.Scheme.RationalMap
 
 @[deprecated MMP.Flips.IsRCartierPullback.isCartierCombination_pullback (since := "2026-11-28")]
-alias Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback :=
+alias MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback :=
   MMP.Flips.IsRCartierPullback.isCartierCombination_pullback
 
 @[deprecated MMP.Flips.IsRCartierPullback.isCartierCombination (since := "2026-11-28")]
-alias Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback_target :=
+alias MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback_target :=
   MMP.Flips.IsRCartierPullback.isCartierCombination

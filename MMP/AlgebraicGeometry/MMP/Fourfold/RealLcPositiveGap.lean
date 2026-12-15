@@ -60,7 +60,7 @@ section
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Fourfold
 open scoped TensorProduct
 
-namespace Proof_lem_fourfold_real_lc_fixed_model_positive_gap
+namespace RealLcUniformPositiveGap
 
 section Pairing
 
@@ -436,7 +436,7 @@ private theorem solution :
     have hpos' : 0 < ∑ j, r j * x j := by rw [← hx]; exact hpos
     exact (hgap x hxb hxint hpos').trans_eq hx.symm
 
-end Proof_lem_fourfold_real_lc_fixed_model_positive_gap
+end RealLcUniformPositiveGap
 
 end
 
@@ -501,7 +501,7 @@ public theorem exists_pos_forall_isExtremalRay_exists_isRationalCurve_neg_eight_
             τ ≤ ∑ i, c i * (haveI := (hM i).isInvertibleModule_divisorialSheaf
                 RelativeNumericalCurveClasses.degree sX f (M i).divisorialSheaf
                   (L.relativeClass f hL)) :=
-                    by revert X Z sX sZ hX hZ f hf hXq K hK ι V hV0 hV B hBP κ r hr hr1 Bj hBjP hBjlc hBeq; first | exact Proof_lem_fourfold_real_lc_fixed_model_positive_gap.solution | exact Proof_lem_fourfold_real_lc_fixed_model_positive_gap.solution _ | exact Proof_lem_fourfold_real_lc_fixed_model_positive_gap.solution _ _ | exact Proof_lem_fourfold_real_lc_fixed_model_positive_gap.solution _ _ _ | exact Proof_lem_fourfold_real_lc_fixed_model_positive_gap.solution _ _ _ _
+                    by revert X Z sX sZ hX hZ f hf hXq K hK ι V hV0 hV B hBP κ r hr hr1 Bj hBjP hBjlc hBeq; first | exact RealLcUniformPositiveGap.solution | exact RealLcUniformPositiveGap.solution _ | exact RealLcUniformPositiveGap.solution _ _ | exact RealLcUniformPositiveGap.solution _ _ _ | exact RealLcUniformPositiveGap.solution _ _ _ _
 
 end MMP.Fourfold
 

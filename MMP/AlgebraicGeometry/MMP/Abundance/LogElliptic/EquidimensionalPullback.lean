@@ -54,7 +54,7 @@ be Cartier. Then:
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
-namespace MMP.FourfoldProofs.Fa15EquidimensionalLogEllipticPullbackProof
+namespace MMP.FourfoldProofs.EquidimensionalLogEllipticPullback
 
 section
 
@@ -3044,7 +3044,7 @@ theorem solution :
   · exact Divisor.divisorialSheafMulIso φ⁻¹ (fun E => by simp) ≪≫
       hpb.divisorialSheafIso (hBc := hBc)
 
-end MMP.FourfoldProofs.Fa15EquidimensionalLogEllipticPullbackProof
+end MMP.FourfoldProofs.EquidimensionalLogEllipticPullback
 
 end
 
@@ -3109,7 +3109,7 @@ public theorem IsLogEllipticFiberSpace.exists_divisorialSheaf_iso_pullback
     ∃ n : ℕ, 0 < n ∧ ∃ N : Divisor V, Divisor.toQDivisor N = (n : ℤ) • (Divisor.toQDivisor K + Δ) ∧
       ∃ (L : W.Modules) (_ : SheafOfModules.IsInvertible W.presheaf W.ringCatSheaf.2 L),
         Nonempty (N.divisorialSheaf ≅ (Scheme.Modules.pullback g).obj L) :=
-  MMP.FourfoldProofs.Fa15EquidimensionalLogEllipticPullbackProof.solution h hfib hlc hnef
+  MMP.FourfoldProofs.EquidimensionalLogEllipticPullback.solution h hfib hlc hnef
 
 end MMP.Flips
 

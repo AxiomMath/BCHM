@@ -39,7 +39,7 @@ Projectivity is `AlgebraicGeometry.IsProjective`.
 
 open AlgebraicGeometry CategoryTheory MMP.Mori
 
-namespace MMP.FourfoldProofs.MmpRelativeAmplenessNumericalProof
+namespace MMP.FourfoldProofs.RelativeAmplenessNumerical
 
 section Degree
 
@@ -171,7 +171,7 @@ private theorem isRelativelyAmpleQ_iff_forall_pos
     rw [intersectionNumber_realization_nsmul]
     exact mul_pos (Nat.cast_pos.mpr hm) (hL z hz hz0)
 
-end MMP.FourfoldProofs.MmpRelativeAmplenessNumericalProof
+end MMP.FourfoldProofs.RelativeAmplenessNumerical
 
 end
 
@@ -187,7 +187,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP.FourfoldProofs.MmpRelativeAmplenessNumericalProof in
+open MMP.FourfoldProofs.RelativeAmplenessNumerical in
 /-- **Relative ampleness is numerical.** Let `f : X ⟶ V` be a projective morphism of varieties
 over an algebraically closed field `k` of characteristic zero, and `L, L'` `ℚ`-Cartier divisors
 on `X` numerically equivalent over `V`. If `L` is `f`-ample, then so is `L'`. -/

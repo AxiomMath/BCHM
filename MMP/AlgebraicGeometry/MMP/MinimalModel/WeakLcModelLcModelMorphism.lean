@@ -60,7 +60,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori MMP.Flips
 
 universe u
 
-namespace MMP.Flips.Fa2WeakLcModelMorphism
+namespace MMP.Flips.WeakLcModelToLcModelMorphism
 
 section Intersection
 
@@ -1404,13 +1404,13 @@ private theorem exists_toRationalMap_eq_of_domain_eq_top {X Y : Scheme.{u}} [IsR
   simp
   congr 1
 
-end MMP.Flips.Fa2WeakLcModelMorphism
+end MMP.Flips.WeakLcModelToLcModelMorphism
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Flips
 
-open MMP.Mori Fa2WeakLcModelMorphism
+open MMP.Mori WeakLcModelToLcModelMorphism
 
 /-- **FA 2.24.3.** Over a field of characteristic zero, let `f : (X, D_X) ⟶ Z` be a relative weak
 log canonical model (`MMP.Flips.IsRelativeWeakLogCanonicalModel`) and `g : (Y, G) ⟶ Z` a log

@@ -74,7 +74,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Resolution MMP.Resolution.Kollar
 
-namespace MMP.Proofs.lem_kr1b_exceptional_set_composite
+namespace MMP.Proofs.ExceptionalSetComposite
 
 variable {S' S : Scheme.{u}} {p : S'} (hp : IsClosed ({p} : Set S'))
 
@@ -168,11 +168,11 @@ private lemma exists_isBiregular_notMem (g : S' ⟶ S) {x : S'} (hx : x ≠ p)
     exact hx (hs'.mem_closed hp rfl)
   · exact ⟨biregularLocus g, isBiregular_biregularLocus g, hgx, hgp⟩
 
-end MMP.Proofs.lem_kr1b_exceptional_set_composite
+end MMP.Proofs.ExceptionalSetComposite
 
 namespace MMP.Resolution.Kollar
 
-open MMP.Proofs.lem_kr1b_exceptional_set_composite in
+open MMP.Proofs.ExceptionalSetComposite in
 /-- **Kollár 1.48.** If `S'` is a regular surface, `g : S' ⟶ S` is a morphism and
 `σ : B_pS' ⟶ S'` is the blow-up of a closed point `p` with exceptional curve `E`, then
 `Ex(σ ≫ g) = σ⁻¹(Ex(g)) ∪ E`. -/
@@ -225,7 +225,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Topology MMP.Resolution MMP.Resolution.Kollar
 
-namespace MMP.Proofs.lem_kr1b_preimage_decomposition
+namespace MMP.Proofs.PreimageDecomposition
 
 /-- The exceptional set of `e ≫ f` for an isomorphism `e` is the preimage of that of `f`. -/
 private theorem exceptionalSet_iso_comp {X X' Y : Scheme.{u}} (e : X' ≅ X) (f : X ⟶ Y) :
@@ -464,11 +464,11 @@ private theorem support_birationalTransform {S : Scheme.{u}} (hS : IsRegularSurf
     Scheme.IdealSheafData.range_subschemeι, Set.diff_eq, Set.inter_comm]
   rfl
 
-end MMP.Proofs.lem_kr1b_preimage_decomposition
+end MMP.Proofs.PreimageDecomposition
 
 namespace MMP.Resolution.PointBlowupSequence
 
-open MMP.Proofs.lem_kr1b_preimage_decomposition in
+open MMP.Proofs.PreimageDecomposition in
 /-- **Kollár 1.48.** Let `S` be a regular surface, `C ⊆ S` a closed subscheme and `s` a sequence
 of point blow-ups of `S` whose first `m` centres `p_i` lie in `π_i⁻¹(C)`. Then
 `π_m⁻¹(C) = C_m ∪ Ex(π_m)` as sets, `C_m` the `m`-th birational transform of `C`. -/
@@ -548,7 +548,7 @@ section
 
 open MMP.Resolution IsLocalRing
 
-namespace MMP.Proofs.lem_kr1c_contraction_of_mth_power_ideal_from_chart
+namespace MMP.Proofs.ContractionOfMthPowerIdealFromChart
 
 open IsLocalRing MMP.Resolution
 
@@ -750,11 +750,11 @@ private lemma addValuation_eq_zero_of_notMem_span {R K : Type*} [CommRing R] [Is
     exact add_pos_of_pos_of_nonneg hVt (addValuation_nonneg_of_mem_adjoin hV0 hVt.le hγ)
   rw [hu', V.map_add_eq_of_lt_left hlt, hVr₀]
 
-end MMP.Proofs.lem_kr1c_contraction_of_mth_power_ideal_from_chart
+end MMP.Proofs.ContractionOfMthPowerIdealFromChart
 
 namespace MMP.Resolution.Kollar
 
-open MMP.Proofs.lem_kr1c_contraction_of_mth_power_ideal_from_chart in
+open MMP.Proofs.ContractionOfMthPowerIdealFromChart in
 /-- Let `(x, y)` be a regular system of parameters of a two-dimensional regular local ring `R`
 with fraction field `K`, let `b > a ≥ 1` and `m ≥ 1`, and let `O` be a localization of
 `A = R[y/x^a] ⊆ K` at a submonoid disjoint from `(x, y/x^a)A`. Then the ideal `(x^b, y)^m` of `R`
@@ -858,7 +858,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Resolution
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Proofs.lem_kr2a_graph_normalization_two_resolutions
+namespace MMP.Proofs.GraphNormalizationTwoResolutions
 
 variable {k : Type u} [Field k]
 
@@ -1223,11 +1223,11 @@ private theorem not_isContracted_g₁_and_g₂ {sY : Y ⟶ Spec (.of k)} [IsSepa
   have hνcz : ν c = ν z := by rw [← ha, ← hb, hab']
   exact hzc (eq_of_specializes_of_isIntegralHom ν hcz hνcz).symm
 
-end MMP.Proofs.lem_kr2a_graph_normalization_two_resolutions
+end MMP.Proofs.GraphNormalizationTwoResolutions
 
 namespace MMP.Resolution.IsProjectiveSurfaceResolution
 
-open MMP.Proofs.lem_kr2a_graph_normalization_two_resolutions in
+open MMP.Proofs.GraphNormalizationTwoResolutions in
 /-- **The normalized graph of two resolutions** (Kollár, proof of Thm. 2.16). Let
 `f₁ : X₁ ⟶ Y`, `f₂ : X₂ ⟶ Y` be resolutions of a quasi-projective surface `Y` over `k`, and
 let `h : U ⟶ X₂`, on a nonempty open `U ⊆ X₁` with `h ≫ f₂ = U.ι ≫ f₁`, represent the birational
@@ -1352,7 +1352,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Proofs.lem_kr3e_monomial_stratum_blowup
+namespace MMP.Proofs.MonomialStratumBlowup
 
 variable {X : Scheme.{u}} (C : MonomialData X)
 
@@ -2895,13 +2895,13 @@ private theorem birationalTransform_eq (hC : C.IsMonomialData) (hk : CharZero C.
   simp only [nsmul_eq_mul, ← Nat.cast_mul, ← Nat.cast_add, ENat.toNat_coe]
   rw [Nat.add_sub_cancel]
 
-end MMP.Proofs.lem_kr3e_monomial_stratum_blowup
+end MMP.Proofs.MonomialStratumBlowup
 
 namespace MMP.Resolution
 
 namespace MonomialData
 
-open MMP.Proofs.lem_kr3e_monomial_stratum_blowup in
+open MMP.Proofs.MonomialStratumBlowup in
 open Classical in
 /-- **The Step-3.`r` blow-up of monomial data** (Kollár 3.111, Steps 3.1, 3.2, 3.`r`). For
 monomial data `C = (X, E, A)` over a field of characteristic `0`, `1 ≤ r` and
@@ -2984,7 +2984,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Proofs.lem_kr3e_monomial_step_decreases
+namespace MMP.Proofs.MonomialStepDecreases
 
 /-- A coefficient `a_j(x)` is at most the sum of all coefficients of `A`. -/
 private theorem coeffAt_le_finsum {X : Scheme.{u}} (C : MonomialData X)
@@ -3951,13 +3951,13 @@ private theorem maxStratumWeight_step_le {X : Scheme.{u}} (C : MonomialData X)
       (stratumWeight_le_maxStratumWeight C hC.2.2.2.2.1 ((card_castSuccPreimage hl).trans hJ)
         (mem_stratum_castSuccPreimage C m r hx))
 
-end MMP.Proofs.lem_kr3e_monomial_step_decreases
+end MMP.Proofs.MonomialStepDecreases
 
 namespace MMP.Resolution
 
 namespace MonomialData
 
-open MMP.Proofs.lem_kr3e_monomial_step_decreases in
+open MMP.Proofs.MonomialStepDecreases in
 /-- **The Step-3.`r` blow-up lowers `(m_r, n_r)`** (Kollár 3.111, Steps 3.2, 3.`r`). For monomial
 data `C = (X, E, A)` over a field of characteristic `0`, `2 ≤ r` and `1 ≤ m ≤ m_r(E, A)` with
 `m_t(E, A) < m` for all `1 ≤ t < r`, the Step-3.`r` blow-up `C.step m r` satisfies
@@ -4019,7 +4019,7 @@ open CategoryTheory AlgebraicGeometry MMP.Resolution MMP.Resolution.MonomialData
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Proofs.lem_kr3e_monomial_step_one_terminates
+namespace MMP.Proofs.MonomialStepOneTerminates
 
 /-- The open immersion `π⁻¹(X ∖ Z) → X` induced by the blow-up `π : B_Z X → X`. -/
 private theorem isOpenImmersion_ι_comp_blowUpToBase {X : Scheme.{u}} (Z : X.IdealSheafData) :
@@ -4152,7 +4152,7 @@ private theorem exists_coeff_eq_mem_stepCenter (hC : C.IsMonomialData) {b : ℕ}
   classical
   obtain ⟨j, hj⟩ := hC.2.2.2.2.2 D₁ (hD₁ ▸ hb0)
   have hη : D₁.genericPoint ∈ ((C.E.E j).support : Set X) :=
-    MMP.Proofs.lem_kr3e_monomial_stratum_blowup.subset_of_mem_componentsOf hj
+    MMP.Proofs.MonomialStratumBlowup.subset_of_mem_componentsOf hj
       (genericPoint_mem_support D₁)
   have hc₁ : C.coeffAt j D₁.genericPoint = b :=
     (coeffAt_eq C hC hj (genericPoint_mem_support D₁)).trans hD₁
@@ -4189,7 +4189,7 @@ private theorem exists_coeff_eq_mem_stepCenter (hC : C.IsMonomialData) {b : ℕ}
       exact isPreconnected_singleton.closure
     · rw [hi]
       simpa [stratum] using
-        MMP.Proofs.lem_kr3e_monomial_stratum_blowup.subset_of_mem_componentsOf hD₀
+        MMP.Proofs.MonomialStratumBlowup.subset_of_mem_componentsOf hD₀
   rw [stepCenter, Scheme.IdealSheafData.coe_support_vanishingIdeal]
   exact subset_closure (Set.mem_sUnion.mpr ⟨_, ⟨hcard, ⟨x, hx, rfl⟩, hw⟩,
     hsub (genericPoint_mem_support D₀)⟩)
@@ -4286,13 +4286,13 @@ private theorem exists_iterate_lt {m : ℕ} (hm : 1 ≤ m) (b : ℕ) :
       · push Not at hex
         exact ihb _ C hC hk (fun D => by have := hb D; have := hex D; omega) le_rfl
 
-end MMP.Proofs.lem_kr3e_monomial_step_one_terminates
+end MMP.Proofs.MonomialStepOneTerminates
 
 namespace MMP.Resolution
 
 namespace MonomialData
 
-open MMP.Proofs.lem_kr3e_monomial_step_one_terminates in
+open MMP.Proofs.MonomialStepOneTerminates in
 /-- **Step 3.1 terminates** (Kollár 3.111, Step 3.1). For monomial data `C = (X, E, A)` over a
 field of characteristic zero and `1 ≤ m`, iterating the Step-3.1 blow-up
 `MonomialData.step m 1` reaches, after finitely many

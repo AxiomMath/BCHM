@@ -30,7 +30,7 @@ are divisorial stable base primes of `K_S + Θ` over `T`.
 
 section
 
-namespace Proof_thm_fourfold_birational_property_f3
+namespace ThreefoldBirationalFiniteGeneration
 
 open MMP.Fourfold
 
@@ -43,7 +43,7 @@ private theorem solution : MMP.Fourfold.BirationalFiniteGenerationProperty 3 := 
       hSQ hdim hT hTa hf hfp hfb hΘ hklt hK
   exact ⟨hfg, hpers, hfix⟩
 
-end Proof_thm_fourfold_birational_property_f3
+end ThreefoldBirationalFiniteGeneration
 
 end
 
@@ -54,5 +54,5 @@ namespace MMP.Fourfold
 @[mmp "thm_fourfold_birational_property_f3"]
 public theorem birationalFiniteGenerationProperty_three :
     BirationalFiniteGenerationProperty 3 :=
-      by first | exact Proof_thm_fourfold_birational_property_f3.solution | exact Proof_thm_fourfold_birational_property_f3.solution _ | exact Proof_thm_fourfold_birational_property_f3.solution _ _ | exact Proof_thm_fourfold_birational_property_f3.solution _ _ _ | exact Proof_thm_fourfold_birational_property_f3.solution _ _ _ _
+      by first | exact ThreefoldBirationalFiniteGeneration.solution | exact ThreefoldBirationalFiniteGeneration.solution _ | exact ThreefoldBirationalFiniteGeneration.solution _ _ | exact ThreefoldBirationalFiniteGeneration.solution _ _ _ | exact ThreefoldBirationalFiniteGeneration.solution _ _ _ _
 

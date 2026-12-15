@@ -38,7 +38,7 @@ public import MMP.AlgebraicGeometry.Singularities.Surface.PointBlowupLogDiscrepa
 The charts of `U(ℂ)` are the algebraic charts `IsAlgebraicChart e` with values in `ℂᵈ`; the
 coefficients are an arbitrary commutative ring `R`. Negative definiteness is `(-M).PosDef` for
 the real matrix of rational intersection numbers. The auxiliary lemmas of each proof live in the
-namespace `Proof_<tag>` named after its label.
+namespace of its own, named after the result.
 
 ## References
 
@@ -56,7 +56,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace MMP.Proof_lem_mmp_smooth_quasiprojective_bm_orientation
+namespace MMP.BorelMooreOrientation
 
 open CategoryTheory.Limits TopologicalSpace
 open MMP MMP.FundamentalClass MMP.UnderlyingSpace
@@ -325,13 +325,13 @@ private theorem exists_basis_connectedComponents_of_isFundamentalClass
 
 end Components
 
-end MMP.Proof_lem_mmp_smooth_quasiprojective_bm_orientation
+end MMP.BorelMooreOrientation
 
 namespace MMP.Analytic
 
 open CategoryTheory.Limits TopologicalSpace
 open MMP.FundamentalClass MMP.UnderlyingSpace
-open MMP.Proof_lem_mmp_smooth_quasiprojective_bm_orientation
+open MMP.BorelMooreOrientation
 
 /-- **Top Borel–Moore homology of a smooth quasi-projective complex scheme.** Let `U` be a
 smooth quasi-projective complex scheme of pure dimension `d`. Then `H_{2d}^{BM}(U(ℂ); R)` has a
@@ -378,7 +378,7 @@ public theorem exists_basis_borelMooreHomology_of_isQuasiProjective
 
 end MMP.Analytic
 
-namespace MMP.Proof_lem_mmp_surface_normal_exceptional_negative_definite
+namespace MMP.MumfordNegativeDefinite
 
 open TopologicalSpace MMP.Mori
 
@@ -959,11 +959,11 @@ private theorem intersectionNumber_eq_of_isQCartier (hS : IsNormalVariety k sS)
 
 end Geometry
 
-end MMP.Proof_lem_mmp_surface_normal_exceptional_negative_definite
+end MMP.MumfordNegativeDefinite
 
 namespace MMP.Mori
 
-open MMP.Proof_lem_mmp_surface_normal_exceptional_negative_definite
+open MMP.MumfordNegativeDefinite
 
 /-- **Mumford's intersection matrix of curves contracted on a normal surface is negative
 definite.** Let `g : S ⟶ T` be a proper birational morphism of normal quasi-projective surfaces

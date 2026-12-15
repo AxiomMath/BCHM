@@ -40,7 +40,7 @@ of a blow-up sequence is its pull-back along the first projection.
 For a disjoint union of varieties `X = ⨆_C C` the components `C` are open, so
 `⨆_C Sing C = Sing X` and `⨆_C C^ns = X^ns` are the singular and smooth loci of `X → Spec k`
 (`MMP.Mori.singularLocus`, `MMP.Mori.smoothLocus`). The auxiliary lemmas of the proof live in the
-namespace `Proof_thm_kr3f_strong_resolution`.
+namespace `FunctorialStrongResolution`.
 
 ## References
 
@@ -53,7 +53,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori
 
 universe u
 
-namespace Proof_thm_kr3f_strong_resolution
+namespace FunctorialStrongResolution
 
 open CategoryTheory.Limits MMP.Resolution Topology
 
@@ -689,11 +689,11 @@ private theorem isGluedResolution_gluedResolution {k : Type u} [Field k] [CharZe
   obtain ⟨G, hG⟩ := exists_isGluedResolution hX
   rwa [gluedResolution_eq_of_isGluedResolution hX hG]
 
-end Proof_thm_kr3f_strong_resolution
+end FunctorialStrongResolution
 
 namespace MMP.Resolution
 
-open Proof_thm_kr3f_strong_resolution
+open FunctorialStrongResolution
 
 /-- **Resolution of singularities, III** (Kollár Thm. 3.36). There is a blow-up sequence functor
 `𝓑𝓡`, assigning to every disjoint union of varieties `X` over a field `k` a blow-up sequence

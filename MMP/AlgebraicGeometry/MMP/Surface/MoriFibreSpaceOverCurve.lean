@@ -38,7 +38,7 @@ open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Fourfold
 
 @[expose] public section
 
-namespace MMP.FourfoldProofs.MmpSurfaceRankOneFloorResidueLinkProof
+namespace MMP.FourfoldProofs.RankOneFloorResidueLink
 
 /-- In a real vector space of rank one, two linear forms are proportional. -/
 private theorem mul_comm_of_toENat_rank_eq_one {Q : Type*} [AddCommGroup Q] [Module ℝ Q]
@@ -7442,7 +7442,7 @@ private theorem twoSections_clause
     simp only [FunctionFieldEquiv.toHom, AlgEquiv.coe_algHom, hσ]
     rfl
 
-end MMP.FourfoldProofs.MmpSurfaceRankOneFloorResidueLinkProof
+end MMP.FourfoldProofs.RankOneFloorResidueLink
 
 end
 
@@ -7495,7 +7495,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
-open MMP.FourfoldProofs.MmpSurfaceRankOneFloorResidueLinkProof in
+open MMP.FourfoldProofs.RankOneFloorResidueLink in
 /-- **Rank-one surface fibres and the two-branch residue identification.** Let `V` be a
 `ℚ`-factorial normal projective surface with canonical divisor `K`, `B` a `ℚ`-divisor with
 `(V, B)` lc and `C = ⌊B⌋`, `0 < ε < 1` with `(V, B - εC)` klt, and `g : V ⟶ T` a Mori fibre space

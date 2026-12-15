@@ -46,7 +46,7 @@ by the rationality theorem is `u / v` with `0 < v ≤ a(n + 1)`, so it lies in `
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], 3.14
 -/
 
-namespace MMP.FourfoldProofs.Km3bConeHypothesesFromRationalityProof
+namespace MMP.FourfoldProofs.KltConeDatum
 
 open CategoryTheory AlgebraicGeometry TensorProduct Module MMP.Mori
 
@@ -383,11 +383,11 @@ private theorem intCast_floor_apply (φ : numericalDivisorGroup sX)
 
 end Cone
 
-end MMP.FourfoldProofs.Km3bConeHypothesesFromRationalityProof
+end MMP.FourfoldProofs.KltConeDatum
 
 namespace MMP.Mori
 
-open CategoryTheory AlgebraicGeometry Module MMP.FourfoldProofs.Km3bConeHypothesesFromRationalityProof
+open CategoryTheory AlgebraicGeometry Module MMP.FourfoldProofs.KltConeDatum
 
 section RestrictLattice
 
@@ -459,7 +459,7 @@ theorem intCast_numericalDivisorGroupEquivDual_apply {k : Type} [Field k] [IsAlg
 
 end MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bConeHypothesesFromRationalityProof
+namespace MMP.FourfoldProofs.KltConeDatum
 
 open CategoryTheory AlgebraicGeometry TensorProduct Module MMP.Mori
 
@@ -574,7 +574,7 @@ private theorem exists_int_eq_div_factorial_of_isConeThreshold {k : Type} [Field
   obtain ⟨u, v, hv, hva, htuv⟩ := hRD.exists_den_le_of_isNefThreshold hthr
   exact exists_int_eq_div_factorial ha hv hva htuv
 
-end MMP.FourfoldProofs.Km3bConeHypothesesFromRationalityProof
+end MMP.FourfoldProofs.KltConeDatum
 
 end
 
@@ -609,7 +609,7 @@ The freeness and finiteness of `N₁(X)_ℤ` are asserted as instances, which th
 @[expose] public section
 
 open CategoryTheory AlgebraicGeometry TensorProduct Module
-  MMP.FourfoldProofs.Km3bConeHypothesesFromRationalityProof
+  MMP.FourfoldProofs.KltConeDatum
 
 namespace MMP.Mori
 

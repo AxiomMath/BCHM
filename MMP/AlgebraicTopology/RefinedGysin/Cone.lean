@@ -10,8 +10,8 @@ Let `ι : C' → N'` be a proper map (the inclusion of the normal cone `C' = C_{
 `ι'_* ((ḡ ∘ ι)^* c ∩ x) = ḡ^* c ∩ ι_* x` in `H_{k-j}(ḡ⁻¹ Z)`.
 For `c = u_s` and `x = cl_{C'}[C']` this is Fulton's step
 `ĝ^*(u_s) ∩ cl_{C'}[C'] = u_{s'} ∩ cl_{N'}[C']`, once `ḡ^* u_s = u_{s'}`
-(`lem_c19_orientation_class_base_change`) and `ι_* cl_{C'}[C'] = cl_{N'}[C']`
-(`lem_c19_cycle_map_proper_pushforward`).
+(base change of orientation classes) and `ι_* cl_{C'}[C'] = cl_{N'}[C']`
+(compatibility of the cycle map with proper pushforward).
 
 ## Main results
 

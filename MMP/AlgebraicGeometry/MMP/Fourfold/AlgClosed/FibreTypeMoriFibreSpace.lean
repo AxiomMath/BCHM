@@ -26,7 +26,7 @@ section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_oai4_finite_existence_transfer_c
+namespace AlgClosedFibreTypeMoriFibreSpace
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -152,7 +152,7 @@ private theorem solution : ∀ {k : Type} [Field k]
   · rw [← hfe]
     exact (hasRelativelyAmpleMultiple_comp_iso _ f' eZ).mpr ha'
 
-end Proof_lem_oai4_finite_existence_transfer_c
+end AlgClosedFibreTypeMoriFibreSpace
 
 end
 
@@ -176,7 +176,7 @@ public theorem IsContractionOfRay.isMoriFibreSpace_of_isFibreType {k : Type} [Fi
     (hR : IsNegativeExtremalRayOf sX (Divisor.toQDivisor K + B) R)
     (hf : IsContractionOfRay sX sZ R f) (hft : hf.toIsContraction.IsFibreType) :
     IsMoriFibreSpace sX sZ K B f :=
-      by revert k X Z sX sZ K B R f hX hdim hlc hK hR hf hft; first | exact Proof_lem_oai4_finite_existence_transfer_c.solution | exact Proof_lem_oai4_finite_existence_transfer_c.solution _ | exact Proof_lem_oai4_finite_existence_transfer_c.solution _ _ | exact Proof_lem_oai4_finite_existence_transfer_c.solution _ _ _ | exact Proof_lem_oai4_finite_existence_transfer_c.solution _ _ _ _
+      by revert k X Z sX sZ K B R f hX hdim hlc hK hR hf hft; first | exact AlgClosedFibreTypeMoriFibreSpace.solution | exact AlgClosedFibreTypeMoriFibreSpace.solution _ | exact AlgClosedFibreTypeMoriFibreSpace.solution _ _ | exact AlgClosedFibreTypeMoriFibreSpace.solution _ _ _ | exact AlgClosedFibreTypeMoriFibreSpace.solution _ _ _ _
 
 end MMP.Fourfold
 

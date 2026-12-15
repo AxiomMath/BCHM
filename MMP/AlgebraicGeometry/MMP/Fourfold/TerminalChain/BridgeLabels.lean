@@ -464,7 +464,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
     rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 end Intersection
 
@@ -971,18 +971,18 @@ private theorem exists_intersectionNumber_sub_eq {n : ℕ} {X X' Z : Scheme.{u}}
   have hB := hpb.isQCartier hQ
   have hA := hpb'.isQCartier hQ'
   have hne : pullbackRationalPluriForms sX g ω ≠ 0 :=
-    Oai4C1.Main.pullbackRationalPluriForms_ne_zero g hg.functionFieldMap_bijective
+    TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero g hg.functionFieldMap_bijective
       (toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX) hK.1) hω0
   have hlin : KZ'.LinearlyEquivalent KZ := by
     have key : ∀ (s : Z ⟶ Spec (.of k)) (_ : s = g ≫ sX) [LocallyOfFiniteType s]
         (τ : RationalPluriForms s n 1), τ ≠ 0 → (divisorOfForm τ).LinearlyEquivalent KZ := by
       rintro s rfl _ τ hτ
       exact linearlyEquivalent_divisorOfForm hZ hnZ hτ hne
-    exact key _ hsZ _ (Oai4C1.Main.pullbackRationalPluriForms_ne_zero g'
+    exact key _ hsZ _ (TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero g'
       hg'.functionFieldMap_bijective
       (toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX') hK'.1) hω0')
   have hA2 : (Divisor.toQDivisor KZ + ΔZ').IsQCartier := hA.add_of_linearlyEquivalent hlin
-  have hBn : (-(Divisor.toQDivisor KZ + ΔZ')).IsQCartier := Oai4C1.isQCartier_neg hA2
+  have hBn : (-(Divisor.toQDivisor KZ + ΔZ')).IsQCartier := TerminalChainComparison.isQCartier_neg hA2
   have hH : ΔZ - ΔZ' = (Divisor.toQDivisor KZ + ΔZ) + -(Divisor.toQDivisor KZ + ΔZ') := by abel
   have hHq : (ΔZ - ΔZ').IsQCartier := hH ▸ hB.add hBn
   refine ⟨hHq, _, _, hLB, hLB', hpb, hpb', hB, hA, fun C => ?_⟩
@@ -1243,14 +1243,14 @@ private theorem le_of_forall_primeDivisor {V X Z : Scheme.{0}} [IsIntegral V] [C
       · rw [h0]
       · rw [heq]
         exact mul_nonneg hd
-          (Oai4C1.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple _ hB hamp C''
+          (TerminalChainComparison.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple _ hB hamp C''
             hC'').le
     linarith
   -- the coefficients along the prime divisors of `V` vanish
   have hBG : ∀ P : MMP.Mori.PrimeDivisor W,
       ¬ MMP.Flips.IsExceptionalPrimeDivisor sV q P → 0 ≤ G.coeff P := fun P hP => by
     have hex : ¬ MMP.Mori.RationalMap.IsExceptional (X := W) q.toRationalMap P :=
-      fun hex => hP (Oai4C1.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hV q hW hq P
+      fun hex => hP (TerminalChainComparison.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hV q hW hq P
         (two_le_coheight_of_isExceptional P hex))
     obtain ⟨Q, hv⟩ := MMP.Threefold.Mori.exists_primeDivisor_valuation_eq_of_not_isExceptional hV
       (⟨W, q, hW, hq, P⟩ : DivisorOver ℂ sV) hex
@@ -1562,8 +1562,8 @@ private theorem CrepantJunction.exists_inverseTransform (J : CrepantJunction sX 
   have hPV : J.p P.genericPoint ∈ V := hPQ ▸ hQV
   have := MMP.isIso_stalkMap_of_mem_biregularLocus J.p hPV
   have hinv : inverseTransformPrimeDivisor J.p Q = some P :=
-    Oai4C1.StepChain.inverseTransformPrimeDivisor_eq_some_of P Q hPQ hQV
-  refine ⟨P, hinv, Oai4C1.valuationOver_eq_of_isIso J.p P Q hPQ, fun c => ?_⟩
+    TerminalChainComparison.StepChain.inverseTransformPrimeDivisor_eq_some_of P Q hPQ hQV
+  refine ⟨P, hinv, TerminalChainComparison.valuationOver_eq_of_isIso J.p P Q hPQ, fun c => ?_⟩
   have : IsProper sX := isProper_of_isProjectiveMorphism _ J.isProjectiveVariety_base.isProjective
   have : IsSeparated (X ↘ Limits.terminal Scheme) := by
     rw [show (X ↘ Limits.terminal Scheme) = sX ≫ (Spec (.of ℂ) ↘ Limits.terminal Scheme) from

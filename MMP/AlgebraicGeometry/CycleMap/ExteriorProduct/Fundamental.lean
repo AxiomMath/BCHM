@@ -17,10 +17,10 @@ the exterior product `cl(V) × cl(W) ∈ H_{2k+2l}(V(ℂ) × W(ℂ))`, read on `
 homeomorphism `(V × W)(ℂ) ≃ₜ V(ℂ) × W(ℂ)`, is the fundamental class of `V × W`.
 
 The proof follows Fulton: on `U = V_reg × W_reg ⊆ (V × W)_reg` the restriction of
-`cl(V) × cl(W)` is `μ_{V_reg} × μ_{W_reg} = μ_U` (`lem_ext_c19_exterior_product_natural`,
-`lem_c19_fundamental_class_restricts_open`, `lem_ext_c19_fundamental_class_product`, and the
+`cl(V) × cl(W)` is `μ_{V_reg} × μ_{W_reg} = μ_U` (naturality of the exterior product,
+restriction of fundamental classes to opens, fundamental classes of products, and the
 comparison of the product orientation with the complex orientation of `V × W`). Since
-`H_{2k+2l}(V × W)` is free on `cl(V × W)` (`lem_c19_fundamental_class_variety_well_defined`),
+`H_{2k+2l}(V × W)` is free on `cl(V × W)` (the fundamental class of a variety),
 `cl(V) × cl(W) = r • cl(V × W)`; restricting to the connected manifold `U`, on which
 `cl(V × W)` also restricts to `μ_U`, gives `r = 1`.
 

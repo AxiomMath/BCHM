@@ -23,17 +23,17 @@ import MMP.AlgebraicGeometry.Chow.CapDegreeDivisorGysinComponent
 import MMP.AlgebraicGeometry.RegularImmersion.OfSmooth
 
 /-!
-# thm mmp conductor isolated point algebraic kernel
+# The algebraic kernel of an isolated exceptional fibre
 
-Chain fold of: `thm_mmp_conductor_isolated_point_algebraic_kernel`.
+Proves `MMP.Fourfold.algebraicKernel_eq_orientedSurfaceClasses_of_finite_image`.
 -/
 
-/-! ### `thm_mmp_conductor_isolated_point_algebraic_kernel` -/
+/-! ### The algebraic kernel of an isolated exceptional fibre -/
 
 open AlgebraicGeometry CategoryTheory MMP
 open scoped MMP.SubschemeOver
 
-namespace MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel
+namespace MMP.IsolatedPointAlgebraicKernel
 
 open MMP.Fourfold MMP.Mori
 
@@ -3591,7 +3591,7 @@ private theorem solution :
     exact ConductorBlowup.sum_componentHomologyMap_divisorClass_eq_zero_of_topologicalKrullDim_eq_four
       hdim F a ha
 
-end MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel
+end MMP.IsolatedPointAlgebraicKernel
 
 open AlgebraicGeometry CategoryTheory MMP
 
@@ -3627,6 +3627,6 @@ public theorem algebraicKernel_eq_orientedSurfaceClasses_of_finite_image
     (hDzero : ∀ P ∉ F.support, D.coeff P = 0)
     (hA : ∃ h : (-D).IsCartier, (-D).IsRelativelyAmple r h) :
     algebraicKernel F = orientedSurfaceClasses F :=
-  MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.solution sY r F D hcomp hres hZ hdim hFred hFsnc hFex hfin hclosed hDpos hDzero hA
+  MMP.IsolatedPointAlgebraicKernel.solution sY r F D hcomp hres hZ hdim hFred hFsnc hFex hfin hclosed hDpos hDzero hA
 
 end MMP.Fourfold

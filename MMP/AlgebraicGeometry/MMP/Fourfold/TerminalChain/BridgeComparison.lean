@@ -126,11 +126,11 @@ universe u
 namespace MMP.Fourfold
 
 open MMP.Mori
-open MMP.Fourfold.Oai4C1 (isQCartier_neg isPullback_neg not_exists_range_eq_singleton
+open MMP.Fourfold.TerminalChainComparison (isQCartier_neg isPullback_neg not_exists_range_eq_singleton
   isContractedBy_map intersectionNumber_isPullback_eq_zero intersectionNumber_isPullback_nonneg)
-open MMP.Fourfold.Oai4C1.CommonModel (isBirationalMorphism_comp
+open MMP.Fourfold.TerminalChainComparison.CommonModel (isBirationalMorphism_comp
   isBirationalMorphism_of_isBirational exists_partialIso_isOver compHom_toRationalMap_of_isOver)
-open MMP.Fourfold.Oai4C1.TwoEnds (intersectionNumber_pos_of_hasRelativelyAmpleMultiple
+open MMP.Fourfold.TerminalChainComparison.TwoEnds (intersectionNumber_pos_of_hasRelativelyAmpleMultiple
   qDivisor_isPullback_comp)
 open MMP.Threefold.Resolution (map_componentGenericPoint_notMem_supp_of_isDominant')
 
@@ -179,7 +179,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
     rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 end Intersection
 
@@ -508,7 +508,7 @@ private theorem decreasedBoundary_apply_of_map_genericPoint {Θ' : QDivisor J.Y}
         rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact subset_closure rfl), rfl⟩)
     rw [hpPY, P₀.coheight_genericPoint] at h2
     exact absurd h2 (by decide)
-  have hV := MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus J.p J.isBirationalMorphism P₀
+  have hV := MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus J.p J.isBirationalMorphism P₀
   have hinv : inverseTransformPrimeDivisor J.p P₀ = some PY :=
     MMP.Threefold.Resolution.inverseTransformPrimeDivisor_eq_some_of_map_genericPoint hpPY
       (hpPY ▸ hV)
@@ -527,7 +527,7 @@ private theorem decreasedBoundary_apply_E {a : I → ℚ} {Θ' : QDivisor J.Y}
     (s : I) : Θ' (J.E s) = 1 - a s := by
   classical
   have h0 : (inverseTransformDivisor J.p (T.B i)).coeff (J.E s) = 0 :=
-    MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero (inverseTransformPrimeDivisor_ne_E J s) _
+    MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero (inverseTransformPrimeDivisor_ne_E J s) _
   rw [hΘ', Finsupp.add_apply, Finsupp.finsetSum_apply]
   change (inverseTransformDivisor J.p (T.B i)).coeff (J.E s) + _ = _
   rw [h0, zero_add, Finset.sum_eq_single s (fun t _ hts => Finsupp.single_eq_of_ne
@@ -883,9 +883,9 @@ private theorem valuation_eq_of_isTransportedValuation (hq : IsBirationalMorphis
   ext t
   change E.divisorialValuation (functionFieldMap r (functionFieldMap (T.fp i) t)) =
     (J.E s).divisorialValuation (functionFieldMap J.p (functionFieldMap (T.f i) t))
-  rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply r (T.fp i) hcomp.symm,
-    MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply J.p (T.f i) rfl,
-    ← MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply q (J.p ≫ T.f i) rfl]
+  rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply r (T.fp i) hcomp.symm,
+    MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply J.p (T.f i) rfl,
+    ← MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply q (J.p ≫ T.f i) rfl]
   change E.valuationOver q _ = _
   rw [hvE]
 
@@ -1201,7 +1201,7 @@ private theorem nonneg_of_intersectionNumber_nonpos' {X Y : Scheme.{0}}
       f P.genericPoint = Q.genericPoint → 0 ≤ B P) :
     0 ≤ B := by
   have hBn := isQCartier_neg hB
-  refine MMP.Fourfold.Oai4C1.Negativity.nonneg_of_transformDivisor_nonneg ℂ sX sY hX hY f hf hfb
+  refine MMP.Fourfold.TerminalChainComparison.Negativity.nonneg_of_transformDivisor_nonneg ℂ sX sY hX hY f hf hfb
     (QDivisor.isRelativelyNef_of_intersectionNumber_nonneg sY hBn fun C hC => ?_) fun Q => ?_
   · rw [intersectionNumber_neg ℂ sY C.ι C.dim_le hB hBn]
     exact neg_nonneg.mpr (hnef C hC)
@@ -1957,8 +1957,8 @@ private theorem inverseTransformDivisor_apply_of_map_genericPoint_eq {X Y : Sche
     {P : MMP.Mori.PrimeDivisor X} {Q : MMP.Mori.PrimeDivisor Y}
     (he : f P.genericPoint = Q.genericPoint) (B : DivisorWithCoeffs R Y) :
     inverseTransformDivisor f B P = B Q :=
-  MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint he
-    (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus f hf Q) B
+  MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint he
+    (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus f hf Q) B
 
 /-- The inverse transform `f⁻¹_* B` vanishes at an `f`-exceptional prime divisor. -/
 private theorem inverseTransformDivisor_apply_eq_zero_of_isExceptional {X Y : Scheme.{0}}
@@ -1966,7 +1966,7 @@ private theorem inverseTransformDivisor_apply_eq_zero_of_isExceptional {X Y : Sc
     [IsNormal Y] {R : Type*} [AddCommMonoid R] {f : X ⟶ Y} {E : MMP.Mori.PrimeDivisor X}
     (hE : RationalMap.IsExceptional (X := X) f.toRationalMap E) (B : DivisorWithCoeffs R Y) :
     inverseTransformDivisor f B E = 0 :=
-  MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero (fun _ hQ =>
+  MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero (fun _ hQ =>
     not_isExceptional_of_map_genericPoint_eq
       (MMP.Threefold.Resolution.map_genericPoint_of_inverseTransformPrimeDivisor_eq_some
         hQ).1 hE) B

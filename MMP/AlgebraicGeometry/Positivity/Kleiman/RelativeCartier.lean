@@ -54,7 +54,7 @@ nonnegative by Kleiman's theorem, gives `((mD)^d · V) ≥ (A^d · V) > 0`. By t
   1.41, 1.44
 -/
 
-namespace MMP.FourfoldProofs.MmpFoundationRelativeCartierKleimanCharZeroProof
+namespace MMP.FourfoldProofs.RelativeCartierKleiman
 
 open AlgebraicGeometry CategoryTheory MMP.Mori
 
@@ -91,7 +91,7 @@ private noncomputable def succNsmulIso {X : Scheme.{0}} (L : X.CartierDivisor) (
     tensorModulesMapIso X (tensorPowModuleOneIso X _).symm (Iso.refl _) ≪≫
     tensorPowModuleAddIso X _ 1 (n : ℤ) ≪≫ tensorPowModuleCongr X _ (by push_cast; ring)
 
-end MMP.FourfoldProofs.MmpFoundationRelativeCartierKleimanCharZeroProof
+end MMP.FourfoldProofs.RelativeCartierKleiman
 
 /-! ### Relative twists -/
 
@@ -99,7 +99,7 @@ namespace MMP.Fourfold
 
 open AlgebraicGeometry CategoryTheory MMP.Mori RingedSpaceModuleAdjunction Stacks.Ample
   Stacks.RelativeVeryAmple
-open MMP.FourfoldProofs.MmpFoundationRelativeCartierKleimanCharZeroProof
+open MMP.FourfoldProofs.RelativeCartierKleiman
 
 /-- For a quasi-compact morphism, `f`-ampleness in the local form gives ampleness over every
 affine open of the base. -/
@@ -138,7 +138,7 @@ public theorem exists_isRelativelyAmple_nsmul_add {X Y : Scheme.{0}} (f : Y ⟶ 
 
 end MMP.Fourfold
 
-namespace MMP.FourfoldProofs.MmpFoundationRelativeCartierKleimanCharZeroProof
+namespace MMP.FourfoldProofs.RelativeCartierKleiman
 
 open AlgebraicGeometry CategoryTheory MMP.Mori RingedSpaceModuleAdjunction Stacks.Ample
   Stacks.RelativeVeryAmple
@@ -722,7 +722,7 @@ private theorem exists_nat_le_mul_of_pos {V : Type*} [AddCommGroup V] [Module �
       show ‖e z‖ * ((m + 1 : ℕ) * φ (e.symm u)) = _
       ring
 
-end MMP.FourfoldProofs.MmpFoundationRelativeCartierKleimanCharZeroProof
+end MMP.FourfoldProofs.RelativeCartierKleiman
 
 end
 
@@ -767,7 +767,7 @@ namespace MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open MMP.FourfoldProofs.MmpFoundationRelativeCartierKleimanCharZeroProof RingedSpaceModuleAdjunction
+open MMP.FourfoldProofs.RelativeCartierKleiman RingedSpaceModuleAdjunction
   Stacks.Ample Stacks.RelativeVeryAmple in
 /-- **Relative Kleiman criterion.** Let `k` be algebraically closed of characteristic zero,
 `f : Y ⟶ X` a projective morphism of `k`-varieties and `D` a Cartier divisor on `Y`. Then `D` is

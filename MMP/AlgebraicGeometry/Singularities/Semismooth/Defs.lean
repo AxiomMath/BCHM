@@ -225,7 +225,7 @@ abbrev preimageSet {Y : Scheme.{u}} (μ : Y ⟶ X) (S : Set X) : Set Y := μ.bas
 `μ : X^μ ⟶ X` (FA 12.2.2, the notation `D_μ = μ⁻¹(D)_red`): the support of the reduced divisor
 `D_μ` is the closed set `μ⁻¹(D)`, and `D_μ` is the sum of its irreducible components, each with
 coefficient one. This is an unregistered helper for the notation node
-`not_fa12a_conductor_divisor`. -/
+conductor divisor `D_μ`. -/
 def IsConductorComponent {Y : Scheme.{u}} (μ : Y ⟶ X) (ξ : Y) : Prop :=
   IsComponentGenericPoint (preimageSet μ (doubleIntersectionLocus X)) ξ
 

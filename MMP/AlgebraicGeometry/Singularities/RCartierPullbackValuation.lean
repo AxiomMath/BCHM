@@ -1,6 +1,6 @@
 module
 
-public import MMP.Helpers.lem_voc_sections_non_positive
+public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 
 /-!
@@ -139,13 +139,13 @@ theorem Mori.RationalMap.comap_functionFieldMap_snd_eq {X Y W W' : Scheme.{u}} [
     (hval : v.comap (functionFieldMap p) = v'.comap (functionFieldMap p')) :
     v.comap (functionFieldMap q) = v'.comap (functionFieldMap q') := by
   obtain ⟨θ, hθ⟩ := exists_ringHom_of_specMap φ.fromFunctionField p q hp
-    (Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    (MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       φ p q h hinv hcomp)
   refine Valuation.ext fun y => ?_
   have := congrArg (fun w => w (θ y)) hval
   simp only [Valuation.comap_apply] at this ⊢
-  rwa [Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q h hinv hcomp θ
-    hθ y, Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p' q' h' hinv'
+  rwa [MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q h hinv hcomp θ
+    hθ y, MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p' q' h' hinv'
     hcomp' θ hθ y] at this
 
 end MMP

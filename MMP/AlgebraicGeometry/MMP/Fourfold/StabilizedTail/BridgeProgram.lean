@@ -56,7 +56,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_lem_mmp_indexc_bridge_program
+namespace DecreasedBoundaryThreefoldProgram
 
 open MMP.Mori MMP.Fourfold MMP.Fourfold.StabilizedTail
 
@@ -225,7 +225,7 @@ private theorem isCanonicalDivisor_flipTransform_id {V W : Scheme.{0}} [IsIntegr
   change Divisor.IsCanonicalDivisor sW 3
     (inverseTransformDivisor (𝟙 W) (RationalMap.transformDivisor g.toRationalMap K))
   rw [inverseTransformDivisor_id]
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hWn hVn hgb hK₀ hK
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hWn hVn hgb hK₀ hK
 
 /-- **One step of the programme.** At a klt stage whose adjoint is not nef over the base, the
 contraction of a negative extremal ray spanned by a curve contracted over the base, followed by
@@ -269,7 +269,7 @@ private theorem exists_isStep (hZ : MMP.Mori.IsProjectiveVariety ℂ sZ)
     haveI : IsIntegral Z := hZn.1.toIsIntegral
     haveI : LocallyOfFiniteType (h ≫ sZ) := hhsZ ▸ inferInstance
     haveI : LocallyOfFiniteType h := LocallyOfFiniteType.of_comp (g := sZ) ‹_›
-    exact MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left g h hgb
+    exact MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left g h hgb
       (hgh ▸ s.isBirationalMorphism)
   -- the step, given its positive side `fp : U' ⟶ W`
   have key : ∀ (U' : Scheme.{0}) [IsIntegral U'] [CompactSpace U'] [IsLocallyNoetherian U']
@@ -331,7 +331,7 @@ private theorem exists_isStep (hZ : MMP.Mori.IsProjectiveVariety ℂ sZ)
         comp_eq := by rw [Category.assoc, hhsZ, hfs.comp_eq]
         isProjectiveMorphism := hπ'
         isBirationalMorphism :=
-          MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfpb hhb }
+          MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfpb hhb }
     exact ⟨s', fp,
       { isThreefoldStepDiagram := hdiag
         K_eq := rfl
@@ -599,7 +599,7 @@ private theorem solution
       comp_eq := hcomp
       isProjectiveMorphism :=
         IsProjectiveMorphism.of_comp _ (T.sZ i) (hcomp ▸ J.isProjectiveVariety.isProjective)
-      isBirationalMorphism := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+      isBirationalMorphism := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         J.isBirationalMorphism hfb }
   obtain ⟨hterm, -⟩ := hΘ'.isKltTerminalPair_and_coeff_mem_Ico hI
   have hP : ProgramsAreKltAndSmall s₀ := fun P => by
@@ -614,7 +614,7 @@ private theorem solution
   obtain ⟨hproj, hdim, hQ, hterm⟩ := hmod k hk
   exact ⟨hterm, hterm.1.1.nonneg, hproj, hQ, hdim⟩
 
-end Proof_lem_mmp_indexc_bridge_program
+end DecreasedBoundaryThreefoldProgram
 
 end
 
@@ -653,6 +653,6 @@ public theorem IsDecreasedBoundary.exists_relativeThreefoldProgram
       QDivisor.IsRelativelyNef (modelStr (J.p ≫ T.sX i) P.sY P.m)
         (modelMap (J.p ≫ T.f i) P.πY P.m)
         (Divisor.toQDivisor (divisorSeq K P.KY P.m) + P.boundary P.m) :=
-  Proof_lem_mmp_indexc_bridge_program.solution hI hΘ' K hK
+  DecreasedBoundaryThreefoldProgram.solution hI hΘ' K hK
 
 end MMP.Fourfold.StabilizedTail

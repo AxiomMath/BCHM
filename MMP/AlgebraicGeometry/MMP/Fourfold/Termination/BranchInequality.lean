@@ -56,7 +56,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_thm_oai4_branch
+namespace BoundaryBranchCountInequality
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -185,7 +185,7 @@ private theorem solution :
     obtain ⟨⟨D', -, hD'v, hT'⟩, -⟩ := hv'
     rw [hT, hT', MMP.Positivity.DivisorOver.center_eq_of_valuation_eq hYv (hDv.symm.trans hD'v)]
 
-end Proof_thm_oai4_branch
+end BoundaryBranchCountInequality
 
 end
 
@@ -227,7 +227,7 @@ public theorem sum_boundaryBranchCount_sub_one_le
           (∃ Z : IrreducibleCloseds Y, MMP.Intersection.IsCentre ℂ sY v Z ∧
             codimension Z = 3 ∧ (Z : Set Y) ⊆ ⋃ S ∈ Q, (S.support : Set Y)) ∧
           ∃ a : ℝ, IsValuationLogDiscrepancy sY Θ v a ∧ a < 2}.ncard : ℤ) :=
-            by revert X Y sX sY hX hXproj hXdim p hp hpproj hpbir hYproj hYdim hYQ hYt Θ hΘ0 hΘ Q hQ hpQ; first | exact Proof_thm_oai4_branch.solution | exact Proof_thm_oai4_branch.solution _ | exact Proof_thm_oai4_branch.solution _ _ | exact Proof_thm_oai4_branch.solution _ _ _ | exact Proof_thm_oai4_branch.solution _ _ _ _
+            by revert X Y sX sY hX hXproj hXdim p hp hpproj hpbir hYproj hYdim hYQ hYt Θ hΘ0 hΘ Q hQ hpQ; first | exact BoundaryBranchCountInequality.solution | exact BoundaryBranchCountInequality.solution _ | exact BoundaryBranchCountInequality.solution _ _ | exact BoundaryBranchCountInequality.solution _ _ _ | exact BoundaryBranchCountInequality.solution _ _ _ _
 
 end MMP.Fourfold
 

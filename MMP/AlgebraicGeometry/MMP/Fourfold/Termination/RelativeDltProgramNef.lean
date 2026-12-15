@@ -51,7 +51,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_oai4_c3_dlt_bridge_exists
+namespace CrepantDltLiftNefProgram
 
 section
 
@@ -394,7 +394,7 @@ private theorem solution
 
 end
 
-end Proof_lem_oai4_c3_dlt_bridge_exists
+end CrepantDltLiftNefProgram
 
 end
 
@@ -424,7 +424,7 @@ public theorem IsCrepantDltLift.exists_relativeElementaryDltProgram_isRelatively
       QDivisor.IsRelativelyNef (modelStr (p ≫ sX) P.sY P.n.toNat)
         (modelMap (p ≫ f) P.hY P.n.toNat)
         (Divisor.toQDivisor (divisorSeq KU P.KY P.n.toNat) + divisorSeq Δ P.ΔY P.n.toNat) :=
-          by revert X X' Z U sX sZ sX' K B R f fp hstep hdim hdim' p Δ hp KU hKU; first | exact Proof_lem_oai4_c3_dlt_bridge_exists.solution | exact Proof_lem_oai4_c3_dlt_bridge_exists.solution _ | exact Proof_lem_oai4_c3_dlt_bridge_exists.solution _ _ | exact Proof_lem_oai4_c3_dlt_bridge_exists.solution _ _ _ | exact Proof_lem_oai4_c3_dlt_bridge_exists.solution _ _ _ _
+          by revert X X' Z U sX sZ sX' K B R f fp hstep hdim hdim' p Δ hp KU hKU; first | exact CrepantDltLiftNefProgram.solution | exact CrepantDltLiftNefProgram.solution _ | exact CrepantDltLiftNefProgram.solution _ _ | exact CrepantDltLiftNefProgram.solution _ _ _ | exact CrepantDltLiftNefProgram.solution _ _ _ _
 
 end MMP.Fourfold
 

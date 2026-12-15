@@ -73,7 +73,7 @@ open AlgebraicGeometry CategoryTheory MMP.Resolution
 
 variable {k : Type u} [Field k] [CharZero k] {X : Scheme.{u}}
 
-namespace Proof_lem_kr3d_transform_log_derivative_one_blowup
+namespace TransformLogDerivativeOneBlowup
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
   AlgebraicGeometry.instIsProperVarietyOfIsProjectiveVariety
@@ -857,11 +857,11 @@ private theorem exists_nhds_of_mem_support
   exact ⟨cd.chart ℓ, hqℓ, ideal_le_of_le_chart sX cd hU x hx hrN (fun _ => rfl) ℓ hS' hS₁ ha
     hKF hD f hf⟩
 
-end Proof_lem_kr3d_transform_log_derivative_one_blowup
+end TransformLogDerivativeOneBlowup
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3d_transform_log_derivative_one_blowup in
+open TransformLogDerivativeOneBlowup in
 /-- **Kollár (3.87.3), one blow-up.** Let `X` be smooth, equidimensional and of finite type over a
 field `k` of characteristic zero, with irreducible components of positive dimension, `S ⊆ X` a
 smooth hypersurface, `Z ⊆ S` a smooth closed subscheme with blow-up `π = blowUpToBase Z`,
@@ -933,7 +933,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
-namespace Proof_lem_kr3d_transform_log_derivative_inclusion
+namespace TransformLogDerivativeInclusion
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1167,7 +1167,7 @@ private theorem comap_higherLogDerivativeIdeal_le {k : Type u} [Field k] [CharZe
       show a.m - (j + 1) = a.m - j - 1 by omega]
     exact h1.trans
       (mul_le_mul'
-        (Proof_lem_kr3d_transform_log_derivative_one_blowup.logDerivativeIdeal_mono _ _ hA1)
+        (TransformLogDerivativeOneBlowup.logDerivativeIdeal_mono _ _ hA1)
         le_rfl)
 
 /-- The induction along the sequence, carrying the hypersurface as a closed immersion `i`, for
@@ -1229,11 +1229,11 @@ private theorem derivedTransform_le {k : Type u} [Field k] [CharZero k] {X : Sch
         (B.markedTransform (a.birationalTransform Z)).I j
       rwa [Category.assoc]
 
-end Proof_lem_kr3d_transform_log_derivative_inclusion
+end TransformLogDerivativeInclusion
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_transform_log_derivative_inclusion in
+open TransformLogDerivativeInclusion in
 /-- **Transforms of logarithmic derivatives** (Kollár (3.87.3), corrected). Let `X` be smooth,
 equidimensional and of finite type over a field `k` of characteristic `0`, with every irreducible
 component of positive dimension, let `a = (K, a)` be a marked ideal with `K` nonzero on every
@@ -1299,7 +1299,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
-namespace Proof_thm_kr3d_log_decomposition_of_derivatives
+namespace LogDecompositionOfDerivatives
 
 open MMP.Resolution.ClosedBlowupSequence
 
@@ -1325,7 +1325,7 @@ private theorem logDerivativeIdeal_sup_le [LocallyOfFiniteType sX] (S A B : X.Id
   exact add_mem (Ideal.mem_sup_left (Ideal.subset_span ⟨δ, hδ, x, hx, rfl⟩))
     (Ideal.mem_sup_right (Ideal.subset_span ⟨δ, hδ, y, hy, rfl⟩))
 
-open Proof_lem_kr3d_transform_log_derivative_inclusion in
+open TransformLogDerivativeInclusion in
 private theorem higherLogDerivativeIdeal_mono (S : X.IdealSheafData) {I J : X.IdealSheafData}
     (h : I ≤ J) (n : ℕ) :
     higherLogDerivativeIdeal sX S I n ≤ higherLogDerivativeIdeal sX S J n := by
@@ -1333,9 +1333,9 @@ private theorem higherLogDerivativeIdeal_mono (S : X.IdealSheafData) {I J : X.Id
   | zero => exact h
   | succ n ih =>
     simp only [higherLogDerivativeIdeal, Function.iterate_succ_apply'] at ih ⊢
-    exact Proof_lem_kr3d_transform_log_derivative_one_blowup.logDerivativeIdeal_mono sX S ih
+    exact TransformLogDerivativeOneBlowup.logDerivativeIdeal_mono sX S ih
 
-open Proof_lem_kr3d_transform_log_derivative_inclusion in
+open TransformLogDerivativeInclusion in
 private theorem higherLogDerivativeIdeal_sup_le [LocallyOfFiniteType sX]
     (S A B : X.IdealSheafData) (n : ℕ) :
     higherLogDerivativeIdeal sX S (A ⊔ B) n ≤
@@ -1344,7 +1344,7 @@ private theorem higherLogDerivativeIdeal_sup_le [LocallyOfFiniteType sX]
   | zero => exact le_rfl
   | succ n ih =>
     simp only [higherLogDerivativeIdeal, Function.iterate_succ_apply'] at ih ⊢
-    exact (Proof_lem_kr3d_transform_log_derivative_one_blowup.logDerivativeIdeal_mono sX S ih).trans
+    exact (TransformLogDerivativeOneBlowup.logDerivativeIdeal_mono sX S ih).trans
       (logDerivativeIdeal_sup_le sX S _ _)
 
 /-- `D^n(-log S)` is subadditive on finite sums. -/
@@ -1388,7 +1388,7 @@ private theorem isEffectiveCartierDivisor_exceptional_pow (Z : X.IdealSheafData)
   Stacks.Divisors.isEffectiveCartierDivisor_pow
     (Stacks.Blowup.isEffectiveCartierDivisor_exceptionalIdeal Z) b
 
-open Proof_lem_kr3d_transform_log_derivative_inclusion in
+open TransformLogDerivativeInclusion in
 private theorem eq_of_derivedTransformStep_mul {Z : X.IdealSheafData} {b : ℕ}
     {A B : (blowUp Z).IdealSheafData}
     (h : A * Z.comap (blowUpToBase Z) ^ b = B * Z.comap (blowUpToBase Z) ^ b) : A = B :=
@@ -1676,11 +1676,11 @@ private theorem higherDerivativeIdeal_markedTransform_le {k : Type u} [Field k] 
     choose! g hg hgle using hT
     exact (derivedTransform_biSup_le B (a.m - j) _ g j hg h2).trans (iSup₂_mono hgle)
 
-end Proof_thm_kr3d_log_decomposition_of_derivatives
+end LogDecompositionOfDerivatives
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_thm_kr3d_log_decomposition_of_derivatives in
+open LogDecompositionOfDerivatives in
 /-- **Logarithmic decomposition of derivatives** (Kollár Thm. 3.88). Let `X` be smooth,
 equidimensional and of finite type over a field `k` of characteristic `0`, with every irreducible
 component of positive dimension, let `a = (I, m)` be a marked ideal with `I` nonzero on every
@@ -1756,7 +1756,7 @@ universe u
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 open ClosedBlowupSequence
 
-namespace Proof_lem_kr3d_restricted_log_decomposition
+namespace RestrictedLogDecomposition
 
 /-- The ideal quotient by the unit ideal is the ideal itself. -/
 private theorem idealColon_top {X : Scheme.{u}} (A : X.IdealSheafData) : idealColon A ⊤ = A := by
@@ -1898,13 +1898,13 @@ private theorem derivedTransform_restrict {k : Type u} [Field k] [CharZero k] {X
   · obtain ⟨n, hn, hdimn⟩ := exists_nat_topologicalKrullDim_eq sX hX hdim
     obtain ⟨hord, -⟩ := isOrderGePlainSeq_higherDerivativeIdeal sX hX hdim a ha B hB j hj
     have hres := IsOrderGePlainSeq.restrict sX ⟨n, hn, hdimn⟩ hS (Nat.sub_pos_of_lt hjm)
-      (Proof_thm_kr3d_log_decomposition_of_derivatives.isNonzeroAtGenericPoints_of_isOrderGePlainSeq
+      (LogDecompositionOfDerivatives.isNonzeroAtGenericPoints_of_isOrderGePlainSeq
         hord)
       (fun η => isNonzeroAtGenericPoints_mono haS (Scheme.IdealSheafData.comap_mono _
         (le_higherDerivativeIdeal_and_multAt sX hX hdim ha j (S.subschemeι η)).1) η) hord
       (by rintro B' Z C rfl; exact support_subset_range_pullbackHom S.subschemeι B' Z C hZS)
     have h2 := hres.2 B.length
-    rw [Proof_thm_kr3d_log_decomposition_of_derivatives.truncate_length] at h2
+    rw [LogDecompositionOfDerivatives.truncate_length] at h2
     rw [derivedTransform_eq_markedTransform hres.1, h2,
       ← Option.some.inj (hT.symm.trans (derivedTransform_eq_markedTransform hord))]
   · unfold derivedTransformJ at hT
@@ -1912,11 +1912,11 @@ private theorem derivedTransform_restrict {k : Type u} [Field k] [CharZero k] {X
     rw [derivedTransform_zero_restrict, ← Option.some.inj (hT.symm.trans
       (derivedTransform_zero B _))]
 
-end Proof_lem_kr3d_restricted_log_decomposition
+end RestrictedLogDecomposition
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_restricted_log_decomposition in
+open RestrictedLogDecomposition in
 /-- **Restricted logarithmic decomposition of derivatives** (Kollár (3.89.1)). In the setting of
 `higherDerivativeIdeal_markedTransform_eq_iSup`, assume moreover `1 ≤ m` and that `I|_S` is
 nonzero at the generic points of `S`. Then for `s ≤ m` each transform
@@ -1993,7 +1993,7 @@ universe u
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution IsLocalRing
 open ClosedBlowupSequence
 
-namespace Proof_lem_kr3d_cosupport_restriction_via_derivatives
+namespace CosupportRestrictionViaDerivatives
 
 section LocalAlgebra
 
@@ -2177,14 +2177,14 @@ private theorem markedTransform_higherDerivativeIdeal_le {k : Type u} [Field k] 
     have h2 := (isOrderGePlainSeq_higherDerivativeIdeal sX hX hdim a ha B hB j hj).2 _ le_rfl
     rw [hT] at h2
     rwa [← Option.some.inj h2]
-  rwa [Proof_thm_kr3d_log_decomposition_of_derivatives.truncate_length] at key
+  rwa [LogDecompositionOfDerivatives.truncate_length] at key
 
-end Proof_lem_kr3d_cosupport_restriction_via_derivatives
+end CosupportRestrictionViaDerivatives
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_cosupport_restriction_via_derivatives
-    Proof_lem_kr3d_restricted_log_decomposition in
+open CosupportRestrictionViaDerivatives
+    RestrictedLogDecomposition in
 /-- **Cosupport of the restricted transform via derivatives** (Kollár Cor. 3.89). In the setting
 of `higherDerivativeIdeal_markedTransform_comap_restrictHom_eq_iSup`, each transform
 `T^S_r((D^j I)|_S, m - j)`, `j < m`, along `B.restrict S` is an ideal sheaf `J j` on `S_r`, and
@@ -2214,7 +2214,7 @@ public theorem restrictHom_preimage_cosupport_markedTransform_eq_iInter {k : Typ
   have : Smooth (B.toBase ≫ sX) := IsOrderGePlainSeq.smooth_toBase hB
   have hXr := (IsSmooth.truncate_target_equidimensional sX hdimn
     (IsOrderGePlainSeq.isSmooth hB) B.length).2
-  rw [Proof_thm_kr3d_log_decomposition_of_derivatives.truncate_length] at hXr
+  rw [LogDecompositionOfDerivatives.truncate_length] at hXr
   have hXr' : Equidimensional B.target := fun C hC W hW => by
     rw [(hXr C hC).1, (hXr W hW).1]
   have hdimr : ∀ C ∈ irreducibleComponents B.target, 0 < topologicalKrullDim C := fun C hC => by
@@ -2235,11 +2235,11 @@ public theorem restrictHom_preimage_cosupport_markedTransform_eq_iInter {k : Typ
         S.subschemeι (le_higherDerivativeIdeal_and_multAt sX hX hdim ha j
           (S.subschemeι η)).1) η))
     have hres := IsOrderGePlainSeq.restrict sX ⟨n, hn, hdimn⟩ hS (Nat.sub_pos_of_lt hjm)
-      (Proof_thm_kr3d_log_decomposition_of_derivatives.isNonzeroAtGenericPoints_of_isOrderGePlainSeq
+      (LogDecompositionOfDerivatives.isNonzeroAtGenericPoints_of_isOrderGePlainSeq
         hord) hnzS hord
       (by rintro B' Z C rfl; exact support_subset_range_pullbackHom S.subschemeι B' Z C hZS)
     have h2 := hres.2 B.length
-    rw [Proof_thm_kr3d_log_decomposition_of_derivatives.truncate_length] at h2
+    rw [LogDecompositionOfDerivatives.truncate_length] at h2
     have h3 := (hJ j (by omega)).symm.trans (derivedTransform_eq_markedTransform hres.1)
     rw [h2] at h3
     exact Option.some.inj h3
@@ -2320,7 +2320,7 @@ open MMP MMP.Resolution MMP.Resolution.ClosedBlowupSequence
 
 variable {k : Type u} [Field k]
 
-namespace Proof_lem_kr3d_going_up_inductive_step
+namespace GoingUpInductiveStep
 
 /-- The centres of a push-forward along `j` lie in the image of `j`. -/
 private theorem centersContainedIn_of_isPushforward :
@@ -2405,12 +2405,12 @@ private theorem cosupport_markedTransform_subset_of_pow_le {c p q : ℕ} (hp : p
         _ = Z.comap (blowUpToBase Z) ^ (c * p) * (a.birationalTransform Z).I ^ q := by
           rw [mul_pow, ← pow_mul, hpq, mul_comm]
 
-end Proof_lem_kr3d_going_up_inductive_step
+end GoingUpInductiveStep
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_going_up_inductive_step
-    Proof_lem_kr3d_restricted_log_decomposition in
+open GoingUpInductiveStep
+    RestrictedLogDecomposition in
 /-- **Inductive step of the going-up property** (Kollár 3.90). Let `X` be smooth, equidimensional
 of positive dimension and of finite type over a field `k` of characteristic `0`, `I` a
 `D`-balanced ideal sheaf on `X`, nonzero on every irreducible component, with `maxord I = m ≥ 1`,
@@ -2447,7 +2447,7 @@ public theorem image_cosupport_restrict_subset_of_isDBalanced {k : Type u} [Fiel
     have h := isOrderGePlainSeq_truncate _ _ _ r hBS
     rwa [ClosedBlowupSequence.restrict, Kollar.pullback_truncate] at h
   have haS :=
-    Proof_thm_kr3d_log_decomposition_of_derivatives.isNonzeroAtGenericPoints_of_isOrderGePlainSeq
+    LogDecompositionOfDerivatives.isNonzeroAtGenericPoints_of_isOrderGePlainSeq
       hBS'
   obtain ⟨A, hA, heq⟩ := restrictHom_preimage_cosupport_markedTransform_eq_iInter sX hEq hpos
     (⟨I, m⟩ : MarkedIdeal X) hI hm1 (BX.truncate r) hBX hS hZS haS
@@ -2501,7 +2501,7 @@ universe u
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Resolution MMP.Resolution.ClosedBlowupSequence
 
-namespace Proof_thm_kr3d_etale_equivalent_sequences_equal
+namespace EtaleEquivalentSequencesEqual
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -2631,11 +2631,11 @@ private theorem truncate_eq_and_ker_diagonal_comap_le {k : Type u} [Field k] [Ch
     rw [hMi1, Option.some_inj] at h
     exact h ▸ hle
 
-end Proof_thm_kr3d_etale_equivalent_sequences_equal
+end EtaleEquivalentSequencesEqual
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_thm_kr3d_etale_equivalent_sequences_equal in
+open EtaleEquivalentSequencesEqual in
 /-- **Étale equivalent sequences are equal** (Kollár, Thm. 3.97). Let `X` be separated, smooth,
 equidimensional and of finite type over a field `k` of characteristic `0`, every irreducible
 component of positive dimension, `I` nonzero at the generic points with `maxOrder I = m ≥ 1`,
@@ -2696,7 +2696,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
 variable {k : Type u} [Field k]
 
-namespace Proof_thm_kr3d_going_up_d_balanced
+namespace GoingUpDBalanced
 
 open MMP.Resolution.ClosedBlowupSequence
 
@@ -2986,11 +2986,11 @@ private theorem isOrderMPlainSeq_of_isOrderGePlainSeq (m : ℕ) {X : Scheme.{u}}
     haveI : IsProper (blowUpToBase Z) := isProper_blowUpToBase Z
     exact ⟨hX, hI, hZ, hc, hEq, ih _ _ hmax' hB'⟩
 
-end Proof_thm_kr3d_going_up_d_balanced
+end GoingUpDBalanced
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_thm_kr3d_going_up_d_balanced in
+open GoingUpDBalanced in
 /-- **Going up for `D`-balanced ideals** (Kollár Thm. 3.84). Let `X` be smooth, equidimensional
 and of finite type over a field `k` of characteristic `0`, with every irreducible component of
 positive dimension, `I` a `D`-balanced ideal sheaf on `X`, nonzero on every irreducible component,
@@ -3051,7 +3051,7 @@ public theorem IsPushforward.isOrderMPlainSeq_of_isDBalanced {k : Type u} [Field
       have ih := ih (by omega)
       refine (isOrderGePlainSeq_truncate_succ_iff BX sX _ t).2 ⟨ih, ?_⟩
       have hB := ((isOrderGePlainSeq_truncate_succ_iff (BX.pullback j) (j ≫ sX) _ t).1
-        (Proof_lem_kr3d_going_up_inductive_step.isOrderGePlainSeq_truncate _ _ _ (t + 1)
+        (GoingUpInductiveStep.isOrderGePlainSeq_truncate _ _ _ (t + 1)
           hBS)).2
       refine isOrderGePlainStep_of_isPushforward BX j sX ⟨I, m⟩ ⟨I.comap j, m⟩ t hP hB ih ?_
       have hr : (BX.truncate (t + 1)).length = t + 1 := by
@@ -3064,7 +3064,7 @@ public theorem IsPushforward.isOrderMPlainSeq_of_isDBalanced {k : Type u} [Field
           ⟨I.comap j, m⟩ := by
         change ((BX.truncate (t + 1)).pullback j).IsOrderGePlainSeq _ _
         rw [← Kollar.pullback_truncate]
-        exact Proof_lem_kr3d_going_up_inductive_step.isOrderGePlainSeq_truncate _ _ _ _ hBS
+        exact GoingUpInductiveStep.isOrderGePlainSeq_truncate _ _ _ _ hBS
       have hBX' : ((BX.truncate (t + 1)).truncate t).IsOrderGePlainSeq sX ⟨I, m⟩ := by
         rw [truncate_succ_truncate]; exact ih
       have := image_cosupport_restrict_subset_of_isDBalanced sX hdim' hD hI hm hm1 hS hSC hr
@@ -3072,7 +3072,7 @@ public theorem IsPushforward.isOrderMPlainSeq_of_isDBalanced {k : Type u} [Field
       rw [truncate_succ_truncate] at this
       exact this
   have hGe := key BX.length le_rfl
-  rw [Proof_thm_kr3d_log_decomposition_of_derivatives.truncate_length] at hGe
+  rw [LogDecompositionOfDerivatives.truncate_length] at hGe
   exact isOrderMPlainSeq_of_isOrderGePlainSeq m BX sX I hm.le hGe
 
 end MMP.Resolution.ClosedBlowupSequence
@@ -3121,7 +3121,7 @@ universe u w
 
 open CategoryTheory AlgebraicGeometry Limits MMP.Resolution
 
-namespace Proof_thm_kr3d_uniqueness_of_maximal_contact
+namespace UniquenessOfMaximalContact
 
 /-- An ideal sheaf inclusion can be checked after pull-back along a jointly surjective family of
 open immersions. -/
@@ -3407,11 +3407,11 @@ private theorem exists_isLocalChartPair {k : Type w} [Field k]
   exact exists_affine_isLocalChartPair_of_open sX hdim Uo hw hcomp hψw hψ'w het het' hHc hIc hEc
     hdiag
 
-end Proof_thm_kr3d_uniqueness_of_maximal_contact
+end UniquenessOfMaximalContact
 
 namespace MMP.Resolution
 
-open Proof_thm_kr3d_uniqueness_of_maximal_contact in
+open UniquenessOfMaximalContact in
 /-- **Uniqueness of maximal contact** (Kollár Thm. 3.92, corrected). Let `X` be
 smooth, equidimensional and of finite type over a field `k` of characteristic `0`, with every
 irreducible component of positive dimension. Let `I` be a maximal contact invariant ideal sheaf,

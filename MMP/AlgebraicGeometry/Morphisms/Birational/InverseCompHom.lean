@@ -1,7 +1,7 @@
 module
 
 public import MMP.AlgebraicGeometry.Resolution.CommonNormalModel
-public import MMP.Formalized.def_voc_quasi_projective
+public import MMP.AlgebraicGeometry.Variety.QuasiProjective
 
 /-!
 # Inverses of birational morphisms through a representative

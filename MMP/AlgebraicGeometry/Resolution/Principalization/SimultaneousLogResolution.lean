@@ -37,7 +37,7 @@ resolutions of log varieties.
 
 ## Implementation notes
 
-The auxiliary lemmas live in the namespace `Proof_lem_mmp_simultaneous_ideal_log_resolution`,
+The auxiliary lemmas live in the namespace `SimultaneousIdealLogResolution`,
 opened only for that result.
 
 The simultaneous principalization is applied to a Chow modification `r : X₁ ⟶ X`: Chow's lemma
@@ -64,7 +64,7 @@ The sources work over `ℂ`; the statements are over any field of characteristic
 
 universe u
 
-namespace Proof_lem_mmp_simultaneous_ideal_log_resolution
+namespace SimultaneousIdealLogResolution
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori MMP.Flips
 
@@ -735,12 +735,12 @@ private theorem exists_isProjectiveMorphism_isSNCSubset {k : Type u} [Field k] [
   rw [Scheme.IdealSheafData.support_comap] at hy
   exact hItot_supp ▸ Or.inr (Set.mem_iUnion₂.mpr ⟨j, Finset.mem_univ j, hy⟩)
 
-end Proof_lem_mmp_simultaneous_ideal_log_resolution
+end SimultaneousIdealLogResolution
 
 namespace MMP.Flips
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori MMP.Flips
-open Proof_lem_mmp_simultaneous_ideal_log_resolution
+open SimultaneousIdealLogResolution
 
 /-- **Simultaneous principalization and log resolution.** Let `X` be a normal variety over a
 field `k` of characteristic zero, `Δ` a boundary on `X` and `I_j` (`j ∈ ι`, `ι` finite) nonzero

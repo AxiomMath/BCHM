@@ -43,7 +43,7 @@ many general fibres, on whose curves `M` has degree zero.
   once `∑ c_P (π_P · H · L) = 0` for every invertible `L`.
 * `MMP.Mori.sheafIntersectionNumber_update_sheaf_add`: additivity in a Cartier slot of
   `MMP.Mori.sheafIntersectionNumber` (symmetry and isomorphism invariance are
-  `MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel.sIN_perm` and `sIN_congr_iso`).
+  `MMP.IsolatedPointAlgebraicKernel.sIN_perm` and `sIN_congr_iso`).
 
 ## References
 
@@ -57,7 +57,7 @@ open scoped MMP.SubschemeOver
 
 namespace MMP.Mori
 
-open MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel (sIN_perm sIN_congr_iso)
+open MMP.IsolatedPointAlgebraicKernel (sIN_perm sIN_congr_iso)
 
 section Additivity
 

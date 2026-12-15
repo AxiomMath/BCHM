@@ -47,7 +47,7 @@ open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Flips MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_fa15_reduce_to_no_trivially_connected
+namespace ReduceToNoTriviallyConnected
 
 private theorem solution
     {X : Scheme.{0}}
@@ -67,7 +67,7 @@ private theorem solution
   SatisfiesAbundanceAssumptions.isEventuallyFreePencil_or_exists_forall_not_isTriviallyConnected_of_hFlopSequencesTerminate
     MMP.Fourfold.hFlopSequence_length_lt_top h
 
-end Proof_lem_fa15_reduce_to_no_trivially_connected
+end ReduceToNoTriviallyConnected
 
 end
 
@@ -103,7 +103,7 @@ public theorem
             ¬ IsTriviallyConnected ℂ sX' 3 K' Δ' (Finsupp.single E 1)) ∧
           (IsEventuallyFree ℂ sX' (Divisor.toQDivisor K' + Δ') →
             IsEventuallyFree ℂ sX (Divisor.toQDivisor K + Δ)) :=
-              by revert X sX K Δ h; first | exact Proof_lem_fa15_reduce_to_no_trivially_connected.solution | exact Proof_lem_fa15_reduce_to_no_trivially_connected.solution _ | exact Proof_lem_fa15_reduce_to_no_trivially_connected.solution _ _ | exact Proof_lem_fa15_reduce_to_no_trivially_connected.solution _ _ _ | exact Proof_lem_fa15_reduce_to_no_trivially_connected.solution _ _ _ _
+              by revert X sX K Δ h; first | exact ReduceToNoTriviallyConnected.solution | exact ReduceToNoTriviallyConnected.solution _ | exact ReduceToNoTriviallyConnected.solution _ _ | exact ReduceToNoTriviallyConnected.solution _ _ _ | exact ReduceToNoTriviallyConnected.solution _ _ _ _
 
 end MMP.Flips
 

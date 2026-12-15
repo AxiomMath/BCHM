@@ -51,7 +51,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace Proof_lem_fa2_modification_over_base_transform_defined
+namespace ModificationOverBaseTransform
 
 open MMP MMP.Flips
 
@@ -229,11 +229,11 @@ private theorem exists_isRealizedOver_of_isInverse {k : Type u} [Field k] {X Y W
     ← Scheme.RationalMap.fromFunctionField_toRationalMap, hg']
   exact (specMap_functionFieldMap_fromFunctionField_of_isInverse φ p q h hinv hcomp).symm
 
-end Proof_lem_fa2_modification_over_base_transform_defined
+end ModificationOverBaseTransform
 
 namespace MMP.Flips
 
-open Proof_lem_fa2_modification_over_base_transform_defined
+open ModificationOverBaseTransform
 
 /-- **FA 2.7, 2.21.** Let `f : X ⟶ Z` and `g : Y ⟶ Z` be proper morphisms of normal varieties
 over a field `k` of characteristic zero and `φ : X ⤏ Y` a modification of `f` into `g`. Then

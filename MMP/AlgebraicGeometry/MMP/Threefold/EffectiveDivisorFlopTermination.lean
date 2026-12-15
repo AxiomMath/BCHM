@@ -48,7 +48,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_fourfold_projective_effective_divisor_flops_terminate
+namespace ThreefoldEffectiveDivisorFlopsTerminate
 
 open MMP MMP.Mori MMP.Flips MMP.Fourfold
 
@@ -380,7 +380,7 @@ private theorem solution : ∀ (Y : ℕ → Scheme.{0}) [∀ i, IsIntegral (Y i)
       (fun i hi => hprojZ i (lt_of_succ_lt_add_one hi))
   exact lt_of_le_of_lt le_self_add hterm
 
-end Proof_lem_fourfold_projective_effective_divisor_flops_terminate
+end ThreefoldEffectiveDivisorFlopsTerminate
 
 end
 
@@ -422,6 +422,6 @@ public theorem hFlopSequence_length_lt_top
     (hB : ∀ i : ℕ, (i : ℕ∞) < n → B (i + 1) = Mori.RationalMap.transformDivisor (g i) (B i))
     (hH : ∀ i : ℕ, (i : ℕ∞) < n → H (i + 1) = Mori.RationalMap.transformDivisor (g i) (H i)) :
     n < ⊤ :=
-      by revert Y sY K B H hproj₀ hdim₀ hQ₀ hB₀ hklt₀ hH₀ hHQ₀ n Z sZ f fp g hproj hQ hK hflop hρ hprojZ hcrep hB hH; first | exact Proof_lem_fourfold_projective_effective_divisor_flops_terminate.solution | exact Proof_lem_fourfold_projective_effective_divisor_flops_terminate.solution _ | exact Proof_lem_fourfold_projective_effective_divisor_flops_terminate.solution _ _ | exact Proof_lem_fourfold_projective_effective_divisor_flops_terminate.solution _ _ _ | exact Proof_lem_fourfold_projective_effective_divisor_flops_terminate.solution _ _ _ _
+      by revert Y sY K B H hproj₀ hdim₀ hQ₀ hB₀ hklt₀ hH₀ hHQ₀ n Z sZ f fp g hproj hQ hK hflop hρ hprojZ hcrep hB hH; first | exact ThreefoldEffectiveDivisorFlopsTerminate.solution | exact ThreefoldEffectiveDivisorFlopsTerminate.solution _ | exact ThreefoldEffectiveDivisorFlopsTerminate.solution _ _ | exact ThreefoldEffectiveDivisorFlopsTerminate.solution _ _ _ | exact ThreefoldEffectiveDivisorFlopsTerminate.solution _ _ _ _
 
 end MMP.Fourfold

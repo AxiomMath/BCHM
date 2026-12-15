@@ -40,7 +40,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_prop_oai4_continuation_b
+namespace LcRayContraction
 
 /-- The one-point base `Spec k` is a normal variety over `k`. -/
 private theorem isNormalVariety_id_spec (k : Type) [Field k] :
@@ -168,7 +168,7 @@ private theorem solution {X : Scheme.{0}} [IsIntegral X] [CompactSpace X] [IsLoc
   rw [hface.isContractedBy_iff C (isContractedBy_self sX C)]
   rfl
 
-end Proof_prop_oai4_continuation_b
+end LcRayContraction
 
 end
 
@@ -196,6 +196,6 @@ public theorem exists_isContractionOfRay_of_isNegativeExtremalRayOf
       IsContractionOfRay sX sZ R f ∧ MMP.Mori.IsProjectiveVariety ℂ sZ ∧
         relativePicardNumberN1 sX f = 1 ∧
         (-(Divisor.toQDivisor K + B)).HasRelativelyAmpleMultiple f :=
-          by revert X sX hX hdim K hK B hB R hR; first | exact Proof_prop_oai4_continuation_b.solution | exact Proof_prop_oai4_continuation_b.solution _ | exact Proof_prop_oai4_continuation_b.solution _ _ | exact Proof_prop_oai4_continuation_b.solution _ _ _ | exact Proof_prop_oai4_continuation_b.solution _ _ _ _
+          by revert X sX hX hdim K hK B hB R hR; first | exact LcRayContraction.solution | exact LcRayContraction.solution _ | exact LcRayContraction.solution _ _ | exact LcRayContraction.solution _ _ _ | exact LcRayContraction.solution _ _ _ _
 
 end MMP.Fourfold

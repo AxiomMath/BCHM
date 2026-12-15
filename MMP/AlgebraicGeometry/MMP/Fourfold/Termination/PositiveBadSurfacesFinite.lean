@@ -39,7 +39,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold
   MMP.Fourfold.StabilizedSmallKltTail
 
-namespace Proof_lem_oai4_c3_finitely_many_positive_bad_steps
+namespace FinitelyManyPositiveBadSurfaces
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -186,7 +186,7 @@ private theorem solution : ∀ (T : StabilizedSmallKltTail),
       ((hsm _ hi₁').2 V hV.topologicalKrullDim_eq hV.subset))
     ((hmld _ hi₁).2 V hV.topologicalKrullDim_eq hV.subset) (hD k) (hD (k + 1)), rfl⟩
 
-end Proof_lem_oai4_c3_finitely_many_positive_bad_steps
+end FinitelyManyPositiveBadSurfaces
 
 end
 
@@ -200,7 +200,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail
 public theorem finite_setOf_exists_isPositiveBadSurface (T : StabilizedSmallKltTail) :
     {i : ℕ | ∃ V : IrreducibleCloseds (T.X (i + 1)),
       IsPositiveBadSurface (T.f i) (T.fp i) V}.Finite :=
-        by revert T; first | exact Proof_lem_oai4_c3_finitely_many_positive_bad_steps.solution | exact Proof_lem_oai4_c3_finitely_many_positive_bad_steps.solution _ | exact Proof_lem_oai4_c3_finitely_many_positive_bad_steps.solution _ _ | exact Proof_lem_oai4_c3_finitely_many_positive_bad_steps.solution _ _ _ | exact Proof_lem_oai4_c3_finitely_many_positive_bad_steps.solution _ _ _ _
+        by revert T; first | exact FinitelyManyPositiveBadSurfaces.solution | exact FinitelyManyPositiveBadSurfaces.solution _ | exact FinitelyManyPositiveBadSurfaces.solution _ _ | exact FinitelyManyPositiveBadSurfaces.solution _ _ _ | exact FinitelyManyPositiveBadSurfaces.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedSmallKltTail
 

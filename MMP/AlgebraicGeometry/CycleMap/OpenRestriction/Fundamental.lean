@@ -18,7 +18,7 @@ preserving on the regular parts for the complex orientations, and the restrictio
 fundamental class of `V` to `g(W(ℂ))`, read on `W(ℂ)` through `ψ`, is the fundamental class of
 `W`. This is the step "`cl(V)|_{V ∩ U}` is the fundamental class of `V ∩ U`" of Fulton's
 compatibility of the cycle map with restriction to open subschemes
-(`lem_c19_cycle_map_open_restriction`).
+(Fulton, Chapter 19).
 
 ## Main definitions
 

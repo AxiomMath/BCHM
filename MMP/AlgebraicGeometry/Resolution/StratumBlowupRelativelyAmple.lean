@@ -29,7 +29,7 @@ characteristic zero with an snc boundary `B` and coefficient-one part `T = B^{=1
 
 ## Implementation notes
 
-The auxiliary lemmas of each proof live in the namespace `Proof_<tag>` named after its label.
+The auxiliary lemmas of each proof live in a namespace of its own, named after the result.
 `H⁰(X, mD - aT)` is `MMP.Mori.pluricanonicalSections` of `⌊mB⌋ - aT`
 (`MMP.Fourfold.coeffOnePart`). The composites of stratum blow-ups are described as the smallest
 class of pairs `(q : Y ⟶ X, y ∈ Y)` closed under isomorphisms and under blowing up a reduced
@@ -43,7 +43,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace MMP.Proof_lem_fourfold_pluriform_floor_vanishing_invariant
+namespace MMP.PluriformFloorVanishingInvariant
 
 open MMP.Mori MMP.Fourfold
 
@@ -658,7 +658,7 @@ private theorem pluriformPullback_one {k : Type u} [Field k] [CharZero k]
   exact pullbackForms_eq_self (k := k) ((1 : FunctionFieldEquiv sX sX).toHom).toRingHom
     (fun _ => rfl) hω.1 hω.ne_zero m x
 
-end MMP.Proof_lem_fourfold_pluriform_floor_vanishing_invariant
+end MMP.PluriformFloorVanishingInvariant
 
 namespace MMP.Fourfold
 
@@ -666,7 +666,7 @@ open MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open MMP.Proof_lem_fourfold_pluriform_floor_vanishing_invariant
+open MMP.PluriformFloorVanishingInvariant
 
 /-- **Vanishing along the coefficient-one boundary is crepant-invariant.** Let `X` be a smooth
 projective variety over `k`, `B` an snc `ℚ`-divisor with all coefficients at most one
@@ -699,7 +699,7 @@ public theorem pluriformPullback_mem_pluricanonicalSections_sub_coeffOnePart_iff
 
 end MMP.Fourfold
 
-namespace MMP.Proof_lem_fourfold_stratum_blowup_ample_off_one_prime
+namespace MMP.StratumBlowupAmpleOffOnePrime
 
 open MMP MMP.Mori MMP.Resolution TopologicalSpace
 
@@ -1493,7 +1493,7 @@ private theorem one_le_coeff_isPullback_sum_single {V V' : Scheme.{u}} [IsIntegr
     (MMP.Threefold.Bridges.map_componentGenericPoint_notMem_supp f _) hR').of_eq
     (Finset.add_sum_erase S (fun P => (Finsupp.single P (1 : ℤ) : Divisor V)) hP₁S)
     (hB₂ := MMP.Threefold.Bridges.map_componentGenericPoint_notMem_supp f _)
-  have h1 := MMP.Proof_lem_fourfold_pluriform_floor_vanishing_invariant.one_le_coeff_of_isPullback
+  have h1 := MMP.PluriformFloorVanishingInvariant.one_le_coeff_of_isPullback
     P₁ (hcart _) hP₁' H hP₁
   have h2 : 0 ≤ R'.coeff H := by
     refine MMP.Fourfold.coeff_nonneg_of_isPullback_of_isEffectiveOn (hcart R) (V := ⊤)
@@ -2053,12 +2053,12 @@ private theorem exists_hasRelativelyAmpleMultiple_add_smul (hX : Mori.IsProjecti
 
 end Final
 
-end MMP.Proof_lem_fourfold_stratum_blowup_ample_off_one_prime
+end MMP.StratumBlowupAmpleOffOnePrime
 
 namespace MMP.Fourfold
 
 open MMP.Mori MMP.Resolution
-open MMP.Proof_lem_fourfold_stratum_blowup_ample_off_one_prime
+open MMP.StratumBlowupAmpleOffOnePrime
 
 /-- **A relatively ample boundary divisor avoiding one exceptional prime.** Let `X` be a smooth
 projective variety over an algebraically closed field `k` of characteristic zero, `B` an

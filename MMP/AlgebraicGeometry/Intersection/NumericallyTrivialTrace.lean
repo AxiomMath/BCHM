@@ -60,7 +60,7 @@ The pull-backs are `ℝ`-divisors on `W` given with `MMP.Flips.IsRCartierPullbac
 transform `MMP.Mori.RationalMap.transformDivisor` along it viewed as a rational map. Nefness and
 numerical triviality over a base are `MMP.Flips.IsRelativelyNef` and
 `MMP.Flips.IsNumericallyTrivialOver` for the structure morphism to the base. The auxiliary lemmas
-of each proof live in the namespace `Proof_<tag>` of its card.
+of each proof live in an auxiliary namespace of its own.
 
 ## References
 
@@ -73,7 +73,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
 universe u
 
-namespace Proof_lem_fourfold_generic_comparison_effective
+namespace GenericComparisonEffective
 
 section Intersection
 
@@ -378,12 +378,12 @@ private theorem isRelativelyNef_of_isRCartierPullback {k : Type u} [Field k]
 
 end Nef
 
-end Proof_lem_fourfold_generic_comparison_effective
+end GenericComparisonEffective
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_generic_comparison_effective
+open GenericComparisonEffective
 
 /-- **A comparison divisor is effective if its push-forward is.** Let `p : W ⟶ Y` and
 `q : W ⟶ Z` be projective birational morphisms of normal projective varieties over `k`, all over a
@@ -439,7 +439,7 @@ public theorem nonneg_sub_of_nonneg_transformDivisor_sub
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_numerically_trivial_full_trace
+namespace NumericallyTrivialFullTrace
 
 section Intersection
 
@@ -454,7 +454,7 @@ private theorem eq_sum_degreeOn_of_isRIntersectionNumber (C : ProperCurve sX) {D
     x = ∑ j, r j * ((L j).degreeOn k sX C.ι C.dim_le (hL j) : ℝ) := by
   subst hD
   exact (IsRIntersectionNumber.eq_and_linear k sX C).1 _ r' L' r L _ _ hx
-    (Proof_lem_fourfold_generic_comparison_effective.isRIntersectionNumber_sum_degreeOn
+    (GenericComparisonEffective.isRIntersectionNumber_sum_degreeOn
       k sX C r L hL)
 
 /-- The empty presentation of `0` computes `0 · C = 0`. -/
@@ -483,10 +483,10 @@ private theorem isRelativelyNef_smul_add_smul {Y : Scheme.{u}} (f : X ⟶ Y) {D�
     simp [Fin.sum_univ_add, Finset.smul_sum, smul_smul]
   refine ⟨m₁ + m₂, Fin.append (a • r₁) (b • r₂), Fin.append L₁ L₂, hL, hD, fun C hC x hx => ?_⟩
   have h₁ : IsRIntersectionNumber k sX D₁ r₁ L₁ C _ :=
-    hD₁ ▸ Proof_lem_fourfold_generic_comparison_effective.isRIntersectionNumber_sum_degreeOn
+    hD₁ ▸ GenericComparisonEffective.isRIntersectionNumber_sum_degreeOn
       k sX C r₁ L₁ hL₁
   have h₂ : IsRIntersectionNumber k sX D₂ r₂ L₂ C _ :=
-    hD₂ ▸ Proof_lem_fourfold_generic_comparison_effective.isRIntersectionNumber_sum_degreeOn
+    hD₂ ▸ GenericComparisonEffective.isRIntersectionNumber_sum_degreeOn
       k sX C r₂ L₂ hL₂
   have h' := (IsRIntersectionNumber.eq_and_linear k sX C).2 D₁ D₂ r₁ L₁ r₂ L₂ _ _ a b h₁ h₂
   rw [(IsRIntersectionNumber.eq_and_linear k sX C).1 _ _ _ _ _ x _ hx h']
@@ -700,7 +700,7 @@ private theorem sum_degreeOn_eq_zero_of_isNumericallyTrivialOver {k : Type u} [F
     haveI : IsProper (CX.ι ≫ sX) := CX.isProper_ι_comp
     have hdeg : ∀ j, ((L' j).degreeOn k sW C.ι C.dim_le (hL'c j) : ℝ) =
         (residueFieldDegree p C.point : ℝ) * ((L j).degreeOn k sX CX.ι CX.dim_le (hL j) : ℝ) :=
-      fun j => Proof_lem_fourfold_generic_comparison_effective.degreeOn_eq_mul_of_isPullback p hpX
+      fun j => GenericComparisonEffective.degreeOn_eq_mul_of_isPullback p hpX
         (hL j) (hL' j) (hL'c j) C CX rfl
     have hCXc : CX.IsContractedBy πX := by
       intro x hx
@@ -711,16 +711,16 @@ private theorem sum_degreeOn_eq_zero_of_isNumericallyTrivialOver {k : Type u} [F
       simpa only [Scheme.Hom.comp_apply] using hC y hy
     have hzero : ∑ j, r j * ((L j).degreeOn k sX CX.ι CX.dim_le (hL j) : ℝ) = 0 :=
       hN.2.2 CX hCXc n r L _ 0 Fin.elim0 Fin.elim0 0
-        (hNeq ▸ Proof_lem_fourfold_generic_comparison_effective.isRIntersectionNumber_sum_degreeOn
+        (hNeq ▸ GenericComparisonEffective.isRIntersectionNumber_sum_degreeOn
           k sX CX r L hL)
         (isRIntersectionNumber_zero k sX CX)
     simp only [hdeg, mul_left_comm (r _), ← Finset.mul_sum, hzero, mul_zero]
   · have hdeg : ∀ j, (L' j).degreeOn k sW C.ι C.dim_le (hL'c j) = 0 :=
-      fun j => Proof_lem_fourfold_generic_comparison_effective.degreeOn_eq_zero_of_isPullback p hpX
+      fun j => GenericComparisonEffective.degreeOn_eq_zero_of_isPullback p hpX
         (hL j) (hL' j) (hL'c j) C hCX
     simp [hdeg]
 
-open Proof_lem_fourfold_generic_comparison_effective in
+open GenericComparisonEffective in
 /-- **Two-sided negativity for the full trace.** If `N_W = ∑ r_j L'_j` has degree zero on every
 curve contracted by `q`, and `q_* N_W = ∑ s_j M_j`, then `G = ∑ s_j q^*M_j` equals `N_W`. -/
 private theorem eq_of_transformDivisor_eq_sum {k : Type u} [Field k] {W Y : Scheme.{u}}
@@ -813,19 +813,19 @@ private theorem isNumericallyTrivialOver_of_sum_degreeOn_pullback {k : Type u} [
       hC (q C'.point) (by rw [hC'pt]; exact subset_closure rfl)]
   have hdeg : ∀ j, ((M' j).degreeOn k sW C'.ι C'.dim_le (hM'c j) : ℝ) =
       (residueFieldDegree q C'.point : ℝ) * ((M j).degreeOn k sY C.ι C.dim_le (hM j) : ℝ) :=
-    fun j => Proof_lem_fourfold_generic_comparison_effective.degreeOn_eq_mul_of_isPullback q hqY
+    fun j => GenericComparisonEffective.degreeOn_eq_mul_of_isPullback q hqY
       (hM j) (hM' j) (hM'c j) C' C hC'pt
   simpa only [hdeg, mul_left_comm (s _), ← Finset.mul_sum, mul_eq_zero, Nat.cast_eq_zero, hd,
     false_or] using h C' hC'c
 
 end FullTrace
 
-end Proof_lem_fourfold_numerically_trivial_full_trace
+end NumericallyTrivialFullTrace
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_numerically_trivial_full_trace
+open NumericallyTrivialFullTrace
 
 /-- **Numerically trivial full traces.** Let `p : W ⟶ X` and `q : W ⟶ Y` be projective birational
 morphisms of normal projective varieties over `k`, over a projective base `Z` via `πX`, `πY`, with
@@ -896,10 +896,10 @@ public theorem isNumericallyTrivialOver_transformDivisor_and_isRCartierPullback
   rw [← hNWzero C' (by rwa [hpq])]
   refine (IsRIntersectionNumber.eq_and_linear k sW C').1 NW s M' r L' _ _ ?_ ?_
   · rw [← hGeq]
-    exact Proof_lem_fourfold_generic_comparison_effective.isRIntersectionNumber_sum_degreeOn
+    exact GenericComparisonEffective.isRIntersectionNumber_sum_degreeOn
       k sW C' s M' hM'c
   · rw [hNWeq]
-    exact Proof_lem_fourfold_generic_comparison_effective.isRIntersectionNumber_sum_degreeOn
+    exact GenericComparisonEffective.isRIntersectionNumber_sum_degreeOn
       k sW C' r L' hL'c
 
 end MMP.Fourfold

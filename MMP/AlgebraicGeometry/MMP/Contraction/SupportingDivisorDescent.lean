@@ -46,7 +46,7 @@ for every Cartier divisor on `Z`. Linear equivalence is `MMP.Intersection.Linear
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bContractionGivenByMultiplesProof
+namespace MMP.FourfoldProofs.SupportingDivisorDescent
 
 /-- If `𝒪_X(bD)` is globally generated, `1 ≤ b`, then `bD ∼ g^* E` for a Cartier divisor `E` on
 `Z`; moreover `g` is surjective. -/
@@ -105,7 +105,7 @@ private theorem descend_nsmul {k : Type} [Field k] [IsAlgClosed k] [CharZero k] 
     (Scheme.Modules.pullbackComp g q).symm.app O ≪≫
     (Scheme.Modules.pullback g).mapIso e ≪≫ (MMP.CartierDivisor.pullbackSheafIso g E hE).symm
 
-end MMP.FourfoldProofs.Km3bContractionGivenByMultiplesProof
+end MMP.FourfoldProofs.SupportingDivisorDescent
 
 namespace MMP.Mori
 
@@ -131,10 +131,10 @@ public theorem exists_linearlyEquivalent_pullback_of_isSupportingDivisor {k : Ty
   obtain ⟨b₀, hb₀⟩ :=
     exists_isGloballyGenerated_sheaf_nsmul_of_isSupportingDivisor hklt hΔ hF hD
   obtain ⟨hgs, E₀, hE₀, h₀⟩ :=
-    MMP.FourfoldProofs.Km3bContractionGivenByMultiplesProof.descend_nsmul hD hg (b := b₀ + 1)
+    MMP.FourfoldProofs.SupportingDivisorDescent.descend_nsmul hD hg (b := b₀ + 1)
       b₀.succ_pos (hb₀ _ b₀.le_succ)
   obtain ⟨-, E₁, hE₁, h₁⟩ :=
-    MMP.FourfoldProofs.Km3bContractionGivenByMultiplesProof.descend_nsmul hD hg (b := b₀ + 2)
+    MMP.FourfoldProofs.SupportingDivisorDescent.descend_nsmul hD hg (b := b₀ + 2)
       (by omega) (hb₀ _ (by omega))
   haveI : IsIntegral Z := hg.isProjectiveVariety_target.toIsIntegral
   have hsupp := MMP.CartierDivisor.not_range_subset_cartierSupport_of_surjective hgs

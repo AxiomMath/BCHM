@@ -106,7 +106,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Fourfold MMP.Mori MMP.Flips
 
-namespace Proof_thm_fourfold_threefold_big_boundary_geography
+namespace ThreefoldBigBoundaryGeography
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -2232,7 +2232,7 @@ private theorem isCartierIntersectionNumber_degreeOn {X : Scheme.{0}} [IsLocally
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 end Normalization
 
@@ -4068,7 +4068,7 @@ private theorem isRealLogMinimalModel_compHom
   obtain ⟨K₀, hK₀⟩ :=
     MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety ((g₁ ≫ p₁) ≫ sX) hVa hdimV
   obtain ⟨KV, hKV, hKVX⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hVa hab hm hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hVa hab hm hK₀
   obtain ⟨n₁, KW₁, hKW₁, hKW₁X, hKW₁Y⟩ := hR₁.exists_canonicalDivisor
   have hKY : KY = RationalMap.transformDivisor φ KX := by
     rw [← hKW₁Y, ← hKW₁X, ← hR₁.compHom_eq, transformDivisor_compHom_transformDivisor hXn hYn hW₁p
@@ -4875,10 +4875,10 @@ private theorem exists_isRealLogMinimalModel_of_isPsef
       hdimW]
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (p ≫ sX) hWnp hdimW
   obtain ⟨KW, hKW, hKWX⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hWnp hpb hm hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hWnp hpb hm hK₀
   have hKWq : KW.IsCanonicalDivisor (q ≫ sY) m := hqW ▸ hKW
   obtain ⟨K₁, hK₁⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sY hYn hdimY
-  have hKYc := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hYn hWnq hqb hK₁ hKWq
+  have hKYc := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYn hWnq hqb hK₁ hKWq
   have hnoext : ∀ F, ¬ MMP.Flips.RationalMap.IsInverseExceptional φ F :=
     hWM.not_isInverseExceptional
   have hKcompat : MMP.Mori.RationalMap.transformDivisor (X := W) q.toRationalMap KW =
@@ -5511,7 +5511,7 @@ private theorem solution
       subst h
       exact hj⟩
 
-end Proof_thm_fourfold_threefold_big_boundary_geography
+end ThreefoldBigBoundaryGeography
 
 end
 
@@ -5557,6 +5557,6 @@ public theorem exists_finite_isRealLogMinimalModel_of_mem_convexHull_of_isRelati
             (MMP.Mori.RationalMap.transformDivisor (φ j) B) (φ j) ∧
           IsRealKltPair (sY j) (MMP.Mori.RationalMap.transformDivisor (φ j) B) := by
   revert X Z sX sZ π KX V G hX hZ hπ hdim hXq hKX hV hVklt hG hGbig hGV
-  exact Proof_thm_fourfold_threefold_big_boundary_geography.solution
+  exact ThreefoldBigBoundaryGeography.solution
 
 end MMP.Fourfold

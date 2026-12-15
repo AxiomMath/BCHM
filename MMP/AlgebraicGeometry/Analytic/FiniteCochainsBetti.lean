@@ -61,7 +61,7 @@ open MMP.Analytic.ComplexPoints
 open Stacks.AlgebraicGeometry.ProjPolyChart (polyGrading projToSpecCoeff)
 open MMP (IsComplexScheme)
 
-namespace MMP.Proof_lem_mmp_projective_finite_cochains
+namespace MMP.FiniteCochains
 
 open MMP.Analytic MMP.Analytic.ComplexPoints
 open MMP MMP.SingularChain MMP.SingularCochain
@@ -1684,11 +1684,11 @@ private theorem exists_finite_free_model {X : Scheme.{0}} (sX : X ⟶ Spec (.of 
   · exact (homotopyEquivOfLinear F G h₁ h₂ hF hG h₁0 h₁s h₂0 h₂s).trans
       ((HomotopyEquiv.ofIso (chainCxIso K.space)).symm.trans (chainCxHomotopyEquiv e.symm))
 
-end MMP.Proof_lem_mmp_projective_finite_cochains
+end MMP.FiniteCochains
 
 namespace MMP.Analytic
 
-open MMP.Proof_lem_mmp_projective_finite_cochains
+open MMP.FiniteCochains
 
 /-- **Finite cochains for a projective complex scheme.** For a projective scheme `X` over `ℂ`,
 the integral singular chain complex of `X^an` is homotopy equivalent to a bounded complex of
@@ -1744,7 +1744,7 @@ public theorem isBaseChange_mapCoeff_of_isProjectiveMorphism {X : Scheme.{0}}
 
 end MMP.Analytic
 
-namespace MMP.Proof_lem_mmp_indexd_projective_homology_finite
+namespace MMP.FiniteDimensionalSingularHomology
 
 open scoped TensorProduct
 
@@ -1899,11 +1899,11 @@ private lemma finiteDimensional_cycleSpan {X : Scheme.{0}} [X.Over (Spec (.of �
     .equiv (borelMooreHomologyIso _ (2 * r)).symm.toLinearEquiv
   inferInstance
 
-end MMP.Proof_lem_mmp_indexd_projective_homology_finite
+end MMP.FiniteDimensionalSingularHomology
 
 namespace MMP.Analytic
 
-open MMP.Proof_lem_mmp_indexd_projective_homology_finite
+open MMP.FiniteDimensionalSingularHomology
 
 /-- The rational singular homology of the complex realization of a projective scheme over `ℂ` is
 finite-dimensional in every degree; consequently every cycle span `Cyc_r(X)` and the cycle span

@@ -206,11 +206,11 @@ private theorem coeff_nonpos_of_isRelativelyNef (sZ : Z ⟶ Spec (.of k)) (sY : 
     (F : MMP.Mori.PrimeDivisor Y) : H.coeff F ≤ 0 := by
   have : IsIntegral Z := hZ.1.toIsIntegral
   have : LocallyOfFiniteType sZ := hZ.1.toLocallyOfFiniteType
-  have hMnef := Oai4C1.Negativity.isRelativelyNef_toRDivisor hnef
-  have hM := Oai4C1.Negativity.isCartierCombination_of_isRelativelyNef hMnef
-  have hB := Oai4C1.Negativity.isCartierCombination_neg hM
-  have h0 : IsCartierCombination (0 : RDivisor Y) := Oai4C1.Negativity.isCartierCombination_zero
-  have hL0 : IsCartierCombination (0 : RDivisor Z) := Oai4C1.Negativity.isCartierCombination_zero
+  have hMnef := TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor hnef
+  have hM := TerminalChainComparison.Negativity.isCartierCombination_of_isRelativelyNef hMnef
+  have hB := TerminalChainComparison.Negativity.isCartierCombination_neg hM
+  have h0 : IsCartierCombination (0 : RDivisor Y) := TerminalChainComparison.Negativity.isCartierCombination_zero
+  have hL0 : IsCartierCombination (0 : RDivisor Z) := TerminalChainComparison.Negativity.isCartierCombination_zero
   have hL'0 : IsRCartierPullback h (0 : RDivisor Z) (0 : RDivisor Y) :=
     ⟨0, Fin.elim0, Fin.elim0, Fin.elim0, fun j => j.elim0, by simp, fun j => j.elim0, by simp⟩
   have hBG : ∀ P : MMP.Mori.PrimeDivisor Y, ¬ IsExceptionalPrimeDivisor sZ h P →

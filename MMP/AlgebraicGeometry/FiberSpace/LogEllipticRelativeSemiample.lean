@@ -80,7 +80,7 @@ open AlgebraicGeometry CategoryTheory MMP.Mori MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_fourfold_klt_log_elliptic_relative_semiample
+namespace KltLogEllipticRelativeSemiample
 
 /-! ### The general member -/
 
@@ -1164,7 +1164,7 @@ private theorem solution :
   rw [hKΔ] at hfree
   exact isRelativelySemiample_of_isEventuallyFree hf _ hHX hWc ha0 hfree
 
-end Proof_lem_fourfold_klt_log_elliptic_relative_semiample
+end KltLogEllipticRelativeSemiample
 
 end
 
@@ -1195,7 +1195,7 @@ public theorem isRelativelySemiample_of_isKltPair_of_isRelativelyNef
         ((m : ℤ) • (Divisor.toQDivisor K + B) - Divisor.toQDivisor (principalDivisor φ)).coeff E
           = 0) :
     QDivisor.IsRelativelySemiample f (Divisor.toQDivisor K + B) :=
-      by revert X Z sX sZ hX hdimX hQ hZ hdimZ f hf K B hklt hB hnef hgen; first | exact Proof_lem_fourfold_klt_log_elliptic_relative_semiample.solution | exact Proof_lem_fourfold_klt_log_elliptic_relative_semiample.solution _ | exact Proof_lem_fourfold_klt_log_elliptic_relative_semiample.solution _ _ | exact Proof_lem_fourfold_klt_log_elliptic_relative_semiample.solution _ _ _ | exact Proof_lem_fourfold_klt_log_elliptic_relative_semiample.solution _ _ _ _
+      by revert X Z sX sZ hX hdimX hQ hZ hdimZ f hf K B hklt hB hnef hgen; first | exact KltLogEllipticRelativeSemiample.solution | exact KltLogEllipticRelativeSemiample.solution _ | exact KltLogEllipticRelativeSemiample.solution _ _ | exact KltLogEllipticRelativeSemiample.solution _ _ _ | exact KltLogEllipticRelativeSemiample.solution _ _ _ _
 
 end MMP.Fourfold
 

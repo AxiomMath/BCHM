@@ -60,7 +60,7 @@ Kawamata–Viehweg vanishing of the source, since `N_q` is ample.
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.FourfoldProofs.Km3aNonvanishingHighMultiplicityDivisorProof
+namespace MMP.FourfoldProofs.NonvanishingHighMultiplicityDivisor
 
 open MMP.Mori MMP.Intersection
 
@@ -1075,7 +1075,7 @@ private theorem exists_multiplicityAt_gt_of_isSmoothNonvanishingDatum {k : Type}
     push_cast at this ⊢
     linarith
 
-end MMP.FourfoldProofs.Km3aNonvanishingHighMultiplicityDivisorProof
+end MMP.FourfoldProofs.NonvanishingHighMultiplicityDivisor
 
 end
 
@@ -1111,7 +1111,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3aNonvanishingHighMultiplicityDivisorProof in
+open MMP.FourfoldProofs.NonvanishingHighMultiplicityDivisor in
 /-- **Divisors of high multiplicity** (Kollár–Mori 3.5, Step 2). Let `(X, D, G, a)` be a smooth
 non-vanishing datum of dimension `d ≥ 1` with `D` not numerically trivial, and let `x ∉ Supp G`
 be a closed point. Then there is an integer `q₀ ≥ a` such that for every integer `q ≥ q₀` there

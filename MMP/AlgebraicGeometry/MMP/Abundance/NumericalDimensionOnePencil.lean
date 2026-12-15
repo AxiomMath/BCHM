@@ -67,8 +67,8 @@ divisor it resolves, but asks the divisor to be a boundary. Since `⌊D⌋ ⊆ S
 the pair `(X, D + Supp H)` is therefore taken with the boundary `D ⊔ Supp H`, which has the same
 support. The source works over `ℂ`; both statements are made over a field of characteristic
 zero (algebraically closed for FA 15.13). The auxiliary lemmas of each proof live in the
-namespaces `Proof_lem_fa15_nu_one_free_pencil` and
-`Proof_lem_fa18_procedure_log_resolution_exists`.
+namespaces `NumericalDimensionOneFreePencil` and
+`ProcedureLogResolution`.
 
 ## References
 
@@ -190,7 +190,7 @@ end Divisor
 
 end MMP.Mori
 
-namespace Proof_lem_fa15_nu_one_free_pencil
+namespace NumericalDimensionOneFreePencil
 
 open MMP.Mori MMP.Flips
 
@@ -1900,7 +1900,7 @@ private theorem exists_qLinearlyEquivalent_pullback {k : Type v} [Field k] [IsAl
   exact ⟨C, inferInstance, inferInstance, inferInstance, sC, hC, hdimC, p, hps, hp, N, hN, n, hn,
     A, hA, hAc, hAa, hB, hLN⟩
 
-end Proof_lem_fa15_nu_one_free_pencil
+end NumericalDimensionOneFreePencil
 
 namespace MMP.Flips
 
@@ -1908,7 +1908,7 @@ universe u
 
 open MMP.Mori
 
-open Proof_lem_fa15_nu_one_free_pencil
+open NumericalDimensionOneFreePencil
 
 /-- **FA 15.13.** Let `(X, Δ_X)` satisfy the assumptions of FA 15.4
 (`MMP.Flips.SatisfiesAbundanceAssumptions`) and let `L = K_X + Δ_X`. If the numerical dimension
@@ -1932,7 +1932,7 @@ public theorem SatisfiesAbundanceAssumptions.isEventuallyFreePencil_of_numerical
 
 end MMP.Flips
 
-namespace Proof_lem_fa18_procedure_log_resolution_exists
+namespace ProcedureLogResolution
 
 open TopologicalSpace MMP MMP.Mori MMP.Resolution
 
@@ -2555,13 +2555,13 @@ private theorem mem_supp_iff_map_mem_supp_transformDivisor {k : Type v} [Field k
 
 end Helpers
 
-end Proof_lem_fa18_procedure_log_resolution_exists
+end ProcedureLogResolution
 
 namespace MMP.Flips
 
 open MMP.Mori
 
-open Proof_lem_fa18_procedure_log_resolution_exists TopologicalSpace MMP MMP.Resolution
+open ProcedureLogResolution TopologicalSpace MMP MMP.Resolution
 
 /-- **A log resolution adapted to a procedure datum** (FA 18.12.2). Let `X` be a normal variety
 over a field `k` of characteristic zero, `D` a boundary on `X`, `f : X ⟶ Z` a small projective

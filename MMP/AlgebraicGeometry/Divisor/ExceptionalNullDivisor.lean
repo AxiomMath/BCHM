@@ -62,7 +62,7 @@ real adjoints are `ℝ`-divisors given with `MMP.Flips.IsRCartierPullback`, and 
 the relation `MMP.Flips.IsRIntersectionNumber`, compared in the proof with
 `MMP.Mori.Divisor.degreeOn` through a normalization of the curve. The push-forward `q_*` is the
 birational transform `MMP.Mori.RationalMap.transformDivisor`. Each result's auxiliary lemmas live
-in a namespace `Proof_<tag>` named after its label, opened only for that result.
+in a namespace of its own, named after the result, opened only for that result.
 
 ## References
 
@@ -80,7 +80,7 @@ private theorem isQCartier_neg {X : Scheme.{u}} [IsLocallyNoetherian X] [IsNorma
   obtain ⟨m, hm, h⟩ := hD
   exact ⟨m, hm, by rw [smul_neg]; exact h.neg⟩
 
-namespace Proof_lem_fa17_effective_exceptional_not_nef
+namespace EffectiveExceptionalNotNef
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
@@ -130,12 +130,12 @@ private theorem transformDivisor_eq_zero_of_forall_isExceptionalPrimeDivisor {k 
   by_contra h
   exact Finsupp.mem_support_iff.mp hP (hGexc P h)
 
-end Proof_lem_fa17_effective_exceptional_not_nef
+end EffectiveExceptionalNotNef
 
 namespace MMP.Mori
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
-  Proof_lem_fa17_effective_exceptional_not_nef
+  EffectiveExceptionalNotNef
 
 /-- **An effective exceptional divisor is never relatively nef** (FA, proof of 17.10). Let
 `g : X' ⟶ X` be a proper birational morphism of normal varieties over `k`, and `G` a `ℚ`-Cartier
@@ -316,7 +316,7 @@ end CartierIntersection
 
 end MMP.Flips
 
-namespace Proof_lem_fourfold_descend_null_divisor_qfactorial
+namespace DescendNullDivisorQFactorial
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -648,11 +648,11 @@ private theorem eq_zero_of_transformDivisor_eq_zero {k : Type u} [Field k] {T V 
   exact le_antisymm (neg_nonneg.mp (DivisorWithCoeffs.isEffective_iff_nonneg.mp h2))
     (DivisorWithCoeffs.isEffective_iff_nonneg.mp h1)
 
-end Proof_lem_fourfold_descend_null_divisor_qfactorial
+end DescendNullDivisorQFactorial
 
 namespace MMP.Fourfold
 
-open CategoryTheory AlgebraicGeometry MMP.Mori Proof_lem_fourfold_descend_null_divisor_qfactorial
+open CategoryTheory AlgebraicGeometry MMP.Mori DescendNullDivisorQFactorial
 
 /-- **Numerical descent of a null divisor.** Let `Y`, `Z` be normal `ℚ`-factorial projective
 varieties over `k`, over a base `S` via `πY`, `πZ`, with a common resolution: a smooth variety

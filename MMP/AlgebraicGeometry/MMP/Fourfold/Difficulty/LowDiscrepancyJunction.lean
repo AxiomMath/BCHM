@@ -694,7 +694,7 @@ private theorem logDiscrepancy_mem_Ioc (J : CrepantJunction sX B I) {a : I → �
 private theorem coeff_inverseTransformDivisor_E_eq_zero (J : CrepantJunction sX B I) (s : I) :
     (inverseTransformDivisor J.p B).coeff (J.E s) = 0 := by
   have hX : IsNormalVariety ℂ sX := J.isKltPair.1.isPair.1
-  refine MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero (fun P hP => ?_) _
+  refine MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero (fun P hP => ?_) _
   have hη := (MMP.Threefold.Resolution.map_genericPoint_of_inverseTransformPrimeDivisor_eq_some
     hP).1
   have hE : (primeDivisorOver J (J.E s)).IsExceptional :=
@@ -740,7 +740,7 @@ private theorem coeff_inverseTransformDivisor_mem_Ico (J : CrepantJunction sX B 
     rw [DivisorWithCoeffs.coeff, MMP.Positivity.mapPrimeDivisors_apply_of_forall_eq hP hinj]
     exact ⟨J.isKltPair.1.nonneg P, coeff_lt_one_of_isKltPair J.isKltPair P⟩
   · push Not at h
-    rw [DivisorWithCoeffs.coeff, MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero h B]
+    rw [DivisorWithCoeffs.coeff, MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero h B]
     norm_num
 
 /-- The coefficients of the boundary of a junction lie in `[0, 1)`. -/

@@ -436,7 +436,7 @@ private theorem isRelativelyNef_toQDivisor_of_isRelativelyNef {f : Y ⟶ S} {H :
   rw [heq] at hx
   simp only [Finset.univ_unique, Finset.sum_singleton, one_mul] at hx
   rw [QDivisor.intersectionNumber_toQDivisor k sY C.ι C.dim_le H hH hq,
-    ← MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber hd']
+    ← MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber hd']
   exact_mod_cast hx
 
 /-- A nonnegative multiple of an `f`-nef real divisor is `f`-nef. -/

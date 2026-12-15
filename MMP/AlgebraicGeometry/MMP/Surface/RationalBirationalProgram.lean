@@ -18,18 +18,18 @@ import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 
 /-!
-# thm mmp surface rational birational program q2
+# The rational birational program for surfaces
 
-Chain fold of: `thm_mmp_surface_rational_birational_program_q2`.
+The rational birational program for surfaces (`rationalBirationalProgramProperty_two`).
 -/
 
-/-! ### `thm_mmp_surface_rational_birational_program_q2` -/
+/-! ### The rational birational program for surfaces -/
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Fold06.ThmMmpSurfaceRationalBirationalProgramQ2
+namespace MMP.SurfaceRationalBirationalProgram
 
 open MMP MMP.Mori MMP.Fourfold
 
@@ -932,7 +932,7 @@ private theorem solution : MMP.Fourfold.RationalBirationalProgramProperty 2 := b
   · -- the final model is `modelStr … N`, which unfolds to `S N` only case by case
     rcases N with _ | N <;> exact (hgood _ le_rfl).final hNnef
 
-end MMP.Fold06.ThmMmpSurfaceRationalBirationalProgramQ2
+end MMP.SurfaceRationalBirationalProgram
 
 namespace MMP.Fourfold
 
@@ -943,6 +943,6 @@ the base. The program ends with a `ℚ`-factorial klt model with nef adjoint, th
 push-forward, and no prime divisor is extracted. See `RationalBirationalProgramProperty`. -/
 @[mmp "thm_mmp_surface_rational_birational_program_q2"]
 public theorem rationalBirationalProgramProperty_two : RationalBirationalProgramProperty 2 :=
-  MMP.Fold06.ThmMmpSurfaceRationalBirationalProgramQ2.solution
+  MMP.SurfaceRationalBirationalProgram.solution
 
 end MMP.Fourfold

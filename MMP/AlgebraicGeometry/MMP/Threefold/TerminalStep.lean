@@ -110,7 +110,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_mmp_indexb_terminal_step
+namespace ThreefoldTerminalStep
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1010,7 +1010,7 @@ private theorem exists_model_of_not_isSmallMorphism
     haveI : LocallyOfFiniteType (q ≫ sV) := by
       rw [hq.comp_eq]
       exact hWn.1.toLocallyOfFiniteType
-    exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hVn
+    exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hVn
       (by rw [hq.comp_eq]; exact hWn) hqb hK₀ (by rw [hq.comp_eq]; exact hK)
   have hQ' : (Divisor.toQDivisor (flipTransform q (𝟙 V) K) +
       flipTransform q (𝟙 V) (0 : QDivisor W)).IsQCartier := isQCartier_of_isQFactorial sV hQV _
@@ -1257,7 +1257,7 @@ private theorem solution : ∀ {W S : Scheme.{0}} [IsIntegral W]
         hhS hsmall
     exact ⟨W', i1, i2, i3, i4, sW', q', h1, h2, h3, h4, h5, h6, Or.inl h7⟩
 
-end Proof_lem_mmp_indexb_terminal_step
+end ThreefoldTerminalStep
 
 end
 
@@ -1299,6 +1299,6 @@ public theorem IsTerminalVariety.exists_terminal_step {W S : Scheme.{0}} [IsInte
             ∀ P' : MMP.Mori.PrimeDivisor W', ∃ P, P ≠ F ∧ flipTransformPrimeDivisor q q' P = some P') ∨
           (IsFlipOf sW sV sW' (Divisor.toQDivisor K) q q' ∧
             InducesPrimeDivisorBijection q q')) :=
-  Proof_lem_mmp_indexb_terminal_step.solution hW hQ hWp hdim hK hS hμ hμb hnef
+  ThreefoldTerminalStep.solution hW hQ hWp hdim hK hS hμ hμb hnef
 
 end MMP.Fourfold

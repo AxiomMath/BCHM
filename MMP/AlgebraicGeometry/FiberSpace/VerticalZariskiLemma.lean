@@ -33,7 +33,7 @@ shows `D = tF - G` vanishes over `U`: otherwise, at a general closed point `c` o
 theorem), the connected fibre `f⁻¹(c)` contains a proper curve `γ` meeting `Supp D` without lying
 in it, with `(D · γ) > 0` and `(D · γ) = -(G · γ) ≤ 0`. The open `U` is cut out of `Z` by removing
 the closures of the images of the components of `div(f^*φ)` not lying over `η_C`. The auxiliary
-lemmas live in the namespace `Proof_lem_mmp_log_elliptic_vertical_divisor_zariski`.
+lemmas live in the namespace `VerticalDivisorZariski`.
 
 ## References
 
@@ -48,7 +48,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_mmp_log_elliptic_vertical_divisor_zariski
+namespace VerticalDivisorZariski
 
 section Topology
 
@@ -799,11 +799,11 @@ private theorem exists_isPullback_restrictOpen {X Z : Scheme.{u}} [IsIntegral X]
 
 end PullbackComp
 
-end Proof_lem_mmp_log_elliptic_vertical_divisor_zariski
+end VerticalDivisorZariski
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_log_elliptic_vertical_divisor_zariski
+open VerticalDivisorZariski
 
 /-- **Zariski's lemma over a prime divisor.** Let `f : X ⟶ Z` be a proper surjective morphism of
 normal complex varieties with `f_* 𝒪_X = 𝒪_Z`, `C` a prime divisor of `Z`, and `G` a

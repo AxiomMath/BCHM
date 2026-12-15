@@ -112,7 +112,7 @@ subscheme supported on `⌊B⌋` (the whole reduced union of the components of c
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace Proof_lem_mmp_surface_dlt_floor_residue_adjunction
+namespace DltSurfaceFloorResidueAdjunction
 
 open MMP MMP.Fourfold MMP.Flips
 
@@ -4993,11 +4993,11 @@ private theorem exists_isSlcCurve_and_hasResidueGenerators
     fun hC N => ⟨isFloorNormalization hSp hdlt hQ hι hC N,
       hgen hC N (isFloorNormalization hSp hdlt hQ hι hC N)⟩⟩
 
-end Proof_lem_mmp_surface_dlt_floor_residue_adjunction
+end DltSurfaceFloorResidueAdjunction
 
 namespace MMP.Fourfold
 
-open MMP.Flips Proof_lem_mmp_surface_dlt_floor_residue_adjunction
+open MMP.Flips DltSurfaceFloorResidueAdjunction
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -5077,7 +5077,7 @@ public theorem exists_isSlcCurve_and_isPoincareResidue_of_isDltPair
 
 end MMP.Fourfold
 
-namespace Proof_lem_mmp_surface_dlt_floor_curve_semiample
+namespace DltSurfaceFloorSemiample
 
 open Opposite
 
@@ -7161,11 +7161,11 @@ private theorem exists_local_data {k : Type} [Field k] [IsAlgClosed k] [CharZero
     hsV hs_ne hZ₀ t htV hgood
   exact ⟨V, σ, U, hUV, ψ, hψ, hU, hgen, hσ⟩
 
-end Proof_lem_mmp_surface_dlt_floor_curve_semiample
+end DltSurfaceFloorSemiample
 
 namespace MMP.Fourfold
 
-open Proof_lem_mmp_surface_dlt_floor_curve_semiample
+open DltSurfaceFloorSemiample
 
 /-- **The whole floor of a dlt surface pair carries a relatively semiample adjoint.** Let `(S, B)`
 be a `ℚ`-factorial dlt pair (canonical divisor `K`) on a projective surface over an algebraically

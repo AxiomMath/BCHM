@@ -63,7 +63,7 @@ section
 open CategoryTheory MMP.Fourfold MMP.Mori
 open AlgebraicGeometry hiding PrimeDivisor
 
-namespace Proof_thm_fourfold_projective_lc_birational_log_model
+namespace LcBirationalBaseLogMinimalModel
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -137,7 +137,7 @@ private theorem comap_functionFieldMap_of_comp_eq {U V W : Scheme.{u}} [IsIntegr
     (v : Valuation U.functionField Γ) :
     v.comap (functionFieldMap h) = (v.comap (functionFieldMap ψ)).comap (functionFieldMap g) := by
   ext t
-  simp only [Valuation.comap_apply, MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply ψ g e]
+  simp only [Valuation.comap_apply, MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply ψ g e]
 
 /-- The valuation of a prime divisor along `h = ψ ≫ g` is its valuation along `ψ` read through
 `g`. -/
@@ -337,11 +337,11 @@ private theorem exists_isBirational_compHom_eq_fromFunctionField {X U Z : Scheme
         Spec.map (CommRingCat.ofHom θ) ≫ U.fromSpecStalk (genericPoint U) = φ.fromFunctionField := by
   haveI := hf.isDominant
   haveI := hh.isDominant
-  obtain ⟨eX, heX⟩ := MMP.Fourfold.Oai4C1.CommonModel.exists_partialIso_isOver hf
-  obtain ⟨eh, heh⟩ := MMP.Fourfold.Oai4C1.CommonModel.exists_partialIso_isOver hh
+  obtain ⟨eX, heX⟩ := MMP.Fourfold.TerminalChainComparison.CommonModel.exists_partialIso_isOver hf
+  obtain ⟨eh, heh⟩ := MMP.Fourfold.TerminalChainComparison.CommonModel.exists_partialIso_isOver hh
   set e := eX.trans eh.symm
   have he : e.IsOver f h := heX.trans heh.symm
-  have hφ := MMP.Fourfold.Oai4C1.CommonModel.compHom_toRationalMap_of_isOver e he
+  have hφ := MMP.Fourfold.TerminalChainComparison.CommonModel.compHom_toRationalMap_of_isOver e he
   let ef := RingEquiv.ofBijective (functionFieldMap f) hf.functionFieldMap_bijective
   let eh' := RingEquiv.ofBijective (functionFieldMap h) hh.functionFieldMap_bijective
   let θ : U.functionField →+* X.functionField := ef.toRingHom.comp eh'.symm.toRingHom
@@ -390,7 +390,7 @@ private theorem transformPrimeDivisor_eq_some_iff_valuationOver_eq {k : Type u} 
     rfl
   · intro h1
     rw [e] at h1
-    exact MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hh h1
+    exact MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hh h1
 
 /-- A prime divisor of a normal variety is determined by its valuation read in `k(B)` through a
 dominant morphism inducing a surjection of function fields. -/
@@ -400,7 +400,7 @@ private theorem primeDivisor_eq_of_valuationOver_eq {k : Type u} [Field k] {Y B 
     (hf : Function.Surjective (functionFieldMap f)) {P P' : PrimeDivisor Y}
     (h : P.valuationOver f = P'.valuationOver f) : P = P' := by
   have hv : P.divisorialValuation = P'.divisorialValuation :=
-    MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hf h
+    MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hf h
   have := MMP.Positivity.DivisorOver.map_genericPoint_eq_of_valuation_eq hY.1
     (D := DivisorOver.ofPrimeDivisor k hY P)
     (D' := DivisorOver.ofPrimeDivisor k hY P') (by
@@ -437,7 +437,7 @@ private theorem compHom_eq_of_isInverse {X U Z : Scheme.{u}} [IsReduced X] [IsRe
   have h2 := (Scheme.PartialMap.equiv_toPartialMap_iff_of_isSeparated (S := ⊤_ Scheme)).mp
     (Scheme.PartialMap.toRationalMap_eq_iff.mp h1)
   have hover : e.IsOver f h := (Category.assoc _ _ _).symm.trans h2
-  exact MMP.Fourfold.Oai4C1.CommonModel.compHom_toRationalMap_of_isOver e.symm hover.symm
+  exact MMP.Fourfold.TerminalChainComparison.CommonModel.compHom_toRationalMap_of_isOver e.symm hover.symm
 
 /-- The log discrepancy of a prime divisor `D` of `X` with respect to a pair `(X, B)` is
 `1 - coeff_D(B)`. -/
@@ -491,8 +491,8 @@ private theorem valuation_comap_eq_of_isRealizedOver {k : Type u} [Field k] {X M
   ext t
   rw [Valuation.comap_apply, PrimeDivisor.valuationOver_apply]
   change E.E.divisorialValuation (functionFieldMap E.f (functionFieldMap h t)) = _
-  rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply E.f h hpe.symm,
-    ← MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply p f rfl, ← Valuation.comap_apply, hv]
+  rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply E.f h hpe.symm,
+    ← MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply p f rfl, ← Valuation.comap_apply, hv]
 
 end CenterTransform
 
@@ -559,7 +559,7 @@ private theorem coeff_birationalInverseTransform_eq_zero {k : Type u} [Field k]
   have : IsIntegral Y := hY.toIsIntegral
   have := isSeparated_terminal_of_isVariety hX
   have := isSeparated_terminal_of_isVariety hY
-  exact MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero (fun P hP =>
+  exact MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero (fun P hP =>
     h P (genericPoint_eq_of_transformPrimeDivisor_inverse_eq_some hμ hP)) D
 
 /-- A discrepancy `a(E, X, Δ)` of a divisor `(Y, f, E)` over `X` whose centre is the generic point
@@ -1018,8 +1018,8 @@ private theorem exists_isContractionOfRay_comp_eq {U Z : Scheme.{0}} [IsIntegral
   haveI : IsLocallyNoetherian V := LocallyOfFiniteType.isLocallyNoetherian sV
   have hbir' := isBirational_of_comp ψ g
     (by rw [hψg]; exact MMP.Resolution.Bridges.isBirational_of_isBirationalMorphism hbir)
-  have hψb := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational ψ hbir'.1
-  have hgb := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational g hbir'.2
+  have hψb := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational ψ hbir'.1
+  have hgb := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational g hbir'.2
   have hiff : ∀ C : ProperCurve sU,
       C.IsContractedBy ψ ↔ OneCycle.numericalClass sU (C.cycle ℝ) ∈ R := by
     intro C
@@ -1102,7 +1102,7 @@ private theorem exists_primeDivisor_valuationOver_eq_and_flipTransform_apply
   haveI := Q.isDiscreteValuationRing_localRing
   have hPQ := map_genericPoint_eq_of_image_eq F Q hFQ
   have hPpQ := map_genericPoint_eq_of_image_eq F' Q hF'Q
-  have hreg := MMP.Fourfold.Oai4C1.map_genericPoint_mem_biregularLocus
+  have hreg := MMP.Fourfold.TerminalChainComparison.map_genericPoint_mem_biregularLocus
     hfp.two_le_codimension F'
   rw [hPpQ] at hreg
   exact flipTransform_apply_of_map_genericPoint hψ.functionFieldMap_bijective
@@ -1125,7 +1125,7 @@ private theorem exists_primeDivisor_valuationOver_eq_of_small {sV : V ⟶ Spec (
   have hcoh : Order.coheight x = 1 := by
     rw [← MMP.Positivity.coheight_map_of_mem_biregularLocus fp hreg, hx, Q.coheight_genericPoint]
   refine ⟨AlgebraicGeometry.PrimeDivisor.ofCoheightOne x hcoh, ?_⟩
-  refine MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint fp hbij.2 _ Q ?_
+  refine MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint fp hbij.2 _ Q ?_
   exact (congrArg (fun y => fp y)
     (AlgebraicGeometry.PrimeDivisor.genericPoint_ofCoheightOne x hcoh)).trans hx
 
@@ -1138,7 +1138,7 @@ private theorem exists_primeDivisor_of_mem_biregularLocus {ψ : U ⟶ V} [IsDomi
   have hcoh : Order.coheight (ψ F.genericPoint) = 1 := by
     rw [MMP.Positivity.coheight_map_of_mem_biregularLocus ψ hF, F.coheight_genericPoint]
   refine ⟨AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hcoh,
-    MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint ψ
+    MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint ψ
       hψ.functionFieldMap_bijective.2 F _
       (AlgebraicGeometry.PrimeDivisor.genericPoint_ofCoheightOne _ hcoh).symm⟩
 
@@ -1159,7 +1159,7 @@ private theorem exists_primeDivisor_of_not_isExceptional {sU : U ⟶ Spec (.of �
   have hEV : IsNormalVariety ℂ ((E.f ≫ ψ) ≫ sV) := by
     rw [Category.assoc, hψV]; exact E.isNormalVariety
   let D : DivisorOver ℂ sV :=
-    ⟨E.Y, E.f ≫ ψ, hEV, MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    ⟨E.Y, E.f ≫ ψ, hEV, MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       E.isBirationalMorphism hψ, E.E⟩
   have hD : ¬ 2 ≤ codimension D.center := by
     rw [MMP.Positivity.DivisorOver.codimension_center]
@@ -1193,7 +1193,7 @@ private theorem exists_primeDivisor_map_genericPoint_eq (p : U ⟶ V) [IsProper 
     (hp : IsBirationalMorphism p) (Q : PrimeDivisor V) :
     ∃ F : PrimeDivisor U, p F.genericPoint = Q.genericPoint := by
   haveI := hp.isDominant
-  have hreg := MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hp Q
+  have hreg := MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hp Q
   obtain ⟨x, hx⟩ := surjective_of_isProper p Q.genericPoint
   rw [← hx] at hreg
   have hcoh : Order.coheight x = 1 := by
@@ -1209,9 +1209,9 @@ private theorem transformDivisor_inverseTransformDivisor [IsSeparated (V ↘ Lim
   ext Q
   obtain ⟨F, hF⟩ := exists_primeDivisor_map_genericPoint_eq p hp Q
   change RationalMap.transformDivisor (X := U) p.toRationalMap (inverseTransformDivisor p G) Q = G Q
-  rw [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hp hF,
-    MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hF
-      (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hp Q)]
+  rw [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hp hF,
+    MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hF
+      (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hp Q)]
 
 /-- `((-D) · C) = -(D · C)`. -/
 private theorem intersectionNumber_neg {X C : Scheme.{0}}
@@ -1247,7 +1247,7 @@ private theorem isRelativelyNef_neg_of_forall_intersectionNumber_neg {X Y : Sche
     (hneg : ∀ C : ProperCurve sX, C.IsContractedBy f → ∀ hQ : D.IsQCartier,
       D.intersectionNumber ℂ sX C.ι C.dim_le hQ < 0) :
     QDivisor.IsRelativelyNef sX f (-D) := by
-  refine ⟨MMP.Fourfold.Oai4C1.isQCartier_neg hD, fun C hC => ?_⟩
+  refine ⟨MMP.Fourfold.TerminalChainComparison.isQCartier_neg hD, fun C hC => ?_⟩
   rw [sum_degreeOn_eq_intersectionNumber, intersectionNumber_neg sX C.ι C.dim_le hD]
   have := hneg C hC hD
   have : (0 : ℝ) < -((D.intersectionNumber ℂ sX C.ι C.dim_le hD : ℚ) : ℝ) := by
@@ -1262,7 +1262,7 @@ private theorem isRelativelyNef_of_hasRelativelyAmpleMultiple {X Y : Scheme.{0}}
     (ha : D.HasRelativelyAmpleMultiple f) : QDivisor.IsRelativelyNef sX f D := by
   refine ⟨hD, fun C hC => ?_⟩
   rw [sum_degreeOn_eq_intersectionNumber]
-  have := MMP.Fourfold.Oai4C1.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple sX hD
+  have := MMP.Fourfold.TerminalChainComparison.TwoEnds.intersectionNumber_pos_of_hasRelativelyAmpleMultiple sX hD
     ha C hC
   exact_mod_cast this.le
 
@@ -1321,8 +1321,8 @@ private theorem exists_divisorOver_valuation_comap_eq {sU : U ⟶ Spec (.of ℂ)
     rw [Category.assoc, hfpV]; exact E'.isNormalVariety
   have hXn : IsNormalVariety ℂ (ψ ≫ sV) := by rw [hψV]; exact hUn
   obtain ⟨W, g₁, g₂, hW, hg₁, hg₂, hb₁, hb₂, hc⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_common_model_two sV (E'.f ≫ fp)
-      (MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp E'.isBirationalMorphism hfp) hm ψ
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_common_model_two sV (E'.f ≫ fp)
+      (MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp E'.isBirationalMorphism hfp) hm ψ
       hψ hXn
   haveI := hW.1.toIsIntegral
   haveI := hW.2
@@ -1335,8 +1335,8 @@ private theorem exists_divisorOver_valuation_comap_eq {sU : U ⟶ Spec (.of ℂ)
       rw [congrArg (fun s => (g₁ ≫ E'.f) ≫ s) hfpV.symm]
       simp only [Category.assoc]
     rw [e]; exact hW
-  obtain ⟨EW, hEW⟩ := MMP.Fourfold.Oai4C1.CommonModel.exists_primeDivisor_valuation_eq E'
-    (g₁ ≫ E'.f) hW' (MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hb₁
+  obtain ⟨EW, hEW⟩ := MMP.Fourfold.TerminalChainComparison.CommonModel.exists_primeDivisor_valuation_eq E'
+    (g₁ ≫ E'.f) hW' (MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hb₁
       E'.isBirationalMorphism) g₁ hb₁ rfl
   have hW2 : IsNormalVariety ℂ (g₂ ≫ sU) := by
     have e : g₂ ≫ sU = g₁ ≫ (E'.f ≫ fp) ≫ sV := by
@@ -1425,7 +1425,7 @@ private theorem Stage.good_of_step (hZn : IsNormalVariety ℂ sZ) {S : Stage Z}
   have hfpb := hfp.isBirationalMorphism
   have hfpV : fp ≫ sV = S'.sU := hfp.comp_eq
   have hb' : IsBirationalMorphism S'.h :=
-    hfpg ▸ MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfpb hgb
+    hfpg ▸ MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfpb hgb
   haveI := hS.bir.isDominant
   haveI := hb'.isDominant
   have hUn : IsNormalVariety ℂ S.sU := hS.pair.isDltPair.1.1.1
@@ -1459,7 +1459,7 @@ private theorem Stage.good_of_step (hZn : IsNormalVariety ℂ sZ) {S : Stage Z}
     by_cases hA : ∃ F' : PrimeDivisor S'.U, F'.valuationOver S'.h = D.valuationOver f
     · obtain ⟨F', hF'⟩ := hA
       have hv : E'.valuation = F'.divisorialValuation :=
-        MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hb'.functionFieldMap_bijective.2
+        MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hb'.functionFieldMap_bijective.2
           (hE'v.trans hF'.symm)
       have e := eq_neg_coeff_of_valuation_eq hU'n hv hc'
       rw [e, hcoeff_eq F' D hF']
@@ -1493,7 +1493,7 @@ private theorem Stage.good_of_step (hZn : IsNormalVariety ℂ sZ) {S : Stage Z}
         by_cases hFex : ∃ F : PrimeDivisor S.U, F.valuationOver S.h = D.valuationOver f
         · obtain ⟨F, hF⟩ := hFex
           have hEF : E.valuation = F.divisorialValuation :=
-            MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hS.bir.functionFieldMap_bijective.2
+            MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hS.bir.functionFieldMap_bijective.2
               (hEZ.trans hF.symm)
           have hηE : E.f E.E.genericPoint = F.genericPoint :=
             MMP.Positivity.DivisorOver.map_genericPoint_eq_of_valuation_eq hUn.1 (D := E)
@@ -1699,7 +1699,7 @@ private theorem exists_good_stage (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
     have e := hKU.topologicalKrullDim_eq.symm.trans hUd
     exact_mod_cast e
   subst hn₁
-  have hbS : IsBirationalMorphism (p ≫ f) := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hpb hfb
+  have hbS : IsBirationalMorphism (p ≫ f) := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hpb hfb
   haveI := hbS.isDominant
   haveI := hpb.isDominant
   have hval (F : PrimeDivisor U) := valuationOver_of_comp_eq F (rfl : p ≫ f = _)
@@ -1708,7 +1708,7 @@ private theorem exists_good_stage (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
         F.valuationOver p = D.divisorialValuation := by
     intro F D h
     rw [hval] at h
-    exact MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hfb.functionFieldMap_bijective.2 h
+    exact MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hfb.functionFieldMap_bijective.2 h
   obtain ⟨n, hcrep⟩ := hl.isCrepantBoundary
   refine ⟨{ U := U, sU := p ≫ sX, K := KU, Δ := Δ, h := p ≫ f }, ?_⟩
   refine
@@ -1739,7 +1739,7 @@ private theorem exists_good_stage (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
       by_contra hn
       obtain ⟨Q, hQ, -⟩ := MMP.Intersection.exists_primeDivisor_genericPoint_eq_of_not_subset hn
       apply hF Q
-      rw [hval, MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint p
+      rw [hval, MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint p
         hpb.functionFieldMap_bijective.2 F Q hQ.symm]
       rfl
     rw [hΔ, DivisorWithCoeffs.coeff_add, Divisor.coeff_toQDivisor, hE F, if_pos hsub,
@@ -1749,7 +1749,7 @@ private theorem exists_good_stage (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
     change IsDiscrepancy (p ≫ sX) 4 KU Δ E c at hc
     -- the strict transform of `D` on `U`
     haveI : IsProper (show U ⟶ (DivisorOver.ofPrimeDivisor ℂ hXn D).Y from p) := ‹IsProper p›
-    obtain ⟨F, hF⟩ := MMP.Fourfold.Oai4C1.CommonModel.exists_primeDivisor_valuation_eq
+    obtain ⟨F, hF⟩ := MMP.Fourfold.TerminalChainComparison.CommonModel.exists_primeDivisor_valuation_eq
       (DivisorOver.ofPrimeDivisor ℂ hXn D) p hUn hpb p hpb (Category.comp_id p)
     have hFv : F.valuationOver (p ≫ f) = D.valuationOver f := by
       rw [hval]
@@ -1768,7 +1768,7 @@ private theorem exists_good_stage (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
           D.divisorialValuation.comap (functionFieldMap f) :=
         (comap_functionFieldMap_of_comp_eq (h := p ≫ f) rfl E.valuation).symm.trans hED
       rw [valuation_ofPrimeDivisor]
-      exact (MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hfb.functionFieldMap_bijective.2 h1).symm
+      exact (MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hfb.functionFieldMap_bijective.2 h1).symm
     obtain ⟨-, hiff⟩ := MMP.Mori.IsPair.isDiscrepancy_iff_of_crepant hB.1 p hUn hpb hK₀ hKU
       (Or.inl (hcrep))
     have hc' := (hiff E (DivisorOver.ofPrimeDivisor ℂ hXn D) hEv c).mp hc
@@ -1831,7 +1831,7 @@ private theorem Stage.isLogMinimalModel (hX : MMP.Mori.IsProjectiveVariety ℂ s
       have hinv : MMP.Flips.RationalMap.IsInverseExceptional φ F := hnone
       rw [if_pos hinv, hS.coeff_one F (fun D h => hex D h.symm)]
       change (1 : ℚ) = DivisorWithCoeffs.mapPrimeDivisors _ B F + 1
-      rw [MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero hnone, zero_add]
+      rw [MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero hnone, zero_add]
   · intro D hDex ψ hψ E hE n a a' ha ha'
     have hnone : ∀ F : PrimeDivisor S.U, F.valuationOver S.h ≠ D.valuationOver f := fun F hF =>
       not_isExceptional_of_transformPrimeDivisor_eq_some ((hT D F).mpr hF.symm) hDex
@@ -1880,7 +1880,7 @@ private theorem solution :
   exact ⟨S.U, inferInstance, inferInstance, inferInstance, inferInstance, S.sU, inferInstance,
     inferInstance, S.h, S.K, S.Δ, φ, hS.pair.isProjectiveVariety, hφ⟩
 
-end Proof_thm_fourfold_projective_lc_birational_log_model
+end LcBirationalBaseLogMinimalModel
 
 end
 
@@ -1912,7 +1912,7 @@ public theorem IsLogCanonicalPair.exists_isLogMinimalModel_of_isBirationalMorphi
       (_ : QuasiCompact sM) (πM : M ⟶ Z) (KM : Divisor M) (BM : QDivisor M)
       (φ : X.RationalMap M),
       MMP.Mori.IsProjectiveVariety ℂ sM ∧ IsLogMinimalModel sX sZ sM f πM B KM BM φ :=
-        by revert X Z sX sZ hX hdim B hB hZ hZn f hf hfp hfb; first | exact Proof_thm_fourfold_projective_lc_birational_log_model.solution | exact Proof_thm_fourfold_projective_lc_birational_log_model.solution _ | exact Proof_thm_fourfold_projective_lc_birational_log_model.solution _ _ | exact Proof_thm_fourfold_projective_lc_birational_log_model.solution _ _ _ | exact Proof_thm_fourfold_projective_lc_birational_log_model.solution _ _ _ _
+        by revert X Z sX sZ hX hdim B hB hZ hZn f hf hfp hfb; first | exact LcBirationalBaseLogMinimalModel.solution | exact LcBirationalBaseLogMinimalModel.solution _ | exact LcBirationalBaseLogMinimalModel.solution _ _ | exact LcBirationalBaseLogMinimalModel.solution _ _ _ | exact LcBirationalBaseLogMinimalModel.solution _ _ _ _
 
 end MMP.Fourfold
 

@@ -79,7 +79,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_lem_fourfold_upper_zero_place_constant_level_reference
+namespace LevelOneFlipsAvoidFloor
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1892,7 +1892,7 @@ private theorem solution
     antitone_const hnef' hplt_up hcrep E hSB hSC hEtr X₀ sX₀ hX₀ hX₀p S₀ A₀ hA₀ hAamp hAS ψ ψinv
     hψ hψk hψinvk hψS hord hAB
 
-end Proof_lem_fourfold_upper_zero_place_constant_level_reference
+end LevelOneFlipsAvoidFloor
 
 end
 
@@ -1967,7 +1967,7 @@ public theorem IsRealLogMinimalModel.eventually_disjoint_exceptionalSet_of_level
       Disjoint (MMP.Mori.exceptionalSet (f i) : Set (Y i)) ((E i).support : Set (Y i)) ∧
       Disjoint (MMP.Mori.exceptionalSet (fp i) : Set (Y (i + 1)))
         ((E (i + 1)).support : Set (Y (i + 1))) :=
-  Proof_lem_fourfold_upper_zero_place_constant_level_reference.solution hX hXsm hdim hZ hB hC
+  LevelOneFlipsAvoidFloor.solution hX hXsm hdim hZ hB hC
     hdlt hsnc hA hA0 hAB hAfl Y sY πY KY BY CY W sW f fp g hπY hfg hfpg hK hproj hQ hdimY hflip
     hCtr hnef htriv hdesc hCY hBY hY E hE hEtr
 

@@ -33,7 +33,7 @@ non-singular projective complex variety of dimension `d` with fundamental class 
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result.
 
 * `X^an` is `MMP.Analytic.ComplexPoints sX` with its analytic topology, and `D^an` is the inverse
@@ -67,7 +67,7 @@ opened only for that result.
 
 open CategoryTheory AlgebraicGeometry Topology TopologicalSpace Set
 
-namespace MMP.Proof_lem_mmp_projective_algebraic_retracting_neighbourhoods
+namespace MMP.RetractingNeighbourhoods
 
 section Deformation
 
@@ -727,11 +727,11 @@ private theorem exists_isClosedEmbedding_isSemialgebraic {X : Scheme.{0}} (sX : 
 
 end Model
 
-end MMP.Proof_lem_mmp_projective_algebraic_retracting_neighbourhoods
+end MMP.RetractingNeighbourhoods
 
 namespace MMP.Analytic
 
-open MMP.Proof_lem_mmp_projective_algebraic_retracting_neighbourhoods
+open MMP.RetractingNeighbourhoods
 
 /-- **Retracting neighbourhoods of algebraic subsets.** Let `X` be a projective scheme over `ℂ`
 and `D ⊆ X` a Zariski-closed subset, with analytic trace `D^an ⊆ X^an`. Every open neighbourhood
@@ -763,7 +763,7 @@ public theorem exists_homotopicRel_retraction_of_isProjective
 
 end MMP.Analytic
 
-namespace MMP.Proof_lem_mmp_projective_algebraic_supported_duality
+namespace MMP.SupportedDuality
 
 open MMP MMP.UnderlyingSpace MMP.FundamentalClass
 open MMP.borelMooreHomology MMP.BorelMooreCross
@@ -825,13 +825,13 @@ private lemma isFundamentalClass_complexOrientationBasisOf {R : Type} [CommRing 
   rw [hc, ← complexRealBasis_reindex_finCongr hd]
   exact complexRealBasis_det_pos (Module.finBasis ℂ _) _ (L := LinearMap.id) Function.injective_id
 
-end MMP.Proof_lem_mmp_projective_algebraic_supported_duality
+end MMP.SupportedDuality
 
 namespace MMP.Analytic
 
 open MMP MMP.UnderlyingSpace MMP.FundamentalClass
 open MMP.borelMooreHomology MMP.BorelMooreCross
-open MMP.Proof_lem_mmp_projective_algebraic_supported_duality
+open MMP.SupportedDuality
 open scoped Manifold
 
 /-- **Supported duality: bijectivity of the cap product.** Let `Y`
@@ -987,18 +987,18 @@ public theorem bijective_dualityMap_natural_of_isVarietyFundamentalClass
   let M' : TopCat.{0} := TopCat.of (UnderlyingSpace ℂ Y)
   let X : Set M' := pointsOver (K := ℂ) (D : Set Y)
   refine ⟨fun k ↦ bijective_dualityMap_of_isVarietyFundamentalClass hY hμ D k, ?_, ?_, ?_, ?_⟩
-  · -- (2a) forgetting supports, `lem_ext_c19_cap_forget_support`
+  · -- (2a) compatibility with forgetting supports
     intro D' hDD' k c
     rw [dualityMap_apply, dualityMap_apply, MMP.borelMooreHomology.pushforward_congrDegree,
       pushforward_subsetInclusionOfSubset_capProductSupport]
-  · -- (2b) restriction to open subsets, `lem_ext_c19_cap_restriction`
+  · -- (2b) compatibility with restriction to open subsets
     intro U hUd k c
     rw [dualityMap_apply, dualityMap_apply, ← MMP.congrDegree_restrict,
       MMP.borelMooreHomology.pushforward_congrDegree,
       pushforward_opensInterMap_restrict_capProductSupport ℚ M' U (isClosed_pointsOver D.isClosed)
         (hasProperNeighbourhoodDeformations_pointsOver Y D) hUd, capProductSupportPullback_apply]
     rfl
-  · -- (3) `u_{Z,U} ∩ μ_U = μ_Z`, `lem_ext_c19_orientation_class_cap_fundamental`
+  · -- (3) `u_{Z,U} ∩ μ_U = μ_Z`: the orientation class capped with the fundamental class
     letI := regularChartedSpace (𝕜 := ℂ)
       (natCast_eq_dimension_of_isVariety (K := ℂ) (Y := Y) d)
     intro U Z _hZ E' _ _ _ _ hZm hZc hZd F _ _ _ N _ _ _ _ _ _ φ u hu hdeg

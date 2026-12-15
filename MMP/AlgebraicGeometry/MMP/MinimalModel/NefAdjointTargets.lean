@@ -38,7 +38,7 @@ with `K_X + B ≡_Z M ≥ 0`, every prime divisor contracted by `φ` is a compon
 Log resolutions come from `MMP.Mori.exists_isLogResolution`; the comparison on a common model is
 `MMP.Fourfold.nonneg_sub_of_nonneg_transformDivisor_sub`, and the numerical-triviality transport
 is `MMP.Fourfold.isNumericallyTrivialOver_transformDivisor_and_isRCartierPullback`. The auxiliary
-lemmas of each proof live in the namespace `Proof_<tag>` of its card.
+lemmas of each proof live in a namespace of their own.
 
 ## References
 
@@ -55,7 +55,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u v
 
-namespace Proof_lem_fourfold_fa15_effective_klt_perturbation
+namespace EffectiveKltPerturbation
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori
 
@@ -487,13 +487,13 @@ private theorem exists_pos_isKltPair_add_smul {n : ℕ} {K : Divisor X} {Δ E : 
 
 end Rational
 
-end Proof_lem_fourfold_fa15_effective_klt_perturbation
+end EffectiveKltPerturbation
 
 namespace MMP.Fourfold
 
 open MMP.Mori
 
-open Proof_lem_fourfold_fa15_effective_klt_perturbation
+open EffectiveKltPerturbation
 
 /-- **Effective perturbations preserve klt on a definite interval.** Let `X` be a normal variety
 of dimension `n` over an algebraically closed field of characteristic zero, with canonical divisor
@@ -584,7 +584,7 @@ public theorem exists_primeDivisor_of_coheight_le_one {W Y : Scheme.{u}} [IsInte
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_nef_lc_targets_same_source_primes
+namespace NefLcTargetsSameSourcePrimes
 
 open CategoryTheory AlgebraicGeometry
 
@@ -729,7 +729,7 @@ private theorem not_isExceptional_of_transformPrimeDivisor_eq_some {X Y : Scheme
   rw [MMP.Flips.le_closedsCodimension_iff_le_coheight,
     ← MMP.Mori.RationalMap.support_transformPrimeDivisor h] at h2
   have h3 := h2 F.genericPoint
-    (Proof_lem_fourfold_fa15_effective_klt_perturbation.genericPoint_mem_support F)
+    (EffectiveKltPerturbation.genericPoint_mem_support F)
   rw [F.coheight_genericPoint] at h3
   exact absurd h3 (by decide)
 
@@ -933,13 +933,13 @@ private theorem nonneg_sub {k : Type u} [Field k] [PerfectField k] {X Y₁ Y₂ 
   exact MMP.Fourfold.nonneg_sub_of_nonneg_transformDivisor_sub sW s₁ s₂ hWn hWp hY₁ hY₁p hY₂
     hY₂p π₁ π₂ q₁ q₂ hq₁s hq₂s hqZ hq₁ hq₁b hq₂ hq₂b hL hnef₂ hG₁ hG₂ hpush
 
-end Proof_lem_fourfold_nef_lc_targets_same_source_primes
+end NefLcTargetsSameSourcePrimes
 
 namespace MMP.Fourfold
 
 open MMP.Mori
 
-open Proof_lem_fourfold_nef_lc_targets_same_source_primes
+open NefLcTargetsSameSourcePrimes
 
 open Classical in
 /-- **Nef lc targets contracting the same source primes are crepant.** Let `φ₁ : X ⤏ Y₁` and
@@ -1003,11 +1003,11 @@ public theorem eq_of_isRCartierPullback_of_isExceptional_iff
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_numerically_trivial_birational_contraction
+namespace NumericallyTrivialBirationalContraction
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-open Proof_lem_fourfold_nef_lc_targets_same_source_primes (isSeparated_toTerminal)
+open NefLcTargetsSameSourcePrimes (isSeparated_toTerminal)
 
 /-! ### Generalities -/
 
@@ -1185,15 +1185,15 @@ private theorem exists_strictTransform {k : Type u} [Field k] {X W : Scheme.{u}}
   exact ⟨E, h', hh'P, hh', MMP.Positivity.eq_of_isIso_stalkMap p hpb.functionFieldMap_bijective
     (hpw.trans heq.symm), heq, hiso⟩
 
-end Proof_lem_fourfold_numerically_trivial_birational_contraction
+end NumericallyTrivialBirationalContraction
 
 namespace MMP.Fourfold
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-open Proof_lem_fourfold_numerically_trivial_birational_contraction
+open NumericallyTrivialBirationalContraction
 
-open Proof_lem_fourfold_nef_lc_targets_same_source_primes (isSeparated_toTerminal)
+open NefLcTargetsSameSourcePrimes (isSeparated_toTerminal)
 
 /-- **Strict transforms on a common resolution.** Let `p : W ⟶ X`, `q : W ⟶ Y` be proper
 birational morphisms of normal varieties with `q ∘ p⁻¹ = φ`. If the birational transform of a
@@ -1286,11 +1286,11 @@ public theorem transformDivisor_eq_of_isRCartierPullback {k : Type u} [Field k]
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_numerically_trivial_birational_contraction
+namespace NumericallyTrivialBirationalContraction
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-open Proof_lem_fourfold_nef_lc_targets_same_source_primes (isSeparated_toTerminal)
+open NefLcTargetsSameSourcePrimes (isSeparated_toTerminal)
 
 /-! ### The graph of a birational map -/
 
@@ -1535,15 +1535,15 @@ private theorem compactSpace_of_isNormalVariety {k : Type u} [Field k] {W : Sche
 
 /-! ### The main theorem -/
 
-end Proof_lem_fourfold_numerically_trivial_birational_contraction
+end NumericallyTrivialBirationalContraction
 
 namespace MMP.Fourfold
 
 open MMP.Mori
 
-open Proof_lem_fourfold_numerically_trivial_birational_contraction
+open NumericallyTrivialBirationalContraction
 
-open Proof_lem_fourfold_nef_lc_targets_same_source_primes (compHom_compHom)
+open NefLcTargetsSameSourcePrimes (compHom_compHom)
 
 /-- **Numerical triviality across a birational contraction.** Let `X`, `Y` be normal
 `ℚ`-factorial projective varieties over a field `k`, over a projective variety `Z` via `πX`,
@@ -1593,7 +1593,7 @@ public theorem isNumericallyTrivialOver_transformDivisor_and_pullback_eq
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_effective_adjoint_contracts_only_its_support
+namespace EffectiveAdjointContractsSupport
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori MMP.Fourfold MMP.Flips
 
@@ -1776,17 +1776,17 @@ private theorem transformDivisor_sub_le {k : Type u} [Field k] {Y W : Scheme.{u}
 
 /-! ### The main theorem -/
 
-end Proof_lem_fourfold_effective_adjoint_contracts_only_its_support
+end EffectiveAdjointContractsSupport
 
 namespace MMP.Fourfold
 
 open MMP.Mori
 
-open Proof_lem_fourfold_effective_adjoint_contracts_only_its_support
+open EffectiveAdjointContractsSupport
 
-open Proof_lem_fourfold_nef_lc_targets_same_source_primes (isSeparated_toTerminal)
+open NefLcTargetsSameSourcePrimes (isSeparated_toTerminal)
 
-open Proof_lem_fourfold_numerically_trivial_birational_contraction
+open NumericallyTrivialBirationalContraction
   (comp_eq_comp_of_isOver exists_strictTransform)
 
 /-- **An effective numerical adjoint bounds the contracted primes.** Let `φ : X ⤏ Y` be a log

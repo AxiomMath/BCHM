@@ -73,7 +73,7 @@ section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori MMP.Fourfold
   MMP.ProgramBaseChange
 
-namespace Proof_lem_oai4_finite_existence_transfer
+namespace AlgClosedRayContinuation
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -3315,7 +3315,7 @@ private theorem solution : ∀ {k : Type} [Field k] [IsAlgClosed k]
   rw [LinearEquiv.coe_coe, hRe] at hstep
   exact ⟨Xp, inferInstance, inferInstance, inferInstance, inferInstance, sXp, fp, hstep⟩
 
-end Proof_lem_oai4_finite_existence_transfer
+end AlgClosedRayContinuation
 
 end
 
@@ -3344,7 +3344,7 @@ public theorem IsContractionOfRay.exists_isPermittedStep_of_isAlgClosed {k : Typ
     ∃ (Xp : Scheme.{0}) (_ : IsIntegral Xp) (_ : CompactSpace Xp) (_ : IsLocallyNoetherian Xp)
       (_ : IsNormal Xp) (sXp : Xp ⟶ Spec (.of k)) (fp : Xp ⟶ Z),
       IsPermittedStep sX sZ sXp K B R f fp :=
-        by revert k X Z sX sZ K B R f hX hdim hB hK hR hf hbir; first | exact Proof_lem_oai4_finite_existence_transfer.solution | exact Proof_lem_oai4_finite_existence_transfer.solution _ | exact Proof_lem_oai4_finite_existence_transfer.solution _ _ | exact Proof_lem_oai4_finite_existence_transfer.solution _ _ _ | exact Proof_lem_oai4_finite_existence_transfer.solution _ _ _ _
+        by revert k X Z sX sZ K B R f hX hdim hB hK hR hf hbir; first | exact AlgClosedRayContinuation.solution | exact AlgClosedRayContinuation.solution _ | exact AlgClosedRayContinuation.solution _ _ | exact AlgClosedRayContinuation.solution _ _ _ | exact AlgClosedRayContinuation.solution _ _ _ _
 
 end MMP.Fourfold
 

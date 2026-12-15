@@ -80,7 +80,7 @@ open scoped WithZero
 
 universe u
 
-namespace MMP.IndexdCeilingError
+namespace MMP.CurveBracketCeilingError
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -2479,4 +2479,4 @@ theorem _root_.MMP.Fourfold.StabilizedTail.PreparedChain.IsCurveBracket.neg_max_
 
 end Main
 
-end MMP.IndexdCeilingError
+end MMP.CurveBracketCeilingError

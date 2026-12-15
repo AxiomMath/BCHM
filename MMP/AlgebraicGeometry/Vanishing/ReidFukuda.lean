@@ -85,7 +85,7 @@ along `T ⟶ f(T) ⟶ W` are those along `T ⟶ f(T)`.
 * [O. Fujino, *Fundamental theorems for the log minimal model program*][Fujino2011]
 -/
 
-namespace MMP.FourfoldProofs.MmpLcBpfReidFukudaProof
+namespace MMP.FourfoldProofs.ReidFukudaVanishing
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori
 
@@ -1335,7 +1335,7 @@ private theorem main {k : Type} [Field k] [IsAlgClosed k] [CharZero k] (n : ℕ)
         ihn m (Nat.lt_succ_self m) sW sV h1 f h2 h3 h4 K h5 B h6 h7 h8 h9 M h10 h11 i h12)
       sW sV hVsm f hfs hfp hf K hK B hB hB0 hB1 hcount F hBF _ hnef i hi
 
-end MMP.FourfoldProofs.MmpLcBpfReidFukudaProof
+end MMP.FourfoldProofs.ReidFukudaVanishing
 
 end
 
@@ -1368,8 +1368,8 @@ public theorem isZero_rightDerived_pushforward_divisorialSheaf_of_isNef_sub_cano
     (hnef : (Divisor.toQDivisor M - (Divisor.toQDivisor K + B)).IsNef k sV)
     (i : ℕ) (hi : 0 < i) :
     Limits.IsZero (((Scheme.Modules.pushforward f).rightDerived i).obj M.divisorialSheaf) :=
-  MMP.FourfoldProofs.MmpLcBpfReidFukudaProof.main n sW sV hVsm f hfs hfp hf K hK B hB hB0 hB1
-    (MMP.FourfoldProofs.MmpLcBpfReidFukudaProof.card_lt_ringKrullDim_of_forall_isSNCStratum
+  MMP.FourfoldProofs.ReidFukudaVanishing.main n sW sV hVsm f hfs hfp hf K hK B hB hB0 hB1
+    (MMP.FourfoldProofs.ReidFukudaVanishing.card_lt_ringKrullDim_of_forall_isSNCStratum
       sV f B hB hstrata) M hM hnef i hi
 
 end MMP.Mori

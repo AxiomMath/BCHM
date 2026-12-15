@@ -29,7 +29,7 @@ non-vanishing theorem applied to the klt pair `(Y, -A)`.
 open CategoryTheory AlgebraicGeometry Filter MMP.Mori
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.Km3bMultidivisorEulerPolynomialNonzeroProof
+namespace MMP.FourfoldProofs.EulerPolynomialNonvanishing
 
 /-- If `Hⁱ(X, ℱ) = 0` for every `i > 0`, then `χ(X, ℱ) = h⁰(X, ℱ)`. -/
 private theorem eulerCharacteristic_eq_finrank_zero {k : Type} [Field k] {X : Scheme.{0}}
@@ -118,9 +118,9 @@ private theorem subsingleton_derivedCohomologyOverField_zsmul_add_roundUp {k : T
   exact subsingleton_derivedCohomologyOverField_divisorialSheaf_canonical_add_roundUp f hsm
     hK (m • E - K) A hA hnefm hbigm i hi
 
-end MMP.FourfoldProofs.Km3bMultidivisorEulerPolynomialNonzeroProof
+end MMP.FourfoldProofs.EulerPolynomialNonvanishing
 
-open MMP.FourfoldProofs.Km3bMultidivisorEulerPolynomialNonzeroProof
+open MMP.FourfoldProofs.EulerPolynomialNonvanishing
 
 namespace MMP.Mori
 

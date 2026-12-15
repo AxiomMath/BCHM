@@ -191,7 +191,7 @@ section
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold
 open MMP.Mori hiding IsPair
 
-namespace Proof_thm_fourfold_semiample_dlt_preadmissible_generation
+namespace ThreefoldPreadmissibleGeneration
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -4830,7 +4830,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 /-- A `ℚ`-divisor `D` with `Dm = m D` is `(1 / m) Dm` as an `ℝ`-divisor. -/
 private theorem toRDivisor_eq_sum_of_toQDivisor_eq {X : Scheme.{0}} {D : QDivisor X}
@@ -6074,11 +6074,11 @@ private theorem step {X₁ X₂ W Z : Scheme.{0}} [IsIntegral X₁] [CompactSpac
   obtain ⟨KW₀, hKW₀⟩ := MMP.Mori.exists_isCanonicalDivisor sW hWn (n := 3) (by exact_mod_cast hdimW)
   have hKW : Divisor.IsCanonicalDivisor sW 3
       (MMP.Mori.RationalMap.transformDivisor (X := X₁) f.toRationalMap K₁) :=
-    MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hWn hX₁n hfb hKW₀ hK₁
+    MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hWn hX₁n hfb hKW₀ hK₁
   obtain ⟨K₂₀, hK₂₀⟩ := MMP.Mori.exists_isCanonicalDivisor (fp ≫ sW) hX₂n (n := 3)
     (by exact_mod_cast hdim₂)
   obtain ⟨K'', hK'', hK''eq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq
       hWn hX₂n hfpb hKW hK₂₀
   have hK₂eq : MMP.Mori.RationalMap.transformDivisor ψ K₁ = K'' :=
     transformDivisor_injective_of_forall_exists hX₂n hWn rfl hfpb hfpQ (by rw [hT1, hK''eq])
@@ -6500,7 +6500,7 @@ private theorem isRelativelyNef_of_qLinearlyEquivalent_isPullback {X R : Scheme.
     intro C hC
     haveI := hNc.isInvertibleModule_divisorialSheaf
     haveI := hcM.isInvertibleModule_divisorialSheaf
-    have h0 := MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_zero f hf (hH.zsmul c) hpbc C hC
+    have h0 := MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_zero f hf (hH.zsmul c) hpbc C hC
     have e : ((c : ℤ) • M).degreeOn ℂ sX C.ι C.dim_le hcM =
         N.degreeOn ℂ sX C.ι C.dim_le hNc :=
       degreeOn_eq_of_iso ℂ sX C.ι C.dim_le hlin.divisorialSheafIso
@@ -19595,7 +19595,7 @@ private theorem solution
     intro j ω f h
     exact hσL (some (Sum.inr ⟨τ, hτ⟩)) j.1 j.2 ω f h
 
-end Proof_thm_fourfold_semiample_dlt_preadmissible_generation
+end ThreefoldPreadmissibleGeneration
 
 end
 
@@ -19661,7 +19661,7 @@ public theorem exists_generatesOn_and_isPoincareResidue_pow_of_mem_admissibleSec
                       RationalPluriForms (sX j.1) 3 ((q * m : ℕ) : ℤ))
                     (f ^ q • (formPow ω (q * m) :
                       RationalPluriForms (jf j ≫ sX j.1) 2 ((q * m : ℕ) : ℤ))) :=
-                        by revert I X sX hX hdim hQ B hB hdlt K hK hsemi Sf jf BSf hSf; first | exact Proof_thm_fourfold_semiample_dlt_preadmissible_generation.solution | exact Proof_thm_fourfold_semiample_dlt_preadmissible_generation.solution _ | exact Proof_thm_fourfold_semiample_dlt_preadmissible_generation.solution _ _ | exact Proof_thm_fourfold_semiample_dlt_preadmissible_generation.solution _ _ _ | exact Proof_thm_fourfold_semiample_dlt_preadmissible_generation.solution _ _ _ _
+                        by revert I X sX hX hdim hQ B hB hdlt K hK hsemi Sf jf BSf hSf; first | exact ThreefoldPreadmissibleGeneration.solution | exact ThreefoldPreadmissibleGeneration.solution _ | exact ThreefoldPreadmissibleGeneration.solution _ _ | exact ThreefoldPreadmissibleGeneration.solution _ _ _ | exact ThreefoldPreadmissibleGeneration.solution _ _ _ _
 
 end MMP.Fourfold
 

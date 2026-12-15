@@ -56,7 +56,7 @@ universe u v w
 open AlgebraicGeometry CategoryTheory Opposite MMP.Mori
 open LaurentPolynomial
 
-namespace Proof_lem_mmp_foundation_marked_negative_chain_formal_rigidity
+namespace MarkedNegativeChainFormalRigidity
 
 section Defs
 
@@ -1953,11 +1953,11 @@ private lemma goodUpTo_of_unitSol (ZL ZR : ℕ → X.IdealSheafData)
 
 end Steps
 
-end Proof_lem_mmp_foundation_marked_negative_chain_formal_rigidity
+end MarkedNegativeChainFormalRigidity
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_foundation_marked_negative_chain_formal_rigidity in
+open MarkedNegativeChainFormalRigidity in
 /-- **Formal rigidity of a doubly marked negative chain.** The formal completion of a smooth
 surface along a doubly marked chain of smooth rational curves `E₀, …, E_{r-1}` with
 `(Eᵢ · Eᵢ) = -bᵢ` and `bᵢ ≥ 2` is the formal plumbing: it has `r + 1` formal coordinate charts

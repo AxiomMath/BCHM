@@ -125,7 +125,7 @@ and the right side at least zero, and every coefficient vanishes.
   numbers follows the proof for threefolds in
   `MMP.Threefold.isNumericallyTrivial_of_divisorClass_eq_zero`, here on a surface.
 * The auxiliary lemmas of the proof live in the namespace
-  `Proof_lem_mmp_conductor_threefold_weighted_curve_identity`.
+  `AntiampleWeightedCurveIdentity`.
 
 ## References
 
@@ -137,7 +137,7 @@ and the right side at least zero, and every coefficient vanishes.
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP
 open scoped MMP.SubschemeOver
 
-namespace Proof_lem_mmp_conductor_threefold_weighted_curve_identity
+namespace AntiampleWeightedCurveIdentity
 
 open MMP.Mori MMP.Fourfold
 
@@ -2341,12 +2341,12 @@ private theorem pointCoeff_eq {W : Scheme.{0}} {D : Divisor W} (a : DoubleSurfac
 
 end PointCoeff
 
-end Proof_lem_mmp_conductor_threefold_weighted_curve_identity
+end AntiampleWeightedCurveIdentity
 
 namespace MMP.Threefold
 
 open MMP.Mori MMP.Fourfold
-open Proof_lem_mmp_conductor_threefold_weighted_curve_identity
+open AntiampleWeightedCurveIdentity
 
 open Classical in
 /-- **The weighted curve identity.** Let `W` be a smooth complex threefold, `D = ∑ᵢ mᵢ Eᵢ` a

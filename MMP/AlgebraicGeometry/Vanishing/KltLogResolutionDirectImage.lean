@@ -174,7 +174,7 @@ for the vanishing.
   Theorem 5.22
 -/
 
-namespace MMP.FourfoldProofs.Km5dKltLogResolutionVanishingProof
+namespace MMP.FourfoldProofs.KltLogResolutionVanishing
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -290,7 +290,7 @@ private theorem isZero_rightDerived_pushforward_of_isZero_tensor_pullback {X Y :
 
 end ProjectionFormula
 
-end MMP.FourfoldProofs.Km5dKltLogResolutionVanishingProof
+end MMP.FourfoldProofs.KltLogResolutionVanishing
 
 end
 
@@ -302,7 +302,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km5dKltLogResolutionVanishingProof in
+open MMP.FourfoldProofs.KltLogResolutionVanishing in
 open Stacks.RelativeVeryAmple (tensorModulesMapIso) in
 /-- Let `(X, Δ)` be a klt pair with `X` projective over an algebraically closed field `k` of
 characteristic zero and `Δ` effective, let `f : Y ⟶ X` be a projective log resolution of

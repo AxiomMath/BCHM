@@ -76,7 +76,7 @@ snc-preserving resolution of the reduced divisor `Supp Δ` (Kollár, Thm. 3.36).
   Theorem 5.22 and Corollary 5.72.
 -/
 
-namespace MMP.FourfoldProofs.Km5dKltProjectiveCmProof
+namespace MMP.FourfoldProofs.KltProjectiveCohenMacaulay
 
 open CategoryTheory AlgebraicGeometry MonoidalCategory MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -367,7 +367,7 @@ private theorem isCMScheme_of_subsingleton {k : Type} [Field k] [IsAlgClosed k] 
         (MonoidalCategory.leftUnitor (C := X.Modules) _ ≪≫ e))
     exact e'.addCommGroupIsoToAddEquiv.toEquiv.subsingleton_congr.2 h
 
-end MMP.FourfoldProofs.Km5dKltProjectiveCmProof
+end MMP.FourfoldProofs.KltProjectiveCohenMacaulay
 
 end
 
@@ -379,7 +379,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km5dKltProjectiveCmProof in
+open MMP.FourfoldProofs.KltProjectiveCohenMacaulay in
 open scoped Stacks.SmallDerivedModel in
 /-- Let `(X, Δ)` be a klt pair with `X` projective over an algebraically closed field `k` of
 characteristic zero and `Δ` effective. Then `X` is Cohen–Macaulay. -/

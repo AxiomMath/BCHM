@@ -74,7 +74,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_fourfold_dlt_semiample_floor_pencil
+namespace DltModelSemiampleFloorPencil
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1285,7 +1285,7 @@ private theorem core {X Z X' W : Scheme.{0}} [IsIntegral X] [CompactSpace X]
   haveI : LocallyOfFiniteType g' :=
     LocallyOfFiniteType.of_comp (g := sZ) (f := g') (by rw [hg'Z]; infer_instance)
   have hg'b : IsBirationalMorphism g' :=
-    MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left q g' hqb
+    MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left q g' hqb
       (hpq ▸ MMP.Mori.isBirationalMorphism_comp hpb hgb)
   -- the crepant dlt lift `e : Y ⟶ X'`
   obtain ⟨V, _, _, _, e, BV, hL⟩ := exists_isCrepantDltLift sX' hX' hdim' hK'4 hlc'
@@ -1325,7 +1325,7 @@ private theorem core {X Z X' W : Scheme.{0}} [IsIntegral X] [CompactSpace X]
   have hrV : r ≫ e ≫ sX' = w ≫ sZ := by rw [← hrw, ← hg'Z]; simp only [Category.assoc]
   have hra : r ≫ e = a ≫ q := by
     haveI : IsDominant ((r ≫ e) ≫ g') := by rw [Category.assoc, hrw]; infer_instance
-    refine MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hg'b ?_
+    refine MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hg'b ?_
     rw [Category.assoc, hrw, Category.assoc, ← hpq, haw]
   have hapb : IsBirationalMorphism (a ≫ p) := MMP.Mori.isBirationalMorphism_comp hab hpb
   have haqb : IsBirationalMorphism (a ≫ q) := MMP.Mori.isBirationalMorphism_comp hab hqb
@@ -1344,13 +1344,13 @@ private theorem core {X Z X' W : Scheme.{0}} [IsIntegral X] [CompactSpace X]
     (by rw [← MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sW (a ≫ sW) hab]
         exact hdimW)
   obtain ⟨KW₂, hKW₂, hKW₂a⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hWn hW₂W hab hKW hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hWn hW₂W hab hKW hK₀
   obtain ⟨KV₀, hKV₀⟩ := MMP.Mori.exists_isCanonicalDivisor (e ≫ sX') hVn (n := 4) hdimV
   haveI : LocallyOfFiniteType (r ≫ e ≫ sX') := hW₂V.1.toLocallyOfFiniteType
   set KY : Divisor V := MMP.Mori.RationalMap.transformDivisor (X := W₂) r.toRationalMap KW₂
     with hKYdef
   have hKY : KY.IsCanonicalDivisor (e ≫ sX') 4 :=
-    MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hVn hW₂V hrb hKV₀
+    MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hVn hW₂V hrb hKV₀
       (by rw [hrV, ← haW]; exact hKW₂)
   have hKYe : MMP.Mori.RationalMap.transformDivisor (X := V) e.toRationalMap KY = K' := by
     rw [hKYdef, transformDivisor_transformDivisor_of_compHom_eq hW₂V hVn hX'n
@@ -1564,7 +1564,7 @@ private theorem solution
     (hproj.2 Pr.n.toNat hle) hmodel.isQFactorial hmodel.isCanonicalDivisor ht₀
     (hlk Pr.n.toNat hle).1 hklt hT0 hTB (fun t ht htt => hTq ▸ hsemi t ht htt) hnef' hover hres
 
-end Proof_lem_fourfold_dlt_semiample_floor_pencil
+end DltModelSemiampleFloorPencil
 
 end
 
@@ -1615,7 +1615,7 @@ public theorem IsDltPair.exists_isRelativelySemiample_sub_smul_of_supp_eq_roundD
       (QDivisor.IsRelativelySemiample gY (Divisor.toQDivisor KY + BY) ↔
         QDivisor.IsRelativelySemiample g (Divisor.toQDivisor K + B)) ∧
       (BY.roundDown = 0 → QDivisor.IsRelativelySemiample g (Divisor.toQDivisor K + B)) :=
-        by revert X Z sX sZ hX hdim hQ K hK B hB hZ hZn hdimZ g hgZ hg hgb hD; first | exact Proof_lem_fourfold_dlt_semiample_floor_pencil.solution | exact Proof_lem_fourfold_dlt_semiample_floor_pencil.solution _ | exact Proof_lem_fourfold_dlt_semiample_floor_pencil.solution _ _ | exact Proof_lem_fourfold_dlt_semiample_floor_pencil.solution _ _ _ | exact Proof_lem_fourfold_dlt_semiample_floor_pencil.solution _ _ _ _
+        by revert X Z sX sZ hX hdim hQ K hK B hB hZ hZn hdimZ g hgZ hg hgb hD; first | exact DltModelSemiampleFloorPencil.solution | exact DltModelSemiampleFloorPencil.solution _ | exact DltModelSemiampleFloorPencil.solution _ _ | exact DltModelSemiampleFloorPencil.solution _ _ _ | exact DltModelSemiampleFloorPencil.solution _ _ _ _
 
 end MMP.Fourfold
 

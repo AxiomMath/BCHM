@@ -35,7 +35,7 @@ of complex numbers is replaced by an algebraically closed field of characteristi
 
 section
 
-namespace MMP.FourfoldProofs.MmpSurfaceProjectiveKltNefBigSemiampleProof
+namespace MMP.FourfoldProofs.SurfaceKltNefBigSemiample
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -265,7 +265,7 @@ private theorem isRelativelyNef_of_toQDivisor_eq_smul {k : Type} [Field k] {X Y 
   exact_mod_cast (div_nonneg_iff.mp h1).resolve_right
     (fun h => h.2.not_gt (by exact_mod_cast hm)) |>.1
 
-end MMP.FourfoldProofs.MmpSurfaceProjectiveKltNefBigSemiampleProof
+end MMP.FourfoldProofs.SurfaceKltNefBigSemiample
 
 end
 
@@ -273,7 +273,7 @@ section
 
 @[expose] public section
 
-open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.MmpSurfaceProjectiveKltNefBigSemiampleProof
+open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.SurfaceKltNefBigSemiample
 
 namespace MMP.Mori
 

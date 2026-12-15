@@ -8,7 +8,7 @@ public import Mathlib.Topology.Metrizable.Urysohn
 /-!
 # `u_{M,P} ∩ μ_P = μ_M` in codimension `0` (Fulton, §19.1)
 
-The case `dim F = 0` of `lem_ext_c19_orientation_class_cap_fundamental`. A tubular neighbourhood
+The case `dim F = 0` of `isFundamentalClass_capProductSupport`. A tubular neighbourhood
 `φ : N → P` of rank `0` is onto `M`, so `M` is open (and closed) in `P`; the orientation class
 `u ∈ H^0(P, P - M)` is represented by a cocycle taking the value `1` at every point of `M`
 (the Thom class condition on the fibres, which are points), so on the open set `V = M` the cap
@@ -25,7 +25,7 @@ holomorphic with bijective derivative.
 * `MMP.IsOrientationClass.isFundamentalClass_capProductSupport_of_eq_zero`: the
   codimension-`0` case.
 * `MMP.IsOrientationClass.isFundamentalClass_capProductSupport`:
-  `u_{M,P} ∩ μ_P = μ_M` (`lem_ext_c19_orientation_class_cap_fundamental`).
+  `u_{M,P} ∩ μ_P = μ_M` (Fulton, §19.1, (9)).
 -/
 
 @[expose] public noncomputable section
@@ -360,7 +360,7 @@ theorem IsOrientationClass.isFundamentalClass_capProductSupport_of_eq_zero
 /-- **`u_{M,P} ∩ μ_P = μ_M`** (Fulton, §19.1, (9); [BT] 4.1.3). Let `M` be a closed complex
 submanifold of the (Hausdorff, second countable) complex manifold `P`, with arbitrarily small
 proper neighbourhood deformations, `u ∈ H^{2d}(P, P - M)` its orientation class
-(`def_c19_orientation_class_submanifold`) and `μ_P` the fundamental class of `P`. Then
+(`MMP.IsOrientationClass`) and `μ_P` the fundamental class of `P`. Then
 `u ∩ μ_P ∈ H_{2m} M` is the fundamental class `μ_M` of `M` for its complex orientation. -/
 theorem IsOrientationClass.isFundamentalClass_capProductSupport
     (hM : IsComplexSubmanifold E E' M) (hMc : IsClosed M)

@@ -310,7 +310,7 @@ theorem exists_tube [IsProper f] [LocallyOfFiniteType sJ] {r : ℕ} (A : Fin r �
       (B : Set (ComplexPoints sJ)), IsOpen B ∧ e₀ ∈ B ∧ (⊤ : Opens (space f)) = ⨆ a, W a ∧
       ∀ a, ∀ x ∈ W a, ∀ t ∈ B, pair x t ∈ chart (sX := prodHom f sJ) (Nopen F (ρ a)) := by
   classical
-  haveI := MMP.Proof_lem_mmp_projective_corner_presentation.compactSpace_complexPoints f
+  haveI := MMP.CornerPresentation.compactSpace_complexPoints f
   have hloc : ∀ x : ComplexPoints f, ∃ (j : Σ c, Fin (s c)) (O : Set (ComplexPoints f))
       (Bx : Set (ComplexPoints sJ)), IsOpen O ∧ IsOpen Bx ∧ x ∈ O ∧ e₀ ∈ Bx ∧
       ∀ x' ∈ O, ∀ t ∈ Bx, pair x' t ∈ chart (sX := prodHom f sJ) (Nopen F j) := by

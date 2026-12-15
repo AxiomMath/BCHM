@@ -8,9 +8,9 @@ public import MMP.AlgebraicTopology.PoincareDuality.DualClassSupport
 For a closed subset `A` of a space `M` with arbitrarily small proper neighbourhood deformations
 and a class `μ ∈ H_n M`, the *duality map* is `c ↦ c ∩ μ`, `H^{n-k}(M, M - A) → H_k A`
 (`MMP.borelMooreHomology.dualityMap`). Alexander duality
-(`thm_ext_c19_alexander_duality_general`) says that it is bijective for `μ = μ_M` the fundamental
+says that it is bijective for `μ = μ_M` the fundamental
 class of an oriented real `n`-manifold; the existence and uniqueness of the dual class
-(`lem_c19_topological_dual_class_well_defined`) says that every `a ∈ H_k A` has exactly one class
+says that every `a ∈ H_k A` has exactly one class
 dual to it. The two say the same thing, degree by degree:
 `existsUnique_isDualClassWithSupports_iff_bijective`.
 
@@ -29,14 +29,14 @@ dual to it. The two say the same thing, degree by degree:
 
 ## Implementation notes
 
-`thm_ext_c19_alexander_duality_general` stated "for every closed subset
+Alexander duality stated "for every closed subset
 `X ⊆ Y`" is false without a local hypothesis on `X`: for the Warsaw circle `W ⊆ ℝ²` (closed and
 compact), `H¹(ℝ², ℝ² - W) ≅ coker(H⁰ ℝ² → H⁰(ℝ² - W)) ≅ R`, as `W` separates the plane into two
 components, while `H₁ W = 0`: `W` is compact, so locally finite singular chains on `W` are finite
 ones, and the singular homology of `W` is that of a point. The correction, as for the connected
-theorem `thm_ext_c19_poincare_alexander_duality`, is that `X` has arbitrarily small proper
+Poincaré–Alexander duality theorem, is that `X` has arbitrarily small proper
 neighbourhood deformations (`MMP.HasProperNeighbourhoodDeformations`), which the
-cap product `def_c19_cap_product` into `H_* X` needs anyway; for `Y` a Hausdorff, second countable
+cap product into `H_* X` needs anyway; for `Y` a Hausdorff, second countable
 real manifold it holds for `X` closed and locally contractible
 (`MMP.hasProperNeighbourhoodDeformations_of_chartedSpace`), and for Zariski closed
 subsets of complex schemes (`MMP.UnderlyingSpace.hasProperNeighbourhoodDeformations_pointsOver`).

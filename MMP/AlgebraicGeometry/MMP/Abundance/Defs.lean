@@ -33,7 +33,7 @@ a divisor with `MMP.Mori.Divisor.IsCanonicalDivisor s_X n K_X`; the log canonica
 `MMP.Mori.QDivisor.intersectionNumber` along the inclusion of `C`. A point of a complex variety
 in FA's sense is a closed point.
 
-`ℚ`-factoriality (`def_mmp_q_factorial`) is declared in `MMP.Foundations.Fourfold.Program`,
+`ℚ`-factoriality (`MMP.Fourfold.IsQFactorial`) is declared in `MMP.Foundations.Fourfold.Program`,
 which imports this part of the library; it is inlined here: every Weil divisor has a positive
 multiple which is Cartier.
 
@@ -129,7 +129,7 @@ def IsGenericFiberDegree (g : V ⟶ W) (D : QDivisor V) (d : ℚ) : Prop :=
       d = genericFiberDegree g D
 
 /-- `Dᵢ ∩ V_η` is empty unless `g(Dᵢ)` is dense in `W` (FA 15.1.1, the aside of
-`def_fa15_generic_fiber_degree`): if some point of `Dᵢ` lies over the generic point of `W`, then
+`genericFiberDegree`): if some point of `Dᵢ` lies over the generic point of `W`, then
 `g(Dᵢ)` is dense. -/
 @[mmp "def_fa15_generic_fiber_degree"]
 theorem dense_image_support_of_mem_genericFiber [IrreducibleSpace W] (g : V ⟶ W)
@@ -143,7 +143,7 @@ theorem dense_image_support_of_mem_genericFiber [IrreducibleSpace W] (g : V ⟶ 
   have hη : genericPoint W ∈ g '' (E.support : Set V) := ⟨x, hx, hgx⟩
   exact closure_mono (Set.singleton_subset_iff.mpr hη) hy
 
-/-- **The generic fibre** (the asides of FA 15.1.1, `def_fa15_generic_fiber_degree`). In the
+/-- **The generic fibre** (the asides of FA 15.1.1, `genericFiberDegree`). In the
 setting of `MMP.Flips.IsGenericFiberDegree` (`V` a normal variety, `W` a variety, `g` proper and
 surjective over `k`, `dim V = dim W + 1`), the generic fibre `V_η = V ×_W Spec k(W)`, whose points
 are the points of `V` over the generic point `η` of `W` and whose local rings are the local rings
@@ -340,7 +340,7 @@ variety, and:
 * (15.4.3) there are a nonempty open `U ⊆ X`, a variety `Z` and a proper morphism
   `f_U : (U, Δ_X|_U) ⟶ Z` which is a log elliptic fiber space.
 
-`ℚ`-factoriality (`def_mmp_q_factorial`, declared in `MMP.Foundations.Fourfold.Program`, which
+`ℚ`-factoriality (`MMP.Fourfold.IsQFactorial`, declared in `MMP.Foundations.Fourfold.Program`, which
 imports this file) is inlined: `X` is a normal variety and every Weil divisor `D` has a multiple
 `mD`, `m > 0`, which is Cartier. `dim |M| = h⁰(X, 𝒪_X(M)) - 1`, so (15.4.2) reads
 `h⁰(X, 𝒪_X(M)) ≥ 2` for the Cartier divisor `M = m(K_X + Δ_X)`. In (15.4.3) the restrictions
@@ -351,7 +351,7 @@ along the open immersion `U ⟶ X`; that `f_U` is a proper morphism to a variety
 structure SatisfiesAbundanceAssumptions (K : Divisor X) (Δ : QDivisor X) : Prop where
   /-- `X` is a projective variety. -/
   isProjectiveVariety : Mori.IsProjectiveVariety k sX
-  /-- `X` is `ℚ`-factorial (`def_mmp_q_factorial`). -/
+  /-- `X` is `ℚ`-factorial (`MMP.Fourfold.IsQFactorial`). -/
   isQFactorial : IsNormalVariety k sX ∧ ∀ D : Divisor X, ∃ m : ℕ, 0 < m ∧ ((m : ℤ) • D).IsCartier
   /-- `X` is a threefold. -/
   dim_eq : topologicalKrullDim X = 3
@@ -595,7 +595,7 @@ def flopBaseDivisor (φ : X ⟶ T) (Δ : QDivisor X) : QDivisor T :=
   Mori.RationalMap.transformDivisor φ.toRationalMap Δ
 
 /-- **A flop is a trivial flop datum** (FA 15.4.4, the parenthetical of
-`def_fa15_trivial_flop_datum`). An `E`-flop `φ⁺ : Y ⟶ T` of `φ : X ⟶ T` in the sense of
+`IsTrivialFlopDatum`). An `E`-flop `φ⁺ : Y ⟶ T` of `φ : X ⟶ T` in the sense of
 FA 2.26.5.1 (`MMP.Flips.IsFlop`: a flip with respect to `E` with `K_X` `ℝ`-Cartier and numerically
 `φ`-trivial), with its flopping contraction `φ`, is a `K_X`-trivial flop datum (`Δ_X = 0`): `K_X`
 is `ℚ`-Cartier, being an `ℝ`-Cartier integral divisor, and the small contractions `φ`, `φ⁺` are
@@ -623,7 +623,7 @@ theorem IsFlop.isTrivialFlopDatum [CompactSpace X] [IsLocallyNoetherian Y] [IsNo
       isNumericallyTrivialOver := by rw [hR]; exact hnum }
 
 /-- **An `H`-flop is a trivial flop datum** (FA 15.9, the parenthetical of
-`def_fa15_trivial_flop_datum`). An `H`-flop `φ⁺ : Y ⟶ T` of `φ : X ⟶ T` with respect to `K_X + B`
+`IsTrivialFlopDatum`). An `H`-flop `φ⁺ : Y ⟶ T` of `φ : X ⟶ T` with respect to `K_X + B`
 (`MMP.Flips.IsHFlop`), with `B = Δ_X` a `ℚ`-divisor, is, with its flopping contraction `φ`, a
 `(K_X + Δ_X)`-trivial flop datum: `(X, Δ_X)` is lc, hence a log variety with `K_X + Δ_X`
 `ℝ`-Cartier, hence `ℚ`-Cartier; `K_X + Δ_X` is numerically `φ`-trivial; and the small contractions
@@ -688,7 +688,7 @@ abbrev slcCurveNormalization
   Stacks.AlgebraicGeometry.Normalization.normalization C hC
 
 /-- **The normalization of an slc curve is smooth** (FA 12.2.9, the aside of
-`def_fa12a_slc_curve`). Over a perfect field `k` (FA: `ℂ`), the normalization `C̄ = ⨆ᵢ Cᵢ` of an
+`IsSlcCurve`). Over a perfect field `k` (FA: `ℂ`), the normalization `C̄ = ⨆ᵢ Cᵢ` of an
 slc curve `C` is smooth over `k`: it is normal of dimension at most one, hence regular, and
 regular schemes locally of finite type over a perfect field are smooth. -/
 @[mmp "def_fa12a_slc_curve"]
@@ -700,7 +700,7 @@ theorem IsSlcCurve.smooth_normalization [PerfectField k] {Δ : QWeilDivisor C} (
   exact smooth_normalization_comp_of_dim_le_one sC (fun Z hZ => (hdim Z hZ).le) hC
 
 /-- **The components `Cᵢ` of the normalization of an slc curve are smooth and connected**
-(FA 12.2.9, the aside of `def_fa12a_slc_curve`): the connected component `Cᵢ` of a point `c` of
+(FA 12.2.9, the aside of `IsSlcCurve`): the connected component `Cᵢ` of a point `c` of
 `C̄` is connected, and every open subscheme of `C̄` (such as a component `Cᵢ`, open in the
 locally Noetherian `C̄`) is smooth over the perfect field `k`. -/
 @[mmp "def_fa12a_slc_curve"]

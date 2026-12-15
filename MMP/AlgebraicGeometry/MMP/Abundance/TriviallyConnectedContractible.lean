@@ -48,7 +48,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Fourfold MMP.Flips
 
-namespace Proof_lem_fa15_trivially_connected_becomes_contractible
+namespace TriviallyConnectedBecomesContractible
 
 private theorem solution
     {X : Scheme.{0}}
@@ -91,7 +91,7 @@ private theorem solution
   IsTriviallyConnected.exists_isBirationalContraction_of_hFlopSequencesTerminate
     @MMP.Fourfold.hFlopSequence_length_lt_top hA hL hD
 
-end Proof_lem_fa15_trivially_connected_becomes_contractible
+end TriviallyConnectedBecomesContractible
 
 end
 
@@ -154,7 +154,7 @@ public theorem IsTriviallyConnected.exists_isBirationalContraction_of_satisfiesA
         SatisfiesAbundanceAssumptions ℂ sX'
           (RationalMap.transformDivisor c.toRationalMap (divisorSeq K KY m))
           (RationalMap.transformDivisor c.toRationalMap (divisorSeq Δ ΔY m)) :=
-    by revert X sX K Δ hA hL D hD; first | exact Proof_lem_fa15_trivially_connected_becomes_contractible.solution | exact Proof_lem_fa15_trivially_connected_becomes_contractible.solution _ | exact Proof_lem_fa15_trivially_connected_becomes_contractible.solution _ _ | exact Proof_lem_fa15_trivially_connected_becomes_contractible.solution _ _ _ | exact Proof_lem_fa15_trivially_connected_becomes_contractible.solution _ _ _ _
+    by revert X sX K Δ hA hL D hD; first | exact TriviallyConnectedBecomesContractible.solution | exact TriviallyConnectedBecomesContractible.solution _ | exact TriviallyConnectedBecomesContractible.solution _ _ | exact TriviallyConnectedBecomesContractible.solution _ _ _ | exact TriviallyConnectedBecomesContractible.solution _ _ _ _
 
 end MMP.Flips
 

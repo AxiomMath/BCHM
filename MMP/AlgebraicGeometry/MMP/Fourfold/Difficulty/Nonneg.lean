@@ -36,7 +36,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_prop_oai4_difficulty_i
+namespace DifficultyNonneg
 
 open MMP.Fourfold MMP.Fourfold.StabilizedSmallKltTail
   MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
@@ -86,7 +86,7 @@ private theorem solution : ∀ {T : MMP.Fourfold.StabilizedSmallKltTail} (Q : Pr
     finsum_cond_le_finsum Q.chain.IsVaryingLabel fun S => d S * ρ S
   linarith
 
-end Proof_prop_oai4_difficulty_i
+end DifficultyNonneg
 
 end
 
@@ -99,7 +99,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 @[mmp "prop_oai4_difficulty_i"]
 public theorem nonneg_of_isDifficulty_junction {T : StabilizedSmallKltTail} (Q : PreparedChain T)
     {i : ℕ} (hi : Q.start ≤ i) {D : ℤ} (hD : Q.IsDifficulty ⟨⟨i, none⟩, hi⟩ D) : 0 ≤ D :=
-      by revert T Q i hi D hD; first | exact Proof_prop_oai4_difficulty_i.solution | exact Proof_prop_oai4_difficulty_i.solution _ | exact Proof_prop_oai4_difficulty_i.solution _ _ | exact Proof_prop_oai4_difficulty_i.solution _ _ _ | exact Proof_prop_oai4_difficulty_i.solution _ _ _ _
+      by revert T Q i hi D hD; first | exact DifficultyNonneg.solution | exact DifficultyNonneg.solution _ | exact DifficultyNonneg.solution _ _ | exact DifficultyNonneg.solution _ _ _ | exact DifficultyNonneg.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 

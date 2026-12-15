@@ -51,7 +51,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_thm_fourfold_projective_birational_complemented_log_models_good
+namespace ComplementedLogMinimalModelGood
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -454,10 +454,10 @@ private theorem exists_isLogComparisonResolution {X Z M : Scheme.{0}} [IsIntegra
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme
     (q ≫ sM) (by rw [hqM]; exact hWs) (n := 4) (by exact_mod_cast hdimW)
   obtain ⟨KW, hKWc, hKWM⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hMn hWqn hg₂b hKM hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hMn hWqn hg₂b hKM hK₀
   set K' : Divisor X := RationalMap.transformDivisor (X := W) p.toRationalMap KW
   have hK' : K'.IsCanonicalDivisor sX 4 :=
-    MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hXn hWpn hg₁b hK
+    MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hXn hWpn hg₁b hK
       (by rw [hpX, ← hqM]; exact hKWc)
   /- The pull-backs of the adjoints and their comparison on `W`. -/
   have hDq := isQCartier_add_of_isPair hM.isLogCanonicalPair.1 hK'
@@ -533,7 +533,7 @@ private theorem solution : ∀ {X Z M : Scheme.{0}} [IsIntegral X] [CompactSpace
   rw [add_assoc]
   exact (qLinearlyEquivalent_iff_smul_logCanonicalDivisor_eq _ _ _).mpr ⟨m, hm, uM, hlinM⟩
 
-end Proof_thm_fourfold_projective_birational_complemented_log_models_good
+end ComplementedLogMinimalModelGood
 
 end
 
@@ -574,7 +574,7 @@ public theorem IsLogMinimalModel.isGoodLogMinimalModel_of_add_qLinearlyEquivalen
     (hM : IsLogMinimalModel sX sZ sM f πM B KM BM φ)
     (hMp : MMP.Mori.IsProjectiveVariety ℂ sM) :
     IsGoodLogMinimalModel sX sZ sM f πM B KM BM φ :=
-      by revert X Z M sX sZ sM hX hdim hZ hZn hdimZ f hf hfp hfb K hK B A hB0 hA0 hAq hlc H hHq hfH hlin πM KM BM φ hM hMp; first | exact Proof_thm_fourfold_projective_birational_complemented_log_models_good.solution | exact Proof_thm_fourfold_projective_birational_complemented_log_models_good.solution _ | exact Proof_thm_fourfold_projective_birational_complemented_log_models_good.solution _ _ | exact Proof_thm_fourfold_projective_birational_complemented_log_models_good.solution _ _ _ | exact Proof_thm_fourfold_projective_birational_complemented_log_models_good.solution _ _ _ _
+      by revert X Z M sX sZ sM hX hdim hZ hZn hdimZ f hf hfp hfb K hK B A hB0 hA0 hAq hlc H hHq hfH hlin πM KM BM φ hM hMp; first | exact ComplementedLogMinimalModelGood.solution | exact ComplementedLogMinimalModelGood.solution _ | exact ComplementedLogMinimalModelGood.solution _ _ | exact ComplementedLogMinimalModelGood.solution _ _ _ | exact ComplementedLogMinimalModelGood.solution _ _ _ _
 
 end MMP.Fourfold
 

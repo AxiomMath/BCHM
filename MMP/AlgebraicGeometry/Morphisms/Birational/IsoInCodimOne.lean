@@ -41,7 +41,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori
 
-namespace MMP.Proofs.lem_mmp_foundation_laz_proper_birational_codimension_one
+namespace MMP.Proofs.BirationalIsoInCodimOne
 
 /-- If `U ↪ X' ⟶ X` is an open immersion for a nonempty open `U` of an irreducible `X'` and
 `μ` is separated, then `μ` is an isomorphism over the image of `U`. -/
@@ -113,11 +113,11 @@ private theorem mem_biregularLocus_of_coheight_le_one {X' X : Scheme.{u}} [IsInt
   obtain ⟨U, hxU, hU⟩ := exists_isOpenImmersion_res_of_isIso_stalkMap μ x' hfin hiso
   exact le_biregularLocus (isBiregular_opensRange μ U ⟨x', hxU⟩) ⟨⟨x', hxU⟩, hx'⟩
 
-end MMP.Proofs.lem_mmp_foundation_laz_proper_birational_codimension_one
+end MMP.Proofs.BirationalIsoInCodimOne
 
 namespace MMP
 
-open MMP.Proofs.lem_mmp_foundation_laz_proper_birational_codimension_one in
+open MMP.Proofs.BirationalIsoInCodimOne in
 /-- A proper birational morphism `μ : X' ⟶ X` over a field `K` of integral schemes separated and of
 finite type over `K`, with `X` normal, is an isomorphism away from a closed subset `Z` of
 codimension at least two: `μ ∣_ Zᶜ` is an isomorphism. -/
@@ -183,7 +183,7 @@ open MvPolynomial
 
 attribute [local instance] MvPolynomial.gradedAlgebra
 
-namespace MMP.Proofs.lem_mmp_foundation_projective_hilbert_function_lower
+namespace MMP.Proofs.ProjectiveHilbertFunctionLowerBound
 
 private lemma eq_zero_of_eval₂_mem {B R : Type*} [CommRing B] [CommRing R] (ψ : B →+* R)
     {P P' : Ideal R} [P.IsPrime] (hPP' : P ≤ P') {t : R} (ht : t ∈ P') (htP : t ∉ P)
@@ -444,11 +444,11 @@ private lemma exists_isHomogeneous_aeval_injective {d : ℕ}
 
 end Spectrum
 
-end MMP.Proofs.lem_mmp_foundation_projective_hilbert_function_lower
+end MMP.Proofs.ProjectiveHilbertFunctionLowerBound
 
 namespace MMP
 
-open MMP.Proofs.lem_mmp_foundation_projective_hilbert_function_lower in
+open MMP.Proofs.ProjectiveHilbertFunctionLowerBound in
 /-- **Lower bound for the projective Hilbert function.** If `Z` is a closed subset of
 `Proj k[Xᵢ | i ∈ σ]` of dimension `d`, then for some `c > 0` the degree-`n` part of
 `k[X] ⧸ I(Z)` has dimension at least `c · nᵈ` over `k` for all large `n`. -/
@@ -515,7 +515,7 @@ universe u
 
 open AlgebraicGeometry CategoryTheory KaehlerDifferential
 
-namespace MMP.Proofs.lem_mmp_foundation_smooth_relative_differential_coordinates
+namespace MMP.Proofs.SmoothRelativeCoordinates
 
 /-- For `R → A → B` with `A → B` formally smooth, `B ⊗[A] Ω_{A/R} → Ω_{B/R}` is injective: its
 kernel is the image of `H¹(L_{B/A})`, which vanishes. -/
@@ -628,9 +628,9 @@ private theorem appLE_algebraMap {k : Type u} [Field k] {X Y : Scheme.{u}}
   have h := Scheme.Hom.appLE_comp_appLE φ sX ⊤ W' W (by simp) hle
   exact congrArg (fun t => ((Scheme.ΓSpecIso (.of k)).inv ≫ t).hom c) h
 
-end MMP.Proofs.lem_mmp_foundation_smooth_relative_differential_coordinates
+end MMP.Proofs.SmoothRelativeCoordinates
 
-open MMP.Proofs.lem_mmp_foundation_smooth_relative_differential_coordinates in
+open MMP.Proofs.SmoothRelativeCoordinates in
 /-- **Relative coordinates extend base coordinates.** If `f : Y ⟶ X` is smooth of relative
 dimension `d` over `k` and `x : Fin n → Γ(X, U)` are local coordinates on an open `U ∋ f y`,
 then on some open `V ∋ y` with `V ≤ f ⁻¹ᵁ U` there are `t : Fin d → Γ(Y, V)` such that the
@@ -720,7 +720,7 @@ universe u
 open AlgebraicGeometry CategoryTheory
 open MvPolynomial
 
-namespace MMP.Proofs.lem_mmp_foundation_smooth_locally_one_hypersurface
+namespace MMP.Proofs.SmoothLocallyOneHypersurface
 
 /-- `A[z₀, …, z_d] ≃ A[z₀, …, z_{d-1}][z_d]`, the last variable becoming the polynomial
 variable. -/
@@ -917,11 +917,11 @@ private lemma exists_hypersurface_of_smoothOfRelativeDimension {A : Type u} [Com
   rw [← Scheme.Hom.appLE_map h hle (homOfLE (Y.basicOpen_le t)).op]
   rfl
 
-end MMP.Proofs.lem_mmp_foundation_smooth_locally_one_hypersurface
+end MMP.Proofs.SmoothLocallyOneHypersurface
 
 namespace MMP
 
-open MMP.Proofs.lem_mmp_foundation_smooth_locally_one_hypersurface in
+open MMP.Proofs.SmoothLocallyOneHypersurface in
 /-- A smooth morphism `h : Y ⟶ Spec A`, with `A` of finite type over a field, is near a point
 `y` of relative dimension `d` an open subscheme of one hypersurface: there are an open
 `Y₁ ∋ y`, `F ∈ A[z₀, …, z_d]` and an open immersion `ι : Y₁ ⟶ Spec (A[z] ⧸ (F))` over
@@ -1037,7 +1037,7 @@ section
 
 open CategoryTheory Limits HomologicalComplex₂
 
-namespace MMP.Proofs.lem_mmp_gaga_double_complex_edge
+namespace MMP.Proofs.DoubleComplexEdge
 
 section
 
@@ -1380,11 +1380,11 @@ private lemma exists_quasiIso_toTotal
 
 end
 
-end MMP.Proofs.lem_mmp_gaga_double_complex_edge
+end MMP.Proofs.DoubleComplexEdge
 
 namespace MMP.Homology
 
-open MMP.Proofs.lem_mmp_gaga_double_complex_edge in
+open MMP.Proofs.DoubleComplexEdge in
 /-- Suppose a cochain complex `A` maps to the bottom row of a first-quadrant double complex `K` so
 that every augmented column `0 → A^p → K^{p,0} → K^{p,1} → ⋯` is exact. Suppose also that `B`
 maps to the left column so that every augmented row `0 → B^q → K^{0,q} → K^{1,q} → ⋯` is exact.
@@ -1473,7 +1473,7 @@ universe w v
 open CategoryTheory CategoryTheory.Limits TopologicalSpace Opposite Topology
 open scoped Manifold ContDiff
 
-namespace MMP.Proofs.lem_mmp_gaga_smooth_module_sheaves_acyclic
+namespace MMP.Proofs.SmoothModuleSheavesAcyclic
 
 section Abstract
 
@@ -1921,11 +1921,11 @@ private lemma exists_shortExact_isFlasque
 
 end Smooth
 
-end MMP.Proofs.lem_mmp_gaga_smooth_module_sheaves_acyclic
+end MMP.Proofs.SmoothModuleSheavesAcyclic
 
 namespace MMP.Analytic
 
-open MMP.Proofs.lem_mmp_gaga_smooth_module_sheaves_acyclic in
+open MMP.Proofs.SmoothModuleSheavesAcyclic in
 /-- **Sheaves of modules over smooth functions are acyclic.** On a second countable Hausdorff
 `C^∞` manifold `M`, every sheaf `𝒜` of modules over the sheaf of smooth `R`-valued functions,
 for `R` a commutative normed `ℝ`-algebra with smooth multiplication (for instance `ℂ`, the case

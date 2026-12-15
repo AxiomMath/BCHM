@@ -84,7 +84,7 @@ When `n = 0`, `X` is a point, every invertible sheaf on it is trivial and
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], Prop. 2.61
 -/
 
-namespace MMP.FourfoldProofs.Km2cBigOfNefTopPositiveComplexProof
+namespace MMP.FourfoldProofs.BigOfNefSelfIntersectionPos
 
 open MMP.Mori.TwistGrowth
 
@@ -327,7 +327,7 @@ private theorem exists_half_mul_pow_lt {a b : ℕ → ℝ} {c C₁ C₂ : ℝ} (
 
 end Polynomial
 
-open MMP.FourfoldProofs.Km2cEulerCharacteristicNumericalProof (weilOfCartier isAmple_weilOfCartier)
+open MMP.FourfoldProofs.EulerCharacteristicNumerical (weilOfCartier isAmple_weilOfCartier)
 
 /-- An integral scheme of dimension zero is a point. -/
 private theorem subsingleton_of_topologicalKrullDim_eq_zero {X : Scheme.{0}} [IsIntegral X]
@@ -508,7 +508,7 @@ private theorem isNef_pullback {k : Type} [Field k] {X Y : Scheme.{0}} (f : X �
     exact mul_nonneg (by positivity)
       (hL _ (i ≫ g).imageι (IsCurve.topologicalKrullDim_eq_one (f := (i ≫ g).imageι ≫ f)))
 
-end MMP.FourfoldProofs.Km2cBigOfNefTopPositiveComplexProof
+end MMP.FourfoldProofs.BigOfNefSelfIntersectionPos
 
 end
 
@@ -520,7 +520,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs MMP.FourfoldProofs.Km2cBigOfNefTopPositiveComplexProof in
+open MMP.FourfoldProofs MMP.FourfoldProofs.BigOfNefSelfIntersectionPos in
 /-- **Nef with positive top self-intersection implies big** (Kollár–Mori 2.61 (2) ⇒ (1)). On a
 projective variety `X` of dimension `n` over an algebraically closed field `k` of characteristic
 zero, a Cartier divisor `D` whose invertible sheaf `𝒪_X(D)` is nef and with `(Dⁿ) > 0` is big. -/

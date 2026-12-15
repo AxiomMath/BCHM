@@ -119,7 +119,7 @@ section
 
 open AlgebraicGeometry CategoryTheory MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil
+namespace ThreefoldVerticalFloorPencil
 
 /-- **Relative freeness pulls back.** If `M` is a Cartier divisor on `X` which is relatively
 free over `Z` and `p : W ⟶ X` is dominant, then `p^*M` is relatively free over `Z` through
@@ -1234,7 +1234,7 @@ private theorem IsElementaryDltStep.isCanonicalDivisor_transformDivisor {Z Xi Xj
     haveI : LocallyOfFiniteType sXj := hXjn.1.toLocallyOfFiniteType
     haveI : LocallyOfFiniteType ((fi ≫ inv fp) ≫ sXj) := hXg.1.toLocallyOfFiniteType
     rw [hφ]
-    exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hXjn hXg hgbir hKj
+    exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hXjn hXg hgbir hKj
       (by rw [hg]; exact hKi)
   · obtain ⟨V, hV1, hV2, hXV, hX'V⟩ :=
       MMP.Mori.exists_opens_isIso_of_isSmall hflip.isSmall_source hflip.isSmall
@@ -1863,7 +1863,7 @@ private theorem exists_isProjectiveVariety_commonModel {X W Y : Scheme.{0}}
   haveI : IsLocallyNoetherian Y := LocallyOfFiniteType.isLocallyNoetherian (e ≫ sX)
   -- a proper normal common model `Z₀`, then a normal Chow modification `V ⟶ Z₀` of it over `W`
   obtain ⟨Z₀, g₁, g₂, hZ₀, hg₁, hg₂, hb₁, hb₂, hc⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_common_model_two sX q hq hW e he hY
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_common_model_two sX q hq hW e he hY
   haveI := hg₁
   haveI := hg₂
   haveI : IsIntegral Z₀ := hZ₀.1.toIsIntegral
@@ -2982,7 +2982,7 @@ private theorem solution
     exact (hPsupp E).mp hE (by rw [h0]; rfl)
   simpa [hP] using hsa δ₀ hδ₀ le_rfl
 
-end Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil
+end ThreefoldVerticalFloorPencil
 
 end
 
@@ -3035,7 +3035,7 @@ public theorem exists_isRelativelySemiample_sub_smul_of_isDltPair_of_add_qLinear
       (QDivisor.IsRelativelySemiample g (Divisor.toQDivisor KY + BY) ↔
         QDivisor.IsRelativelySemiample f (Divisor.toQDivisor K + B)) ∧
       (BY.roundDown = 0 → QDivisor.IsRelativelySemiample f (Divisor.toQDivisor K + B)) :=
-        by revert X Z sX sZ hX hdimX hQ hZ f hf K B hB hdlt hnef hcase A hA hAq hlc G hDG M hGM; first | exact Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil.solution | exact Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil.solution _ | exact Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil.solution _ _ | exact Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil.solution _ _ _ | exact Proof_lem_fourfold_complemented_threefold_vertical_floor_pencil.solution _ _ _ _
+        by revert X Z sX sZ hX hdimX hQ hZ f hf K B hB hdlt hnef hcase A hA hAq hlc G hDG M hGM; first | exact ThreefoldVerticalFloorPencil.solution | exact ThreefoldVerticalFloorPencil.solution _ | exact ThreefoldVerticalFloorPencil.solution _ _ | exact ThreefoldVerticalFloorPencil.solution _ _ _ | exact ThreefoldVerticalFloorPencil.solution _ _ _ _
 
 end MMP.Fourfold
 

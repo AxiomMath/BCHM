@@ -205,7 +205,7 @@ ample perturbation avoiding base loci, and finally the lifting of sections of
 
 universe u
 
-/-! ### `thm_fourfold_adjoint_restriction_vanishing` -/
+/-! ### `isReducedAdjointIdealOn_restriction_vanishing` -/
 
 section
 
@@ -213,7 +213,7 @@ noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Pointwise Opposite
 
-namespace Proof_thm_fourfold_adjoint_restriction_vanishing
+namespace AdjointRestrictionVanishing
 
 open MMP.Mori MMP.Fourfold
 
@@ -7520,7 +7520,7 @@ private theorem exists_isRestrictionAlong_twist_lift {k : Type} [Field k] [IsAlg
   exact exists_lift_of_isZero_rightDerived_one sX μ₀ S T μT hμT hT hGT hLc hiso hηS'
     hμ₀.functionFieldMap_bijective h1 h1' h hh
 
-end Proof_thm_fourfold_adjoint_restriction_vanishing
+end AdjointRestrictionVanishing
 
 end
 
@@ -7533,7 +7533,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_thm_fourfold_adjoint_restriction_vanishing
+open AdjointRestrictionVanishing
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Pointwise Opposite
 open MMP.Mori MMP.Fourfold
 
@@ -7642,7 +7642,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_mmp_adjoint_small_multiplicity_unit` -/
+/-! ### Adjoint ideals at points of multiplicity less than one -/
 
 section
 
@@ -7650,7 +7650,7 @@ noncomputable section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise
 
-namespace Proof_lem_mmp_adjoint_small_multiplicity_unit
+namespace AdjointSmallMultiplicityUnit
 
 open MMP.Mori MMP.Fourfold
 
@@ -10509,7 +10509,7 @@ end Assembly
 
 /-! ### The theorem -/
 
-end Proof_lem_mmp_adjoint_small_multiplicity_unit
+end AdjointSmallMultiplicityUnit
 
 end
 
@@ -10520,7 +10520,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_mmp_adjoint_small_multiplicity_unit
+open AdjointSmallMultiplicityUnit
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise
 open MMP.Mori MMP.Fourfold
 open MMP.Fourfold
@@ -10548,13 +10548,13 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_asymptotic_adjoint_extension` -/
+/-! ### `exists_isRestrictionAlong_of_linearlyEquivalent_add` -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 
-namespace Proof_lem_fourfold_asymptotic_adjoint_extension
+namespace AsymptoticAdjointExtension
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -15565,7 +15565,7 @@ private theorem mem_sectionsIn_of_mem_multiplierIdealSections (Δ : Divisor X) (
     MMP.Intersection.WeilRDivisor.coeff_roundDown, hE0, hMP] at hP
   exact hP.trans (WithZero.exp_le_exp.mpr (by omega))
 
-end Proof_lem_fourfold_asymptotic_adjoint_extension
+end AsymptoticAdjointExtension
 
 end
 
@@ -15578,7 +15578,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_asymptotic_adjoint_extension
+open AsymptoticAdjointExtension
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 
 /-- **Extension with an augmented-base-locus margin.** Let `f : X ⟶ Z` be a projective morphism
@@ -15644,13 +15644,13 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_remove_extension_twist` -/
+/-! ### `exists_isRestrictionAlong_of_exists_isRestrictionAlong_twist` -/
 
 section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 
-namespace Proof_lem_fourfold_remove_extension_twist
+namespace RemoveExtensionTwist
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -17160,7 +17160,7 @@ private theorem coeff_restrict_sub_le {c l : ℕ} (hc : 0 < c) (hl : l ≠ 0) {�
   have := add_nonneg (add_nonneg (div_nonneg hs hc'.le) (sub_nonneg.2 hφ)) (div_nonneg ha hc'.le)
   linarith
 
-end Proof_lem_fourfold_remove_extension_twist
+end RemoveExtensionTwist
 
 end
 
@@ -17173,7 +17173,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_remove_extension_twist
+open RemoveExtensionTwist
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 
 /-- **Removing an auxiliary ample twist from an extension.** Let `f : X ⟶ Z` be projective with
@@ -17500,7 +17500,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_asymptotic_ideal_generation` -/
+/-! ### `IsAsymptoticAdjointIdeal.generated_twist_canonical_add_ample_add_veryAmple` -/
 
 section
 
@@ -17508,7 +17508,7 @@ noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Pointwise Opposite
 
-namespace Proof_lem_fourfold_asymptotic_ideal_generation
+namespace AsymptoticIdealGeneration
 
 open MMP.Mori MMP.Fourfold
 
@@ -20425,7 +20425,7 @@ private theorem isGloballyGenerated_pushforward_add_zsmul_pullback {X Y : Scheme
 
 end MainProof
 
-end Proof_lem_fourfold_asymptotic_ideal_generation
+end AsymptoticIdealGeneration
 
 end
 
@@ -20438,7 +20438,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_asymptotic_ideal_generation
+open AsymptoticIdealGeneration
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Pointwise Opposite
 open MMP.Mori MMP.Fourfold
 
@@ -20578,7 +20578,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_zero_multiplicity_ample_perturbation` -/
+/-! ### `exists_notMem_baseLocusIn_of_forall_multiplicityAt_lt` -/
 
 section
 
@@ -20586,7 +20586,7 @@ noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Pointwise Opposite
 
-namespace Proof_lem_fourfold_zero_multiplicity_ample_perturbation
+namespace ZeroMultiplicityAmplePerturbation
 
 open MMP.Mori MMP.Fourfold
 
@@ -23722,7 +23722,7 @@ private theorem exists_notMem_baseLocusIn_of_inv_mem_span {X : Scheme.{0}} [IsIn
 
 /-! ### The theorem -/
 
-end Proof_lem_fourfold_zero_multiplicity_ample_perturbation
+end ZeroMultiplicityAmplePerturbation
 
 end
 
@@ -23735,7 +23735,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_fourfold_zero_multiplicity_ample_perturbation
+open ZeroMultiplicityAmplePerturbation
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace Pointwise Opposite
 open MMP.Mori MMP.Fourfold
 
@@ -23872,7 +23872,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `thm_fourfold_asymptotic_extension_twist` -/
+/-! ### `asymptoticAdjointIdeal_subset_and_exists_isRestrictionAlong` -/
 
 section
 
@@ -23880,7 +23880,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MM
 open MMP.Mori.PrimeDivisor (ord_eq_ord_rationalFunctionsEquivFunctionField)
 open MMP.Positivity (componentToFunctionField_apply)
 
-namespace Proof_thm_fourfold_asymptotic_extension_twist
+namespace AsymptoticExtensionTwist
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -29512,7 +29512,7 @@ private theorem hasRelativelyAmpleMultiple_dle_sub {X Z : Scheme.{0}} [IsIntegra
   rw [hPE, hQE]
   ring
 
-end Proof_thm_fourfold_asymptotic_extension_twist
+end AsymptoticExtensionTwist
 
 end
 
@@ -29525,7 +29525,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_thm_fourfold_asymptotic_extension_twist
+open AsymptoticExtensionTwist
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 open MMP.Mori.PrimeDivisor (ord_eq_ord_rationalFunctionsEquivFunctionField)
 open MMP.Positivity (componentToFunctionField_apply)
@@ -29961,7 +29961,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `thm_fourfold_asymptotic_section_lifting` -/
+/-! ### `exists_isRestrictionAlong_of_le_restrictedAsymptoticFixedPart` -/
 
 section
 
@@ -29969,7 +29969,7 @@ noncomputable section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 
-namespace MMP.Proof_thm_fourfold_asymptotic_section_lifting
+namespace MMP.AsymptoticSectionLifting
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -37898,7 +37898,7 @@ private theorem exists_polynomial_isPltPair_add_smul (hX : IsNormalVariety k sX)
         · exfalso
           obtain ⟨hηG, -⟩ := (hfacts G).2.1 hG1
           haveI : IsIso (μ.stalkMap G.genericPoint) := MMP.isIso_stalkMap_of_mem_biregularLocus μ
-            (hηG ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus μ hμ S)
+            (hηG ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus μ hμ S)
           have hvS : D.valuation = (DivisorOver.ofPrimeDivisor k hX S).valuation := by
             refine Valuation.ext fun u => ?_
             rw [hE, valuation_ofPrimeDivisor, Valuation.comap_apply, hGv,
@@ -38262,7 +38262,7 @@ private theorem exists_primeDivisor_or_isExceptional {k : Type} [Field k] {V W :
   have h1 := MMP.Positivity.DivisorOver.map_genericPoint_eq_of_valuation_eq hV.1 hv
   refine ⟨G, h1, ?_⟩
   exact MMP.isIso_stalkMap_of_mem_biregularLocus f
-    (h1 ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus f hf G)
+    (h1 ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus f hf G)
 
 /-- The discrepancy of `(V, 0)` along a non-exceptional divisor over a smooth variety is `0`. -/
 private theorem eq_zero_of_isDiscrepancy_of_not_isExceptional {k : Type} [Field k] [IsAlgClosed k]
@@ -39642,7 +39642,7 @@ private theorem coeff_pullback_sub_smul_canonical_lt_of_resolution (hX : IsNorma
     obtain ⟨Q, hv⟩ :=
       MMP.Threefold.Mori.exists_primeDivisor_valuation_eq_of_not_isExceptional hX _ hnot
     have h1 := MMP.Positivity.DivisorOver.map_genericPoint_eq_of_valuation_eq hX.1 hv
-    exact hP (h1 ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus μ hμ Q)
+    exact hP (h1 ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus μ hμ Q)
   have h1 := MMP.Mori.discrep_le hexc (hΘ' P)
   have h2 : ((-1 : ℝ) : EReal) < (((-Θ'.coeff P : ℚ) : ℝ) : EReal) := by
     have := lt_of_lt_of_le hplt.2 h1
@@ -40659,9 +40659,9 @@ private theorem exists_isRestrictionAlong_of_extension_of_resolution (hX : IsNor
       MMP.Positivity.exists_isIso_stalkMap_forall_transformDivisor_apply.{0, 0} hX hY hμ Q
     have hEQ : E = Q' := by
       have h1 := MMP.Threefold.Resolution.inverseTransformPrimeDivisor_eq_some_of_map_genericPoint
-        hE (hE ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus μ hμ Q)
+        hE (hE ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus μ hμ Q)
       have h2 := MMP.Threefold.Resolution.inverseTransformPrimeDivisor_eq_some_of_map_genericPoint
-        hQ (hQ ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus μ hμ Q)
+        hQ (hQ ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus μ hμ Q)
       rw [h1] at h2
       exact Option.some.inj h2
     subst hEQ
@@ -40767,7 +40767,7 @@ private theorem exists_isRestrictionAlong_twist_of_resolution (hX : IsNormalVari
     MMP.Positivity.exists_isIso_stalkMap_forall_transformDivisor_apply.{0, 0} hX hY hμ S
   have hTS : inverseTransformPrimeDivisor μ S = some T :=
     MMP.Threefold.Resolution.inverseTransformPrimeDivisor_eq_some_of_map_genericPoint hμT
-      (hμT ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus μ hμ S)
+      (hμT ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus μ hμ S)
   haveI := T.integral
   -- Step Y1: the induced morphism `T → S` and the crepant boundary of `(S, 0)` on `T`
   have hRS : (QDivisor.toRDivisor (Divisor.toQDivisor (Finsupp.single S 1) + A + B +
@@ -41130,7 +41130,7 @@ public theorem div_lt_of_nat_gt {δ : ℚ} (hδ : 0 < δ) {N₀ c M a : ℕ} (hN
 
 /-! ### Assembly -/
 
-end MMP.Proof_thm_fourfold_asymptotic_section_lifting
+end MMP.AsymptoticSectionLifting
 
 end
 
@@ -41143,7 +41143,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori
-open MMP.Proof_thm_fourfold_asymptotic_section_lifting
+open MMP.AsymptoticSectionLifting
 open CategoryTheory AlgebraicGeometry TopologicalSpace Pointwise MMP.Fourfold MMP.Mori
 
 /-- **Lifting below the asymptotic restricted fixed divisor.** Let `f : X ⟶ Z` be a projective

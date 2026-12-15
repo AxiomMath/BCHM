@@ -51,7 +51,7 @@ open scoped WithZero
 
 universe u
 
-namespace MMP.Flips.Fa2WeakLcModelCrepant
+namespace MMP.Flips.WeakLcModelToLcModelCrepant
 
 section Intersection
 
@@ -902,11 +902,11 @@ private theorem le_add_of_forall_not_isExceptional_le {k : Type u} [Field k]
     (by rw [sub_add_sub_cancel', add_sub_cancel_right]; exact isNumericallyEquivalentOver_refl hGXc)
   exact sub_nonneg.mp (DivisorWithCoeffs.isEffective_iff_nonneg.mp hB)
 
-end MMP.Flips.Fa2WeakLcModelCrepant
+end MMP.Flips.WeakLcModelToLcModelCrepant
 
 namespace MMP.Flips
 
-open Fa2WeakLcModelCrepant in
+open WeakLcModelToLcModelCrepant in
 /-- **FA, proof of 2.24.3.** Let `f : (X, D_X) ⟶ Z` be a relative weak log canonical model
 (`MMP.Flips.IsRelativeWeakLogCanonicalModel`) and `g : (Y, G) ⟶ Z` a log canonical model of `f`
 through `φ : X ⤏ Y` with respect to `c` (`MMP.Flips.IsLogCanonicalModelOf`), over a field of

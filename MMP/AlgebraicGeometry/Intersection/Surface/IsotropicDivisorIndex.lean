@@ -27,7 +27,7 @@ multiple of `H`, and then `c₁(L - cH) = 0` in `H²(S^an; ℚ)`.
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.Fold06.LemMmpSurfaceIsotropicDivisorIndex
+namespace MMP.SurfaceIsotropicDivisorIndex
 
 open MMP.Mori MMP.Analytic
 
@@ -533,7 +533,7 @@ private theorem isotropic_index_pair {S : Scheme.{0}} [S.Over (Spec (.of ℂ))]
   · rw [← sum_finAppend_smul_ratChern hFL hFH]
     exact sum_smul_ratChern_eq_zero_of_forall_degree hcart hS hdim _ F (hnum h0)
 
-end MMP.Fold06.LemMmpSurfaceIsotropicDivisorIndex
+end MMP.SurfaceIsotropicDivisorIndex
 
 open CategoryTheory AlgebraicGeometry
 
@@ -592,11 +592,11 @@ public theorem sheafCombinationIntersectionNumber_two_nonpos_of_isotropic
       ((![] : Fin 0 → S.Modules) j) := fun j => j.elim0
   intro hHA hHH hLH
   have hd : topologicalKrullDim S ≤ (2 : ℕ) := by rw [hdim]; rfl
-  simp only [Fold06.LemMmpSurfaceIsotropicDivisorIndex.sheafCombinationIntersectionNumber_one_eq_sum
+  simp only [SurfaceIsotropicDivisorIndex.sheafCombinationIntersectionNumber_one_eq_sum
       _ hd,
-    Fold06.LemMmpSurfaceIsotropicDivisorIndex.sheafCombinationIntersectionNumber_two_eq_sum _ hd]
+    SurfaceIsotropicDivisorIndex.sheafCombinationIntersectionNumber_two_eq_sum _ hd]
     at hHA hHH hLH ⊢
-  exact Fold06.LemMmpSurfaceIsotropicDivisorIndex.isotropic_index_pair hS hdim hd A hA h H l L
+  exact SurfaceIsotropicDivisorIndex.isotropic_index_pair hS hdim hd A hA h H l L
     hHA hHH hLH
 
 end MMP.Mori

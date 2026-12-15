@@ -112,7 +112,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Filter MMP.Fourfold MMP.Mori
 
-namespace Proof_thm_fourfold_real_dlt_ample_source_special_termination
+namespace AmpleSourceSpecialTermination
 
 section ErasedIntegral
 
@@ -1449,9 +1449,9 @@ private theorem isCanonicalDivisor_flipTransform (hX : IsNormalVariety ℂ sX)
   haveI : LocallyOfFiniteType (fp ≫ sW) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sW) n := by rw [hfs]; exact hK
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sW) n := by rw [hfps]; exact hK₀
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hW hXn hfb hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hW hXn hfb hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hW hX'n hfpb h1 hK₀'
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hW hX'n hfpb h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
   rw [heq, flipTransform_self hW hfpb hfp1]
@@ -3677,7 +3677,7 @@ private theorem solution
 
 end ErasedIntegral
 
-end Proof_thm_fourfold_real_dlt_ample_source_special_termination
+end AmpleSourceSpecialTermination
 
 end
 
@@ -3753,7 +3753,7 @@ public theorem IsRealDltPair.eventually_disjoint_exceptionalSet_supp_roundDown_o
         (MMP.Flips.exceptionalSet (f i) ∩
           ((DivisorWithCoeffs.roundDown (divisorSeq B BY i)).supp : Set (modelSeq X Y i))).Nonempty)
         → n ≠ ⊤) :=
-  Proof_thm_fourfold_real_dlt_ample_source_special_termination.solution hX hZ hπ hXq hK hB hC
+  AmpleSourceSpecialTermination.solution hX hZ hπ hXq hK hB hC
     hdlt hnef hA0 hA hAB hAfloor hπY hfg hfpg hYq hstep hCY hthr hdesc
 
 end MMP.Fourfold
