@@ -214,10 +214,10 @@ private theorem isCanonicalDivisor_transformDivisor_step
       hpq.isBirationalMorphism_fst).symm
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (p ≫ sX) hWp hdimW
   obtain ⟨KW, hKW, hpKW⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hWp
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hWp
       hpq.isBirationalMorphism_fst hK' hK₀
   have hKW' : KW.IsCanonicalDivisor (q ≫ sY) n := by rwa [hss]
-  have hq := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hYn hWq
+  have hq := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYn hWq
     hpq.isBirationalMorphism_snd hKY hKW'
   have h1 := hpq.transformDivisor_snd_eq hXn hYn hbc (Divisor.toRDivisor KW)
   rw [transformDivisor_toRDivisor_aux, transformDivisor_toRDivisor_aux, hpKW,

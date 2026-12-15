@@ -48,7 +48,7 @@ transition functions.
   `MMP.Analytic.exists_addEquiv_sheafH_constantSheaf_singularCohomology`, with the same
   naturality.
 * The auxiliary lemmas of the proof live in the namespace
-  `MMP.Proof_lem_mmp_projective_logarithm_first_chern`, which is opened only for the main result.
+  `MMP.ExponentialFirstChernClass`, which is opened only for the main result.
 -/
 
 @[expose] public section
@@ -62,7 +62,7 @@ attribute [local implicit_reducible] TopCat.Sheaf
 
 universe u
 
-namespace MMP.Proof_lem_mmp_projective_logarithm_first_chern
+namespace MMP.ExponentialFirstChernClass
 
 /-! ### The extension class of the first step of an injective resolution -/
 
@@ -4099,11 +4099,11 @@ private theorem analytic_side :
   exact ⟨I, Ui, hUi, wc, hwc, c, hc,
     picardObstruction_eq_neg_quotExtClass sX ι e w hS L hL lam hext Ui hUi sec g hg h c hc'⟩
 
-end MMP.Proof_lem_mmp_projective_logarithm_first_chern
+end MMP.ExponentialFirstChernClass
 
 namespace MMP.Analytic
 
-open MMP.Proof_lem_mmp_projective_logarithm_first_chern
+open MMP.ExponentialFirstChernClass
 
 /-- **The exponential obstruction is the topological first Chern class.** There are comparison
 isomorphisms `φ : H²(X^an, ℤ_{X^an}) ≃ H²(X(ℂ), ∅; ℤ)` for the projective schemes `X` over `ℂ`,

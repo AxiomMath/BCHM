@@ -195,7 +195,7 @@ public theorem IsMMPStep.exists_isRCartierPullback_add_sum_smul_principalDivisor
     have hhf : h ≫ fY = f := by rw [hh, Category.assoc, IsIso.inv_hom_id, Category.comp_id]
     have hφ' : φ = h.toRationalMap := eq_toRationalMap_of_compHom_eq φ f fY hmod.2
     have hbh : IsBirationalMorphism h :=
-      MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hbf
+      MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hbf
         (isBirationalMorphism_of_isIso _)
     haveI : IsDominant h := hbh.isDominant
     haveI : IsProper h := inferInstance

@@ -81,7 +81,7 @@ as `(X, B)` has an lc centre.
 
 section
 
-namespace Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing
+namespace NonvanishingAlongLcCentres
 
 open CategoryTheory AlgebraicGeometry Filter TopologicalSpace MonoidalCategory
 open MMP.Mori (Divisor QDivisor DivisorOver)
@@ -2829,7 +2829,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [IsLocallyNoether
   obtain ⟨W, hW, hWZ⟩ := exists_isMinimalLcCentre_le sX hX hK hB ⟨E, hE, rfl⟩
   exact hm W hW ((show (W : Set X) ⊆ E.center from hWZ).trans hsub)
 
-end Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing
+end NonvanishingAlongLcCentres
 
 end
 
@@ -2857,6 +2857,6 @@ public theorem not_center_subset_baseLocusOfMultiple
     ∀ᶠ m : ℕ in atTop, ∀ (n : ℕ) (E : DivisorOver ℂ sX),
       MMP.Intersection.IsLogDiscrepancy sX n (QDivisor.toRDivisor B) E 0 →
         ¬ (E.center : Set X) ⊆ (L.baseLocusOfMultiple m : Set X) :=
-          by revert X sX hX hdim K hK B hB L hL a ha hample; first | exact Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing.solution | exact Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing.solution _ | exact Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing.solution _ _ | exact Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing.solution _ _ _ | exact Proof_thm_mmp_lc_bpf_fourfold_centre_nonvanishing.solution _ _ _ _
+          by revert X sX hX hdim K hK B hB L hL a ha hample; first | exact NonvanishingAlongLcCentres.solution | exact NonvanishingAlongLcCentres.solution _ | exact NonvanishingAlongLcCentres.solution _ _ | exact NonvanishingAlongLcCentres.solution _ _ _ | exact NonvanishingAlongLcCentres.solution _ _ _ _
 
 end MMP.Fourfold

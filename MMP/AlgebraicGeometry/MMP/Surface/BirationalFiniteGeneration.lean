@@ -42,7 +42,7 @@ fixed-part bound along the smallest rational affine hull.
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
 
-namespace MMP.Fold06.ThmMmpSurfaceBirationalPropertyF2
+namespace MMP.SurfaceBirationalFiniteGeneration
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -815,7 +815,7 @@ private theorem nonempty_surfaceModel (hSQ : IsQFactorial sS)
     have hK0 := MMP.Spreading.CanonExist.isCanonicalDivisor_topFormDivisor hYQ.1 hYd
       (b.ne_zero ())
     rw [hKY]
-    exact Oai4C1.Main.isCanonicalDivisor_transformDivisor hYQ.1 (by rw [hφs]; exact hSbQ.1) hφb
+    exact TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYQ.1 (by rw [hφs]; exact hSbQ.1) hφb
       hK0 (by rw [hφs]; exact hKb)
   refine ⟨{
       Tb := Tb
@@ -890,7 +890,7 @@ private theorem isBirationalMorphism_toImage' {X Z : Scheme.{0}} [IsIntegral X] 
     exact f.denseRange.closure_eq⟩
   haveI : IsIso f.imageι := isIso_of_isClosedImmersion_of_surjective _
   rw [show f.toImage = f ≫ inv f.imageι by simp]
-  exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfb
+  exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfb
     (isBirationalMorphism_of_isIso _)
 
 end KltImages
@@ -2257,9 +2257,9 @@ private theorem SurfaceModel.exists_canonicalRing_eq_closure (M : SurfaceModel s
     have h1 : algebraMap Γ(M.Y, M.πY ⁻¹ᵁ W₀) _ (M.πY.app W₀ a) =
         ρY (functionFieldMap M.πY (M.Tb.presheaf.germ W₀ _ hgTb a)) := by
       rw [functionFieldMap_germ M.πY W₀ hgTb hgY a, hρY, rationalFunctionsEquivOpens_germ]
-    rw [h1, hΨ₀, Oai4C1.functionFieldMap_comp_apply M.φ M.πY M.hφπ,
-      Oai4C1.functionFieldMap_comp_apply M.j M.fb M.hpb.w,
-      ← Oai4C1.functionFieldMap_comp_apply f M.ι rfl, functionFieldMap_germ M.ι W₀ hgTb hgT a,
+    rw [h1, hΨ₀, TerminalChainComparison.functionFieldMap_comp_apply M.φ M.πY M.hφπ,
+      TerminalChainComparison.functionFieldMap_comp_apply M.j M.fb M.hpb.w,
+      ← TerminalChainComparison.functionFieldMap_comp_apply f M.ι rfl, functionFieldMap_germ M.ι W₀ hgTb hgT a,
       ← TopCat.Presheaf.germ_res_apply T.presheaf (homOfLE hle) _ trivial,
       functionFieldMap_germ f ⊤ trivial hgS]
     exact rationalFunctionsEquivOpens_germ S ⊤ _ _ trivial
@@ -2300,7 +2300,7 @@ private theorem SurfaceModel.exists_canonicalRing_eq_closure (M : SurfaceModel s
 
 end FiniteGenerationMain
 
-end MMP.Fold06.ThmMmpSurfaceBirationalPropertyF2
+end MMP.SurfaceBirationalFiniteGeneration
 
 namespace MMP.Fourfold
 
@@ -2313,7 +2313,7 @@ the uniform fixed-part clause along the smallest rational affine hull. -/
 public theorem birationalFiniteGenerationProperty_two : BirationalFiniteGenerationProperty 2 := by
   refine ⟨by norm_num, ?_⟩
   intro S _ _ _ _ sS T sT f hSQ hSd hT hTa hfs hfp hfb Θ hΘ hΘk K hK
-  obtain ⟨M⟩ := MMP.Fold06.ThmMmpSurfaceBirationalPropertyF2.nonempty_surfaceModel hSQ hSd hT hfs
+  obtain ⟨M⟩ := MMP.SurfaceBirationalFiniteGeneration.nonempty_surfaceModel hSQ hSd hT hfs
     hfp hfb hΘ hΘk hK
   obtain ⟨ε, hε, hpers⟩ := M.exists_isInRelativeDivisorialStableBase_of_close hΘ
   obtain ⟨ε', hε', r, hr, hfix⟩ := M.exists_fixedPart_bound hΘ

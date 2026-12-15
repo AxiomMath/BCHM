@@ -790,7 +790,7 @@ private theorem isRelativelyNef_add_smul {f : X ⟶ Y} {D N : RDivisor X}
     IsRelativelyNef ℂ sX f (D + c • N) :=
   isRelativelyNef_of_isNumericallyEquivalentOver
     (isNumericallyEquivalentOver_add_smul
-      (MMP.Fourfold.Oai4C1.Negativity.isCartierCombination_of_isRelativelyNef hD) hN c) hD
+      (MMP.Fourfold.TerminalChainComparison.Negativity.isCartierCombination_of_isRelativelyNef hD) hN c) hD
 
 /-- A divisor `D` with `D + c N` relatively nef, `N` numerically trivial, is relatively nef. -/
 private theorem isRelativelyNef_of_add_smul {f : X ⟶ Y} {D N : RDivisor X} {c : ℝ}
@@ -876,9 +876,9 @@ private theorem isCanonicalDivisor_flipTransform (hX : IsNormalVariety ℂ sX)
   haveI : LocallyOfFiniteType (fp ≫ sZ) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sZ) n := by rw [hf.comp_eq]; exact hK
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sZ) n := by rw [hfp.comp_eq]; exact hK₀
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
   have hid : flipTransform fp fp KY = KY := by

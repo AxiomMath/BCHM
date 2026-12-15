@@ -35,7 +35,7 @@ empty set; "projective birational with `Y` smooth" is `MMP.Resolution.IsResoluti
 Projectivity of `g₁` in the common resolution is H-projectivity
 (`AlgebraicGeometry.IsProjectiveMorphism`): the graph is first replaced by a Chow modification
 which is H-quasi-projective over `k`, so that the proper morphism `V ⟶ X₁` is H-projective. The
-auxiliary lemmas of each proof live in the namespace `Proof_<tag>` named after its label.
+auxiliary lemmas of each proof live in a namespace of its own, named after the result.
 
 ## References
 
@@ -51,7 +51,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_thm_mmp_resolution_with_snc_complement
+namespace ResolutionWithSNCComplement
 
 open TopologicalSpace MMP.Resolution
 
@@ -113,12 +113,12 @@ private theorem isSNCClosedSubset_support_of_isMonomialIdeal {k : Type u} [Field
   refine Set.iUnion₂_congr fun E hE => ?_
   rw [Scheme.IdealSheafData.support_pow _ _ (Finsupp.mem_support_iff.1 hE)]
 
-end Proof_thm_mmp_resolution_with_snc_complement
+end ResolutionWithSNCComplement
 
 namespace MMP.Resolution
 
 open TopologicalSpace
-open Proof_thm_mmp_resolution_with_snc_complement
+open ResolutionWithSNCComplement
 
 /-- **Resolution preserving a smooth open, with snc complement.** Let `X` be a variety over a
 field `k` of characteristic zero and `U ⊆ X` a nonempty open smooth over `k`. There is a
@@ -182,7 +182,7 @@ public theorem exists_isResolutionOfVariety_isIso_restrict_isSNCClosedSubset_com
 
 end MMP.Resolution
 
-namespace Proof_lem_p09a_common_resolution
+namespace CommonResolutionOfModifications
 
 open CategoryTheory.Limits
 
@@ -306,12 +306,12 @@ private theorem exists_isHQuasiProjective_modification {k : Type u} [Field k] {�
     isBirationalMorphism_imageι_comp σ π hσ⟩
   rw [Category.assoc, ← hcomm, Category.assoc]
 
-end Proof_lem_p09a_common_resolution
+end CommonResolutionOfModifications
 
 namespace MMP.Intersection
 
 open CategoryTheory.Limits
-open Proof_lem_p09a_common_resolution
+open CommonResolutionOfModifications
 
 /-- **Common resolution of two modifications.** Given a proper birational morphism
 `μ₁ : X₁ ⟶ X` and a projective birational morphism `μ₂ : X₂ ⟶ X` from non-singular varieties to

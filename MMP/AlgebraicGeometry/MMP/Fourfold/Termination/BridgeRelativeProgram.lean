@@ -146,7 +146,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_lem_oai4_c1_bridge_mmp
+namespace DecreasedBoundaryFourfoldProgram
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -584,7 +584,7 @@ private theorem isCanonicalDivisor_transformDivisor_of_isContraction {X W : Sche
   have hsrc : IsNormalVariety ℂ (f ≫ sW) := hc.comp_eq ▸ hXn
   haveI : LocallyOfFiniteType (f ≫ sW) := by rw [hc.comp_eq]; infer_instance
   have hK' : K.IsCanonicalDivisor (f ≫ sW) n := hc.comp_eq ▸ hK
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hWn hsrc hfb hK₀ hK'
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hWn hsrc hfb hK₀ hK'
 
 /-- A step of an extremal real flip sequence is a flip `φ = (f⁺)⁻¹ ∘ f` of `f` with respect to
 `K + B`, which transforms divisors as `(f⁺)⁻¹_* f_*`. -/
@@ -1304,7 +1304,7 @@ private theorem isRelativelyNef_of_isRelativelyAmple_spec {X Z : Scheme.{0}} [Is
   refine ⟨m, r, L, fun j => (hL j).1, hA, fun C _ x hx => ?_⟩
   obtain ⟨hL', d, -, hd, rfl⟩ := hx
   refine Finset.sum_nonneg fun j _ => mul_nonneg (hr j).le ?_
-  rw [MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
+  rw [MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
   exact_mod_cast (degreeOn_pos_of_isRelativelyAmpleCartier (hL j) C
     fun x _ => Subsingleton.elim _ _).le
 
@@ -1582,7 +1582,7 @@ private theorem exists_isStep (hZ : MMP.Mori.IsProjectiveVariety ℂ sZ)
   haveI : LocallyOfFiniteType (h ≫ sZ) := by rw [hhs]; infer_instance
   haveI : LocallyOfFiniteType h := LocallyOfFiniteType.of_comp (f := h) (g := sZ) inferInstance
   have hhb : IsBirationalMorphism h :=
-    MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left f h hfb (hcomm ▸ hπb)
+    MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left f h hfb (hcomm ▸ hπb)
   -- curves contracted by `f` are contracted by `π`, with class in `Rr`
   have hRf : ∀ Γ : ProperCurve s.sV, Γ.IsContractedBy f →
       ∃ hΓ : Γ.IsContractedBy s.π, Γ.relativeClass s.π hΓ ∈ Rr := by
@@ -1729,7 +1729,7 @@ private theorem exists_isStep (hZ : MMP.Mori.IsProjectiveVariety ℂ sZ)
         comp_eq := hcomp'
         isProjectiveMorphism := isProjectiveMorphism_of_comp_eq hcomp' hU'proj
         isBirationalMorphism :=
-          MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfpb hhb
+          MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfpb hhb
         nonneg_C := fun P => transformDivisor_nonneg φ hC P
         pos_μ := hl0
         isRealLcPair := hlc'
@@ -2037,7 +2037,7 @@ private theorem solution
       isKltPair := hklt
       comp_eq := hcomp
       isProjectiveMorphism := isProjectiveMorphism_of_comp_eq hcomp J.isProjectiveVariety
-      isBirationalMorphism := MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+      isBirationalMorphism := MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
         J.isBirationalMorphism hD.isBirationalMorphism_minus
       nonneg_C := hC0
       pos_μ := one_pos
@@ -2047,7 +2047,7 @@ private theorem solution
       isRelativelyNef_level := by rw [one_smul]; exact hCnef }
   exact exists_program hZ hZn s₀ hCklt hCnef
 
-end Proof_lem_oai4_c1_bridge_mmp
+end DecreasedBoundaryFourfoldProgram
 
 end
 
@@ -2073,7 +2073,7 @@ public theorem IsDecreasedBoundary.exists_relativeFourfoldProgram
       (∀ k ≤ P.m, IsKltPair (P.modelStructure k) (P.boundary k)) ∧
       QDivisor.IsRelativelyNef (P.modelStructure P.m) (P.toBase P.m)
         (Divisor.toQDivisor (P.canonical P.m) + P.endBoundary) :=
-          by revert T i I hI J Θ' hΘ' K hK; first | exact Proof_lem_oai4_c1_bridge_mmp.solution | exact Proof_lem_oai4_c1_bridge_mmp.solution _ | exact Proof_lem_oai4_c1_bridge_mmp.solution _ _ | exact Proof_lem_oai4_c1_bridge_mmp.solution _ _ _ | exact Proof_lem_oai4_c1_bridge_mmp.solution _ _ _ _
+          by revert T i I hI J Θ' hΘ' K hK; first | exact DecreasedBoundaryFourfoldProgram.solution | exact DecreasedBoundaryFourfoldProgram.solution _ | exact DecreasedBoundaryFourfoldProgram.solution _ _ | exact DecreasedBoundaryFourfoldProgram.solution _ _ _ | exact DecreasedBoundaryFourfoldProgram.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedSmallKltTail
 

@@ -55,7 +55,7 @@ open CategoryTheory AlgebraicGeometry Opposite
 
 universe u
 
-namespace Proof_thm_mmp_lc_bpf_fundamental_injectivity
+namespace LcFundamentalInjectivity
 
 open MMP.Mori
 
@@ -3888,14 +3888,14 @@ private theorem surjective_map_dualMap_inc {A : Type*} [Ring A]
 
 end DivisorialDual
 
-end Proof_thm_mmp_lc_bpf_fundamental_injectivity
+end LcFundamentalInjectivity
 
 @[expose] public section
 
 namespace MMP.Mori
 
 open scoped Stacks.SmallDerivedModel
-open Proof_thm_mmp_lc_bpf_fundamental_injectivity
+open LcFundamentalInjectivity
 
 /-- **Fundamental injectivity theorem** (Kollár, Esnault–Viehweg; Fujino's form with a reduced
 part). Let `V` be a smooth projective complex variety with canonical divisor `K`, and `Δ` a

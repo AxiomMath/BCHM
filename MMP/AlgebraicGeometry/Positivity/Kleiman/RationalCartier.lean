@@ -34,7 +34,7 @@ section
 
 open AlgebraicGeometry CategoryTheory MMP.Mori
 
-namespace MMP.FourfoldProofs.MmpFoundationCharZeroRationalCartierKleimanProof
+namespace MMP.FourfoldProofs.RationalCartierKleiman
 
 variable {k : Type} [Field k] {X : Scheme.{0}} {sX : X ⟶ Spec (.of k)}
 
@@ -86,7 +86,7 @@ private theorem intersectionNumber_realization_nsmul (D : KCartierDivisor ℚ X)
   rw [intersectionNumber_ofCartier_realization_eq, Nat.cast_smul_eq_nsmul, map_nsmul]
   exact Submodule.linearMap_qext _ (map_nsmul OneCycle.intersectionPairing m _)
 
-end MMP.FourfoldProofs.MmpFoundationCharZeroRationalCartierKleimanProof
+end MMP.FourfoldProofs.RationalCartierKleiman
 
 end
 
@@ -112,7 +112,7 @@ public theorem isAmple_cartierSheaf_realization_of_forall_closedConeOfCurves_pos
     Stacks.Ample.IsAmple X
       (MMP.CartierDivisor.sheaf (KCartierDivisor.realization ((m : ℚ) • D) h)) := by
   refine (isAmple_cartierSheaf_iff_forall_closedConeOfCurves_pos sX _).mpr fun z hz hz0 => ?_
-  open FourfoldProofs.MmpFoundationCharZeroRationalCartierKleimanProof in
+  open FourfoldProofs.RationalCartierKleiman in
   rw [intersectionNumber_realization_nsmul, LinearMap.smul_apply, nsmul_eq_mul]
   exact mul_pos (by exact_mod_cast hm) (hpos z hz hz0)
 

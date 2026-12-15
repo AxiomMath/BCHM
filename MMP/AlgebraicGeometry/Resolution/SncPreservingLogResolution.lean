@@ -74,7 +74,7 @@ union of these opens, and isomorphy over an open is local on it.
 The strict transforms of the components of `D` on `X₁` enter the tuple as its ideals, the
 boundary of the tuple being empty: the inverse image of the singular locus need not be part of
 the tuple, since it lies over `Z` and is taken care of by the third step. The auxiliary lemmas of
-the proof live in the namespace `Proof_thm_mmp_snc_preserving_log_resolution`.
+the proof live in the namespace `SNCPreservingLogResolution`.
 
 ## References
 
@@ -90,7 +90,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_thm_mmp_snc_preserving_log_resolution
+namespace SNCPreservingLogResolution
 
 /-! ### Varieties and blow-up sequences -/
 
@@ -1156,11 +1156,11 @@ private theorem exists_principalization {k : Type u} [Field k] [CharZero k] {X Y
   rw [← hexc, Scheme.IdealSheafData.support_comap, Closeds.coe_preimage, hI]
   rfl
 
-end Proof_thm_mmp_snc_preserving_log_resolution
+end SNCPreservingLogResolution
 
 namespace MMP.Resolution
 
-open Proof_thm_mmp_snc_preserving_log_resolution
+open SNCPreservingLogResolution
 
 /-- **Log resolution preserving the snc locus.** For a normal variety `X` over a field `k` of
 characteristic zero and a reduced divisor `D = D₁ + ⋯ + D_r` on `X` (given by its prime

@@ -50,7 +50,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_thm_fourfold_projective_dlt_flip_3
+namespace ThreefoldDltFlipExistence
 
 /-! ### Projective morphisms to projective varieties -/
 
@@ -458,7 +458,7 @@ private theorem solution : ∀
       (isFlipOf_of_isFlip hf hsmall hflip
         (isProjectiveMorphism_of_isRelativelyAmple hWp fp hLc hLamp)))⟩
 
-end Proof_thm_fourfold_projective_dlt_flip_3
+end ThreefoldDltFlipExistence
 
 end
 
@@ -483,6 +483,6 @@ public theorem IsContractionOfRay.exists_isFlip
     (hf : IsContractionOfRay sX sW R f) (hsmall : IsSmallMorphism sX sW f) :
     ∃ (X' : Scheme.{0}) (_ : CompactSpace X') (_ : IsLocallyNoetherian X') (_ : IsNormal X')
       (sX' : X' ⟶ Spec (.of ℂ)) (fp : X' ⟶ W), IsFlip sX sW sX' K B f fp :=
-  Proof_thm_fourfold_projective_dlt_flip_3.solution hXB hR hf hsmall
+  ThreefoldDltFlipExistence.solution hXB hR hf hsmall
 
 end MMP.Fourfold

@@ -87,7 +87,7 @@ larger discrepancy over `S⁺` than over `S`.
 * `MMP.Mori.IsFlip.isDiscrepancy_lt_of_isStratumAdjunctionPair`
 -/
 
-namespace MMP.Fold06.LemMmpStratumDiscrepancyStrictTarget
+namespace MMP.StratumDiscrepancyStrict
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Topology MMP.Mori
 
@@ -3396,7 +3396,7 @@ private theorem isDiscrepancy_lt_of_isStratumAdjunctionPair {X X' Y : Scheme.{0}
       MMP.Positivity.coheight_map_of_mem_biregularLocus f (hVf (hV₀ hpG))
     rw [Scheme.Hom.comp_apply, h2, h1]
 
-end MMP.Fold06.LemMmpStratumDiscrepancyStrictTarget
+end MMP.StratumDiscrepancyStrict
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -3442,7 +3442,7 @@ public theorem IsFlip.isDiscrepancy_lt_of_isStratumAdjunctionPair {k : Type} [Fi
     (ha' : IsDiscrepancy (ι' ≫ sX') n' KS' BS'
       (DivisorOver.ofPrimeDivisor k hS'.some.isNormalVariety P) a') :
     a < a' :=
-  MMP.Fold06.LemMmpStratumDiscrepancyStrictTarget.isDiscrepancy_lt_of_isStratumAdjunctionPair hX
+  MMP.StratumDiscrepancyStrict.isDiscrepancy_lt_of_isStratumAdjunctionPair hX
     hX' hB hB' hflip hstrata hstrata' hS hS' hcorr P hP D hv ha ha'
 
 end MMP.Mori

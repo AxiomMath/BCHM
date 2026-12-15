@@ -54,7 +54,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits Opposite
 
-namespace Proof_lem_mmp_indexb_product_punctured_family
+namespace ClosedFibrePuncturedFamily
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1331,6 +1331,6 @@ public theorem _root_.MMP.Fourfold.IsThreefoldPointSetting.exists_isPuncturedInd
       hT₁.isLocalSystem (fun t ↦ mem_tube hl hy t hW₀) u t₀ t hli₀
     rwa [funext fun i ↦ hu i t] at this
 
-end Proof_lem_mmp_indexb_product_punctured_family
+end ClosedFibrePuncturedFamily
 
 end

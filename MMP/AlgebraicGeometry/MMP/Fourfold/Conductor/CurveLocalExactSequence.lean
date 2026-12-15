@@ -108,7 +108,7 @@ section
 open AlgebraicGeometry CategoryTheory TopologicalSpace Opposite MMP Limits
 open MMP MMP.Mori MMP.Analytic MMP.Analytic.ComplexPoints MMP.Fourfold
 
-namespace Proof_lem_mmp_conductor_curve_local_exact_sequence
+namespace GenericCurveExactSequence
 
 section Stalks
 
@@ -6215,7 +6215,7 @@ private theorem solution
       rw [(hk t).2]
       exact LinearMap.range_dualMap_eq_dualAnnihilator_ker _⟩
 
-end Proof_lem_mmp_conductor_curve_local_exact_sequence
+end GenericCurveExactSequence
 
 end
 
@@ -6304,6 +6304,6 @@ public theorem IsCurvePointExceptionalModel.exists_exact_localSystemRestriction
         (∀ t, LinearMap.range (localSystemRestrictionFibre sY hM.isBiregular To t).hom.dualMap =
           (LinearMap.range ((TopCat.Presheaf.stalkFunctor (ModuleCat.{0} ℚ) t).map
             ((TopCat.Sheaf.forget _ _).map φ)).hom).dualAnnihilator) :=
-  Proof_lem_mmp_conductor_curve_local_exact_sequence.solution hM hT hdim
+  GenericCurveExactSequence.solution hM hT hdim
 
 end MMP.Fourfold

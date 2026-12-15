@@ -65,7 +65,7 @@ open CategoryTheory AlgebraicGeometry
 open MMP.Mori hiding IsProjectiveVariety
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.Km2cRelativeKawamataViehwegProof
+namespace MMP.FourfoldProofs.RelativeKawamataViehweg
 
 open Stacks.Ample (IsAmple IsInvertibleModule)
 open Stacks.AmpleLocallyClosed (pullbackModule)
@@ -158,7 +158,7 @@ private theorem isZero_cohomology_exteriorPower_tensor_divisorialSheaf
     ((Stacks.Duality.cohomologyOverFieldIsoDerivedCohomologyOverField k sY _ i).toLinearEquiv
       |>.toEquiv.subsingleton)
 
-end MMP.FourfoldProofs.Km2cRelativeKawamataViehwegProof
+end MMP.FourfoldProofs.RelativeKawamataViehweg
 
 end
 
@@ -170,7 +170,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km2cRelativeKawamataViehwegProof
+open MMP.FourfoldProofs.RelativeKawamataViehweg
 open Stacks.AmpleLocallyClosed (pullbackModule)
 open Stacks.AlgebraicGeometry.HyperplaneTwistSequence (twistModule)
 

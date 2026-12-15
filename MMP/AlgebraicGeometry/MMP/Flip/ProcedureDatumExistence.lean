@@ -45,7 +45,7 @@ points of codimension at most one considered below, and a reduced Cartier diviso
 piece of the datum.
 -/
 
-namespace MMP.FourfoldProofs.Fa18FlippingProcedureDivisorExistsProof
+namespace MMP.FourfoldProofs.FlippingProcedureDatumExists
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
@@ -900,7 +900,7 @@ theorem nonempty_procedureDatum {k : Type} [Field k] [IsAlgClosed k] [CharZero k
     exact Set.disjoint_left.mp hSH' ⟨Q, ⟨hQ0, hQ1⟩, rfl⟩
       (DivisorWithCoeffs.support_subset_supp hP hmem)
 
-end MMP.FourfoldProofs.Fa18FlippingProcedureDivisorExistsProof
+end MMP.FourfoldProofs.FlippingProcedureDatumExists
 
 end
 
@@ -952,7 +952,7 @@ public theorem ProcedureDatum.nonempty {k : Type} [Field k] [IsAlgClosed k] [Cha
     (hX : IsNormalVariety k sX) (hD : IsBoundary D) (hf : IsSmall k sZ sX f)
     (hfp : IsProjectiveMorphism f) (hZ : IsQuasiProjectiveVariety k sZ) :
     Nonempty (ProcedureDatum k sZ D f) :=
-  MMP.FourfoldProofs.Fa18FlippingProcedureDivisorExistsProof.nonempty_procedureDatum hX hD hf hfp hZ
+  MMP.FourfoldProofs.FlippingProcedureDatumExists.nonempty_procedureDatum hX hD hf hfp hZ
 
 end MMP.Flips
 

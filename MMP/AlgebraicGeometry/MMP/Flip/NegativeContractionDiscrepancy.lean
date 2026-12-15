@@ -48,7 +48,7 @@ A divisor over `Y` is given, as in `MMP.Mori.isDiscrepancy_le_of_isRelativelyNef
 being exceptional over `Y` is that `D.E` is exceptional for `D.f ≫ f`. The push-forward `f_*Δ` is
 `MMP.Mori.RationalMap.transformDivisor`, and the boundary and canonical divisor of a flip are the
 transforms `MMP.Mori.flipTransform f f⁺` fixed by `MMP.Mori.IsFlip`. Each result's auxiliary
-lemmas live in a namespace `Proof_<tag>` named after its label, opened only for that
+lemmas live in a namespace of its own, named after the result, opened only for that
 result; the strict negative-contraction result reuses the identity-morphism lemmas of the
 non-strict one. The ground field is algebraically closed of characteristic zero, the standing
 convention of Kollár–Mori.
@@ -95,7 +95,7 @@ public theorem isRelativelyNef_id {k : Type u} [Field k] {Y : Scheme.{u}}
 
 end MMP.Flips
 
-namespace Proof_lem_km3c_negative_contraction_discrepancy_nondecreasing
+namespace NegativeContractionDiscrepancyMonotone
 
 open MMP.Mori
 
@@ -119,11 +119,11 @@ private theorem isRelativelyNef_id {k : Type u} [Field k] {Y : Scheme.{u}}
     {D : QDivisor Y} (hD : D.IsQCartier) : QDivisor.IsRelativelyNef sY (𝟙 Y) D :=
   ⟨hD, fun C hC => (C.not_isContractedBy_id hC).elim⟩
 
-end Proof_lem_km3c_negative_contraction_discrepancy_nondecreasing
+end NegativeContractionDiscrepancyMonotone
 
 namespace MMP.Mori
 
-open Proof_lem_km3c_negative_contraction_discrepancy_nondecreasing
+open NegativeContractionDiscrepancyMonotone
 
 /-- **Negative contractions do not decrease discrepancies** (Kollár–Mori, proof of 3.43). Let
 `(X, Δ)` be a pair with canonical divisor `K_X` of dimension `n` and `f : X ⟶ Y` a proper
@@ -166,7 +166,7 @@ public theorem isDiscrepancy_le_transformDivisor_of_isRelativelyNef {k : Type u}
 
 end MMP.Mori
 
-namespace Proof_lem_km3c_negative_contraction_discrepancy_strict
+namespace NegativeContractionDiscrepancyStrict
 
 open MMP.Mori TopologicalSpace
 
@@ -202,12 +202,12 @@ private theorem isExceptional_of_map_genericPoint_mem {W Y : Scheme.{u}}
     rwa [specializes_iff_mem_closure, ← AlgebraicGeometry.PrimeDivisor.support_eq_closure E]
   exact (hηe.map g.continuous).mem_closed C.isClosed hE
 
-end Proof_lem_km3c_negative_contraction_discrepancy_strict
+end NegativeContractionDiscrepancyStrict
 
 namespace MMP.Mori
 
-open Proof_lem_km3c_negative_contraction_discrepancy_nondecreasing
-open Proof_lem_km3c_negative_contraction_discrepancy_strict
+open NegativeContractionDiscrepancyMonotone
+open NegativeContractionDiscrepancyStrict
 
 /-- **Negative contractions strictly increase discrepancies** (Kollár–Mori, proof of 3.43–3.44).
 In the setting of `MMP.Mori.isDiscrepancy_le_transformDivisor_of_isRelativelyNef`, assume
@@ -264,7 +264,7 @@ end MMP.Mori
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_km3c_flip_discrepancy_nondecreasing
+namespace FlipDiscrepancyMonotone
 
 open MMP.Mori
 
@@ -312,11 +312,11 @@ private theorem transformDivisor_inverseTransformDivisor {k : Type u} [Field k]
     ((MMP.Threefold.Resolution.map_genericPoint_of_inverseTransformPrimeDivisor_eq_some
       hQ').1.symm.trans hEQ)
 
-end Proof_lem_km3c_flip_discrepancy_nondecreasing
+end FlipDiscrepancyMonotone
 
 namespace MMP.Mori
 
-open Proof_lem_km3c_flip_discrepancy_nondecreasing
+open FlipDiscrepancyMonotone
 
 /-- **Flips do not decrease discrepancies** (Kollár–Mori, proof of 3.42). Let `(X, Δ)` be a pair
 with canonical divisor `K` of dimension `n`, `f : X ⟶ Y` a `(K + Δ)`-flipping contraction and

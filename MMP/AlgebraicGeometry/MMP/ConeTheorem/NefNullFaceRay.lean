@@ -50,7 +50,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.FourfoldProofs.FourfoldFa15ProjectiveNefNullConeProof
+namespace MMP.FourfoldProofs.NefNullFaceExtremalRay
 
 open MMP MMP.Flips MMP.Mori MMP.Fourfold
 
@@ -125,7 +125,7 @@ theorem isCone_image {E V : Type*} [AddCommGroup E] [Module ℝ E] [AddCommGroup
   rintro _ ⟨p, hp, rfl⟩ c hc
   exact ⟨c • p, hS.2 p hp c hc, map_smul Φ c p⟩
 
-end MMP.FourfoldProofs.FourfoldFa15ProjectiveNefNullConeProof
+end MMP.FourfoldProofs.NefNullFaceExtremalRay
 
 end
 
@@ -139,7 +139,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Flips
 
-open MMP.Mori MMP.Fourfold MMP.FourfoldProofs.FourfoldFa15ProjectiveNefNullConeProof
+open MMP.Mori MMP.Fourfold MMP.FourfoldProofs.NefNullFaceExtremalRay
 
 /-- **A negative extremal ray in a nef-null face.** Let `X` be a projective variety over an
 algebraically closed field of characteristic zero, `K` a canonical divisor and `Θ` a `ℚ`-divisor

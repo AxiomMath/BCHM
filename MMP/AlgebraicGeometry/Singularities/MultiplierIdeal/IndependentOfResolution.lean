@@ -45,7 +45,7 @@ coefficients of `D` are rational.
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result; the helpers shared by both results (Weil divisors of `ℝ`-divisors
 on Noetherian integral schemes, the pull-back condition along dominant morphisms) live in the
 first namespace. Weil divisors of Cartier divisors come from
@@ -86,7 +86,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace TensorProduct MMP.Intersection
 
-namespace Proof_lem_p09a_log_resolution_divisor_exists
+namespace RDivisorLogResolutionExists
 
 open MMP.Mori (Divisor RDivisor DivisorWithCoeffs)
 
@@ -287,11 +287,11 @@ private theorem isLogResolution_ofDivisor {k : Type u} [Field k] {X X' : Scheme.
     change wA'.coeff P + Eμ.coeff P ≠ 0
     omega
 
-end Proof_lem_p09a_log_resolution_divisor_exists
+end RDivisorLogResolutionExists
 
 namespace MMP.Intersection
 
-open Proof_lem_p09a_log_resolution_divisor_exists
+open RDivisorLogResolutionExists
 
 /-- **Existence of log resolutions** (Hironaka; Lazarsfeld §9.1.B): every `ℝ`-divisor `D` on a
 non-singular variety `X` over a field of characteristic zero has a log resolution
@@ -332,7 +332,7 @@ public theorem exists_isLogResolution {k : Type u} [Field k] [CharZero k] {X : S
 
 end MMP.Intersection
 
-namespace Proof_thm_p09a_multiplier_ideal_independent_of_resolution
+namespace MultiplierIdealIndependentOfResolution
 
 open MMP.Mori (RDivisor)
 
@@ -412,12 +412,12 @@ private theorem isWeilPullback_rPullback [IsLocallyNoetherian X] [IsLocallyNoeth
     ⟨?_, fun i => hg _, fun i => pullbackHom (g ≫ μ) hh (A i), ?_, key⟩, hF⟩
   all_goals unfold CartierDivisorWithCoeffs.IsRepresentation; rw [hrep, rPullback_sum]
 
-end Proof_thm_p09a_multiplier_ideal_independent_of_resolution
+end MultiplierIdealIndependentOfResolution
 
 namespace MMP.Intersection
 
-open Proof_lem_p09a_log_resolution_divisor_exists
-  Proof_thm_p09a_multiplier_ideal_independent_of_resolution
+open RDivisorLogResolutionExists
+  MultiplierIdealIndependentOfResolution
 open MMP.Mori (Divisor RDivisor)
 
 /-- **Independence of the log resolution** (Esnault–Viehweg; Lazarsfeld Thm. 9.2.18 with

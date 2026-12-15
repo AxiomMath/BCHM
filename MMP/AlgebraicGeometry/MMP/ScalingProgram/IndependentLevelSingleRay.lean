@@ -80,7 +80,7 @@ section
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips MMP.Fourfold
 open scoped TensorProduct
 
-namespace Proof_lem_fourfold_independent_level_single_ray
+namespace IndependentScalingSingleRay
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -249,7 +249,7 @@ private theorem IsRIntersectionNumber.hasVal {D : RDivisor X} {m : ℕ} {r : Fin
   obtain ⟨hL, d, hD, hd, rfl⟩ := h
   refine ⟨m, r, L, hL, hD, Finset.sum_congr rfl fun j _ => ?_⟩
   rw [degree_numericalClass_cycle (hL j),
-    ← MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
+    ← MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
 
 /-- A presentation value on the class of a curve is an intersection number. -/
 private theorem HasVal.isRIntersectionNumber {D : RDivisor X} {C : ProperCurve sX} {v : ℝ}
@@ -1568,7 +1568,7 @@ private theorem solution
     hneg₂ _ hC'R hC'0
   nlinarith
 
-end Proof_lem_fourfold_independent_level_single_ray
+end IndependentScalingSingleRay
 
 end
 
@@ -1647,6 +1647,6 @@ public theorem exists_pos_smul_numericalClass_eq_of_linearIndependent
                 ∑ j, r j • Divisor.toRDivisor (L j) ∧
               ∀ u ∈ R', ∑ j, r j * (haveI := (hL j).isInvertibleModule_divisorialSheaf
                 NumericalCurveClasses.degree sX' (L j).divisorialSheaf u) = 0) :=
-                  by revert X sX K B l H h lam hX hXQ hK hH hspan hind hlam; exact Proof_lem_fourfold_independent_level_single_ray.solution
+                  by revert X sX K B l H h lam hX hXQ hK hH hspan hind hlam; exact IndependentScalingSingleRay.solution
 
 end MMP.Fourfold

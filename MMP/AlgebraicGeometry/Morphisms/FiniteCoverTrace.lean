@@ -125,7 +125,7 @@ universe u
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori (fieldTrace functionFieldMapAlgebra)
 
-namespace MMP.Proofs.lem_km2c_trace_regular
+namespace MMP.Proofs.TraceRegular
 
 /-- The rational function of a restricted section is the rational function of the section. -/
 private theorem germToFunctionField_map {X : Scheme.{u}} [IsIntegral X] {U V : X.Opens}
@@ -219,11 +219,11 @@ private theorem exists_germToFunctionField_eq_of_local {X : Scheme.{u}} [IsInteg
   rw [← htx x, ← hg x]
   exact (@germToFunctionField_map X _ _ _ (homOfLE (hVU x)) _ ⟨⟨x.1, hxV x⟩⟩ g).symm
 
-end MMP.Proofs.lem_km2c_trace_regular
+end MMP.Proofs.TraceRegular
 
 namespace MMP.Mori
 
-open MMP.Proofs.lem_km2c_trace_regular in
+open MMP.Proofs.TraceRegular in
 /-- Over a normal integral base, the field trace of an integral dominant morphism `f : Y ⟶ X` of
 integral schemes sends the rational function of a section of `𝒪_Y` over `f⁻¹U` to the rational
 function of a section of `𝒪_X` over `U`. -/
@@ -283,9 +283,9 @@ universe u
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.Proofs.lem_km2c_finite_trace_splitting
+namespace MMP.Proofs.FiniteTraceSplitting
 
-open MMP.Proofs.lem_km2c_trace_regular
+open MMP.Proofs.TraceRegular
 
 private theorem nonempty_preimage {X Y : Scheme.{u}} (f : Y ⟶ X) [IsDominant f]
     (U : X.Opens) [h : Nonempty U] : Nonempty (f ⁻¹ᵁ U) :=
@@ -459,13 +459,13 @@ private theorem exists_comp_eq_id_of_isUnit {X Y : Scheme.{u}} (f : Y ⟶ X)
   ext U : 3
   exact LinearMap.ext (traceSection_app f hdeg U.unop)
 
-end MMP.Proofs.lem_km2c_finite_trace_splitting
+end MMP.Proofs.FiniteTraceSplitting
 
-attribute [local instance] MMP.Proofs.lem_km2c_finite_trace_splitting.nonempty_preimage
+attribute [local instance] MMP.Proofs.FiniteTraceSplitting.nonempty_preimage
 
 namespace MMP.Mori
 
-open MMP.Proofs.lem_km2c_finite_trace_splitting in
+open MMP.Proofs.FiniteTraceSplitting in
 /-- **The trace splits `f^#`.** For a finite surjective morphism `f : Y ⟶ X` of varieties over a
 field of characteristic `0` with `X` normal, the structure map `𝒪_X ⟶ f_* 𝒪_Y` has an
 `𝒪_X`-linear left inverse, namely `d⁻¹ · Tr_{Y/X}` with `d = deg f`. -/
@@ -521,7 +521,7 @@ universe u
 open CategoryTheory Opposite MMP.Mori MMP.Mori.Divisor
 open AlgebraicGeometry hiding IsVariety PrimeDivisor
 
-namespace MMP.Proofs.lem_km3a_sections_push_forward
+namespace MMP.Proofs.SectionsPushForward
 
 section Generic
 
@@ -723,11 +723,11 @@ private theorem exists_inverseTransformPrimeDivisor_eq_some (P : MMP.Mori.PrimeD
 
 end Divisor
 
-end MMP.Proofs.lem_km3a_sections_push_forward
+end MMP.Proofs.SectionsPushForward
 
 namespace MMP.Mori.Divisor
 
-open MMP.Proofs.lem_km3a_sections_push_forward in
+open MMP.Proofs.SectionsPushForward in
 /-- **Sections push forward along a proper birational morphism.** Let `f : Y ⟶ X` be a proper
 birational morphism of normal varieties over `k`, `B_Y` a divisor on `Y` and `B` a divisor on `X`
 such that the coefficient in `B_Y` of the birational transform `f⁻¹_* P` of every prime divisor
@@ -816,9 +816,9 @@ universe u
 open CategoryTheory Opposite MMP.Mori MMP.Mori.Divisor
 open AlgebraicGeometry hiding IsVariety PrimeDivisor
 
-namespace MMP.Proofs.lem_km3a_sections_exceptional_pullback
+namespace MMP.Proofs.SectionsExceptionalPullback
 
-open MMP.Proofs.lem_km3a_sections_push_forward MMP.Proofs.lem_km2c_trace_regular
+open MMP.Proofs.SectionsPushForward MMP.Proofs.TraceRegular
 
 section Generic
 
@@ -1168,11 +1168,11 @@ private theorem exists_addEquiv_of_isPullbackSection {X Y : Scheme.{u}} [IsInteg
             map_add' := fun a b => (hfwd (a + b)).eq_right g ((hfwd a).add g (hfwd b)) },
     fun σ => ⟨hfwd σ, fA σ, hfA σ, rfl⟩⟩
 
-end MMP.Proofs.lem_km3a_sections_exceptional_pullback
+end MMP.Proofs.SectionsExceptionalPullback
 
 namespace MMP.Mori.Divisor
 
-open MMP.Proofs.lem_km3a_sections_exceptional_pullback in
+open MMP.Proofs.SectionsExceptionalPullback in
 /-- **Sections of `f^*D + A`, `A` effective exceptional.** Let `f : Y ⟶ X` be a proper
 birational morphism of normal varieties over `k`, `D` a Cartier divisor on `X` with pull-back
 `D_Y = f^*D`, and `A` an effective Cartier divisor on `Y` all of whose components are
@@ -1254,10 +1254,10 @@ universe u
 open CategoryTheory Opposite MMP.Mori MMP.Mori.Divisor
 open AlgebraicGeometry hiding IsVariety PrimeDivisor
 
-namespace MMP.Proofs.lem_km3a_sections_exceptional_twist
+namespace MMP.Proofs.SectionsExceptionalTwist
 
-open MMP.Proofs.lem_km3a_sections_push_forward MMP.Proofs.lem_km3a_sections_exceptional_pullback
-open MMP.Proofs.lem_km2c_trace_regular
+open MMP.Proofs.SectionsPushForward MMP.Proofs.SectionsExceptionalPullback
+open MMP.Proofs.TraceRegular
 
 section Generic
 
@@ -1285,7 +1285,7 @@ section Assembly
 
 variable [IsDominant g] {M : Divisor X} {N N' : Divisor Y}
 
-private theorem _root_.MMP.Proofs.lem_km3a_sections_exceptional_pullback.IsPullbackSection.smul
+private theorem _root_.MMP.Proofs.SectionsExceptionalPullback.IsPullbackSection.smul
     {U : X.Opens} {σ : M.divisorialSubmodule U}
     {τ : N.divisorialSubmodule (g ⁻¹ᵁ U)} (h : IsPullbackSection g σ τ) (r : Γ(X, U)) :
     IsPullbackSection g (r • σ) (g.app U r • τ) := by
@@ -1295,7 +1295,7 @@ private theorem _root_.MMP.Proofs.lem_km3a_sections_exceptional_pullback.IsPullb
   rw [stalkSpecializes_smul, stalkSpecializes_smul, map_mul, h ZX hZX ZY hZY,
     functionFieldMap_germ]
 
-private theorem _root_.MMP.Proofs.lem_km3a_sections_exceptional_pullback.IsPullbackSection.restrict
+private theorem _root_.MMP.Proofs.SectionsExceptionalPullback.IsPullbackSection.restrict
     {U V : X.Opens} (i : V ⟶ U)
     {σ : M.divisorialSubmodule U} {τ : N.divisorialSubmodule (g ⁻¹ᵁ U)}
     (h : IsPullbackSection g σ τ) :
@@ -1351,12 +1351,12 @@ end Assembly
 
 end Sections
 
-end MMP.Proofs.lem_km3a_sections_exceptional_twist
+end MMP.Proofs.SectionsExceptionalTwist
 
 namespace MMP.Mori.Divisor
 
-open MMP.Proofs.lem_km3a_sections_exceptional_pullback
-  MMP.Proofs.lem_km3a_sections_exceptional_twist in
+open MMP.Proofs.SectionsExceptionalPullback
+  MMP.Proofs.SectionsExceptionalTwist in
 /-- **Push-forward of `𝒪_Y(g^*B + E)`, `E` effective exceptional.** Let `g : Y ⟶ X` be a proper
 birational morphism of normal varieties over `k`, `B` a Cartier divisor on `X` with pull-back
 `B_Y = g^*B`, and `E` an effective Cartier divisor on `Y` all of whose components are
@@ -1461,7 +1461,7 @@ public theorem flipTransform_toQDivisor {X Y Z : Scheme.{u}} (f : X ⟶ Y) (g : 
 
 end MMP.Mori
 
-namespace MMP.Proofs.lem_km3c_small_ample_model_is_flip
+namespace MMP.Proofs.SmallAmpleModelIsFlip
 
 /-- A `ℚ`-divisor is `ℚ`-Cartier as soon as a positive integral multiple of it is. -/
 private theorem isQCartier_of_natCast_smul {X : Scheme.{u}} [IsLocallyNoetherian X] [IsNormal X]
@@ -1477,11 +1477,11 @@ private theorem hasRelativelyAmpleMultiple_of_natCast_smul {X Y : Scheme.{u}} [C
   refine ⟨m * r, Nat.mul_pos hm hr, L, hL, ?_, hamp⟩
   rw [hLe, ← mul_smul]; push_cast; rfl
 
-end MMP.Proofs.lem_km3c_small_ample_model_is_flip
+end MMP.Proofs.SmallAmpleModelIsFlip
 
 namespace MMP.Mori
 
-open MMP.Proofs.lem_km3c_small_ample_model_is_flip in
+open MMP.Proofs.SmallAmpleModelIsFlip in
 /-- A projective birational morphism `g : Z ⟶ Y` over `k` from a normal variety, with exceptional
 set of codimension at least two, on which the birational transform `g⁻¹_* f_* (r K_X + r D)`
 (for an integer `r > 0` with `r D` integral) is `ℚ`-Cartier and `g`-ample, is a `(K + D)`-flip
@@ -1541,7 +1541,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.Proofs.lem_km5b_normal_floor_disjoint_components
+namespace MMP.Proofs.NormalFloorDisjointComponents
 
 /-- The generic point of a prime divisor specializes to every point of its support. -/
 private theorem genericPoint_specializes {X : Scheme.{u}} (E : MMP.Mori.PrimeDivisor X) {x : X}
@@ -1572,11 +1572,11 @@ private theorem eq_of_common_generization_mem_supp {X : Scheme.{u}} {D : MMP.Mor
   exact (MMP.Positivity.PrimeDivisor.eq_of_genericPoint_specializes (hF.trans hE)).symm.trans
     (MMP.Positivity.PrimeDivisor.eq_of_genericPoint_specializes (hF.trans hE'))
 
-end MMP.Proofs.lem_km5b_normal_floor_disjoint_components
+end MMP.Proofs.NormalFloorDisjointComponents
 
 namespace MMP.Mori.DivisorWithCoeffs
 
-open MMP.Proofs.lem_km5b_normal_floor_disjoint_components in
+open MMP.Proofs.NormalFloorDisjointComponents in
 /-- **A normal reduced divisor has pairwise disjoint components** (Kollár–Mori 5.51). If `D` is
 a reduced divisor on a normal variety `X` whose support `D.suppScheme` is a normal scheme, then
 the prime divisors occurring in `D` are pairwise disjoint. -/

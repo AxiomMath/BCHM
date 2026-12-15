@@ -54,7 +54,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori Topology TopologicalSpace
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.FourfoldProofs.Km3cFiberContractionQfactorialOverKProof
+namespace MMP.FourfoldProofs.FiberContractionQFactorial
 
 section Pullback
 
@@ -483,7 +483,7 @@ private theorem exists_isLocalEquation_ord_eq
 
 end Descent
 
-end MMP.FourfoldProofs.Km3cFiberContractionQfactorialOverKProof
+end MMP.FourfoldProofs.FiberContractionQFactorial
 
 end
 
@@ -527,7 +527,7 @@ divisors on `Z` make sense in the statement. An irreducible curve is a `MMP.Mori
 @[expose] public section
 
 open CategoryTheory AlgebraicGeometry Topology
-  MMP.FourfoldProofs.Km3cFiberContractionQfactorialOverKProof
+  MMP.FourfoldProofs.FiberContractionQFactorial
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

@@ -61,7 +61,7 @@ section
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold
 open MMP.Mori hiding IsPair
 
-namespace Proof_lem_fourfold_admissible_lifting_stein_floor
+namespace SteinFloorPreadmissibleLifting
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -6632,6 +6632,6 @@ public theorem _root_.MMP.Fourfold.exists_isPoincareResidue_pow_of_mem_admissibl
           rwa [zero_pow (Nat.pos_iff_ne_zero.mp ha'), zero_smul] at h0⟩
     exact ⟨s₂, hs₂, U, hxU, hU₂, hl₂⟩
 
-end Proof_lem_fourfold_admissible_lifting_stein_floor
+end SteinFloorPreadmissibleLifting
 
 end

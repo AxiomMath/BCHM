@@ -216,7 +216,7 @@ universe u
 
 section
 
-namespace Proof_lem_mmp_relative_snc_ample_gap_vanishing
+namespace RelativeSncAmpleGapVanishing
 
 noncomputable section
 
@@ -1470,7 +1470,7 @@ end Main
 
 end
 
-end Proof_lem_mmp_relative_snc_ample_gap_vanishing
+end RelativeSncAmpleGapVanishing
 
 end
 
@@ -1480,7 +1480,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_relative_snc_ample_gap_vanishing
+open RelativeSncAmpleGapVanishing
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite TopologicalSpace
 open Stacks.Cohomology Stacks.SheafOfModules Stacks.Cohomology.TwistedGradedModule
 open MMP.Mori
@@ -1540,7 +1540,7 @@ section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry RingedSpaceModuleAdjunction TopologicalSpace
   Opposite
 
-namespace Proof_lem_mmp_projective_snc_nef_big_vanishing
+namespace ProjectiveSncNefBigVanishing
 
 open MMP.Mori
 
@@ -2927,7 +2927,7 @@ private theorem isZero_restrict_of_isAffineOpen
   exact (isZero_of_isAffine (U.ι ≫ sY) (V.ι ≫ sZ) hUs (f ∣_ V) hfU hfp hKU hBU hsncU hB1U hLU
     hnefU hbigU i hi).of_iso (((Scheme.Modules.pushforward (f ∣_ V)).rightDerived i).mapIso e)
 
-end Proof_lem_mmp_projective_snc_nef_big_vanishing
+end ProjectiveSncNefBigVanishing
 
 end
 
@@ -2937,7 +2937,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_projective_snc_nef_big_vanishing
+open ProjectiveSncNefBigVanishing
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry RingedSpaceModuleAdjunction TopologicalSpace
 open MMP.Mori
 
@@ -2975,7 +2975,7 @@ section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
 
-namespace Proof_lem_mmp_proper_snc_nef_big_vanishing
+namespace ProperSncNefBigVanishing
 
 open MMP.Mori
 
@@ -3588,7 +3588,7 @@ private theorem isCanonicalDivisor_divisorOfForm_pullback {k : Type} [Field k] [
 
 end Boundary
 
-end Proof_lem_mmp_proper_snc_nef_big_vanishing
+end ProperSncNefBigVanishing
 
 end
 
@@ -3598,7 +3598,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_proper_snc_nef_big_vanishing
+open ProperSncNefBigVanishing
 open MMP.Mori
 
 /-- **Relative Kawamata–Viehweg vanishing, nef and big form, for proper morphisms.** Let `k` be
@@ -3756,7 +3756,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Stacks.Duality Opposite Limits
 
-namespace Proof_lem_mmp_projective_split_unit_rationality
+namespace SplitUnitRationality
 
 /-! ### A retraction onto a nonzero object of a module without idempotents -/
 
@@ -4022,7 +4022,7 @@ private theorem idempotent_pushforward_exteriorPower {k : Type} [Field k] [IsAlg
     (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism rX rY hbir).symm.trans hX
   obtain ⟨K, hK⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isSmoothScheme rY hsm hnY
   obtain ⟨eK⟩ :=
-    Proof_lem_mmp_relative_snc_ample_gap_vanishing.nonempty_divisorialSheaf_iso_exteriorPower hsm hK
+    RelativeSncAmpleGapVanishing.nonempty_divisorialSheaf_iso_exteriorPower hsm hK
   haveI := hbir.isDominant
   exact idempotent_trivial_of_iso ((Scheme.Modules.pushforward f).mapIso eK)
     (idempotent_pushforward_divisorialSheaf f hbir.functionFieldMap_bijective K)
@@ -4282,7 +4282,7 @@ end Standard
 
 open scoped Stacks.SmallDerivedModel
 
-end Proof_lem_mmp_projective_split_unit_rationality
+end SplitUnitRationality
 
 end
 
@@ -4293,7 +4293,7 @@ open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Duality
 
-open Proof_lem_mmp_projective_split_unit_rationality
+open SplitUnitRationality
 open CategoryTheory AlgebraicGeometry Stacks.Duality Opposite Limits
 
 /-- **A split structural unit is an isomorphism.** Let `f : Y ⟶ X` be a projective birational
@@ -4370,7 +4370,7 @@ end
 
 section
 
-namespace Proof_thm_mmp_projective_klt_log_resolution_vanishing
+namespace ProjectiveKltLogResolutionVanishing
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Stacks.Duality MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -4594,7 +4594,7 @@ private theorem isRelativelyNef_neg_of_isPullback {k : Type} [Field k] {X Y : Sc
   have hpn : Divisor.IsPullback f (-Dc) hDB' (-Dc') := by
     have := hpc.zsmul hDc (-1) (by simpa using hDB')
     simpa using this
-  have hq : (-D').IsQCartier := MMP.Fourfold.Oai4C1.isQCartier_neg (hp.isQCartier hD)
+  have hq : (-D').IsQCartier := MMP.Fourfold.TerminalChainComparison.isQCartier_neg (hp.isQCartier hD)
   refine MMP.Fourfold.QDivisor.isRelativelyNef_of_intersectionNumber_nonneg (f ≫ sX) hq
     fun C hC => ?_
   rw [QDivisor.intersectionNumber_eq_of_smul k _ C.ι C.dim_le _ hq (QDivisor.cartierIndex_pos hD)
@@ -4767,7 +4767,7 @@ private theorem isZero_rightDerived_pushforward_divisorialSheaf_roundUp
 
 end KltVanishing
 
-end Proof_thm_mmp_projective_klt_log_resolution_vanishing
+end ProjectiveKltLogResolutionVanishing
 
 end
 
@@ -4778,7 +4778,7 @@ open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Duality
 
-open Proof_thm_mmp_projective_klt_log_resolution_vanishing
+open ProjectiveKltLogResolutionVanishing
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Stacks.Duality MMP.Mori
 
 /-- **Klt pairs have rational singularities along projective log resolutions.** Let `X` be a

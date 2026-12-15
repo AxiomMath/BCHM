@@ -191,7 +191,7 @@ transfers through the crepant pull-backs.
 open CategoryTheory AlgebraicGeometry
 open scoped WithZero
 
-namespace MMP.FourfoldProofs.FourfoldFa15ProjectiveTrivialFlopBundleProof
+namespace MMP.FourfoldProofs.TrivialFlopAdjointPullback
 
 attribute [local instance] AlgebraicGeometry.IsVariety.toIsIntegral
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -749,7 +749,7 @@ private theorem isCanonicalDivisor_transformDivisor {k : Type} [Field k] [CharZe
     rw [MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sT sX hφ]
     exact hK.topologicalKrullDim_eq
   obtain ⟨KT, hKT⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sT hTn hdim
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hTn hXn hφ hKT
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hTn hXn hφ hKT
     (hφT ▸ hK)
 
 /-- The inverse transform of a canonical divisor along a small proper birational morphism over
@@ -775,7 +775,7 @@ private theorem isCanonicalDivisor_inverseTransformDivisor {k : Type} [Field k] 
     exact hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sY
     ⟨hY.toIsVariety, inferInstance⟩ hdim
-  obtain ⟨KY, hKY, hKYe⟩ := MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq
+  obtain ⟨KY, hKY, hKYe⟩ := MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq
     hTn hYn hψ hK (hψT ▸ hK₀)
   rw [← hKYe, inverseTransformDivisor_transformDivisor hψ hψs]
   exact hψT ▸ hKY
@@ -1152,7 +1152,7 @@ private theorem topologicalKrullDim_linearSystemImage_eq_of_isPullback_of_isBase
 
 end LinearSystem
 
-end MMP.FourfoldProofs.FourfoldFa15ProjectiveTrivialFlopBundleProof
+end MMP.FourfoldProofs.TrivialFlopAdjointPullback
 
 end
 
@@ -1200,7 +1200,7 @@ namespace MMP.Flips
 
 open MMP.Mori
 
-open MMP.FourfoldProofs.FourfoldFa15ProjectiveTrivialFlopBundleProof in
+open MMP.FourfoldProofs.TrivialFlopAdjointPullback in
 open Stacks.AlgebraicGeometry.ProjectiveSpaceGeneratingSections (globalSectionsModule) in
 /-- **Adjoints across a projective numerically trivial small modification** (FA 15.4.4, 15.9). Let
 `φ : X ⟶ T` and `ψ : Y ⟶ T` be proper birational morphisms over `k` (algebraically closed,

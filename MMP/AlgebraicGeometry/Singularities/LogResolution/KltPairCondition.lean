@@ -24,7 +24,7 @@ exceptional or a component of `f⁻¹_* D`, have log discrepancies with sum at l
 One starts from a Kollár–Mori log resolution (`MMP.Mori.exists_isLogResolution`) and blows up
 bad components of intersections of pairs of divisors; termination uses integer weights bounding
 the log discrepancies from below and the Dershowitz–Manna order on multisets. The auxiliary
-lemmas live in the namespace `Proof_lem_fa4_resolution_blowups_achieve_pair_condition`.
+lemmas live in the namespace `PairConditionLogResolution`.
 
 ## References
 
@@ -37,7 +37,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace Proof_lem_fa4_resolution_blowups_achieve_pair_condition
+namespace PairConditionLogResolution
 
 open MMP MMP.Flips TopologicalSpace
 open MMP.Mori hiding IsLogResolution exceptionalSet
@@ -1281,13 +1281,13 @@ private theorem isLogResolution_and_pairCondition_of_forall_not_isBad
 
 end Main
 
-end Proof_lem_fa4_resolution_blowups_achieve_pair_condition
+end PairConditionLogResolution
 
 namespace MMP.Flips
 
 open MMP.Mori
 
-open Proof_lem_fa4_resolution_blowups_achieve_pair_condition
+open PairConditionLogResolution
 
 /-- **Log resolutions with the pair condition (FA 4.12.2).** Let `(X, D)` be a Kawamata log
 terminal log variety over a field `k` of characteristic zero, with canonical divisor `K` of

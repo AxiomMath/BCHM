@@ -37,7 +37,7 @@ integers `m ≥ m₀` for an integer `m₀` are, after replacing `m₀` by `max 
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3aBpfSomeSectionsProof
+namespace MMP.FourfoldProofs.BasepointFreeSectionsExist
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -143,7 +143,7 @@ private theorem isNef_of_isPullback {V W : Scheme.{0}} {sV : V ⟶ Spec (.of k)}
 
 end Nef
 
-end MMP.FourfoldProofs.Km3aBpfSomeSectionsProof
+end MMP.FourfoldProofs.BasepointFreeSectionsExist
 
 end
 
@@ -157,7 +157,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3aBpfSomeSectionsProof in
+open MMP.FourfoldProofs.BasepointFreeSectionsExist in
 /-- **Every high multiple of a basepoint-free datum has sections** (Kollár–Mori 3.2, Step 1).
 Let `(X, Δ, D, a)` be a basepoint-free datum over an algebraically closed field `k` of
 characteristic zero. Then there is `m₀` such that `H⁰(X, 𝒪_X(mD)) ≠ 0` for every `m ≥ m₀`. -/

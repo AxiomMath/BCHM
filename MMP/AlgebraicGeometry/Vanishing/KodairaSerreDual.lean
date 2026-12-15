@@ -53,7 +53,7 @@ vanishing.
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.Km2cKodairaVanishingDualProof
+namespace MMP.FourfoldProofs.KodairaVanishingSerreDual
 
 variable {k : Type} [Field k] {X : Scheme.{0}} {f : X ⟶ Spec (.of k)}
 
@@ -79,7 +79,7 @@ private theorem subsingleton_derivedCohomologyOverField_congr {M N : X.Modules} 
   ((derivedGlobalSectionsOver f ⋙ DerivedCategory.homologyFunctor (ModuleCat k) i).mapIso
     ((DerivedCategory.singleFunctor X.Modules 0).mapIso e)).toLinearEquiv.toEquiv.subsingleton_congr
 
-end MMP.FourfoldProofs.Km2cKodairaVanishingDualProof
+end MMP.FourfoldProofs.KodairaVanishingSerreDual
 
 end
 
@@ -90,7 +90,7 @@ open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km2cKodairaVanishingDualProof in
+open MMP.FourfoldProofs.KodairaVanishingSerreDual in
 /-- **Kodaira vanishing, Serre-dual form** (Kollár--Mori, Theorem 2.47, as used in the proof of
 Proposition 2.57). Let `X` be a smooth projective variety over an algebraically closed field `k`
 of characteristic zero, `K` a canonical divisor of `X`, and `B` a divisor on `X` such that

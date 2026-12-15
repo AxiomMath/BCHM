@@ -33,7 +33,7 @@ are read in `ℝ`, in the form of `MMP.Mori.IsStableStripBaseLocus`.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bStripBaseLocusMonotoneProof
+namespace MMP.FourfoldProofs.StripBaseLocusMonotone
 
 section
 
@@ -138,9 +138,9 @@ private theorem exists_sector_decomposition {a p q : ℤ} {r ε : ℝ} (hr0 : 0 
     have hx := mul_le_mul_of_nonneg_left hxP hδ0.le
     linarith
 
-end MMP.FourfoldProofs.Km3bStripBaseLocusMonotoneProof
+end MMP.FourfoldProofs.StripBaseLocusMonotone
 
-open MMP.FourfoldProofs.Km3bStripBaseLocusMonotoneProof
+open MMP.FourfoldProofs.StripBaseLocusMonotone
 
 namespace MMP.Mori
 

@@ -187,7 +187,7 @@ private theorem isNumericallyTrivialOver_of_isWeilNumericallyEquivalentOver_pull
     have := isRIntersectionNumber_of_presentation (sX := sY) G r L' hL'c hGeq C
     have h0' : (∑ j, r j * (((L' j).degreeOn ℂ sY C.ι C.dim_le (hL'c j) : ℤ) : ℝ)) = 0 := by
       refine Finset.sum_eq_zero fun j _ => ?_
-      rw [MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_zero f hf (hL j) (hpull j) C hC]
+      rw [MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_zero f hf (hL j) (hpull j) C hC]
       simp
     rwa [h0'] at this
   have h12 := (IsRIntersectionNumber.eq_and_linear ℂ sY C).2 _ _ _ _ _ _ _ _ 1 (-1) h1 hxG

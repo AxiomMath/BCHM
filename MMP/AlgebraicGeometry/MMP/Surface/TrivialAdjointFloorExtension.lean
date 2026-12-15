@@ -141,7 +141,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 open scoped WithZero
 
-namespace Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension
+namespace TrivialAdjointFloorSectionExtension
 
 section EndpointPrelims
 
@@ -435,7 +435,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 section RIntersection
 
@@ -6324,7 +6324,7 @@ private theorem solution : ∀ {S : Scheme.{0}} [IsIntegral S] [CompactSpace S]
   obtain ⟨_, _, _⟩ := (hC P).1.exists_primeDivisor
   exact isPoincareResidue_smul (hρ P).1 c₀
 
-end Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension
+end TrivialAdjointFloorSectionExtension
 
 end
 
@@ -6359,7 +6359,7 @@ public theorem exists_isPoincareResidue_of_mem_admissibleSections
       ∀ (R : ResidueRestriction (fun P => j P ≫ sS) BC 1 m), ∀ t ∈ admissibleSections R,
         ∃ s ∈ logPluricanonicalSections sS 2 m B, ∀ P,
           IsPoincareResidue sS (j P) 1 m s (t P : RationalPluriForms (j P ≫ sS) 1 m) :=
-            by revert S sS hS hdim hQ B hB hdlt K hK hK0 C j BC hC; first | exact Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension.solution | exact Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension.solution _ | exact Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension.solution _ _ | exact Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension.solution _ _ _ | exact Proof_lem_mmp_surface_trivial_adjoint_admissible_floor_extension.solution _ _ _ _
+            by revert S sS hS hdim hQ B hB hdlt K hK hK0 C j BC hC; first | exact TrivialAdjointFloorSectionExtension.solution | exact TrivialAdjointFloorSectionExtension.solution _ | exact TrivialAdjointFloorSectionExtension.solution _ _ | exact TrivialAdjointFloorSectionExtension.solution _ _ _ | exact TrivialAdjointFloorSectionExtension.solution _ _ _ _
 
 end MMP.Fourfold
 

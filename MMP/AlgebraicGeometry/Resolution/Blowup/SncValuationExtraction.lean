@@ -89,7 +89,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace Proof_lem_mmp_snc_valuation_extraction
+namespace SncBlowupValuationExtraction
 
 open MMP.Mori MMP.Flips MMP.Resolution TopologicalSpace
 
@@ -282,12 +282,12 @@ private theorem toBase_props {k : Type u} [Field k] {X : Scheme.{u}} [IsIntegral
         exact MMP.Resolution.isSmoothScheme_of_smooth _)
       inferInstance (by rwa [Category.assoc]) hBS
 
-end Proof_lem_mmp_snc_valuation_extraction
+end SncBlowupValuationExtraction
 
 namespace MMP.Resolution
 
 open MMP.Mori MMP.Flips TopologicalSpace
-open Proof_lem_mmp_snc_valuation_extraction
+open SncBlowupValuationExtraction
 
 /-- **Extraction of a divisorial valuation by smooth blow-ups with snc centres.** Let `V` be a
 smooth variety over a field `k` of characteristic zero, `D ⊆ V` a divisor with simple normal
@@ -391,7 +391,7 @@ section ConductorBlowup
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_mmp_conductor_smooth_target_blowup
+namespace ConductorSmoothTargetBlowup
 
 open MMP.Resolution Limits Stacks.AlgebraicGeometry.ProjPolyChart Stacks.ProjectiveSpaceChartRatio
 
@@ -1401,11 +1401,11 @@ private theorem exists_closedBlowupSequence_isSmooth_comp_eq_toBase {k : Type u}
   refine ⟨B, blowUpLift I B.toBase hcart ≫ e.inv, (h1 _ ht).1, hBb, ?_⟩
   rw [Category.assoc, ← he, Iso.inv_hom_id_assoc, blowUpLift_comp]
 
-end Proof_lem_mmp_conductor_smooth_target_blowup
+end ConductorSmoothTargetBlowup
 
 namespace MMP.Resolution
 
-open Proof_lem_mmp_conductor_smooth_target_blowup
+open ConductorSmoothTargetBlowup
 
 /-- **A projective birational morphism onto a smooth variety is an ideal blow-up.** Let `Y` be a
 smooth quasi-projective variety over a field `k` of characteristic zero and `r : Z ⟶ Y` a

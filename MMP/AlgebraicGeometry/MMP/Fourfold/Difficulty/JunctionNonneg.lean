@@ -56,7 +56,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Mori MMP.Fourfold MMP.Fourfold.StabilizedTail
 
-namespace Proof_prop_mmp_indexb_junction_nonnegative
+namespace JunctionDifficultyNonneg
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -950,7 +950,7 @@ private theorem solution : ∀ {T : StabilizedTail} (Q : PreparedChain T) {i : �
   · rw [finsum_of_infinite_support hβfin]
     positivity
 
-end Proof_prop_mmp_indexb_junction_nonnegative
+end JunctionDifficultyNonneg
 
 end
 
@@ -970,7 +970,7 @@ nonnegative. -/
 @[mmp "prop_mmp_indexb_junction_nonnegative"]
 public theorem difficulty_nonneg_of_junction (Q : PreparedChain T) {i : ℕ} (hi : Q.start ≤ i)
     {D : ℤ} (hD : Q.IsDifficulty ⟨⟨i, none⟩, hi⟩ D) : 0 ≤ D :=
-      by revert Q i hi D hD; first | exact Proof_prop_mmp_indexb_junction_nonnegative.solution | exact Proof_prop_mmp_indexb_junction_nonnegative.solution _ | exact Proof_prop_mmp_indexb_junction_nonnegative.solution _ _ | exact Proof_prop_mmp_indexb_junction_nonnegative.solution _ _ _ | exact Proof_prop_mmp_indexb_junction_nonnegative.solution _ _ _ _
+      by revert Q i hi D hD; first | exact JunctionDifficultyNonneg.solution | exact JunctionDifficultyNonneg.solution _ | exact JunctionDifficultyNonneg.solution _ _ | exact JunctionDifficultyNonneg.solution _ _ _ | exact JunctionDifficultyNonneg.solution _ _ _ _
 
 end PreparedChain
 

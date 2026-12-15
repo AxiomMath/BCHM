@@ -71,7 +71,7 @@ open AlgebraicGeometry hiding PrimeDivisor
 
 universe u
 
-namespace MMP.Proof_lem_km5b_dlt_perturbation_no_common_component
+namespace MMP.DltPerturbationNoCommonComponent
 
 open TopologicalSpace MMP.Mori
 
@@ -1584,11 +1584,11 @@ private theorem exists_forall_isDltPair_of_isSNC {k : Type u} [Field k] [IsAlgCl
 
 end Helpers
 
-end MMP.Proof_lem_km5b_dlt_perturbation_no_common_component
+end MMP.DltPerturbationNoCommonComponent
 
 namespace MMP.Mori
 
-open MMP.Proof_lem_km5b_dlt_perturbation_no_common_component
+open MMP.DltPerturbationNoCommonComponent
 
 /-- **Perturbing a dlt pair by an ample divisor with no common component** (Kollár–Mori, proof
 of 2.43, as used in 5.52). Let `(X, Δ)` be a dlt pair of dimension `n ≥ 2`, with canonical

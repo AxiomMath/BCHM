@@ -66,7 +66,7 @@ section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace MMP
 open Ideal MvPolynomial
 
-namespace MMP.Proofs.lem_mmp_threefold_surface_blowup_genus_drop
+namespace MMP.Proofs.BlowupGenusDrop
 
 /-- The underlying closed set `C' = closure (π⁻¹(C ∖ {y}))` of the strict transform of `C` under
 the blow-up `π` of the closed point `y`. -/
@@ -2470,11 +2470,11 @@ private theorem eulerCharacteristic_strictTransform
     (mono_pushforwardAlgebra_strictTransformToCurve C hC hy) hU _
     (finrank_cokernel_strictTransformToCurve hY hYs hYd C hC hy hyC hm)
 
-end MMP.Proofs.lem_mmp_threefold_surface_blowup_genus_drop
+end MMP.Proofs.BlowupGenusDrop
 
 namespace MMP.Threefold.Resolution
 
-open MMP.Proofs.lem_mmp_threefold_surface_blowup_genus_drop in
+open MMP.Proofs.BlowupGenusDrop in
 /-- **Genus drop under a surface point blow-up.** Let `Y` be a smooth surface over an
 algebraically closed field `k`, `C ⊆ Y` a reduced curve (a closed subset all of whose
 irreducible components are one-dimensional, with its reduced induced structure) proper over `k`,
@@ -2527,7 +2527,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MonoidalCategory
 
 variable {k : Type w} [Field k] {Y : Scheme.{w}} {sY : Y ⟶ Spec (.of k)}
 
-namespace MMP.Proofs.thm_mmp_threefold_surface_adjunction_by_blowups
+namespace MMP.Proofs.SurfaceAdjunctionByBlowups
 
 /-- On a locally Noetherian normal scheme, the order of vanishing along a prime divisor `Q` of a
 nonzero element `t` of `𝒪_{X,Q}` is `length(𝒪_{X,Q}/(t))`. -/
@@ -3780,11 +3780,11 @@ private theorem idealOrder_mul_of_isDiscreteValuationRing {R : Type*} [CommRing 
   by_cases ha : a = 0
   · subst ha
     simp [Ideal.span_singleton_eq_bot.2 rfl,
-      MMP.Proofs.lem_mmp_threefold_surface_blowup_genus_drop.idealOrder_bot]
+      MMP.Proofs.BlowupGenusDrop.idealOrder_bot]
   by_cases hb : b = 0
   · subst hb
     simp [Ideal.span_singleton_eq_bot.2 rfl,
-      MMP.Proofs.lem_mmp_threefold_surface_blowup_genus_drop.idealOrder_bot]
+      MMP.Proofs.BlowupGenusDrop.idealOrder_bot]
   obtain ⟨n, u, rfl⟩ := IsDiscreteValuationRing.eq_unit_mul_pow_irreducible ha hϖ
   obtain ⟨l, v, rfl⟩ := IsDiscreteValuationRing.eq_unit_mul_pow_irreducible hb hϖ
   rw [show (u : R) * ϖ ^ n * ((v : R) * ϖ ^ l) = ((u * v : Rˣ) : R) * ϖ ^ (n + l) by
@@ -4183,13 +4183,13 @@ private theorem adjunction_of_blowUps
         ring
   exact key _ hY hYs hYd hK C hC hCp rfl
 
-end MMP.Proofs.thm_mmp_threefold_surface_adjunction_by_blowups
+end MMP.Proofs.SurfaceAdjunctionByBlowups
 
 namespace MMP.Threefold
 
 variable {k : Type u} [Field k] {Y : Scheme.{u}} {sY : Y ⟶ Spec (.of k)}
 
-open MMP.Proofs.thm_mmp_threefold_surface_adjunction_by_blowups in
+open MMP.Proofs.SurfaceAdjunctionByBlowups in
 /-- **Adjunction for a reduced curve on a smooth surface.** Let `Y` be a smooth surface over an
 algebraically closed field `k`, `K` a canonical divisor of `Y` and `C = ∑ Cᵢ` a reduced divisor
 whose support is proper over `k`. Then the intersection number `((K + C) · C)` is defined and
@@ -4217,7 +4217,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
-namespace MMP.Proofs.lem_fa3_system_star
+namespace MMP.Proofs.LogDiscrepancySystem
 
 /-- The reduced subscheme on the support of the divisor `E` of a prime divisor is `E`. -/
 private theorem suppIdeal_single_one {Y : Scheme.{u}} [IsLocallyNoetherian Y] [IsNormal Y]
@@ -4298,11 +4298,11 @@ private theorem isIntersectionNumber_logCanonical {k : Type u} [Field k]
     simp only [neg_mul, Finset.sum_neg_distrib]
     ring
 
-end MMP.Proofs.lem_fa3_system_star
+end MMP.Proofs.LogDiscrepancySystem
 
 namespace MMP.Flips
 
-open MMP.Proofs.lem_fa3_system_star in
+open MMP.Proofs.LogDiscrepancySystem in
 /-- **The system `(*)`** (FA 3.0.2). Let `g` be a resolution of the surface germ with boundary
 `(X, P; B)` with exceptional curves `E_1, …, E_n`, let `m k j = (E_k · E_j)` and let `c j` be the
 number `c_j` (`MMP.Flips.IsGermC`). Then `a ∈ ℚ^n` is the log discrepancy vector of `(X, P; B)`
@@ -4344,7 +4344,7 @@ variable {k : Type u} [Field k] [IsAlgClosed k] {X Y : Scheme.{u}}
   [QuasiCompact (g ≫ sX)] [IsLocallyNoetherian Y] [IsNormal Y] {n : ℕ}
   {E : Fin n → MMP.Mori.PrimeDivisor Y} {Γ : WeightedGraph (Fin n)}
 
-namespace MMP.Proofs.lem_fa3_dual_graph_log_discrepancies_agree
+namespace MMP.Proofs.DualGraphLogDiscrepancies
 
 /-- The entries of `M(Γ)` are the intersection numbers `(E_i · E_j)`: the diagonal by the
 `weight` field, the off-diagonal entries by the `edgeWeight` field. -/
@@ -4366,11 +4366,11 @@ private theorem isGermC_c (hΓ : IsWeightedDualGraph sX P B g E Γ) (j : Fin n) 
         rw [Γ.edgeWeight_symm]; exact hΓ.edgeWeight l j (Finset.ne_of_mem_erase hl),
     by rw [WeightedGraph.c]; push_cast; ring⟩
 
-end MMP.Proofs.lem_fa3_dual_graph_log_discrepancies_agree
+end MMP.Proofs.DualGraphLogDiscrepancies
 
 namespace MMP.Flips
 
-open MMP.Proofs.lem_fa3_dual_graph_log_discrepancies_agree in
+open MMP.Proofs.DualGraphLogDiscrepancies in
 /-- **The log discrepancy vector of a resolution is that of its dual graph** (FA 3.0.2, 3.1.1).
 If `Γ` is the weighted dual graph `Γ(g)` of a resolution `g` of the surface germ with boundary
 `(X, P; B)` with exceptional curves `E_1, …, E_n`, then `a ∈ ℚ^n` is the log discrepancy vector

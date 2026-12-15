@@ -64,7 +64,7 @@ open ClosedBlowupSequence
 
 variable {k : Type u} [Field k]
 
-namespace Proof_lem_kr3d_etale_equivalent_sequences_centers_agree
+namespace EtaleEquivalentSequencesCentersAgree
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -389,11 +389,11 @@ private theorem support_comap_subset_markedTransform [CharZero k] {X : Scheme.{u
   simp only [show m - (m - 1) = 1 by omega] at hord
   exact support_subset_of_orderAlongGE_one _ hsm _ hZsm _ hord
 
-end Proof_lem_kr3d_etale_equivalent_sequences_centers_agree
+end EtaleEquivalentSequencesCentersAgree
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_etale_equivalent_sequences_centers_agree in
+open EtaleEquivalentSequencesCentersAgree in
 /-- **Étale equivalent sequences: the centres agree** (Kollár, proof of Thm. 3.97). Let `X` be
 separated, smooth, equidimensional and of finite type over a field `k` of characteristic `0`,
 every irreducible component of positive dimension; `I` nonzero at the generic points with
@@ -518,7 +518,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
-namespace Proof_lem_kr3d_hypersurface_in_derived_sequence
+namespace HypersurfaceInDerivedSequence
 
 open MMP.Resolution.ClosedBlowupSequence
 
@@ -601,11 +601,11 @@ private theorem ker_pullbackHom_le {k : Type u} [Field k] [CharZero k] :
       rw [hbt, ker_canonicalLift_eq, hlift.2.1]
       exact Scheme.IdealSheafData.comap_mono _ hle
 
-end Proof_lem_kr3d_hypersurface_in_derived_sequence
+end HypersurfaceInDerivedSequence
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_hypersurface_in_derived_sequence in
+open HypersurfaceInDerivedSequence in
 /-- **The centres stay on `H`** (Kollár Thm. 3.80, proof of (1)). Let `X` be smooth,
 equidimensional and of finite type over a field `k` of characteristic `0`, with every
 irreducible component of positive dimension, let `a = (I, m)` be a marked ideal with `m ≥ 1` and
@@ -653,7 +653,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
-namespace Proof_lem_kr3d_maximal_contact_from_ideal_inclusion
+namespace MaximalContactFromIdealInclusion
 
 open MMP.Resolution.ClosedBlowupSequence
 
@@ -704,9 +704,9 @@ private theorem birationalTransform_eq_controlledTransform {k : Type u} [Field k
   have h2 := controlledTransform_mul_eq sX hX Z hZ hcodim I hI
   rw [hdiv] at h2
   have := le_antisymm
-    (Proof_lem_kr3d_hypersurface_in_derived_sequence.le_of_mul_le_mul_of_isEffectiveCartierDivisor
+    (HypersurfaceInDerivedSequence.le_of_mul_le_mul_of_isEffectiveCartierDivisor
       hDc (h1.trans h2.symm).le)
-    (Proof_lem_kr3d_hypersurface_in_derived_sequence.le_of_mul_le_mul_of_isEffectiveCartierDivisor
+    (HypersurfaceInDerivedSequence.le_of_mul_le_mul_of_isEffectiveCartierDivisor
       hDc (h1.trans h2.symm).ge)
   change MarkedIdeal.mk _ m = MarkedIdeal.mk _ m
   rw [← this]
@@ -859,11 +859,11 @@ private theorem isNonzeroAtGenericPoints_of_isOrderMPlainSeq {k : Type u} [Field
   | nil => exact hB.2
   | cons => exact hB.2.1
 
-end Proof_lem_kr3d_maximal_contact_from_ideal_inclusion
+end MaximalContactFromIdealInclusion
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3d_maximal_contact_from_ideal_inclusion in
+open MaximalContactFromIdealInclusion in
 /-- **Kollár, Thm. 3.80(1)**, ideal form. Let `X` be smooth, equidimensional and of finite type
 over a field `k` of characteristic `0`, with every irreducible component of positive dimension,
 and let `I` be an ideal sheaf nonzero at the generic point of every irreducible component with
@@ -886,7 +886,7 @@ public theorem isHypersurfaceOfMaximalContact_of_le_maximalContactIdeal {k : Typ
   have hHI₀ : H.comap X₀.ι ≤ higherDerivativeIdeal (X₀.ι ≫ sX) (I.comap X₀.ι) (m - 1) :=
     (Scheme.IdealSheafData.comap_mono X₀.ι (hmn ▸ hHI)).trans
       (comap_higherDerivativeIdeal_le sX X₀ I (m - 1))
-  have hE := Proof_lem_kr3d_etale_equivalent_sequences_centers_agree.equidimensional_of_etale
+  have hE := EtaleEquivalentSequencesCentersAgree.equidimensional_of_etale
     sX hX hdim X₀.ι
   refine centersContainedIn_of_forall_ker_le B _ fun B' Z C hsplit => ?_
   exact ClosedBlowupSequence.IsOrderGePlainSeq.ker_restrictHom_le_of_le_higherDerivativeIdeal
@@ -934,7 +934,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry IsLocalRing MMP.Resolution
 
-namespace Proof_lem_kr3d_formal_uniqueness_of_maximal_contact
+namespace FormalUniquenessOfMaximalContact
 
 /-- A `k`-algebra isomorphism `R ≃ S` carries the derivative ideal of `J.comap e` into the
 pull-back of the derivative ideal of `J`. -/
@@ -1042,11 +1042,11 @@ private lemma map_eq_of_image_comap_eq {A B E Φ : Type*} [CommRing A] [CommRing
     rw [← h]
     exact Ideal.mem_map_of_mem _ hf₀
 
-end Proof_lem_kr3d_formal_uniqueness_of_maximal_contact
+end FormalUniquenessOfMaximalContact
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3d_formal_uniqueness_of_maximal_contact in
+open FormalUniquenessOfMaximalContact in
 /-- **Formal uniqueness of maximal contact** (Kollár 3.95, formal part). Let `X` be smooth,
 equidimensional and of finite type over a field `k` of characteristic `0`, with every
 irreducible component of positive dimension. Let `I` be a maximal contact invariant ideal sheaf,
@@ -1282,7 +1282,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 
-namespace Proof_lem_kr3d_log_decomposition_right_in_left
+namespace LogDecompositionRightInLeft
 
 open MMP.Resolution.ClosedBlowupSequence
 
@@ -1312,11 +1312,11 @@ private theorem higherLogDerivativeIdeal_le_higherDerivativeIdeal (S : X.IdealSh
 
 end
 
-end Proof_lem_kr3d_log_decomposition_right_in_left
+end LogDecompositionRightInLeft
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_log_decomposition_right_in_left in
+open LogDecompositionRightInLeft in
 /-- **Logarithmic derivatives of derived transforms** (Kollár Thm. 3.88, "right ⊆ left"). Let `X`
 be smooth, equidimensional and of finite type over a field `k` of characteristic `0`, with every
 irreducible component of positive dimension, let `a = (I, m)` be a marked ideal with `I` nonzero
@@ -1378,7 +1378,7 @@ open CategoryTheory AlgebraicGeometry MMP.Resolution MMP.Resolution.ClosedBlowup
 
 variable {k : Type u} [Field k]
 
-namespace Proof_lem_kr3d_restriction_commutes_with_transform_sequence
+namespace RestrictionCommutesWithTransformSequence
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1592,11 +1592,11 @@ private theorem isOrderGePlainSeq_pullback [CharZero k] :
     rw [h362, ← Category.assoc, ← canonicalLift_comp_blowUpToBase, Category.assoc]
     exact ih
 
-end Proof_lem_kr3d_restriction_commutes_with_transform_sequence
+end RestrictionCommutesWithTransformSequence
 
 namespace MMP.Resolution.ClosedBlowupSequence
 
-open Proof_lem_kr3d_restriction_commutes_with_transform_sequence in
+open RestrictionCommutesWithTransformSequence in
 /-- **Restriction commutes with transforms along a sequence** (iterated Kollár 3.62). Let `X` be
 smooth, equidimensional of positive dimension and of finite type over a field `k` of
 characteristic `0`, `S ⊆ X` a smooth hypersurface, `(J, a)` a marked ideal with `a ≥ 1`, `J`
@@ -1645,7 +1645,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution IsLocalRing
 
-namespace Proof_lem_kr3e_order_of_maximal_coefficient_ideal
+namespace OrderOfMaximalCoefficientIdeal
 
 /-- `MC(I)^s ≤ W_s(I)`: the summand of `W_s(I)` at the vector `c` with `c_{m-1} = s` and all
 other entries `0` is `MC(I)^s`. -/
@@ -1705,11 +1705,11 @@ private theorem le_multAt_maximalCoefficientIdeal {k : Type u} [Field k] [CharZe
         rw [Finset.prod_pow_eq_pow_sum, coefficientWeight]
     _ ≤ maximalIdeal (X.presheaf.stalk x) ^ s := Ideal.pow_le_pow_right (by exact_mod_cast hc)
 
-end Proof_lem_kr3e_order_of_maximal_coefficient_ideal
+end OrderOfMaximalCoefficientIdeal
 
 namespace MMP.Resolution
 
-open Proof_lem_kr3e_order_of_maximal_coefficient_ideal in
+open OrderOfMaximalCoefficientIdeal in
 /-- On a smooth, equidimensional scheme of finite type over a field of characteristic zero all of
 whose irreducible components have positive dimension, let `I` be an ideal sheaf nonzero at the
 generic point of every irreducible component with maximal order a natural number `m ≥ 1`, and
@@ -1753,7 +1753,7 @@ universe u
 
 open AlgebraicGeometry CategoryTheory MMP.Resolution MMP.Resolution.Kollar
 
-namespace Proof_lem_kr3e_derivative_of_maximal_coefficient_ideal
+namespace DerivativeOfMaximalCoefficientIdeal
 
 section Ring
 
@@ -2042,11 +2042,11 @@ private theorem higherDerivativeIdeal_maxOrder_eq_top {k : Type u} [Field k] [Ch
   rw [multAt_higherDerivativeIdeal sX (pos_of_equidimensional hequi hdim)]
   exact (tsub_eq_zero_of_le (multAt_le_toNat_maxOrder hne x)).le
 
-end Proof_lem_kr3e_derivative_of_maximal_coefficient_ideal
+end DerivativeOfMaximalCoefficientIdeal
 
 namespace MMP.Resolution.Kollar
 
-open Proof_lem_kr3e_derivative_of_maximal_coefficient_ideal in
+open DerivativeOfMaximalCoefficientIdeal in
 /-- **Kollár, Prop. 3.99(3)**. Let `X` be a smooth equidimensional scheme of positive dimension
 over a field `k` of characteristic zero and `I` an ideal sheaf with `m = maxord I ≥ 1`. Then
 for every `s ≥ 0`, `D(W_{s+1}(I)) = W_s(I)`. -/
@@ -2093,7 +2093,7 @@ open AlgebraicGeometry CategoryTheory MMP.Resolution.Kollar MMP.Resolution
 
 variable {k : Type u} [Field k] {X : Scheme.{u}} (sX : X ⟶ Spec (.of k))
 
-namespace Proof_lem_kr3e_maximal_coefficient_ideal_d_balanced
+namespace MaximalCoefficientIdealDBalanced
 
 private theorem maximalCoefficientIdeal_zero (I : X.IdealSheafData) :
     maximalCoefficientIdeal sX I 0 = ⊤ := by
@@ -2150,11 +2150,11 @@ private theorem maxOrder_maximalCoefficientIdeal_le
     Scheme.IdealSheafData.support_top] at h'
   exact h'
 
-end Proof_lem_kr3e_maximal_coefficient_ideal_d_balanced
+end MaximalCoefficientIdealDBalanced
 
 namespace MMP.Resolution.Kollar
 
-open Proof_lem_kr3e_maximal_coefficient_ideal_d_balanced in
+open MaximalCoefficientIdealDBalanced in
 /-- **Kollár, Prop. 3.99(8)**. On a smooth equidimensional scheme of positive dimension over a
 field of characteristic zero, for an ideal sheaf `I` with `m = maxord I ≥ 1`, `L = lcm(2, …, m)`
 and `r ≥ max(1, m - 1)`, the maximal coefficient ideal `W_{rL}(I)` is D-balanced. -/

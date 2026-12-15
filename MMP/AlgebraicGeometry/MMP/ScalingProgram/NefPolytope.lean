@@ -414,7 +414,7 @@ private theorem exists_presentation (M : ι → QDivisor X) (hM : ∀ j, (M j).I
     fun i => hL' _, heq, fun C => ?_⟩
   choose d hd using fun i => exists_isCartierIntersectionNumber C (L' (e.symm i)) (hL' _)
   refine ⟨fun i => hL' _, d, heq, hd, ?_⟩
-  simp only [fun i => MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber
+  simp only [fun i => MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber
     (hd i)]
   rw [e.symm.sum_comp (fun j => t j / m j * ((L' j).degreeOn k sX C.ι C.dim_le (hL' j) : ℝ))]
   refine Finset.sum_congr rfl fun j _ => ?_

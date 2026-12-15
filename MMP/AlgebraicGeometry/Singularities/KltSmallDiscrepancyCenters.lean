@@ -30,7 +30,7 @@ descends to `X`.
 
 ## Main results
 
-* `MMP.FourfoldProofs.Fa4KltSmallLogDiscrepancyCentersProof.solution`.
+* `MMP.FourfoldProofs.KltSmallLogDiscrepancyCenters.solution`.
 
 ## Implementation notes
 
@@ -51,7 +51,7 @@ bound `discrep(X, D) ≤ a(H, X, D)` for an `f`-exceptional `H` uses
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.FourfoldProofs.Fa4KltSmallLogDiscrepancyCentersProof
+namespace MMP.FourfoldProofs.KltSmallLogDiscrepancyCenters
 
 section LogResolution
 
@@ -1327,7 +1327,7 @@ private theorem exists_good_init (hklt : IsKawamataLogTerminal sX n K D) :
     ∃ (c : ℝ) (_ : 0 < c) (Y : Scheme.{u}) (f : Y ⟶ X), Good sX n K D c f fun _ => 1 := by
   classical
   obtain ⟨Y, f, hlog⟩ :=
-    MMP.FourfoldProofs.Fa4KltSmallLogDiscrepancyCentersProof.exists_isLogResolution sX
+    MMP.FourfoldProofs.KltSmallLogDiscrepancyCenters.exists_isLogResolution sX
       hklt.1.isNormalVariety D
   obtain ⟨s, hs, -⟩ := exists_finset_cfg sX D hlog
   let g : Mori.PrimeDivisor Y → ℝ := fun P =>
@@ -2052,7 +2052,7 @@ theorem solution {k : Type u} [Field k] [CharZero k] {X : Scheme.{u}} (sX : X �
     exact IsRegularLocalRing.of_ringEquiv (Ideal.quotientEquiv _ _ e
       (map_stalk_idealSheaf_of_isOpenImmersion_comp f V P PY hPgen hPYV v).symm).symm
 
-end MMP.FourfoldProofs.Fa4KltSmallLogDiscrepancyCentersProof
+end MMP.FourfoldProofs.KltSmallLogDiscrepancyCenters
 
 end
 
@@ -2128,7 +2128,7 @@ public theorem IsKawamataLogTerminal.exists_finite_forall_logDiscrepancy_lt_min_
               IsRegularLocalRing (X.presheaf.stalk E.center.isIrreducible.genericPoint) ∧
               IsRegularLocalRing (X.presheaf.stalk E.center.isIrreducible.genericPoint ⧸
                 IdealSheafData.stalk P.idealSheaf E.center.isIrreducible.genericPoint) :=
-  MMP.FourfoldProofs.Fa4KltSmallLogDiscrepancyCentersProof.solution sX h hD
+  MMP.FourfoldProofs.KltSmallLogDiscrepancyCenters.solution sX h hD
 
 /-- **FA 4.12.2.1.** Let `(X, D)` be a Kawamata log terminal pair, `X` of dimension `n` with
 canonical divisor `K`, and `D` an effective `ℚ`-divisor. There is a finite set `𝒩` of exceptional

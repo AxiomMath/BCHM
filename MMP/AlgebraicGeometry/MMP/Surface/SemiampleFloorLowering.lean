@@ -82,7 +82,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_mmp_surface_semiample_floor_lowering_program
+namespace SurfaceFloorLoweringProgram
 
 open MMP.Fourfold MMP.Mori MMP.Flips
 
@@ -1507,7 +1507,7 @@ private theorem divisorial_step {X X' Y : Scheme.{0}} [IsIntegral X] [CompactSpa
         change (Divisor.toQDivisor BX.roundDown).coeff E = 0
         rw [Divisor.coeff_toQDivisor, DivisorWithCoeffs.coeff_roundDown] at h1 ⊢
         change ((⌊RationalMap.transformDivisor (X := X) q.toRationalMap BX P⌋ : ℤ) : ℚ) = 0 at h1
-        rwa [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hqb hEP] at h1
+        rwa [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hqb hEP] at h1
       have hqx : q x ∈ (P.support : Set X') := by
         rw [support_eq_image_of_map_genericPoint_eq q hEP]
         exact ⟨x, hx, rfl⟩
@@ -1573,7 +1573,7 @@ private theorem roundDown_transformDivisor_ne_zero {X X' Y : Scheme.{0}} [IsInte
       rw [hz]; rfl
     rw [DivisorWithCoeffs.coeff_roundDown] at h3
     change ⌊RationalMap.transformDivisor (X := X) q.toRationalMap BX P⌋ = 0 at h3
-    rw [MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hqb hEP] at h3
+    rw [MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hqb hEP] at h3
     apply h1
     change BX.roundDown.coeff E₁ = 0
     rw [DivisorWithCoeffs.coeff_roundDown]
@@ -2092,7 +2092,7 @@ private theorem transformDivisor_comp {W X X' : Scheme.{0}} [IsIntegral W] [Comp
   rw [htri, htrW]
   have h1 : (r ≫ q) EW.genericPoint = P.genericPoint := by
     rw [Scheme.Hom.comp_apply, hEW, hEi]
-  exact MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint hpb h1 D
+  exact MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint hpb h1 D
 
 /-- **The floor map of a divisorial step.** Let `q : X ⟶ X'` be a proper birational morphism of
 `ℚ`-factorial projective surfaces over `Y` with exceptional set a prime divisor `E`, `(X, B_X)` and
@@ -3123,7 +3123,7 @@ private theorem solution
       (isIso_app_modelMap hp P (fun j hj => (step hAq hε P hproj j hj (hinv j hj.le)).1.2.2.1)
         _ hnn)
 
-end Proof_lem_mmp_surface_semiample_floor_lowering_program
+end SurfaceFloorLoweringProgram
 
 end
 
@@ -3195,6 +3195,6 @@ public theorem IsContraction.exists_relativeDltProgram_sub_smul_roundDown
         ¬ P.hasFinal ∧ ∃ F : Set Y,
           ⋃ E ∈ (divisorSeq B BU P.n.toNat).roundDown.support, (E.support : Set _) =
             (modelMap p P.πY P.n.toNat).base ⁻¹' F) :=
-              by revert S Y sS sY hS hdim hQ K hK B hB p hp hYp hY A hA hDA ε hε; first | exact Proof_lem_mmp_surface_semiample_floor_lowering_program.solution | exact Proof_lem_mmp_surface_semiample_floor_lowering_program.solution _ | exact Proof_lem_mmp_surface_semiample_floor_lowering_program.solution _ _ | exact Proof_lem_mmp_surface_semiample_floor_lowering_program.solution _ _ _ | exact Proof_lem_mmp_surface_semiample_floor_lowering_program.solution _ _ _ _
+              by revert S Y sS sY hS hdim hQ K hK B hB p hp hYp hY A hA hDA ε hε; first | exact SurfaceFloorLoweringProgram.solution | exact SurfaceFloorLoweringProgram.solution _ | exact SurfaceFloorLoweringProgram.solution _ _ | exact SurfaceFloorLoweringProgram.solution _ _ _ | exact SurfaceFloorLoweringProgram.solution _ _ _ _
 
 end MMP.Fourfold

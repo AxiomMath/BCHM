@@ -35,7 +35,7 @@ because `MMP.Fourfold.IsKltPair` does not contain it.
 
 section
 
-namespace Proof_lem_oai4_c1_junction_exists
+namespace CrepantFourfoldJunctionExists
 
 open AlgebraicGeometry MMP.Fourfold MMP.Mori
 
@@ -48,7 +48,7 @@ private theorem solution
     Nonempty (FourfoldCrepantJunction sX B I) :=
   (exists_fourfoldCrepantJunction_of_isKltPair hX hdim hB hklt hI).nonempty
 
-end Proof_lem_oai4_c1_junction_exists
+end CrepantFourfoldJunctionExists
 
 end
 
@@ -70,7 +70,7 @@ public theorem nonempty_fourfoldCrepantJunction
     {I : Finset (Valuation X.functionField (WithZero (Multiplicative ℤ)))}
     (hI : (I : Set _) ⊆ lowDiscrepancySet sX B) :
     Nonempty (FourfoldCrepantJunction sX B I) :=
-      by revert X sX hX hdim B hB hklt I hI; first | exact Proof_lem_oai4_c1_junction_exists.solution | exact Proof_lem_oai4_c1_junction_exists.solution _ | exact Proof_lem_oai4_c1_junction_exists.solution _ _ | exact Proof_lem_oai4_c1_junction_exists.solution _ _ _ | exact Proof_lem_oai4_c1_junction_exists.solution _ _ _ _
+      by revert X sX hX hdim B hB hklt I hI; first | exact CrepantFourfoldJunctionExists.solution | exact CrepantFourfoldJunctionExists.solution _ | exact CrepantFourfoldJunctionExists.solution _ _ | exact CrepantFourfoldJunctionExists.solution _ _ _ | exact CrepantFourfoldJunctionExists.solution _ _ _ _
 
 end MMP.Fourfold
 

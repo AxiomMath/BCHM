@@ -65,7 +65,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite
 open MMP.Mori hiding IsProjectiveVariety
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.Km2cKvNefBigLineBundleProof
+namespace MMP.FourfoldProofs.KawamataViehwegNefBigLineBundle
 
 /-- Vanishing of hypercohomology of `ℱ[0]` over `k` is vanishing of the sheaf cohomology
 `Hᵐ(X, ℱ)`. -/
@@ -148,7 +148,7 @@ private theorem exists_isCartier_isAmple {k : Type} [Field k] {X : Scheme.{0}}
   exact ⟨H, hHc, (Stacks.RelativeVeryAmple.isAmple_congr _ _ (eX ≪≫ eH.symm)).mp
     (Stacks.AmplePositivePower.isAmple_tensorPowModule_of_isAmple L n hn hL)⟩
 
-end MMP.FourfoldProofs.Km2cKvNefBigLineBundleProof
+end MMP.FourfoldProofs.KawamataViehwegNefBigLineBundle
 
 end
 
@@ -157,7 +157,7 @@ section
 public section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite
-open MMP.FourfoldProofs.Km2cKvNefBigLineBundleProof
+open MMP.FourfoldProofs.KawamataViehwegNefBigLineBundle
 open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori

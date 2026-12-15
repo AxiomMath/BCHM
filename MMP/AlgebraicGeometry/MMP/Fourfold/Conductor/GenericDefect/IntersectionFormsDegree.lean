@@ -29,7 +29,7 @@ never compares two different such proofs, which in a larger environment it does 
 public section
 
 open AlgebraicGeometry CategoryTheory Stacks.Chow
-open MMP.Fold06.ThmMmpConductorIsolatedPointAlgebraicKernel
+open MMP.IsolatedPointAlgebraicKernel
 
 namespace MMP.Fourfold
 

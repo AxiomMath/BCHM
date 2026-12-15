@@ -44,7 +44,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Flips
 
-namespace MMP.FourfoldProofs.FourfoldFa15ProjectiveFlopTrivialConnectedPreservedProof
+namespace MMP.FourfoldProofs.FlopPreservesTriviallyConnected
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -600,7 +600,7 @@ private theorem intersectionNumber_eq_zero_of_subset_support {X Y T : Scheme.{0}
     exact degree_cyclePushforwardOfPoint_eq_zero sT _ φ ψ hΓt hres keyX.symm
   · simp only [cyclePushforwardOfPoint, dif_neg hCt, map_zero]
 
-end MMP.FourfoldProofs.FourfoldFa15ProjectiveFlopTrivialConnectedPreservedProof
+end MMP.FourfoldProofs.FlopPreservesTriviallyConnected
 
 end
 
@@ -614,7 +614,7 @@ namespace MMP.Flips
 
 open MMP.Mori
 
-open MMP.FourfoldProofs.FourfoldFa15ProjectiveFlopTrivialConnectedPreservedProof in
+open MMP.FourfoldProofs.FlopPreservesTriviallyConnected in
 /-- **Trivially connected divisors survive projective numerically trivial small modifications**
 (FA 15.9). Let `φ : X ⟶ T` and `ψ : Y ⟶ T` be proper birational morphisms of normal
 projective complex varieties, isomorphisms in codimension one (`MMP.Flips.IsIsoInCodimOne`). Let

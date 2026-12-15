@@ -40,7 +40,7 @@ projective variety `X` gives the vanishing.
 
 @[expose] public section
 
-namespace MMP.FourfoldProofs.Km5dVanishingNegPullbackAmpleProof
+namespace MMP.FourfoldProofs.VanishingNegPullbackAmple
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -97,11 +97,11 @@ private theorem isNef_toQDivisor_natCast_zsmul [QuasiCompact sX] {B : Divisor X}
 
 end Scaling
 
-end MMP.FourfoldProofs.Km5dVanishingNegPullbackAmpleProof
+end MMP.FourfoldProofs.VanishingNegPullbackAmple
 
 public section
 
-open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.Km5dVanishingNegPullbackAmpleProof
+open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.VanishingNegPullbackAmple
 open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori

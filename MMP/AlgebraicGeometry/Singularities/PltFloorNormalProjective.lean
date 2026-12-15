@@ -1626,7 +1626,7 @@ private theorem coeff_inverseTransformDivisor_of_map_genericPoint {R : Type*} [A
     (inverseTransformDivisor p D).coeff P = D.coeff Q := by
   have hQ : inverseTransformPrimeDivisor p Q = some P :=
     (MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q P).2
-      ⟨MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Q, h⟩
+      ⟨MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Q, h⟩
   exact MMP.Positivity.mapPrimeDivisors_apply_of_forall_eq hQ (fun Q' hQ' =>
     AlgebraicGeometry.PrimeDivisor.genericPoint_injective
       (((MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q' P).1 hQ').2.symm.trans
@@ -1746,11 +1746,11 @@ public theorem IsPltPair.isNormal_subscheme_of_isQFactorial_of_charZero {k : Typ
   -- the strict transform `T` of `S`
   haveI hV : IsIso (p ∣_ biregularLocus p) := isBiregular_biregularLocus p
   have hSV : S.genericPoint ∈ biregularLocus p :=
-    MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb S
+    MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb S
   obtain ⟨T, hT, hTI⟩ := exists_primeDivisor_map_genericPoint_eq p hV S hSV
   have hTP : ∀ P : MMP.Mori.PrimeDivisor W, p P.genericPoint = S.genericPoint → P = T :=
     fun P hP => AlgebraicGeometry.PrimeDivisor.genericPoint_injective
-      (MMP.Fourfold.Oai4C1.eq_of_map_eq_genericPoint hb hP hT)
+      (MMP.Fourfold.TerminalChainComparison.eq_of_map_eq_genericPoint hb hP hT)
   -- the crepant boundary `Δ_W`, with `K_W + Δ_W = p^*(K_X + S + B)`
   obtain ⟨ω, hω0, hωK, hKW⟩ := exists_divisorOfForm_pullback_isCanonicalDivisor sX hXn hWn hsm hb
     hPW.2.1
@@ -1927,7 +1927,7 @@ public theorem IsPltPair.isNormal_subscheme_of_isQFactorial_of_charZero {k : Typ
       hT hET (hcart E) hV hSV hbij h1 U y hy x hx
     refine ⟨g, fun Γ hΓ => ?_, hgy⟩
     obtain ⟨Γ', hΓ', -⟩ := exists_primeDivisor_map_genericPoint_eq p hV Γ
-      (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Γ)
+      (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Γ)
     have hΓV : Γ.genericPoint ∈ V := by
       have hsp : Γ.genericPoint ⤳ S.idealSheaf.subschemeι x := by
         rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure] at hΓ
@@ -1937,7 +1937,7 @@ public theorem IsPltPair.isNormal_subscheme_of_isQFactorial_of_charZero {k : Typ
       rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact subset_closure rfl,
       show p Γ'.genericPoint ∈ V by rw [hΓ']; exact hΓV⟩
     have := hg.2 Γ' hmeet
-    rwa [Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint p hbij.2 Γ' Γ hΓ',
+    rwa [TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint p hbij.2 Γ' Γ hΓ',
       hEnex Γ' Γ hΓ', WithZero.exp_zero] at this
 
 /-- The case `k = ℂ` (the setting of the source) of

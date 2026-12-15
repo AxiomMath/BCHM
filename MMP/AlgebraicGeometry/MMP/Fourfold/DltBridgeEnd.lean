@@ -56,7 +56,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.OAI4C3DltBridgeEndIdentified
 
-open MMP.Mori MMP.Fourfold MMP.Fourfold.Oai4C1
+open MMP.Mori MMP.Fourfold MMP.Fourfold.TerminalChainComparison
 
 /-! ### Isomorphisms of targets -/
 
@@ -413,7 +413,7 @@ end MMP.OAI4C3DltBridgeEndIdentified
 
 namespace MMP.Fourfold
 
-open MMP.Mori MMP.Fourfold.Oai4C1 MMP.OAI4C3DltBridgeEndIdentified
+open MMP.Mori MMP.Fourfold.TerminalChainComparison MMP.OAI4C3DltBridgeEndIdentified
 
 /-- **The nef end of a dlt bridge lies over the positive model.** Let `(X, B) → Z ← (X⁺, B⁺)`
 be a permitted step of projective lc complex fourfold pairs, `p : (U, Δ) ⟶ (X, B)` a crepant

@@ -37,7 +37,7 @@ prepared chain is therefore a prepared chain `Q` with `Q.chain = C`.
 
 section
 
-namespace Proof_lem_oai4_c2_prepared_chain_exists
+namespace ExistsPreparedChain
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Topology MMP.Fourfold
   MMP.Fourfold.StabilizedSmallKltTail MMP.Fourfold.StabilizedSmallKltTail.TerminalChain
@@ -312,7 +312,7 @@ private theorem isClosed_and_topologicalKrullDim_image_varyingLabels_le {i : ℕ
   exact ⟨isClosed_iUnion_of_finite fun S => (hS S).1,
     topologicalKrullDim_iUnion_le (fun S => (hS S).1) fun S => (hS S).2⟩
 
-end Proof_lem_oai4_c2_prepared_chain_exists
+end ExistsPreparedChain
 
 end
 
@@ -322,7 +322,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail.TerminalChain
 
 variable {T : StabilizedSmallKltTail}
 
-open Proof_lem_oai4_c2_prepared_chain_exists in
+open ExistsPreparedChain in
 /-- Every terminal chain `C` over a stabilized small klt tail has a tail which is a prepared
 chain: there is a prepared chain whose underlying terminal chain is `C`. -/
 @[mmp "lem_oai4_c2_prepared_chain_exists"]

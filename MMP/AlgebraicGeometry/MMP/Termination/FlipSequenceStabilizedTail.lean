@@ -272,7 +272,7 @@ private theorem isThreefoldStepDiagram_of_isFlip
       (hEtr ▸ hflip.isCartierCombination_transform)
   have hampS : (-(Divisor.toQDivisor KS + B)).HasRelativelyAmpleMultiple f :=
     hasRelativelyAmpleMultiple_of_isRelativelyAmple hXn hZn hf.comp_eq
-      (MMP.Fourfold.Oai4C1.isQCartier_neg hQ)
+      (MMP.Fourfold.TerminalChainComparison.isQCartier_neg hQ)
       (by rw [map_neg, ← logCanonicalDivisor_eq']; exact hneg.isRelativelyAntiAmple)
   have hampS' : (Divisor.toQDivisor (flipTransform f fp KS) +
       flipTransform f fp B).HasRelativelyAmpleMultiple fp :=
@@ -304,10 +304,10 @@ private theorem isThreefoldStepDiagram_of_isFlip
       isQCartier_plus := hQ'.add_of_linearlyEquivalent hKK'
       hasRelativelyAmpleMultiple_minus := by
         rw [hneg_eq]
-        exact MMP.Fourfold.Oai4C1.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent
+        exact MMP.Fourfold.TerminalChainComparison.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent
           (hneg_eq KS ▸ hampS) hKK.neg
       hasRelativelyAmpleMultiple_plus :=
-        MMP.Fourfold.Oai4C1.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent hampS' hKK' }
+        MMP.Fourfold.TerminalChainComparison.Main.hasRelativelyAmpleMultiple_add_of_linearlyEquivalent hampS' hKK' }
 
 end Step
 

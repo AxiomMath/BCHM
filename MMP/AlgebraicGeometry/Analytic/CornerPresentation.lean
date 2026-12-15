@@ -57,7 +57,7 @@ quotient of a compact space to a Hausdorff space, hence a homeomorphism.
   `ω₀ (√(1 - (t - 1)²) + i (t - 1))`. All coordinates are shifted to be positive away from the
   faces, as the model is the quadrant `[0, ∞)^{2d}`.
 * The auxiliary lemmas of the proof live in the namespace
-  `MMP.Proof_lem_mmp_projective_corner_presentation`.
+  `MMP.CornerPresentation`.
 
 ## References
 
@@ -68,7 +68,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Topology Topological
   MMP.Analytic
 open scoped Manifold ContDiff
 
-namespace MMP.Proof_lem_mmp_projective_corner_presentation
+namespace MMP.CornerPresentation
 
 section Gluing
 
@@ -2555,13 +2555,13 @@ private theorem exists_realOrientedBlowup
     obtain ⟨x', hx', rfl⟩ := hβ3 i hy
     exact ⟨⟨i, x'⟩, rfl⟩
 
-end MMP.Proof_lem_mmp_projective_corner_presentation
+end MMP.CornerPresentation
 
 @[expose] public section
 
 namespace MMP.Analytic
 
-open MMP.Proof_lem_mmp_projective_corner_presentation
+open MMP.CornerPresentation
 
 /-- **Compact corner presentation of a projective complex variety.** Let `X` be a reduced
 projective scheme over `ℂ` and `S ⊆ X` a closed subset containing the singular locus and no

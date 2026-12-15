@@ -69,7 +69,7 @@ algebraically closed nor that it has characteristic zero.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], Chapter 15.
 -/
 
-namespace MMP.FourfoldProofs.FourfoldFa15NormalAmpleDivisorConnectedProof
+namespace MMP.FourfoldProofs.AmpleDivisorSupportConnected
 
 open CategoryTheory AlgebraicGeometry MMP.Mori Opposite
 
@@ -135,7 +135,7 @@ private theorem solution {k : Type u} [Field k] {X : Scheme.{u}}
   rw [← Scheme.IdealSheafData.range_subschemeι]
   exact isConnected_range (Scheme.IdealSheafData.subschemeι _).continuous
 
-end MMP.FourfoldProofs.FourfoldFa15NormalAmpleDivisorConnectedProof
+end MMP.FourfoldProofs.AmpleDivisorSupportConnected
 
 public section
 
@@ -154,7 +154,7 @@ public theorem isConnected_supp_of_isAmple {k : Type u} [Field k] [IsAlgClosed k
     [IsLocallyNoetherian X] [IsNormal X] [CompactSpace X] (hdim : 2 ≤ topologicalKrullDim X)
     (A : Divisor X) (hA : 0 ≤ A) (hAc : A.IsCartier) (hAa : A.IsAmple hAc) :
     _root_.IsConnected (A.supp : Set X) :=
-  MMP.FourfoldProofs.FourfoldFa15NormalAmpleDivisorConnectedProof.solution sX hdim A hA hAc hAa
+  MMP.FourfoldProofs.AmpleDivisorSupportConnected.solution sX hdim A hA hAc hAa
 
 end MMP.Fourfold
 

@@ -71,7 +71,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_nef_threshold_ray
+namespace ThreefoldNefThresholdRay
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1160,7 +1160,7 @@ private theorem solution
       haveI : LocallyOfFiniteType (f ≫ sZ) := by rw [hfs]; exact hXn.1.toLocallyOfFiniteType
       haveI := hbir.isDominant
       rw [flipTransform_id]
-      exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZn
+      exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZn
         (by rwa [hfs]) hbir hKZ (by rwa [hfs])
     have hamp_id : MMP.Flips.IsRelativelyAmple (𝟙 Z) (logCanonicalDivisor (flipTransform f (𝟙 Z) K)
         (flipTransform f (𝟙 Z) ((1 - s) • P + s • B))) :=
@@ -1171,7 +1171,7 @@ private theorem solution
     exact ⟨Z, iZ, inferInstance, lZ, nZ, sZ, 𝟙 Z, Or.inl ⟨⟨F, hEM⟩, inferInstance,
       Category.id_comp _⟩, hZproj, hZQ, hdimZ, hnef', ν'.isRealKltPair⟩
 
-end Proof_lem_fourfold_real_nef_threshold_ray
+end ThreefoldNefThresholdRay
 
 end
 
@@ -1234,7 +1234,7 @@ public theorem IsRealKltPair.exists_isExtremalRay_of_isRelativelyNef_add_smul
               IsRelativelyNef ℂ sX' (fp ≫ h)
                 (logCanonicalDivisor (flipTransform f fp K) (flipTransform f fp (B + t • H))) ∧
               IsRealKltPair sX' (flipTransform f fp (B + t • H))) :=
-  Proof_lem_fourfold_real_nef_threshold_ray.solution hX hS hg hXQ hdim hK hB0 hH0 hklt ht₀
+  ThreefoldNefThresholdRay.solution hX hS hg hXQ hdim hK hB0 hH0 hklt ht₀
     hnef₀ hnef
 
 end MMP.Fourfold

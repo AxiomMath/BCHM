@@ -40,7 +40,7 @@ admissible, and its triple is the field change of `(A, I_X, ∅)`. By Kollár 3.
 the one induced on `X` up to empty blow-ups
 (`MMP.Resolution.Kollar.reduction_embeddedResolutionSequence_pullback_of_flat_of_comm`), and
 deleting empty blow-ups commutes with pull-back along the flat surjective `p_X`. The auxiliary
-lemmas live in the namespace `Proof_lem_kr3f_embedded_resolution_field_change`.
+lemmas live in the namespace `EmbeddedResolutionFieldChange`.
 
 ## References
 
@@ -49,7 +49,7 @@ lemmas live in the namespace `Proof_lem_kr3f_embedded_resolution_field_change`.
 
 @[expose] public section
 
-namespace Proof_lem_kr3f_embedded_resolution_field_change
+namespace EmbeddedResolutionFieldChange
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MMP.Resolution
 open MMP.Resolution.ClosedBlowupSequence
@@ -381,13 +381,13 @@ private theorem embeddedResolution_eq_of_mem_sncTriples {k : Type u} [Field k] {
   unfold embeddedResolution
   rw [dif_pos hs]
 
-end Proof_lem_kr3f_embedded_resolution_field_change
+end EmbeddedResolutionFieldChange
 
 namespace MMP.Resolution
 
 open CategoryTheory AlgebraicGeometry Limits
 open MMP.Resolution.ClosedBlowupSequence
-open Proof_lem_kr3f_embedded_resolution_field_change
+open EmbeddedResolutionFieldChange
 
 universe u
 

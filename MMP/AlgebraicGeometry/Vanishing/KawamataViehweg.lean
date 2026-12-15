@@ -66,7 +66,7 @@ and big divisors (Kollár–Mori 2.61, (1) ⇔ (3)).
   Prop. 2.61
 -/
 
-namespace MMP.FourfoldProofs.Km2cKawamataViehwegProof
+namespace MMP.FourfoldProofs.KawamataViehwegVanishing
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 open scoped Stacks.SmallDerivedModel
@@ -168,7 +168,7 @@ private theorem isNef_and_isBig_of_numericallyEquivalent [MMP.Mori.IsProjectiveV
     convert h' using 1
     module
 
-end MMP.FourfoldProofs.Km2cKawamataViehwegProof
+end MMP.FourfoldProofs.KawamataViehwegVanishing
 
 end
 
@@ -197,7 +197,7 @@ public theorem subsingleton_derivedCohomologyOverField_divisorialSheaf_neg {k : 
     Subsingleton (Stacks.Duality.derivedCohomologyOverField f
       ((DerivedCategory.singleFunctor X.Modules 0).obj (-B).divisorialSheaf) i) := by
   rcases lt_or_ge i 0 with hi0 | hi0
-  · exact MMP.FourfoldProofs.Km2cKawamataViehwegProof.subsingleton_derivedCohomologyOverField_of_neg f _
+  · exact MMP.FourfoldProofs.KawamataViehwegVanishing.subsingleton_derivedCohomologyOverField_of_neg f _
       hi0
   obtain ⟨j, rfl⟩ : ∃ j : ℕ, i = (j : ℤ) := ⟨i.toNat, by omega⟩
   haveI : Smooth f := (isSmoothScheme_iff f).1 hsm
@@ -214,10 +214,10 @@ public theorem subsingleton_derivedCohomologyOverField_divisorialSheaf_neg {k : 
   obtain ⟨hMZnef, hMZbig⟩ :=
     QDivisor.IsPullback.isNef_and_isBig_of_isFinite f (p ≫ f) p rfl hMnef hMbig hM hpM
   obtain ⟨hBZnef, hBZbig⟩ :=
-    MMP.FourfoldProofs.Km2cKawamataViehwegProof.isNef_and_isBig_of_numericallyEquivalent (p ≫ f) hsmZ
+    MMP.FourfoldProofs.KawamataViehwegVanishing.isNef_and_isBig_of_numericallyEquivalent (p ≫ f) hsmZ
       hMZnef hMZbig hBZ
   -- `H^j(Z, 𝒪_Z(-B_Z)) = 0`, by Kawamata–Viehweg for `B_Z` and Serre duality
-  haveI := (MMP.FourfoldProofs.Km2cKawamataViehwegProof.subsingleton_divisorialSheaf_neg_iff (p ≫ f) hsmZ
+  haveI := (MMP.FourfoldProofs.KawamataViehwegVanishing.subsingleton_divisorialSheaf_neg_iff (p ≫ f) hsmZ
       hnZ BZ j).2 <|
     subsingleton_derivedCohomologyOverField_exteriorPower_tensor_divisorialSheaf_of_isNef_of_isBig
       (p ≫ f) hsmZ hnZ BZ hBZnef hBZbig _ (by omega)

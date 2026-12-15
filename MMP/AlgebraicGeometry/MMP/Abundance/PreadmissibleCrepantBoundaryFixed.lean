@@ -54,7 +54,7 @@ open MMP.Threefold.Mori.Helpers MMP.Threefold.Mori.ModelIndependence
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_fourfold_surface_preadmissible_boundary_fixed
+namespace CrepantPreadmissibleBoundaryFixed
 
 variable {k : Type} [Field k] {I : Type*} {X : I → Scheme.{0}} {sX : ∀ i, X i ⟶ Spec (.of k)}
     [∀ i, IsIntegral (X i)] [∀ i, IsLocallyNoetherian (X i)] [∀ i, IsNormal (X i)]
@@ -636,7 +636,7 @@ private theorem mem_preadmissibleSections_of_toFun_eq (R : ResidueRestriction sX
   rw [h i F e h₁ h₃, h i' F' e h₂ h₄]
   exact hs i i' F F' e h₁ h₂ h₃ h₄ σ hσ
 
-end Proof_lem_fourfold_surface_preadmissible_boundary_fixed
+end CrepantPreadmissibleBoundaryFixed
 
 end
 
@@ -671,7 +671,7 @@ public theorem exists_preadmissible_pluriformPullback_and_toFun_eq
         (F : StratumAdjunctionData (sX i) (B i) ι BS) (e : ℕ), 0 < F.length →
         topologicalKrullDim S = e → R.toFun i F e u = R.toFun i F e (s i) := by
   classical
-  open Proof_lem_fourfold_surface_preadmissible_boundary_fixed in
+  open CrepantPreadmissibleBoundaryFixed in
   refine ⟨?_, fun u hu S ι BS F e hF he => toFun_eq R σ hσ hs u hu F e hF he⟩
   have hPi := R.setting.isPair i
   have hPj := R.setting.isPair j
@@ -686,12 +686,12 @@ public theorem exists_preadmissible_pluriformPullback_and_toFun_eq
       (R.setting.topologicalKrullDim_eq i) hPj.isPair.isNormalVariety hK' R.setting.pos hmD' hσ
       (s j).2⟩
   refine ⟨Function.update s i u, ?_, by simp [u], fun l hl => Function.update_of_ne hl _ _⟩
-  open Proof_lem_fourfold_surface_preadmissible_boundary_fixed in
+  open CrepantPreadmissibleBoundaryFixed in
   refine mem_preadmissibleSections_of_toFun_eq R hs fun l S ι BS F e hF he => ?_
   by_cases hli : l = i
   · subst hli
     rw [Function.update_self]
-    exact Proof_lem_fourfold_surface_preadmissible_boundary_fixed.toFun_eq R σ hσ hs u rfl F e hF he
+    exact CrepantPreadmissibleBoundaryFixed.toFun_eq R σ hσ hs u rfl F e hF he
   · rw [Function.update_of_ne hli]
 
 end MMP.Fourfold.ResidueRestriction

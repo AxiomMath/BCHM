@@ -56,7 +56,7 @@ section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori MMP.Fourfold
   MMP.ProgramBaseChange
 
-namespace Proof_lem_oai4_finite_existence_transfer_b
+namespace AlgClosedRayContraction
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1676,7 +1676,7 @@ private theorem solution : ∀ {k : Type} [Field k]
   · exact (hasRelativelyAmpleMultiple_iff hπ hZ hproj₀ hZ₀ f₀ hc₀.comp_eq f hf hfπ hDb.neg
       (neg_isQCartier hQ₀)).1 ha₀
 
-end Proof_lem_oai4_finite_existence_transfer_b
+end AlgClosedRayContraction
 
 end
 
@@ -1703,7 +1703,7 @@ public theorem exists_isContractionOfRay_of_isNegativeExtremalRayOf_of_isAlgClos
       IsContractionOfRay sX sZ R f ∧ MMP.Mori.IsProjectiveVariety k sZ ∧
         relativePicardNumberN1 sX f = 1 ∧
         (-(Divisor.toQDivisor K + B)).HasRelativelyAmpleMultiple f :=
-          by revert k X sX K B hproj hlc hK hdim R hR; first | exact Proof_lem_oai4_finite_existence_transfer_b.solution | exact Proof_lem_oai4_finite_existence_transfer_b.solution _ | exact Proof_lem_oai4_finite_existence_transfer_b.solution _ _ | exact Proof_lem_oai4_finite_existence_transfer_b.solution _ _ _ | exact Proof_lem_oai4_finite_existence_transfer_b.solution _ _ _ _
+          by revert k X sX K B hproj hlc hK hdim R hR; first | exact AlgClosedRayContraction.solution | exact AlgClosedRayContraction.solution _ | exact AlgClosedRayContraction.solution _ _ | exact AlgClosedRayContraction.solution _ _ _ | exact AlgClosedRayContraction.solution _ _ _ _
 
 end MMP.Fourfold
 

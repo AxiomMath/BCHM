@@ -46,7 +46,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold
   MMP.Fourfold.StabilizedSmallKltTail
 
-namespace Proof_lem_oai4_c2_difficulty_local_deficit
+namespace DifficultyDeficitAtJunction
 
 /-- Valuations agreeing after composition with a surjective ring map agree. -/
 private theorem valuation_eq_of_comap_eq {K L Γ : Type*} [CommRing K] [CommRing L]
@@ -447,7 +447,7 @@ private theorem neg_finsum_le_finsum_isSurfaceBracket {T : StabilizedSmallKltTai
     simp only [Function.mem_support, ne_eq, ite_eq_right_iff, Classical.not_imp] at hV
     exact ⟨hV.1.1, hV.1.2, fun h1 => hV.2 (by omega)⟩
 
-end Proof_lem_oai4_c2_difficulty_local_deficit
+end DifficultyDeficitAtJunction
 
 end
 
@@ -455,7 +455,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace
 
 namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 
-open Proof_lem_oai4_c2_difficulty_local_deficit in
+open DifficultyDeficitAtJunction in
 /-- **Local deficit of the difficulty.** Let `Y = Y_i` be a junction of a prepared chain, with
 difficulty `D`, weights `w_v` of the valuations with centre of codimension at least three,
 default echo weights `d_h`, divisor cycle ranks `ρ_h = ρ_*(S_h^ν)` and varying branch numbers

@@ -488,7 +488,7 @@ private theorem smoothOfRelativeDimension_blowUpToBase_comp {k : Type u} [Field 
         (topologicalKrullDimAt_eq_of_smoothOfRelativeDimension_over_field m
           (V.ι ≫ blowUpToBase I ≫ sX) y)
     let O : (blowUp I).Opens := (exceptionalIdeal I).support.compl
-    have := MMP.Resolution.Kr1c.isOpenImmersion_compl_exceptional I
+    have := MMP.Resolution.PointBlowupCharts.isOpenImmersion_compl_exceptional I
     have : SmoothOfRelativeDimension 2 (O.ι ≫ blowUpToBase I ≫ sX) := by
       rw [← Category.assoc]
       exact inferInstanceAs (SmoothOfRelativeDimension (0 + 2) _)
@@ -609,7 +609,7 @@ private theorem topologicalKrullDim_subscheme_eq_one {k : Type u} [Field k] {S :
   have hS := isRegularSurface_of_smoothOfRelativeDimension sS
   have : CompactSpace S := QuasiCompact.compactSpace_of_compactSpace sS
   have : CompactSpace C.subscheme := C.subschemeι.isClosedEmbedding.compactSpace
-  have hPS := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hC
+  have hPS := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hC
   -- at a closed point of the curve the local ring has dimension one
   have hcl : ∀ z : C.subscheme, IsClosed ({z} : Set C.subscheme) →
       ringKrullDim (C.subscheme.presheaf.stalk z) = 1 := by
@@ -822,7 +822,7 @@ private theorem hasSNCAt_vanishingIdeal_support_of_isRegularLocalRing {X : Schem
     rwa [← SetLike.mem_coe, Scheme.IdealSheafData.coe_support_vanishingIdeal]
   have hq := hreg hxΓ
   have := IsRegularLocalRing.isDomain (X.presheaf.stalk x)
-  obtain ⟨g, hg, hspan⟩ := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hΓ x
+  obtain ⟨g, hg, hspan⟩ := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hΓ x
   have hg0 : g ≠ 0 := nonZeroDivisors.ne_zero hg
   have hgm : g ∈ maximalIdeal (X.presheaf.stalk x) := by
     have hne : IdealSheafData.stalk Γ x ≠ ⊤ := fun h =>
@@ -855,7 +855,7 @@ private theorem isEffectiveCartierDivisor_vanishingIdeal_support {X : Scheme.{u}
   have := hX x
   have := IsRegularLocalRing.isDomain (X.presheaf.stalk x)
   have := IsRegularLocalRing.uniqueFactorizationMonoid (X.presheaf.stalk x)
-  obtain ⟨a, ha, hspan⟩ := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hJ x
+  obtain ⟨a, ha, hspan⟩ := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hJ x
   obtain ⟨g, hg, hrad⟩ := exists_radical_span_singleton_eq (nonZeroDivisors.ne_zero ha)
   refine ⟨g, mem_nonZeroDivisors_of_ne_zero hg, ?_⟩
   rw [Scheme.IdealSheafData.vanishingIdeal_support, MMP.Resolution.stalk_radical, hspan, hrad]

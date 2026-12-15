@@ -40,7 +40,7 @@ by at least one. The restricted blow-up sequence is projective in the sense of
 subscheme `X × {0}` is transported to `X` along the isomorphism `X ≅ X × {0}`; projectivity
 survives because an isomorphism is finite, hence projective, and birationality follows from the
 isomorphism over the smooth locus, which contains the generic point. The auxiliary lemmas live in
-the namespace `Proof_thm_kr3f_strong_resolution_embeddable`.
+the namespace `StrongResolutionEmbeddable`.
 
 ## References
 
@@ -55,7 +55,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_thm_kr3f_strong_resolution_embeddable
+namespace StrongResolutionEmbeddable
 
 /-- A morphism which is an isomorphism over a neighbourhood of every point of an open `S` is an
 isomorphism over `S`. -/
@@ -513,11 +513,11 @@ private theorem exists_iso_subscheme_vanishingIdeal {X Y T : Scheme.{u}} [IsRedu
     rw [Iso.symm_hom, asIso_inv, IsIso.inv_comp_eq, reassoc_of% h1, hj]
   exact key _ hker
 
-end Proof_thm_kr3f_strong_resolution_embeddable
+end StrongResolutionEmbeddable
 
 namespace MMP.Resolution
 
-open Proof_thm_kr3f_strong_resolution_embeddable
+open StrongResolutionEmbeddable
 
 /-- **Strong resolution of embeddable varieties** (Kollár, Remark 3.28). Let `X` be a variety over
 a field `k` of characteristic `0` admitting a locally closed embedding `ι : X ⟶ P` into a smooth

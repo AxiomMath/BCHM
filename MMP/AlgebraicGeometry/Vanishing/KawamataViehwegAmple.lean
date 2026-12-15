@@ -64,7 +64,7 @@ vanishing (`MMP.Mori.subsingleton_derivedCohomologyOverField_dualSheaf_of_isAmpl
   Thm. 2.64, Step 3
 -/
 
-namespace MMP.FourfoldProofs.Km2cKawamataViehwegAmpleCaseProof
+namespace MMP.FourfoldProofs.KawamataViehwegAmpleCase
 
 open CategoryTheory MMP.Mori
 open AlgebraicGeometry hiding IsProjectiveVariety
@@ -127,7 +127,7 @@ private theorem subsingleton_divisorialSheaf_neg_of_isAmple [IsAlgClosed k] [Cha
   (subsingleton_divisorialSheaf_neg_iff_dualSheaf f hsm D hD i).2 <|
     subsingleton_derivedCohomologyOverField_dualSheaf_of_isAmple f hsm n hn _ hamp i hi
 
-end MMP.FourfoldProofs.Km2cKawamataViehwegAmpleCaseProof
+end MMP.FourfoldProofs.KawamataViehwegAmpleCase
 
 end
 
@@ -136,7 +136,7 @@ open scoped Stacks.SmallDerivedModel
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km2cKawamataViehwegAmpleCaseProof in
+open MMP.FourfoldProofs.KawamataViehwegAmpleCase in
 /-- **Kawamata–Viehweg vanishing, ample case** (Kollár–Mori, proof of Theorem 2.64). Let `X` be
 a smooth projective variety of dimension `n` over an algebraically closed field `k` of
 characteristic zero and `B` a divisor on `X` numerically equivalent to `M + Δ`, where `M` is an

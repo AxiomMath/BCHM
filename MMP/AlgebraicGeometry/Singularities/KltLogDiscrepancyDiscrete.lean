@@ -33,7 +33,7 @@ discrepancy of `Bⱼ`, hence positive. A divisor `F` of `k(X)` with center on `X
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open scoped WithZero
 
-namespace MMP.FourfoldProofs.Fa6KltLogDiscrepanciesDiscreteProof
+namespace MMP.FourfoldProofs.KltLogDiscrepanciesDiscrete
 
 open MMP MMP.Mori MMP.Flips MMP.Resolution
 
@@ -699,7 +699,7 @@ theorem solution : ∀ {k : Type u} [Field k]
     hYsm hGsnc hsupp E (b := 1 + a) ⟨a, (hcrep E a).mp (by rwa [hE, hE₀F]), rfl⟩
   exact exists_eq_natCast_add_sum_of_pos (hklt F hF _ hb) hbeq
 
-end MMP.FourfoldProofs.Fa6KltLogDiscrepanciesDiscreteProof
+end MMP.FourfoldProofs.KltLogDiscrepanciesDiscrete
 
 end
 
@@ -746,7 +746,7 @@ public theorem IsKawamataLogTerminal.exists_logDiscrepancy_eq_add_sum {k : Type 
       ∀ F : Valuation X.functionField ℤᵐ⁰, HasNonemptyCenter k sX F →
         ∀ b : ℝ, IsLogDiscrepancy sX n K B F b →
           ∃ (m : ℕ) (l : Fin s → ℕ), 1 ≤ m + ∑ j, l j ∧ b = m + ∑ j, (l j : ℝ) * c j :=
-  MMP.FourfoldProofs.Fa6KltLogDiscrepanciesDiscreteProof.solution sX h
+  MMP.FourfoldProofs.KltLogDiscrepanciesDiscrete.solution sX h
 
 end MMP.Flips
 

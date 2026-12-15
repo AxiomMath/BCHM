@@ -29,7 +29,7 @@ section Aux
 
 
 
-open Proof_lem_km2c_exceptional_set_pure_codim_one in
+open ExceptionalSetPureCodimOne in
 
 /-- A log resolution of `(X, Δ)` is a log resolution of `(X, D)` for every boundary `D` with the
 same components as `Δ`. -/

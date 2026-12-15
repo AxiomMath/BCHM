@@ -41,7 +41,7 @@ section
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
 
-namespace MMP.FourfoldProofs.Km3aBpfThresholdProof
+namespace MMP.FourfoldProofs.BasepointFreeTieBreaker
 
 open MMP.Mori
 
@@ -95,7 +95,7 @@ private theorem exists_pos_of_not_isBasepointFree {k : Type} [Field k] {X : Sche
     ((Divisor.isCartier_principalDivisor _).add (h.isCartier.nsmul m))
     (Divisor.zeroDivisor_nonneg _ σ hσ) hpb (Divisor.baseLocus_le_supp _ σ hσ hx))
 
-end MMP.FourfoldProofs.Km3aBpfThresholdProof
+end MMP.FourfoldProofs.BasepointFreeTieBreaker
 
 end
 
@@ -109,7 +109,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3aBpfThresholdProof in
+open MMP.FourfoldProofs.BasepointFreeTieBreaker in
 /-- **Tie-breakers exist** (Kollár–Mori 3.2, Step 4). Let `(f; F_•; a_•; p_•; r_•)` be an
 `m`-adapted resolution of a basepoint-free datum `(X, Δ, D, a)`, with `m ≥ 1` and `|mD|` not
 basepoint free. Then there are rationals `p'_j` such that `(f; F_•; a_•; p'_•; r_•)` is an

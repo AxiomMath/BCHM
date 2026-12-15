@@ -45,7 +45,7 @@ the divisors of one log resolution lying over a closed subset outside of which t
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result. The affine functions are affine maps `ℚ →ᵃ[ℚ] ℚ` and their minimum
 is `Finset.inf'`; the discrepancy is valued in `EReal`. The disjoint transforms are obtained by
 blowing up, one at a time, the components of pairwise intersections of the transforms, with the
@@ -61,7 +61,7 @@ number of such components as induction measure.
 
 universe u
 
-namespace Proof_lem_km2b_discrep_near_zero
+namespace DiscrepNearZero
 
 open CategoryTheory MMP.Mori
 open AlgebraicGeometry hiding PrimeDivisor
@@ -226,13 +226,13 @@ private theorem coe_inf'_affineFamily {ι : Type*} [DecidableEq ι] (S : Finset 
     congr 2
     ring
 
-end Proof_lem_km2b_discrep_near_zero
+end DiscrepNearZero
 
 namespace MMP.Mori
 
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
-open Proof_lem_km2b_discrep_near_zero
+open DiscrepNearZero
 
 private theorem coeff_sum_single_ne_zero {X : Scheme.{u}} {s : Finset (MMP.Mori.PrimeDivisor X)}
     {P : MMP.Mori.PrimeDivisor X} (hP : P ∈ s) :
@@ -358,7 +358,7 @@ public theorem exists_discrep_add_smul_eq_inf' {k : Type u} [Field k] [IsAlgClos
 
 end MMP.Mori
 
-namespace Proof_lem_km2b_log_resolution_disjoint_boundary_transforms
+namespace LogResolutionDisjointTransforms
 
 open CategoryTheory TopologicalSpace MMP.Mori MMP.Resolution
 open AlgebraicGeometry hiding PrimeDivisor
@@ -964,13 +964,13 @@ private theorem exists_good_measure_eq_zero {k : Type u} [Field k] [PerfectField
     · obtain ⟨Y', f', hf', hlt⟩ := exists_good_measure_lt sX Δ f hf (hn ▸ hpos)
       exact ih _ (hn ▸ hlt) f' hf' rfl
 
-end Proof_lem_km2b_log_resolution_disjoint_boundary_transforms
+end LogResolutionDisjointTransforms
 
 namespace MMP.Mori
 
 open CategoryTheory TopologicalSpace MMP.Resolution
 open AlgebraicGeometry hiding PrimeDivisor
-open Proof_lem_km2b_log_resolution_disjoint_boundary_transforms
+open LogResolutionDisjointTransforms
 
 /-- Let `(X, Δ)` be a pair over an algebraically closed field `k` of characteristic zero. Then
 there is a log resolution `f : Y ⟶ X` of `(X, Δ)` such that the birational transforms

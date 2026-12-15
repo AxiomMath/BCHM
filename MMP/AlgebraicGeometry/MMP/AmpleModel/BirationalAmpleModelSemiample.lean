@@ -372,20 +372,20 @@ private theorem false_of_isContractedBy_not_isContractedBy
     have := isRIntersectionNumber_of_presentation' (sX := p ≫ sX) pD r L' hL'c hG C
     have h0 : (∑ j, r j * (((L' j).degreeOn k (p ≫ sX) C.ι C.dim_le (hL'c j) : ℤ) : ℝ)) = 0 := by
       refine Finset.sum_eq_zero fun j _ => ?_
-      rw [MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_zero p rfl (hL j) (hLp j) C hCp]
+      rw [MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_zero p rfl (hL j) (hLp j) C hCp]
       simp
     rwa [h0] at this
   obtain ⟨m', s, M, M', hM, hH, hqb, hqG⟩ := hqH
   choose hBq hMq using hqb
   have hM'c : ∀ j, (M' j).IsCartier := fun j => (hMq j).isCartier (hM j)
   have hΓ : IsProperCurve sY (q C.point) :=
-    MMP.Fourfold.Oai4C1.isProperCurve_map q hqY C hCq
+    MMP.Fourfold.TerminalChainComparison.isProperCurve_map q hqY C hCq
   obtain ⟨Γ, hΓpt⟩ : ∃ Γ : ProperCurve sY, Γ.point = q C.point := ⟨⟨_, hΓ⟩, rfl⟩
   have hres : 0 < residueFieldDegree q C.point :=
     MMP.ProgramBaseChange.residueFieldDegree_pos_of_not_isContractedBy q hqY C hCq
   have hdq : ∀ j, ((M' j).degreeOn k (p ≫ sX) C.ι C.dim_le (hM'c j) : ℤ) =
       (residueFieldDegree q C.point : ℤ) * (M j).degreeOn k sY Γ.ι Γ.dim_le (hM j) := fun j =>
-    MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_mul q hqY (hM j) (hMq j) C Γ hΓpt
+    MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_mul q hqY (hM j) (hMq j) C Γ hΓpt
   have hxH : IsRIntersectionNumber k sY H s M Γ
       (∑ j, s j * (((M j).degreeOn k sY Γ.ι Γ.dim_le (hM j) : ℤ) : ℝ)) :=
     isRIntersectionNumber_of_presentation' (sX := sY) H s M hM hH Γ

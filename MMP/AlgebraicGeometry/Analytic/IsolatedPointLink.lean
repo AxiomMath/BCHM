@@ -49,7 +49,7 @@ finiteness for finite unions of open convex sets.
 * `S` is a Zariski closed subset of `P`, and `S^an` is its inverse image under
   `MMP.Analytic.ComplexPoints.toScheme`; "isolated" is in the analytic topology.
 * The auxiliary lemmas of the proof live in the namespace
-  `MMP.Proof_lem_mmp_curvels_isolated_link_finite`. Among them:
+  `MMP.IsolatedPointLink`. Among them:
   `stalk_finiteDimensional_of_cofinal_isIso` (finite-dimensional stalk of a presheaf of
   `ℚ`-modules from a cofinal system with isomorphic restriction maps),
   `cofinal_system_of_conical` (such a system for `V ↦ H^q(V ∖ {x}; ℚ)` from open cones),
@@ -66,7 +66,7 @@ finiteness for finite unions of open convex sets.
 
 open CategoryTheory AlgebraicGeometry Topology TopologicalSpace Opposite MMP.Fourfold
 
-namespace MMP.Proof_lem_mmp_curvels_isolated_link_finite
+namespace MMP.IsolatedPointLink
 
 /-- A presheaf of `ℚ`-modules with finite-dimensional sections and isomorphic restriction maps
 over a cofinal set `𝒞` of open neighbourhoods of `x` has finite-dimensional stalk at `x`. -/
@@ -923,13 +923,13 @@ private theorem exists_conical_link_of_isolated
   exact ⟨_, _, _, hemb, hS, hopen, hshrink,
     finiteDimensional_rationalCohomology (fd_of_isClopen hclopen fd_boundary)⟩
 
-end MMP.Proof_lem_mmp_curvels_isolated_link_finite
+end MMP.IsolatedPointLink
 
 @[expose] public section
 
 namespace MMP.Fourfold
 
-open MMP.Proof_lem_mmp_curvels_isolated_link_finite
+open MMP.IsolatedPointLink
 
 /-- Let `P` be a reduced projective scheme over `ℂ`, `S ⊆ P` a closed subset containing the
 singular locus and no irreducible component of `P`, and `x` an isolated point of `S^an`. Then

@@ -66,7 +66,7 @@ open scoped WithZero
 
 universe u
 
-namespace Proof_lem_mmp_threefold_lc_one_resolution
+namespace LcTestedOnOneResolution
 
 open MMP.Mori MMP.Flips
 
@@ -179,7 +179,7 @@ private theorem two_le_of_isExceptional {k : Type u} [Field k] {X : Scheme.{u}}
   exact_mod_cast ((MMP.Mori.DivisorOver.isExceptional_iff_two_le_coheight hX D).mp hD).trans
     (WithBot.coe_le_coe.mp this)
 
-end Proof_lem_mmp_threefold_lc_one_resolution
+end LcTestedOnOneResolution
 
 namespace MMP.Flips
 
@@ -310,7 +310,7 @@ theorem exists_isRegularSystemOfParameters_extend {B : Type*} [CommRing B]
 
 end MMP.Flips
 
-namespace Proof_lem_mmp_threefold_lc_one_resolution
+namespace LcTestedOnOneResolution
 
 open MMP.Mori MMP.Flips
 
@@ -624,12 +624,12 @@ private theorem exists_primeDivisor_valuation_eq_of_not_isExceptional {k : Type 
     hE <| (isExceptional_iff_two_le_coheight hn E).mpr <|
       (MMP.Mori.DivisorOver.isExceptional_iff_two_le_coheight hX _).mp h
 
-end Proof_lem_mmp_threefold_lc_one_resolution
+end LcTestedOnOneResolution
 
 namespace MMP.Flips
 
 open MMP.Mori
-open Proof_lem_mmp_threefold_lc_one_resolution
+open LcTestedOnOneResolution
 
 /-- Let `(X, D)` be a log variety over a perfect field `k`, `K` a canonical divisor
 of `X` of dimension `n` with `K + D` `ℝ`-Cartier, and `f : Y ⟶ X` a log resolution of `(X, D)`.

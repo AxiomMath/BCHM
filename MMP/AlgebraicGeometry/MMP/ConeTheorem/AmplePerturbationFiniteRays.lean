@@ -36,7 +36,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace TensorProduct Pointwise MMP.Mori
   MMP.Positivity
 
-namespace MMP.FourfoldProofs.Km3bConeFiniteProof
+namespace MMP.FourfoldProofs.ConeAmplePerturbationFiniteRays
 
 /-- The curve form of a nef `ℚ`-Cartier `ℚ`-divisor is nonnegative on `NE̅(X)`. -/
 private theorem curveForm_nonneg_of_isNef {k : Type} [Field k] {X : Scheme.{0}}
@@ -184,14 +184,14 @@ private theorem isNegativeExtremalRayOf_image_of_mem_negativeRationalRays {k : T
     rw [← hψK, map_smul, smul_eq_mul]
     exact mul_neg_of_pos_of_neg hc0 hξ
 
-end MMP.FourfoldProofs.Km3bConeFiniteProof
+end MMP.FourfoldProofs.ConeAmplePerturbationFiniteRays
 
 end
 
 @[expose] public section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace TensorProduct Pointwise MMP.Positivity
-  MMP.FourfoldProofs.Km3bConeFiniteProof
+  MMP.FourfoldProofs.ConeAmplePerturbationFiniteRays
 
 namespace MMP.Mori
 

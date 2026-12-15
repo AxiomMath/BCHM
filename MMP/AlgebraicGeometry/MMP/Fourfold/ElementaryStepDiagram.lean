@@ -34,7 +34,7 @@ birational contraction of `R` onto a normal projective variety with `ρ(U/V) = 1
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace MMP.FourfoldProofs.Oai4C3ElementaryStepIsStepDiagramProof
+namespace MMP.FourfoldProofs.ElementaryStepIsStepDiagram
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -95,12 +95,12 @@ private theorem isQCartier_of_neg {X : Scheme.{0}} [IsLocallyNoetherian X] [IsNo
   obtain ⟨m, hm, hC⟩ := h
   exact ⟨-m, neg_ne_zero.mpr hm, by rwa [neg_smul, ← smul_neg]⟩
 
-end MMP.FourfoldProofs.Oai4C3ElementaryStepIsStepDiagramProof
+end MMP.FourfoldProofs.ElementaryStepIsStepDiagram
 
 @[expose] public section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori
-  MMP.FourfoldProofs.Oai4C3ElementaryStepIsStepDiagramProof
+  MMP.FourfoldProofs.ElementaryStepIsStepDiagram
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

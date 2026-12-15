@@ -144,7 +144,7 @@ open CategoryTheory AlgebraicGeometry
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_fourfold_admissible_boundary_crepant_model_independence
+namespace CrepantModelIndependence
 
 open MMP MMP.Fourfold
 open MMP.Mori hiding IsPair
@@ -23913,7 +23913,7 @@ private theorem floorMap_spec (S : Setting sX sY n B C KX KY p q BW m CX jX BX C
 
 end Steps
 
-end Proof_lem_fourfold_admissible_boundary_crepant_model_independence
+end CrepantModelIndependence
 
 end
 
@@ -23923,7 +23923,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open Proof_lem_fourfold_admissible_boundary_crepant_model_independence in
+open CrepantModelIndependence in
 /-- **Floor sections are independent of the crepant model.** Let `(X, B)` and `(Y, C)` be rational
 (`MMP.Fourfold.IsPair`) `ℚ`-factorial projective complex pairs of dimension `n + 1 ≤ 3`. Each is
 dlt (`MMP.Intersection.IsDltPair`), or log canonical with `(·, B - δ⌊B⌋)` klt for some `δ > 0`.

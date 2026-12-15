@@ -60,7 +60,7 @@ open scoped WithZero
 
 universe u
 
-namespace MMP.IndexdFlipBadSetFinite
+namespace MMP.FlipBadSetFinite
 
 /-- Dimension arithmetic: `d + 2 = 3` forces `d = 1`. -/
 private theorem eq_one_of_add_two_eq_three {d : WithBot ℕ∞}
@@ -220,7 +220,7 @@ private theorem mem_biregularLocus_of_coheight_eq_one {X Z : Scheme.{0}} {sZ : Z
   haveI : LocallyOfFiniteType sZ := hZ.1.toLocallyOfFiniteType
   haveI : IsLocallyNoetherian Z := LocallyOfFiniteType.isLocallyNoetherian sZ
   rw [← AlgebraicGeometry.PrimeDivisor.genericPoint_ofCoheightOne z hz]
-  exact Oai4C1.genericPoint_mem_biregularLocus f hb _
+  exact TerminalChainComparison.genericPoint_mem_biregularLocus f hb _
 
 /-- The generic point of the target lies in the biregular locus of a proper birational
 morphism of varieties onto a normal variety. -/
@@ -248,7 +248,7 @@ private theorem map_genericPoint_mem_biregularLocus {X Y Z : Scheme.{0}} [IsInte
     (g : Y ⟶ Z) [IsProper g] (hb : IsBirationalMorphism g)
     (P : AlgebraicGeometry.PrimeDivisor X) :
     f P.genericPoint ∈ biregularLocus f ∧ f P.genericPoint ∈ biregularLocus g := by
-  have h1 := Oai4C1.map_genericPoint_mem_biregularLocus h2 P
+  have h1 := TerminalChainComparison.map_genericPoint_mem_biregularLocus h2 P
   refine ⟨h1, mem_biregularLocus_of_coheight_eq_one hZ g hb ?_⟩
   rw [MMP.Positivity.coheight_map_of_mem_biregularLocus f h1,
     AlgebraicGeometry.PrimeDivisor.coheight_genericPoint]
@@ -499,11 +499,11 @@ private theorem flipTargetMapOf_properties {T : StabilizedTail} (C : TerminalCha
 
 end Chain
 
-end MMP.IndexdFlipBadSetFinite
+end MMP.FlipBadSetFinite
 
 namespace MMP.Fourfold.StabilizedTail.PreparedChain
 
-open MMP.Mori MMP.IndexdFlipBadSetFinite in
+open MMP.Mori MMP.FlipBadSetFinite in
 /-- The weighted bad set `𝒜₀` of a small terminal flip move of a prepared chain is finite. -/
 @[mmp "lem_mmp_indexd_flip_bad_set_finite"]
 public theorem finite_flipBadSet {T : StabilizedTail} (Q : PreparedChain T) (μ : Q.FlipMove) :

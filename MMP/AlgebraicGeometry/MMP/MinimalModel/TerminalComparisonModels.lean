@@ -63,7 +63,7 @@ equivalent, through the birational map `φ_j ∘ φ_i⁻¹`, to the model of som
 
 section
 
-namespace Proof_thm_fourfold_terminal_comparison_models_finite
+namespace TerminalComparisonNefModelsFinite
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace Filter Topology MMP.Mori MMP.Fourfold
 
@@ -1763,7 +1763,7 @@ private theorem solution
     (modelRel_self hS hφ) (fun i j h => h.symm hS) fun σ hσ =>
       hasEquivalentPair sS _ sY πY KY F _ B _ _ _ (hD.comp_strictMono hσ) (hD.finrank_comp_le σ)
 
-end Proof_thm_fourfold_terminal_comparison_models_finite
+end TerminalComparisonNefModelsFinite
 
 end
 
@@ -1821,7 +1821,7 @@ public theorem finite_isNefModelEquivalent_of_tendsto_isRealTerminalPair
         (MMP.Mori.RationalMap.transformDivisor (φ j) KY)
         (MMP.Mori.RationalMap.transformDivisor (φ j) (C j))
         (eᵢ.symm.trans eⱼ).toRationalMap :=
-  Proof_thm_fourfold_terminal_comparison_models_finite.solution hY hYQ hdim hS hπY KY F C B hC hB
+  TerminalComparisonNefModelsFinite.solution hY hYQ hdim hS hπY KY F C B hC hB
     hF hlim sZ πZ φ hφ hZQ hcomp
 
 end MMP.Fourfold

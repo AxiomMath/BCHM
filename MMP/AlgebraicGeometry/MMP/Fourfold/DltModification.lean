@@ -48,7 +48,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
 universe u
 
-namespace Proof_thm_fourfold_projective_dlt_modification_4
+namespace ProjectiveLcFourfoldDltModification
 
 open TopologicalSpace MMP MMP.Flips
 
@@ -314,7 +314,7 @@ private theorem solution :
       rw [DivisorWithCoeffs.coeff_add, Divisor.coeff_toQDivisor, hE F, hcoeff F]; push_cast; rfl⟩,
     hdlt, ⟨4, hcrep K hK⟩⟩
 
-end Proof_thm_fourfold_projective_dlt_modification_4
+end ProjectiveLcFourfoldDltModification
 
 end
 
@@ -339,6 +339,6 @@ public theorem exists_isCrepantDltLift
     {Δ : QDivisor X} (hΔ : MMP.Intersection.IsLogCanonicalPair sX Δ) :
     ∃ (V : Scheme.{0}) (_ : IsIntegral V) (_ : IsLocallyNoetherian V) (_ : IsNormal V)
       (p : V ⟶ X) (ΔV : QDivisor V), IsCrepantDltLift sX K Δ p ΔV :=
-        by revert X sX hX hdim K hK Δ hΔ; first | exact Proof_thm_fourfold_projective_dlt_modification_4.solution | exact Proof_thm_fourfold_projective_dlt_modification_4.solution _ | exact Proof_thm_fourfold_projective_dlt_modification_4.solution _ _ | exact Proof_thm_fourfold_projective_dlt_modification_4.solution _ _ _ | exact Proof_thm_fourfold_projective_dlt_modification_4.solution _ _ _ _
+        by revert X sX hX hdim K hK Δ hΔ; first | exact ProjectiveLcFourfoldDltModification.solution | exact ProjectiveLcFourfoldDltModification.solution _ | exact ProjectiveLcFourfoldDltModification.solution _ _ | exact ProjectiveLcFourfoldDltModification.solution _ _ _ | exact ProjectiveLcFourfoldDltModification.solution _ _ _ _
 
 end MMP.Fourfold

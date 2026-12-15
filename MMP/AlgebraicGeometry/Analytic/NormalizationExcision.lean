@@ -51,7 +51,7 @@ No mixed Hodge structure is involved: these are ordinary sequences of `ℚ`-vect
 * The normalization is described by its universal properties: `N` is normal, `ν` is finite, and
   `ν` is an isomorphism over a dense open subset of `R` whose preimage is dense in `N`.
 * The auxiliary lemmas of the proof live in the namespace
-  `MMP.Proof_lem_mmp_conductor_ordinary_normalization_excision`, opened only for the main result.
+  `MMP.NormalizationExcision`, opened only for the main result.
 -/
 
 @[expose] public section
@@ -60,7 +60,7 @@ open AlgebraicGeometry CategoryTheory TopologicalSpace
 open MMP MMP.UnderlyingSpace
 open MMP.Fourfold (rationalCohomology rationalCohomologyMap)
 
-namespace MMP.Proof_lem_mmp_conductor_ordinary_normalization_excision
+namespace MMP.NormalizationExcision
 
 section BarrattWhitehead
 
@@ -961,11 +961,11 @@ theorem bijective_pushforward_of_homeomorph {Y' Y : TopCat.{0}} (g : Y' ⟶ Y)
 
 end Geometry
 
-end MMP.Proof_lem_mmp_conductor_ordinary_normalization_excision
+end MMP.NormalizationExcision
 
 namespace MMP.Analytic
 
-open Proof_lem_mmp_conductor_ordinary_normalization_excision
+open NormalizationExcision
 
 /-- **Ordinary rational normalization excision.** Let `R` be a reduced projective complex scheme,
 `ν : N ⟶ R` its normalization, and `A ⊆ R` closed with `ν` an isomorphism over `R - A`; let

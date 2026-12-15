@@ -54,7 +54,7 @@ field.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km2cFinitePullbackNefBigProof
+namespace MMP.FourfoldProofs.FinitePullbackNefBig
 
 variable {k : Type} [Field k]
 
@@ -271,7 +271,7 @@ private theorem isBig_of_isPullback {X Y : Scheme.{0}} [IsIntegral X] [IsLocally
   exact_mod_cast h0_le_h0_of_iso_pullback sX g (hH.zsmul m) (hH'c.zsmul m)
     ((hH'.zsmul hH m hBm).divisorialSheafIso (hBc := hH.zsmul m))
 
-end MMP.FourfoldProofs.Km2cFinitePullbackNefBigProof
+end MMP.FourfoldProofs.FinitePullbackNefBig
 
 namespace MMP.Mori
 
@@ -321,8 +321,8 @@ public theorem IsPullback.isNef_and_isBig_of_isFinite {k : Type} [Field k]
     haveI : LocallyOfFiniteType (p ≫ sX) := by rw [hp]; infer_instance
     haveI : IsProper (p ≫ sX) := by rw [hp]; infer_instance
     subst hp
-    exact MMP.FourfoldProofs.Km2cFinitePullbackNefBigProof.isBig_of_isPullback sX p
-      (MMP.FourfoldProofs.Km2cFinitePullbackNefBigProof.topologicalKrullDim_eq_of_isFinite sX p).symm
+    exact MMP.FourfoldProofs.FinitePullbackNefBig.isBig_of_isPullback sX p
+      (MMP.FourfoldProofs.FinitePullbackNefBig.topologicalKrullDim_eq_of_isFinite sX p).symm
       hDc hpb hDbig
 
 end QDivisor

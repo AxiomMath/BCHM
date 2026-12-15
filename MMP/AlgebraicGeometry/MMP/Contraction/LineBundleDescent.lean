@@ -45,7 +45,7 @@ Cartier divisors used is `MMP.CartierDivisor.pullback` to an integral scheme, wi
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bContractionPullbackLineBundleProof
+namespace MMP.FourfoldProofs.LineBundleDescent
 
 section CartierPullback
 
@@ -305,7 +305,7 @@ theorem exists_isSupportingDivisor_add_nsmul_of_ne_zero (hklt : IsKltPair sX n K
 
 end Descent
 
-end MMP.FourfoldProofs.Km3bContractionPullbackLineBundleProof
+end MMP.FourfoldProofs.LineBundleDescent
 
 end
 
@@ -315,7 +315,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bContractionPullbackLineBundleProof in
+open MMP.FourfoldProofs.LineBundleDescent in
 /-- **Line bundles descend to the contraction** (Kollár–Mori 3.7(4)). Let `X` be a projective
 variety over an algebraically closed field `k` of characteristic zero, `(X, Δ)` a klt pair with
 canonical divisor `K` and `Δ` effective, `F` a `(K + Δ)`-negative extremal face of `NE̅(X)`,

@@ -87,7 +87,7 @@ private theorem flipsExceptionalSet_subset_exceptionalSet {X Y : Scheme.{0}} (f 
   rw [← morphismRestrict_ι]
   infer_instance
 
-open Proof_lem_km2c_exceptional_set_pure_codim_one in
+open ExceptionalSetPureCodimOne in
 /-- **The support of an anti-ample exceptional divisor.** Let `f : Z ⟶ X` be a proper birational
 morphism of normal varieties and `F ≥ 0` a Cartier divisor on `Z` with `-F` `f`-ample whose
 components are exactly the `f`-exceptional prime divisors. Then `Supp F = Ex(f)`: off `Supp F` the

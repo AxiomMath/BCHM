@@ -67,7 +67,7 @@ low-discrepancy set `I_∞`, and let `(p_i, Θ_i)`, `p_i : Y_i ⟶ X_i`, be a cr
 * The general lemmas on curves, prime divisors, negativity, common models and finite programs
   that these proofs share with the bridge results are in
   `MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas`, in the namespace
-  `MMP.Fourfold.Oai4C1`.
+  `MMP.Fourfold.TerminalChainComparison`.
 
 ## References
 
@@ -82,7 +82,7 @@ universe u
 
 namespace MMP.Fourfold.StabilizedSmallKltTail
 
-open MMP.Mori MMP.Fourfold.Oai4C1
+open MMP.Mori MMP.Fourfold.TerminalChainComparison
 
 /-! ### Decreasing the coefficients raises log discrepancies -/
 
@@ -92,7 +92,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips TopologicalSpace
 
 namespace Negativity
 
-open MMP.Fourfold.Oai4C1.Negativity
+open MMP.Fourfold.TerminalChainComparison.Negativity
 
 /-- The birational transform of an effective divisor is effective: it keeps or drops each
 coefficient. -/
@@ -126,7 +126,7 @@ private theorem isEffective_iff_isEffective_transformDivisor :
   refine ⟨isEffective_transformDivisor, fun heff E => ?_⟩
   have := isEffective_of_isRelativelyNef_neg k sY sZ hY hZ h hh hhb (B := B.toRDivisor)
     (by simpa using
-      MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor (k := k) hnef)
+      MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor (k := k) hnef)
     (fun P hP => by
       rw [QDivisor.coeff_toRDivisor]
       exact_mod_cast coeff_nonneg_of_not_isExceptionalPrimeDivisor hY h (hh ▸ hZ) hhb heff P hP) E
@@ -144,7 +144,7 @@ open scoped WithZero
 
 namespace CommonModel
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 /-! ### Strict transforms of prime divisors -/
 
@@ -221,7 +221,7 @@ open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold MMP.Positivity
 
 namespace Comparison
 
-open MMP.Fourfold.Oai4C1.BridgeComparison
+open MMP.Fourfold.TerminalChainComparison.BridgeComparison
 
 /-! ### Changing the boundary by an effective `ℚ`-Cartier divisor -/
 
@@ -325,7 +325,7 @@ private theorem le_of_isTransportedValuation {T : StabilizedSmallKltTail} {i : �
   have hDn : IsNormalVariety ℂ ((D.f ≫ T.f i) ≫ T.sZ i) := by
     rw [Category.assoc, hSi.comp_eq_minus]; exact D.isNormalVariety
   have hDb : IsBirationalMorphism (D.f ≫ T.f i) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       D.isBirationalMorphism hbf
   -- a smooth projective `W` over `Z_i` with birational morphisms to `D.Y` and to `X_{i+1}`
   let Xs : Option Unit → Scheme.{0} := fun o => o.elim (T.X (i + 1)) fun _ => D.Y
@@ -371,7 +371,7 @@ private theorem le_of_isTransportedValuation {T : StabilizedSmallKltTail} {i : �
   haveI := hrb.isDominant
   set u : W ⟶ T.X i := q ≫ D.f with hudef
   have hub : IsBirationalMorphism u :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp
       hqb D.isBirationalMorphism
   haveI : IsProper u := by rw [hudef]; infer_instance
   haveI := hub.isDominant
@@ -655,15 +655,15 @@ end MMP.Fourfold.StabilizedSmallKltTail
 
 namespace MMP.Fourfold.StabilizedSmallKltTail.TerminalChain
 
-open TopologicalSpace MMP.Mori MMP.Fourfold.Oai4C1
+open TopologicalSpace MMP.Mori MMP.Fourfold.TerminalChainComparison
 
 /-! ### All models of a terminal chain are terminal -/
 
 namespace ModelTerminal
 
-open MMP.Fourfold.Oai4C1.Negativity MMP.Fourfold.Oai4C1.CommonModel
-  MMP.Fourfold.Oai4C1.StepChain MMP.Fourfold.Oai4C1.ProgramComparison
-  MMP.Fourfold.Oai4C1.BridgeComparison MMP.Fourfold.Oai4C1.Main
+open MMP.Fourfold.TerminalChainComparison.Negativity MMP.Fourfold.TerminalChainComparison.CommonModel
+  MMP.Fourfold.TerminalChainComparison.StepChain MMP.Fourfold.TerminalChainComparison.ProgramComparison
+  MMP.Fourfold.TerminalChainComparison.BridgeComparison MMP.Fourfold.TerminalChainComparison.Main
 
 section
 
@@ -973,7 +973,7 @@ private theorem exists_isLogDiscrepancy_le {Xm Xp Z : Scheme.{0}} [IsIntegral Xm
         u P.genericPoint = P₀.genericPoint ∧ ∀ {R : Type} [AddCommMonoid R]
           (D : DivisorWithCoeffs R Xm), flipTransform fm fp D P₁ = D P₀ := by
     intro P P₁ hrP
-    refine Oai4C1.StepChain.exists_eq_genericPoint_flipTransform_apply hS P₁ (u P.genericPoint) ?_
+    refine TerminalChainComparison.StepChain.exists_eq_genericPoint_flipTransform_apply hS P₁ (u P.genericPoint) ?_
     rw [← hrP, ← Scheme.Hom.comp_apply, ← Scheme.Hom.comp_apply, hcomp]
   have hK'eq : K' = flipTransform fm fp K := by
     refine Finsupp.ext fun P₁ => ?_
@@ -1019,7 +1019,7 @@ private theorem exists_isLogDiscrepancy_le {Xm Xp Z : Scheme.{0}} [IsIntegral Xm
     rw [← DivisorWithCoeffs.coeff_apply, QDivisor.coeff_toRDivisor, DivisorWithCoeffs.coeff_apply,
       hexc P P₁ hP₁, Rat.cast_zero]
   have hnefR : MMP.Flips.IsRelativelyNef ℂ (w ≫ sZ) r (-(A - R).toRDivisor) := by
-    simpa using MMP.Fourfold.Oai4C1.Negativity.isRelativelyNef_toRDivisor (k := ℂ) hnef
+    simpa using MMP.Fourfold.TerminalChainComparison.Negativity.isRelativelyNef_toRDivisor (k := ℂ) hnef
   have heff := MMP.Flips.isEffective_of_isRelativelyNef_neg_of_isEffective_transformDivisor ℂ sXp
     (w ≫ sZ) hXp hWn r hrs (isProjectiveMorphism_of_isImmersion ι r sXp (hιs.trans hrs.symm)) hrb
     (by simpa using isCartierCombination_neg (isCartierCombination_of_isRelativelyNef hnefR))
@@ -1144,7 +1144,7 @@ end
 
 namespace FixedLabel
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 open MMP.Mori MMP.Fourfold
 

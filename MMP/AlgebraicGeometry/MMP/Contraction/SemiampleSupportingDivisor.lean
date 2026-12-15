@@ -76,7 +76,7 @@ public theorem HasRelativelyAmpleMultiple.isRelativelyAmple_toRDivisor {X Y : Sc
 
 end MMP.Mori.QDivisor
 
-namespace MMP.FourfoldProofs.MmpProjectiveLcSemiampleSupportContractsProof
+namespace MMP.FourfoldProofs.SemiampleSupportContracts
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -649,7 +649,7 @@ private theorem exists_steinFactor {k : Type} [Field k] {X P : Scheme.{0}}
   exact ⟨Z, τ ≫ πP, c, hZn', by rw [← Category.assoc, hSt.comp, hΦ], hcp, hcs,
     hSt.structureSheaf, inferInstance, i1, i2, i3, hcapp, A, hA, hMA⟩
 
-end MMP.FourfoldProofs.MmpProjectiveLcSemiampleSupportContractsProof
+end MMP.FourfoldProofs.SemiampleSupportContracts
 
 end
 
@@ -697,7 +697,7 @@ namespace MMP.Fourfold
 
 open MMP.Mori
 
-open MMP.FourfoldProofs.MmpProjectiveLcSemiampleSupportContractsProof in
+open MMP.FourfoldProofs.SemiampleSupportContracts in
 /-- **A semiample supporting divisor contracts a negative relative extremal ray.** Let
 `h : X ⟶ S` be a morphism of normal projective varieties over an algebraically closed field of
 characteristic zero, `D` a `ℚ`-Cartier `ℚ`-divisor on `X` and `R` a `D`-negative extremal ray of

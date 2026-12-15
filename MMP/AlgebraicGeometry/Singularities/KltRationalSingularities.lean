@@ -28,7 +28,7 @@ the unit of `π` is a split monomorphism.
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
 
-namespace MMP.Fold06.ThmMmpProjectiveKltResolutionVanishing
+namespace MMP.ProjectiveKltResolutionVanishing
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -670,7 +670,7 @@ private theorem isSplitMono_structureUnit_of_isIso_comp {X V W : Scheme.{0}} (g 
 
 end DerivedUnit
 
-end MMP.Fold06.ThmMmpProjectiveKltResolutionVanishing
+end MMP.ProjectiveKltResolutionVanishing
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -716,13 +716,13 @@ public theorem IsKltPair.isIso_unitToPushforwardObjUnit_and_isZero_rightDerived
   have hqp : IsQuasiProjective (π ≫ sX) :=
     Stacks.HProjective.isQuasiProjective_of_isHQuasiProjective _ hVp.isHQuasiProjective
   obtain ⟨W, g, hlog, hfp⟩ :=
-    MMP.Fold06.ThmMmpProjectiveKltResolutionVanishing.exists_isLogResolution_comp sX hXn
+    MMP.ProjectiveKltResolutionVanishing.exists_isLogResolution_comp sX hXn
       (QDivisor.toRDivisor Δ) π hVv hUne hqp
   /- The unit of `g ≫ π` is invertible, so the unit of `π` is a split monomorphism. -/
-  haveI : IsIso (MMP.Fold06.ThmMmpProjectiveKltResolutionVanishing.structureUnit (g ≫ π)) :=
+  haveI : IsIso (MMP.ProjectiveKltResolutionVanishing.structureUnit (g ≫ π)) :=
     MMP.Duality.isIso_unit_of_isKltPair_of_isLogResolution sX hklt hnonneg (g ≫ π) hlog hfp
   have hsplit :=
-    MMP.Fold06.ThmMmpProjectiveKltResolutionVanishing.isSplitMono_structureUnit_of_isIso_comp g π
+    MMP.ProjectiveKltResolutionVanishing.isSplitMono_structureUnit_of_isIso_comp g π
   /- The split-unit criterion for `π`. -/
   haveI : AlgebraicGeometry.IsProjectiveVariety ℂ (π ≫ sX) := ⟨hVp⟩
   haveI : IsNormal V := MMP.Mori.IsSmoothResolution.isNormal (sX := sX) ⟨inferInstance, hπb, hVsm⟩

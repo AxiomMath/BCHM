@@ -35,7 +35,7 @@ log discrepancies along `E` with the common form on `W`. The support computation
 vanishes over the common biregular locus and that every closed point of `g⁻¹(Σ)` lies on a curve
 contracted by `g`, on which `H` is positive. The morphic-image statement follows from the sibling
 `MMP.Fourfold.eq_of_isPullback_of_add_eq_add_of_isRelativelyNef` (`q₁^* D₁ = q₂^* D₂`), the
-projection formula and rigidity. The auxiliary lemmas live in the namespaces `Proof_<tag>`.
+projection formula and rigidity. Each result has its own namespace of auxiliary lemmas.
 
 ## References
 
@@ -47,7 +47,7 @@ projection formula and rigidity. The auxiliary lemmas live in the namespaces `Pr
 
 universe u
 
-namespace Proof_lem_oai4_graph
+namespace GraphDivisorPullbackCoeff
 
 open CategoryTheory TopologicalSpace Opposite
 open AlgebraicGeometry hiding PrimeDivisor
@@ -1146,7 +1146,7 @@ private theorem exists_isValuationLogDiscrepancy_sub_eq
 
 end Comparison
 
-end Proof_lem_oai4_graph
+end GraphDivisorPullbackCoeff
 
 section
 
@@ -1160,7 +1160,7 @@ open CategoryTheory TopologicalSpace Opposite
 open AlgebraicGeometry hiding PrimeDivisor
 open MMP.Mori MMP.Fourfold
 open scoped WithZero
-open Proof_lem_oai4_graph
+open GraphDivisorPullbackCoeff
 
 variable {Xm Xp Z G : Scheme.{0}} [IsIntegral Xm] [CompactSpace Xm] [IsLocallyNoetherian Xm]
   [IsNormal Xm] [IsIntegral Xp] [CompactSpace Xp] [IsLocallyNoetherian Xp] [IsNormal Xp]
@@ -1249,7 +1249,7 @@ end MMP.Fourfold
 
 end
 
-namespace Proof_lem_oai4_c1_graph_support
+namespace FourfoldGraphDivisorSupport
 
 open CategoryTheory AlgebraicGeometry Limits TopologicalSpace MMP.Mori MMP.Fourfold
 
@@ -1445,7 +1445,7 @@ private theorem nontrivial_of_topologicalKrullDim_pos {X : Type*} [TopologicalSp
   haveI : DiscreteTopology s := Subsingleton.discreteTopology
   exact (topologicalKrullDim_zero_of_discreteTopology s).not_gt h
 
-end Proof_lem_oai4_c1_graph_support
+end FourfoldGraphDivisorSupport
 
 section
 
@@ -1456,7 +1456,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open CategoryTheory AlgebraicGeometry Limits TopologicalSpace MMP.Mori MMP.Fourfold
-open Proof_lem_oai4_c1_graph_support
+open FourfoldGraphDivisorSupport
 
 variable {Xm Xp Z G : Scheme.{0}} [IsIntegral Xm] [CompactSpace Xm] [IsLocallyNoetherian Xm]
   [IsNormal Xm] [IsIntegral Xp] [CompactSpace Xp] [IsLocallyNoetherian Xp] [IsNormal Xp]
@@ -1482,8 +1482,8 @@ public theorem IsGraphDivisor.coe_supp_eq_preimage_badLocusBase
     LocallyOfFiniteType.isLocallyNoetherian sZ
   haveI : IsProper fm := isProper_of_isProjectiveMorphism _ hD.isProjectiveMorphism_minus
   haveI : IsProper fp := hD.isProper_plus
-  haveI := Proof_lem_oai4_graph.isProper_plus_of_isNormalizedGraph hG
-  haveI := Proof_lem_oai4_graph.isProper_minus_of_isNormalizedGraph hG
+  haveI := GraphDivisorPullbackCoeff.isProper_plus_of_isNormalizedGraph hG
+  haveI := GraphDivisorPullbackCoeff.isProper_minus_of_isNormalizedGraph hG
   haveI : CompactSpace G := QuasiCompact.compactSpace_of_compactSpace v
   set g := u ≫ fm
   apply Set.Subset.antisymm
@@ -1548,7 +1548,7 @@ end MMP.Fourfold
 
 end
 
-namespace Proof_lem_oai4_two_ends
+namespace TwoRelativelyAmpleEnds
 
 open CategoryTheory AlgebraicGeometry MMP.Mori Topology TopologicalSpace
 
@@ -1756,7 +1756,7 @@ private theorem qDivisor_isPullback_comp
     fun m hm D hD hDc => ?_⟩
   obtain ⟨D', hD', hpb⟩ := h₁ m hm D hD hDc
   obtain ⟨D'', hD'', hpb'⟩ := h₂ m hm D' hD' (hpb.isCartier hDc)
-  exact ⟨D'', hD'', Proof_lem_oai4_graph.isPullback_comp hpb hpb' _⟩
+  exact ⟨D'', hD'', GraphDivisorPullbackCoeff.isPullback_comp hpb hpb' _⟩
 
 /-! ### Morphisms constant on connected fibres -/
 
@@ -1893,7 +1893,7 @@ private theorem apply_eq_of_apply_eq [CompactSpace U] [NoetherianSpace U] [Jacob
 
 end Fibres
 
-end Proof_lem_oai4_two_ends
+end TwoRelativelyAmpleEnds
 
 section
 
@@ -1904,7 +1904,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open CategoryTheory AlgebraicGeometry MMP.Mori Topology TopologicalSpace
-open Proof_lem_oai4_two_ends
+open TwoRelativelyAmpleEnds
 
 /-- **A relatively ample end is a morphic image.** Let `π_j : V_j ⟶ Z` (`j = 1, 2`) be projective
 morphisms of normal projective varieties over `k`, `D₁` a `π₁`-nef and `D₂` a `π₂`-ample
@@ -1957,7 +1957,7 @@ public theorem exists_comp_eq_and_isPullback_of_add_eq_add_of_hasRelativelyAmple
   -- `D₂` is positive on curves contracted by `π₂`, hence `π₂`-nef, so `q₁^* D₁ = q₂^* D₂`
   have hpos : ∀ Γ : ProperCurve sV₂, Γ.IsContractedBy π₂ →
       0 < D₂.intersectionNumber k sV₂ Γ.ι Γ.dim_le hD₂ := fun Γ hΓ =>
-    Proof_lem_oai4_c1_graph_support.intersectionNumber_pos_of_hasRelativelyAmpleMultiple sV₂ hD₂
+    FourfoldGraphDivisorSupport.intersectionNumber_pos_of_hasRelativelyAmpleMultiple sV₂ hD₂
       ha₂ Γ hΓ
   have hn₂ : D₂.IsRelativelyNef sV₂ π₂ :=
     MMP.Fourfold.QDivisor.isRelativelyNef_of_intersectionNumber_nonneg sV₂ hD₂ fun Γ hΓ =>

@@ -41,7 +41,7 @@ is any `D'` with `D.IsPullback f hB D'`, and the statement is made for every suc
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3aBpfRestrictionOntoProof
+namespace MMP.FourfoldProofs.BasepointFreeTieBreakerRestriction
 
 /-- A test boundary of an injective family `F` of prime divisors with `∑_j F_j` snc is snc. -/
 private theorem isSNC_tieBreakerBoundary {k : Type} [Field k] {Y : Scheme.{0}}
@@ -111,7 +111,7 @@ private theorem surjective_restriction_of_isAmple {k : Type} [Field k] [IsAlgClo
       1).toEquiv.subsingleton
   rwa [add_roundUp_toQDivisor_sub_sub_add_single] at this
 
-end MMP.FourfoldProofs.Km3aBpfRestrictionOntoProof
+end MMP.FourfoldProofs.BasepointFreeTieBreakerRestriction
 
 end
 
@@ -160,10 +160,10 @@ public theorem IsBasepointFreeTieBreaker.surjective_restriction_pullback_add_rou
   obtain ⟨KY, hKY⟩ := exists_isCanonicalDivisor_of_isSmoothScheme (f ≫ sX) hsm
     ((MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (f ≫ sX)
       h.isLogResolution.isBirationalMorphism).symm.trans h.isKltPair.1.2.1.1)
-  refine MMP.FourfoldProofs.Km3aBpfRestrictionOntoProof.surjective_restriction_of_isAmple (f ≫ sX)
-    hsm hKY _ (F j') (MMP.FourfoldProofs.Km3aBpfRestrictionOntoProof.isSNC_tieBreakerBoundary
+  refine MMP.FourfoldProofs.BasepointFreeTieBreakerRestriction.surjective_restriction_of_isAmple (f ≫ sX)
+    hsm hKY _ (F j') (MMP.FourfoldProofs.BasepointFreeTieBreakerRestriction.isSNC_tieBreakerBoundary
       h.injective h.isSNC _ aj pj j' c) ?_
-  rw [← MMP.FourfoldProofs.Km3aBpfRestrictionOntoProof.testDivisor_eq_toQDivisor_add_tieBreakerBoundary
+  rw [← MMP.FourfoldProofs.BasepointFreeTieBreakerRestriction.testDivisor_eq_toQDivisor_add_tieBreakerBoundary
     _ _ _ _ _ _ h.eq_neg_one]
   exact h.toIsBasepointFreeAdaptedResolution.isAmple_of_isTieBreakerTestDivisor h.pos_c.le hb
     ⟨hKY, hB, D', hD', rfl⟩

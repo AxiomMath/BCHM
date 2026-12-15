@@ -101,7 +101,7 @@ is `IsConnected` of that set, which in particular makes `S` nonempty.
 * [Kollár et al., *Flips and abundance for algebraic threefolds*, §15][KollarFlips]
 -/
 
-namespace MMP.Flips.Proof_lem_fa15_trivial_chain_inside_member
+namespace MMP.Flips.TrivialChainInsideMember
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Flips
 
@@ -127,7 +127,7 @@ private lemma subset_of_isPreconnected_of_subset_biUnion {X ι : Type*} [Topolog
   obtain ⟨hi, hsub⟩ := Finset.mem_filter.1 hi
   exact (hdich i hi).elim hsub fun h => h.ne_of_mem hyi hyt rfl
 
-end MMP.Flips.Proof_lem_fa15_trivial_chain_inside_member
+end MMP.Flips.TrivialChainInsideMember
 
 namespace MMP.Flips
 
@@ -138,7 +138,7 @@ open MMP.Mori
 variable {k : Type u} [Field k] {X : Scheme.{u}}
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Flips
-  MMP.Flips.Proof_lem_fa15_trivial_chain_inside_member in
+  MMP.Flips.TrivialChainInsideMember in
 /-- Let `X` be a normal proper variety, `L` a `ℚ`-Cartier `ℚ`-divisor and `B ≥ 0` a `ℚ`-Cartier
 `ℚ`-divisor with `B · Γ = 0` for every proper curve `Γ` with `L · Γ = 0`. If `C = ⋃_{Cᵢ ∈ S} Cᵢ`
 is a connected proper curve with `L · Cᵢ = 0` for all its components and `C ∩ Supp B ≠ ∅`, then
@@ -265,7 +265,7 @@ a proper curve whose generic point lies in `Supp D`.
 * [Kollár et al., *Flips and abundance for algebraic threefolds*, Lemma 15.8][KollarFlips]
 -/
 
-namespace MMP.Flips.Proof_lem_fa15_trivially_connected_not_nef
+namespace MMP.Flips.TriviallyConnectedNotNef
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Flips
 
@@ -279,7 +279,7 @@ private lemma exists_notMem_of_isPreconnected_biUnion_closure {X ι : Type*} [To
     ∃ i ∈ I, p i ∉ t ∧ (closure {p i} ∩ t).Nonempty := by
   by_contra! hne
   refine hnsub
-    (Proof_lem_fa15_trivial_chain_inside_member.subset_of_isPreconnected_of_subset_biUnion hs ht
+    (TrivialChainInsideMember.subset_of_isPreconnected_of_subset_biUnion hs ht
       (fun _ _ => isClosed_closure)
       subset_rfl (fun i hi => ?_) hmeet)
   by_cases hp : p i ∈ t
@@ -336,7 +336,7 @@ private lemma intersectionNumber_eq_of_qLinearlyEquivalent (C : ProperCurve sX)
 
 end Intersection
 
-end MMP.Flips.Proof_lem_fa15_trivially_connected_not_nef
+end MMP.Flips.TriviallyConnectedNotNef
 
 namespace MMP.Flips
 
@@ -347,7 +347,7 @@ open MMP.Mori
 variable {k : Type u} [Field k] {X : Scheme.{u}}
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Flips
-  MMP.Flips.Proof_lem_fa15_trivially_connected_not_nef in
+  MMP.Flips.TriviallyConnectedNotNef in
 /-- Let `X` be a normal proper variety, `L = K_X + Δ_X` `ℚ`-Cartier, `D` an `L`-trivially
 connected prime divisor (`MMP.Flips.IsTriviallyConnected`), and `d D + D' ∼_ℚ m L` with `d ≥ 1`,
 `m > 0`, `D' ≥ 0`, `D` and `D'` `ℚ`-Cartier, `D ⊄ Supp D'` and `D ∩ Supp D' ≠ ∅`. Then there is
@@ -425,7 +425,7 @@ chart of a model of `v` regular, and normalizing.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (1.6.2)
 -/
 
-namespace MMP.Flips.Proof_lem_fa1a_valuation_realized_at_dominated_point
+namespace MMP.Flips.ValuationRealizedAtDominatedPoint
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
 
@@ -1212,14 +1212,14 @@ private theorem exists_primeDivisor_valuationOver_eq {X : Scheme.{w}} [IsIntegra
     exact F.divisorialValuation_algebraMap_of_irreducible hϖ
   · exact ⟨g₀, hg₀⟩
 
-end MMP.Flips.Proof_lem_fa1a_valuation_realized_at_dominated_point
+end MMP.Flips.ValuationRealizedAtDominatedPoint
 
 namespace MMP.Flips
 
 open CategoryTheory AlgebraicGeometry
 
 open MMP.Mori MMP.Flips
-  MMP.Flips.Proof_lem_fa1a_valuation_realized_at_dominated_point in
+  MMP.Flips.ValuationRealizedAtDominatedPoint in
 /-- Let `X` be a variety over `k` and `v` a `ℤᵐ⁰`-valued valuation of `k(X)` taking the value
 `exp (-1)`, whose valuation ring is the image of a `k`-algebra essentially of finite type and
 dominates the local ring `𝒪_{X,x}` of a point `x`. Then there is a divisor `(Z, h, F)` over `X`
@@ -1265,7 +1265,7 @@ public theorem exists_properDivisorOver_isProjective_of_dominates_of_essFiniteTy
   rw [hFz, Scheme.Hom.comp_apply, hqx]
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips
-  MMP.Flips.Proof_lem_fa1a_valuation_realized_at_dominated_point in
+  MMP.Flips.ValuationRealizedAtDominatedPoint in
 /-- Let `X` be a variety over `k` and `v` a divisor of `k(X)` whose valuation ring dominates the
 local ring `𝒪_{X,x}` of a point `x`. Then there is a divisor `(Z, h, F)` over `X` with `h`
 projective, valuation `ord_F = v` and `h(η_F) = x`. -/
@@ -1301,7 +1301,7 @@ exceptional, i.e. `dim f(P) ≤ dim X - 2`.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], 2.16
 -/
 
-namespace MMP.Flips.Proof_lem_fa2_exceptional_divisor_iff_in_exceptional_set
+namespace MMP.Flips.ExceptionalDivisorIffExceptionalSet
 
 open CategoryTheory AlgebraicGeometry
 
@@ -1467,12 +1467,12 @@ private theorem genericPoint_notMem_exceptionalSet {k : Type w} [Field k]
   rw [← morphismRestrict_ι]
   infer_instance
 
-end MMP.Flips.Proof_lem_fa2_exceptional_divisor_iff_in_exceptional_set
+end MMP.Flips.ExceptionalDivisorIffExceptionalSet
 
 namespace MMP.Flips.ProperDivisorOver
 
 open CategoryTheory AlgebraicGeometry
-  MMP.Flips.Proof_lem_fa2_exceptional_divisor_iff_in_exceptional_set in
+  MMP.Flips.ExceptionalDivisorIffExceptionalSet in
 /-- A prime divisor `P` of `Y` lies in the exceptional set of a proper birational morphism
 `f : Y ⟶ X` of normal varieties if and only if `(Y, f, P)` is an exceptional divisor over `X`. -/
 @[mmp "lem_fa2_exceptional_divisor_iff_in_exceptional_set"]
@@ -1510,7 +1510,7 @@ of `M(Γ)` enters, and negative definiteness implies it (`Matrix.PosDef.det_pos`
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.1.3)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_graph_log_discrepancy_vector_exists_unique
+namespace MMP.Flips.LogDiscrepancyVectorExistsUnique
 
 open Matrix MMP.Flips MMP.Flips.WeightedGraph
 
@@ -1527,12 +1527,12 @@ private lemma isUnit_det_matrix_map {V : Type*} [Fintype V] [DecidableEq V]
   rw [← Int.cast_det, isUnit_iff_ne_zero, Int.cast_ne_zero]
   simpa [WeightedGraph.det, Matrix.det_neg] using hΓ
 
-end MMP.Flips.Proof_lem_fa3_graph_log_discrepancy_vector_exists_unique
+end MMP.Flips.LogDiscrepancyVectorExistsUnique
 
 namespace MMP.Flips.WeightedGraph
 
 open Matrix MMP.Flips MMP.Flips.WeightedGraph
-  MMP.Flips.Proof_lem_fa3_graph_log_discrepancy_vector_exists_unique in
+  MMP.Flips.LogDiscrepancyVectorExistsUnique in
 /-- A weighted graph `Γ` with `Δ(Γ) = det(-M(Γ)) ≠ 0` — in particular every negative definite
 weighted graph — has exactly one log discrepancy vector `a(Γ)`. -/
 @[mmp "lem_fa3_graph_log_discrepancy_vector_exists_unique"]
@@ -1564,7 +1564,7 @@ forces `p_j = 0`, hence `n_j ∈ {1, 2}`, hence `n_j = 2` and `β_j = 0`.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.1.2)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_graph_dj_zero_du_val
+namespace MMP.Flips.DuValOfForallDEqZero
 
 open MMP.Flips
 
@@ -1590,11 +1590,11 @@ private theorem du_val_vertex_of_d_eq_zero {V : Type*} [Fintype V] (Γ : Weighte
   push_cast at hd
   linarith
 
-end MMP.Flips.Proof_lem_fa3_graph_dj_zero_du_val
+end MMP.Flips.DuValOfForallDEqZero
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips MMP.Flips.Proof_lem_fa3_graph_dj_zero_du_val in
+open MMP.Flips MMP.Flips.DuValOfForallDEqZero in
 /-- A weighted graph with all weights `n_j ≥ 1`, no vertex with `p_j = 0` and `n_j = 1`, and
 `d_j(Γ) = 0` for every vertex `v_j`, is a Du Val graph. -/
 @[mmp "lem_fa3_graph_dj_zero_du_val"]
@@ -1631,7 +1631,7 @@ exactly the zero vector, which contains both existence and uniqueness.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.1.4)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_genus_one_vertex_log_discrepancy_zero
+namespace MMP.Flips.GenusOneVertexLogDiscrepancyZero
 
 open MMP.Flips MMP.Flips.WeightedGraph
 
@@ -1647,12 +1647,12 @@ private lemma c_eq_zero_of_unique {V : Type*} [Fintype V] [DecidableEq V] [Uniqu
     Γ.c default = 0 := by
   simp [c, hp, hβ, Finset.univ_unique]
 
-end MMP.Flips.Proof_lem_fa3_genus_one_vertex_log_discrepancy_zero
+end MMP.Flips.GenusOneVertexLogDiscrepancyZero
 
 namespace MMP.Flips.WeightedGraph
 
 open MMP.Flips MMP.Flips.WeightedGraph
-  MMP.Flips.Proof_lem_fa3_genus_one_vertex_log_discrepancy_zero in
+  MMP.Flips.GenusOneVertexLogDiscrepancyZero in
 /-- A weighted graph `Γ` with a single vertex of genus `1`, boundary degree `0` and nonzero
 weight (in particular weight `n ≥ 1`) has log discrepancy vector `0`: `a` is a log discrepancy
 vector of `Γ` if and only if `a = 0`. -/
@@ -1691,7 +1691,7 @@ statement characterises the log discrepancy vectors of `Γ` as exactly the zero 
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.1.5)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_circle_log_discrepancies_zero
+namespace MMP.Flips.CircleLogDiscrepanciesZero
 
 open Finset MMP.Flips MMP.Flips.WeightedGraph
 
@@ -1731,12 +1731,12 @@ private theorem sum_edgeWeight_eq_two {V : Type*} [Fintype V] [DecidableEq V]
     card_pair (add_one_ne_sub_one hl i)]
   norm_num
 
-end MMP.Flips.Proof_lem_fa3_circle_log_discrepancies_zero
+end MMP.Flips.CircleLogDiscrepanciesZero
 
 namespace MMP.Flips.WeightedGraph
 
 open Finset MMP.Flips MMP.Flips.WeightedGraph
-  MMP.Flips.Proof_lem_fa3_circle_log_discrepancies_zero in
+  MMP.Flips.CircleLogDiscrepanciesZero in
 /-- For a circle `Γ` of length `l` with `Δ(Γ) ≠ 0` (in particular a negative definite circle),
 the log discrepancy vector of `Γ` is zero: `a` is a log discrepancy vector of `Γ` if and only if
 `a = 0`. -/
@@ -1788,7 +1788,7 @@ discrepancy vectors of `Γ`.
   Fig. 3 (10)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_case10_fork_zero
+namespace MMP.Flips.ChainForkLogDiscrepancies
 
 open Finset MMP.Flips MMP.Flips.WeightedGraph
 
@@ -1887,11 +1887,11 @@ private theorem isLogDiscrepancyVector_of_fork {V : Type*} [Fintype V] [Decidabl
       huinj.eq_iff, hn, huu]
     fin_cases k <;> simp [Fin.sum_univ_two] <;> norm_num
 
-end MMP.Flips.Proof_lem_fa3_case10_fork_zero
+end MMP.Flips.ChainForkLogDiscrepancies
 
 namespace MMP.Flips.WeightedGraph
 
-open Finset MMP.Flips MMP.Flips.WeightedGraph MMP.Flips.Proof_lem_fa3_case10_fork_zero in
+open Finset MMP.Flips MMP.Flips.WeightedGraph MMP.Flips.ChainForkLogDiscrepancies in
 /-- Let `Γ` be a negative definite rational tree consisting of a chain `w 0, …, w (s - 1)`
 with `1 ≤ s` and two vertices `u 0, u 1` of weight `2`, both joined to `w (s - 1)`, where
 consecutive `w i` are joined and there are no other edges, and whose boundary degree is `1` at
@@ -1951,7 +1951,7 @@ of `Γ` as exactly the zero vector.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.3.3)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_case9_log_discrepancies_zero
+namespace MMP.Flips.ChainLogDiscrepanciesZero
 
 open Finset MMP.Flips MMP.Flips.WeightedGraph
 
@@ -1985,12 +1985,12 @@ private theorem c_eq_zero {V : Type*} [Fintype V] [DecidableEq V]
   rw [WeightedGraph.c, sum_erase_edgeWeight_eq he i, hβ i, he.genus_eq_zero i]
   split_ifs <;> norm_num
 
-end MMP.Flips.Proof_lem_fa3_case9_log_discrepancies_zero
+end MMP.Flips.ChainLogDiscrepanciesZero
 
 namespace MMP.Flips.WeightedGraph
 
 open Finset MMP.Flips MMP.Flips.WeightedGraph
-  MMP.Flips.Proof_lem_fa3_case9_log_discrepancies_zero in
+  MMP.Flips.ChainLogDiscrepanciesZero in
 /-- Let `Γ` be a negative definite rational tree which is a weighted chain enumerated by
 `e : Fin s ≃ V` with `1 ≤ s`, whose boundary degree is `1` at each of the two ends `e 0` and
 `e (s - 1)` (so `2` at the single vertex when `s = 1`) and `0` elsewhere. Then the log
@@ -2005,7 +2005,7 @@ public theorem isLogDiscrepancyVector_iff_eq_zero_of_isChainOrder {V : Type*} [F
     {a : V → ℚ} : Γ.IsLogDiscrepancyVector a ↔ a = 0 := by
   have hzero : Γ.IsLogDiscrepancyVector 0 := fun j => by simp [c_eq_zero he hβ j]
   obtain ⟨b, -, hb⟩ := existsUnique_isLogDiscrepancyVector Γ
-    (MMP.Flips.Proof_lem_fa3_case10_fork_zero.det_ne_zero_of_isNegDef hneg)
+    (MMP.Flips.ChainForkLogDiscrepancies.det_ne_zero_of_isNegDef hneg)
   exact ⟨fun h => (hb a h).trans (hb 0 hzero).symm, fun h => h ▸ hzero⟩
 
 end MMP.Flips.WeightedGraph
@@ -2037,7 +2037,7 @@ an injective family `u : Fin 4 → V` whose range is the complement of `{v}`.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], Chapter 3
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_four_arm_lc_if
+namespace MMP.Flips.FourArmLogDiscrepancies
 
 open MMP.Flips MMP.Flips.WeightedGraph Finset
 
@@ -2083,11 +2083,11 @@ private theorem isLogDiscrepancyVector_fourArm {V : Type*} [Fintype V] [Decidabl
     simp [matrix, huv, hm, hmuu, hn, hp, hβ, hu.eq_iff]
     norm_num
 
-end MMP.Flips.Proof_lem_fa3_four_arm_lc_if
+end MMP.Flips.FourArmLogDiscrepancies
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips MMP.Flips.WeightedGraph Finset MMP.Flips.Proof_lem_fa3_four_arm_lc_if in
+open MMP.Flips MMP.Flips.WeightedGraph Finset MMP.Flips.FourArmLogDiscrepancies in
 /-- Let `Γ` be a weighted graph with all genera and boundary degrees `0`, consisting of a
 vertex `v` and four vertices `u 0, …, u 3` of weight `2`, each joined to `v` by a simple edge
 and to no other vertex. If `Δ(Γ) ≠ 0` (in particular if `Γ` is negative definite), then the log
@@ -2138,7 +2138,7 @@ to `w (s - 1)`.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.2.5)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_two_fork_lc_if
+namespace MMP.Flips.TwoForkLogDiscrepancies
 
 open MMP.Flips MMP.Flips.WeightedGraph Finset
 
@@ -2189,7 +2189,7 @@ private theorem isLogDiscrepancyVector_of_two_forks {V : Type*} [Fintype V] [Dec
       rw [Nat.cast_sum, Finset.mul_sum]
       refine sum_congr rfl fun k _ => ?_
       simp [matrix, hbu, (hwu' x k).symm, Γ.edgeWeight_symm (u k)]
-    rw [MMP.Flips.Proof_lem_fa3_four_arm_lc_if.c_eq, hsum, hsum, hW, hL, hp, hβ, ← Nat.cast_sum,
+    rw [MMP.Flips.FourArmLogDiscrepancies.c_eq, hsum, hsum, hW, hL, hp, hβ, ← Nat.cast_sum,
       ← Nat.cast_sum, hA, hB]
     have := x.2
     split_ifs <;> first | omega | (push_cast; norm_num)
@@ -2206,16 +2206,16 @@ private theorem isLogDiscrepancyVector_of_two_forks {V : Type*} [Fintype V] [Dec
     have hL : ∑ k, b (u k) * (Γ.matrix (u k) (u x) : ℚ) = -1 := by
       rw [sum_eq_single x (fun k _ hk => by simp [matrix, hui.ne hk, huu]) (by simp)]
       simp [matrix, hbu, hn]
-    rw [MMP.Flips.Proof_lem_fa3_four_arm_lc_if.c_eq, hsum, hsum, hW, hL, hp, hβ, ← Nat.cast_sum,
+    rw [MMP.Flips.FourArmLogDiscrepancies.c_eq, hsum, hsum, hW, hL, hp, hβ, ← Nat.cast_sum,
       ← Nat.cast_sum, hA]
     simp [huu]
     norm_num
 
-end MMP.Flips.Proof_lem_fa3_two_fork_lc_if
+end MMP.Flips.TwoForkLogDiscrepancies
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips MMP.Flips.WeightedGraph Finset MMP.Flips.Proof_lem_fa3_two_fork_lc_if in
+open MMP.Flips MMP.Flips.WeightedGraph Finset MMP.Flips.TwoForkLogDiscrepancies in
 /-- Let `Γ` be a weighted graph with all genera and boundary degrees `0`, consisting of a chain
 `w 0, …, w (s - 1)` with `2 ≤ s` and four vertices `u 0, …, u 3` of weight `2`, where `u 0` and
 `u 1` are joined to `w 0`, `u 2` and `u 3` are joined to `w (s - 1)`, consecutive `w i` are
@@ -2272,7 +2272,7 @@ weighted graph; for negative definite `Γ` this is exactly the source's statemen
   (3.1.13)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_leaf_relation
+namespace MMP.Flips.LogDiscrepancyLeafRelation
 
 open MMP.Flips Finset
 
@@ -2288,11 +2288,11 @@ private lemma edgeWeight_eq_ite {V : Type*} [Fintype V] [DecidableEq V] {Γ : We
     · have : k ∉ Γ.neighbors j := by simp [hnbr, hk]
       simpa [WeightedGraph.neighbors, hkj] using this
 
-end MMP.Flips.Proof_lem_fa3_leaf_relation
+end MMP.Flips.LogDiscrepancyLeafRelation
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips Finset MMP.Flips.Proof_lem_fa3_leaf_relation in
+open MMP.Flips Finset MMP.Flips.LogDiscrepancyLeafRelation in
 /-- At a vertex `v_j` with `p_j = 0`, `β_j = 0` and a single neighbour `v_{j'}`, joined to it by a
 simple edge, a log discrepancy vector `a` of `Γ` satisfies `a_{j'} - n_j a_j = -1`. -/
 @[mmp "lem_fa3_leaf_relation"]
@@ -2336,7 +2336,7 @@ log discrepancy vector of every weighted graph, and is stated so.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.1.12)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_chain_interior_relation
+namespace MMP.Flips.LogDiscrepancyChainInteriorRelation
 
 open Finset MMP.Flips
 
@@ -2355,11 +2355,11 @@ private lemma edgeWeight_eq_ite {V : Type*} [Fintype V] [DecidableEq V] {Γ : We
   have : k ∉ Γ.neighbors j := by simp [hN, hku, hkw]
   simpa [WeightedGraph.neighbors, hkj, hku, hkw] using this
 
-end MMP.Flips.Proof_lem_fa3_chain_interior_relation
+end MMP.Flips.LogDiscrepancyChainInteriorRelation
 
 namespace MMP.Flips.WeightedGraph
 
-open Finset MMP.Flips MMP.Flips.Proof_lem_fa3_chain_interior_relation in
+open Finset MMP.Flips MMP.Flips.LogDiscrepancyChainInteriorRelation in
 /-- At a vertex `j` with `p_j = 0`, `β_j = 0` and exactly two neighbours `u, w`, both joined to
 `j` by simple edges, a log discrepancy vector `a` of `Γ` satisfies
 `a_u - n_j a_j + a_w = 0`. -/
@@ -2452,7 +2452,7 @@ The subchain is an injective map `u : Fin (s + 2) → V`. Interior indices are `
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.1.13)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_subchain_end_attains_nonpos
+namespace MMP.Flips.SubchainEndAttainsNonpos
 
 open MMP.Flips.WeightedGraph MMP.Flips
 
@@ -2491,11 +2491,11 @@ private lemma isSimpleEdge_symm {V : Type*} [Fintype V] [DecidableEq V]
     {Γ : WeightedGraph V} {j k : V} (h : Γ.IsSimpleEdge j k) : Γ.IsSimpleEdge k j :=
   ⟨Ne.symm h.1, Γ.edgeWeight_symm k j ▸ h.2⟩
 
-end MMP.Flips.Proof_lem_fa3_subchain_end_attains_nonpos
+end MMP.Flips.SubchainEndAttainsNonpos
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips.WeightedGraph MMP.Flips MMP.Flips.Proof_lem_fa3_subchain_end_attains_nonpos in
+open MMP.Flips.WeightedGraph MMP.Flips MMP.Flips.SubchainEndAttainsNonpos in
 /-- On a subchain `u₀, …, u_{s+1}` of a negative definite weighted graph whose interior vertices
 have genus `0`, boundary degree `0`, weight `≥ 2` and no neighbours off the chain, a nonpositive
 value of the log discrepancy vector `a` at an interior vertex is at least the smaller of its
@@ -2548,7 +2548,7 @@ part of `Γ.IsTree`, since a tree is connected and hence nonempty.
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], 3.1.10
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_tree_degree_identity
+namespace MMP.Flips.TreeDegreeIdentity
 
 open MMP.Flips Finset
 
@@ -2592,11 +2592,11 @@ private lemma sum_c_of_isTree (hgenus : ∀ j, Γ.genus j = 0)
   push_cast
   ring
 
-end MMP.Flips.Proof_lem_fa3_tree_degree_identity
+end MMP.Flips.TreeDegreeIdentity
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips Finset MMP.Flips.Proof_lem_fa3_tree_degree_identity in
+open MMP.Flips Finset MMP.Flips.TreeDegreeIdentity in
 /-- For a negative definite weighted graph `Γ` with simple edges, all genera zero and
 underlying graph a tree, its log discrepancy vector `a` satisfies
 `∑_k a_k (deg(v_k) - n_k) = ∑_k β_k - 2`. -/
@@ -2640,7 +2640,7 @@ The vector `a(Γ)` is not a separate definition: the statement is about any `a` 
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], Lemma 3.1.13
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_tree_nonneg_criterion
+namespace MMP.Flips.TreeNonnegCriterion
 
 open MMP.Flips Finset
 
@@ -2729,11 +2729,11 @@ private lemma false_of_forall_isMin (hΓ : Γ.IsRationalTree) {a : V → ℚ} (x
   obtain ⟨v, hv⟩ := htree.exists_vert_degree_one_of_nontrivial
   exact absurd (hv.symm.trans (hdeg v)) (by decide)
 
-end MMP.Flips.Proof_lem_fa3_tree_nonneg_criterion
+end MMP.Flips.TreeNonnegCriterion
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips Finset MMP.Flips.Proof_lem_fa3_tree_nonneg_criterion in
+open MMP.Flips Finset MMP.Flips.TreeNonnegCriterion in
 /-- For a negative definite rational tree `Γ` with log discrepancy vector `a`, every `a j` is
 nonnegative if and only if `a j` is nonnegative at every vertex `j` of degree at least `3` and
 at every vertex with positive boundary degree `β_j`. -/
@@ -2790,7 +2790,7 @@ The vector `a(Γ)` is not a separate definition: the statement is about any `a` 
 
 namespace MMP.Flips.WeightedGraph
 
-open MMP.Flips Finset MMP.Flips.Proof_lem_fa3_tree_nonneg_criterion in
+open MMP.Flips Finset MMP.Flips.TreeNonnegCriterion in
 /-- For a negative definite rational tree `Γ` with log discrepancy vector `a`, every `a j` is
 positive if and only if `a j` is positive at every vertex `j` of degree at least `3` and at
 every vertex with positive boundary degree `β_j`. -/
@@ -2844,7 +2844,7 @@ negative definite `Γ` is unique (`MMP.Flips.WeightedGraph.existsUnique_isLogDis
 * [J. Kollár et al., *Flips and abundance for algebraic threefolds*][KollarFlips], (3.2.2)
 -/
 
-namespace MMP.Flips.Proof_lem_fa3_three_arm_criterion
+namespace MMP.Flips.ThreeArmNonnegCriterion
 
 open Finset MMP.Flips MMP.Flips.WeightedGraph
 
@@ -2898,11 +2898,11 @@ private theorem degree_le_two_of_isChainAttachedAtEnd {V : Type*} [Fintype V] [D
     _ ≤ _ := card_le_card hsub
     _ ≤ 2 := card_le_two
 
-end MMP.Flips.Proof_lem_fa3_three_arm_criterion
+end MMP.Flips.ThreeArmNonnegCriterion
 
 namespace MMP.Flips.WeightedGraph
 
-open Finset MMP.Flips MMP.Flips.WeightedGraph MMP.Flips.Proof_lem_fa3_three_arm_criterion in
+open Finset MMP.Flips MMP.Flips.WeightedGraph MMP.Flips.ThreeArmNonnegCriterion in
 /-- Let `Γ` be a negative definite rational tree with all boundary degrees `0` which is a star
 with arms `arms` at `v`, and let `a` be its log discrepancy vector. Then `a k ≥ 0` for every
 vertex `k` if and only if `a v ≥ 0`. -/
@@ -2970,7 +2970,7 @@ public theorem IsLogDiscrepancyVector.forall_pos_iff_of_isStar {V : Type*} [Fint
     · exact hjv ▸ hv
     · have hmem : j ∈ univ.biUnion arms := by rw [hstar.biUnion_eq]; simp [hjv]
       obtain ⟨i, -, hi⟩ := mem_biUnion.1 hmem
-      have := MMP.Flips.Proof_lem_fa3_three_arm_criterion.degree_le_two_of_isChainAttachedAtEnd
+      have := MMP.Flips.ThreeArmNonnegCriterion.degree_le_two_of_isChainAttachedAtEnd
         (hstar.isChainAttachedAtEnd i) hi
       omega
   · simp [hβ] at hj

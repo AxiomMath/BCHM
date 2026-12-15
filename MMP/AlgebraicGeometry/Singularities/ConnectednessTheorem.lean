@@ -103,7 +103,7 @@ factorization.
 
 open CategoryTheory AlgebraicGeometry Limits TopologicalSpace Opposite MMP MMP.Mori MMP.Flips
 
-namespace MMP.Fold06.ThmFa17Connectedness
+namespace MMP.ConnectednessTheorem
 
 noncomputable section
 
@@ -833,13 +833,13 @@ private theorem isExceptional_or_two_le_coheight_of_roundUp_ne_zero
 
 end
 
-end MMP.Fold06.ThmFa17Connectedness
+end MMP.ConnectednessTheorem
 
 open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Flips
 
-open MMP.Mori MMP.Fold06.ThmFa17Connectedness
+open MMP.Mori MMP.ConnectednessTheorem
 
 /-- **Connectedness theorem (FA 17.4).** Let `h : X ⟶ Z` be a proper surjective morphism of
 normal varieties over an algebraically closed field `k` of characteristic zero with connected

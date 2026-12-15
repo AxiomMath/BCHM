@@ -72,7 +72,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_thm_mmp_projective_threefold_dlt_flip_termination
+namespace ThreefoldDltFlipTermination
 
 open MMP.Mori MMP.Flips MMP.Fourfold
 
@@ -1223,7 +1223,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X]
     (fun j _ => hproj (N + j)) (fun j _ => hZ (N + j))
   exact absurd hT (lt_irrefl _)
 
-end Proof_thm_mmp_projective_threefold_dlt_flip_termination
+end ThreefoldDltFlipTermination
 
 end
 
@@ -1248,6 +1248,6 @@ public theorem SequenceOfFlips.terminates_of_isDltPair
     (hbase : ∀ i : ℕ, ((i + 1 : ℕ) : ℕ∞) < S.length →
       MMP.Mori.IsProjectiveVariety ℂ (S.baseStr i)) :
     S.Terminates :=
-      by revert X sX K B hX hdim hQ hB hdlt S hmodel hbase; first | exact Proof_thm_mmp_projective_threefold_dlt_flip_termination.solution | exact Proof_thm_mmp_projective_threefold_dlt_flip_termination.solution _ | exact Proof_thm_mmp_projective_threefold_dlt_flip_termination.solution _ _ | exact Proof_thm_mmp_projective_threefold_dlt_flip_termination.solution _ _ _ | exact Proof_thm_mmp_projective_threefold_dlt_flip_termination.solution _ _ _ _
+      by revert X sX K B hX hdim hQ hB hdlt S hmodel hbase; first | exact ThreefoldDltFlipTermination.solution | exact ThreefoldDltFlipTermination.solution _ | exact ThreefoldDltFlipTermination.solution _ _ | exact ThreefoldDltFlipTermination.solution _ _ _ | exact ThreefoldDltFlipTermination.solution _ _ _ _
 
 end MMP.Fourfold

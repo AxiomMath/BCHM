@@ -63,7 +63,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Limits TopologicalSpace
 
-namespace Proof_thm_mmp_indexb_branch_inequality
+namespace BranchInequalityThreefold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -406,7 +406,7 @@ private theorem solution :
     rw [MMP.Positivity.DivisorOver.center_eq_of_valuation_eq hYn.1 (hDv.symm.trans hD'v)] at hZ
     exact Set.singleton_injective (hZ.symm.trans hZ')
 
-end Proof_thm_mmp_indexb_branch_inequality
+end BranchInequalityThreefold
 
 end
 
@@ -452,6 +452,6 @@ public theorem sum_boundaryBranchCount_sub_one_le_of_threefold
             (∃ (Z : IrreducibleCloseds Y) (y : Y), (Z : Set Y) = {y} ∧
               y ∈ ⋃ S ∈ Q, (S.support : Set Y) ∧ MMP.Intersection.IsCentre ℂ sY v Z) ∧
             ∃ a : ℝ, IsValuationLogDiscrepancy sY Θ v a ∧ a < 2}.encard :=
-              by revert X Y sX sY hX hXproj hXdim p hp hpproj hpbir hYproj hYdim hYQ Θ hΘ0 hΘ Q hQ hpQ; first | exact Proof_thm_mmp_indexb_branch_inequality.solution | exact Proof_thm_mmp_indexb_branch_inequality.solution _ | exact Proof_thm_mmp_indexb_branch_inequality.solution _ _ | exact Proof_thm_mmp_indexb_branch_inequality.solution _ _ _ | exact Proof_thm_mmp_indexb_branch_inequality.solution _ _ _ _
+              by revert X Y sX sY hX hXproj hXdim p hp hpproj hpbir hYproj hYdim hYQ Θ hΘ0 hΘ Q hQ hpQ; first | exact BranchInequalityThreefold.solution | exact BranchInequalityThreefold.solution _ | exact BranchInequalityThreefold.solution _ _ | exact BranchInequalityThreefold.solution _ _ _ | exact BranchInequalityThreefold.solution _ _ _ _
 
 end MMP.Fourfold

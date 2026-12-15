@@ -48,7 +48,7 @@ open CategoryTheory AlgebraicGeometry Limits
 
 open scoped Stacks.SmallDerivedModel
 
-namespace MMP.FourfoldProofs.MmpConductorSurfaceNumericChernZeroProof
+namespace MMP.FourfoldProofs.NumericallyTrivialChernClass
 
 open MMP.Analytic MMP.Analytic.ComplexPoints MMP
 
@@ -1066,7 +1066,7 @@ theorem solution {S : Scheme.{0}} [S.Over (Spec (.of ℂ))]
   simp only [Int.cast_sub, Int.cast_natCast, sub_eq_zero] at h
   exact_mod_cast h
 
-end MMP.FourfoldProofs.MmpConductorSurfaceNumericChernZeroProof
+end MMP.FourfoldProofs.NumericallyTrivialChernClass
 
 open CategoryTheory AlgebraicGeometry
 
@@ -1087,7 +1087,7 @@ public theorem mapCoeff_algebraicFirstChernClass_eq_zero_of_degreeOn_eq_zero
       [IsProper (i ≫ (S ↘ Spec (.of ℂ)))] (hC : topologicalKrullDim C ≤ 1),
       MMP.Mori.degreeOn ℂ (S ↘ Spec (.of ℂ)) i hC L = 0) :
     singularCohomology.mapCoeff (Int.castRingHom ℚ) 2 (algebraicFirstChernClass L) = 0 :=
-  MMP.FourfoldProofs.MmpConductorSurfaceNumericChernZeroProof.solution hS L hL
+  MMP.FourfoldProofs.NumericallyTrivialChernClass.solution hS L hL
 
 end MMP.Analytic
 

@@ -332,7 +332,7 @@ end IitModelBoundaryAmple
 /-! ### Klt is stable under small effective `ℚ`-Cartier perturbations, over any field of
 characteristic zero -/
 
-namespace Proof_lem_fourfold_fa15_effective_klt_perturbation
+namespace EffectiveKltPerturbation
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP MMP.Mori
 
@@ -628,11 +628,11 @@ private theorem exists_pos_isKltPair_add_smul' {n : ℕ} {K : Divisor X} {Δ E :
 
 end Rational'
 
-end Proof_lem_fourfold_fa15_effective_klt_perturbation
+end EffectiveKltPerturbation
 
 namespace IitModelBoundaryKlt
 
-open MMP.Mori Proof_lem_fourfold_fa15_effective_klt_perturbation
+open MMP.Mori EffectiveKltPerturbation
 
 /-- Klt survives a small effective `ℚ`-Cartier perturbation, over any field of characteristic
 zero. -/

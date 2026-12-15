@@ -152,7 +152,7 @@ open CategoryTheory AlgebraicGeometry MMP MMP.Mori MMP.Flips MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.FourfoldProofs.Fa15TriviallyConnectedBecomesContractibleProof
+namespace MMP.FourfoldProofs.TrivialFlopChainContraction
 
 /-- A model of the chain: a scheme over `ℂ` with a canonical divisor, a boundary and a prime
 divisor. -/
@@ -2204,7 +2204,7 @@ private theorem exists_isFinal (hterm : HFlopSequencesTerminate) {ρ : ℕ∞}
       exact (transformDivisor_toQDivisor _ _).symm)
   exact lt_irrefl _ hlt
 
-end MMP.FourfoldProofs.Fa15TriviallyConnectedBecomesContractibleProof
+end MMP.FourfoldProofs.TrivialFlopChainContraction
 
 end
 
@@ -2216,7 +2216,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Flips
 
-open MMP.Mori MMP.Fourfold MMP.FourfoldProofs.Fa15TriviallyConnectedBecomesContractibleProof
+open MMP.Mori MMP.Fourfold MMP.FourfoldProofs.TrivialFlopChainContraction
 
 /-- **The FA 15.9 chain of trivial flops, with its projective models** (FA 15.9). Let `(X, Δ)`
 satisfy the assumptions of FA 15.4 over `ℂ`, with `K + Δ` not eventually free and composed of a

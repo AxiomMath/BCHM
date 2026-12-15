@@ -48,7 +48,7 @@ section
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Flips MMP.Fourfold
 
-namespace Proof_lem_fourfold_radial_nef_interval
+namespace RadialNefModelInterval
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -96,7 +96,7 @@ private theorem isRIntersectionNumber_sum_degreeOn {D : RDivisor X} {m : ℕ} {r
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 /-- Every value of `D · C` computed from a presentation `D = ∑ⱼ rⱼ Lⱼ` is
 `∑ⱼ rⱼ deg_C 𝒪_X(Lⱼ)`. -/
@@ -439,7 +439,7 @@ private theorem solution :
   · exact eq_zero_of_eq_zero_of_forall_isRelativelyNef part1 ht htε ht' ht'ε hA hx hx'
   · exact eq_zero_of_eq_zero_of_forall_isRelativelyNef part1 ht' ht'ε ht htε hA hx' hx
 
-end Proof_lem_fourfold_radial_nef_interval
+end RadialNefModelInterval
 
 end
 
@@ -485,6 +485,6 @@ public theorem exists_pos_forall_isRelativelyNef_of_isRelativelyNef :
               MMP.Flips.IsRIntersectionNumber ℂ sY
                 (MMP.Flips.logCanonicalDivisor K ((1 - t') • B + t' • C)) c' L' A x' →
               (x = 0 ↔ x' = 0)) :=
-                by exact Proof_lem_fourfold_radial_nef_interval.solution
+                by exact RadialNefModelInterval.solution
 
 end MMP.Fourfold

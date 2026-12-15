@@ -61,7 +61,7 @@ generating at `x`. Semiampleness of `K_{Tᵢ} + Θᵢ` over `Z` is
 
 section
 
-namespace Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation
+namespace SdltThreefoldRelativeGeneration
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Mori MMP.Flips
 
@@ -880,7 +880,7 @@ private theorem solution :
 
 end
 
-end Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation
+end SdltThreefoldRelativeGeneration
 
 end
 
@@ -916,7 +916,7 @@ public theorem IsSdltAdjointPair.exists_isAdjointGeneratorOn_of_isRelativelySemi
           IsAdjointGeneratorOn N 3 m Θ U g ∧ (y = x → IsUnit a) ∧
           ∀ i (_ : Nonempty (N.n i ⁻¹ᵁ U)),
             t i = ((N.X i).germToFunctionField (N.n i ⁻¹ᵁ U)).hom ((N.n i).app U a) • g i :=
-              by revert T sT hT N Δ Θ h Z sZ hZ f hf hsemi; first | exact Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation.solution | exact Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation.solution _ | exact Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation.solution _ _ | exact Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation.solution _ _ _ | exact Proof_thm_fourfold_projective_sdlt_threefold_relative_normalized_generation.solution _ _ _ _
+              by revert T sT hT N Δ Θ h Z sZ hZ f hf hsemi; first | exact SdltThreefoldRelativeGeneration.solution | exact SdltThreefoldRelativeGeneration.solution _ | exact SdltThreefoldRelativeGeneration.solution _ _ | exact SdltThreefoldRelativeGeneration.solution _ _ _ | exact SdltThreefoldRelativeGeneration.solution _ _ _ _
 
 end MMP.Fourfold
 

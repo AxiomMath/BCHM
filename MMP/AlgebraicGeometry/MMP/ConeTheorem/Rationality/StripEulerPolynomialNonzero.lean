@@ -31,7 +31,7 @@ characteristic function along a nef ray then gives `Q(m u₁, m u₂) ≠ 0` for
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bStripRestrictedPolynomialNonzeroProof
+namespace MMP.FourfoldProofs.StripEulerPolynomialNonzero
 
 section Nef
 
@@ -435,7 +435,7 @@ private theorem isEffective_roundUp_restrictPrimeDivisor_tieBreakerBoundary {k :
   rw [DivisorWithCoeffs.coeff_restrictPrimeDivisor _ _ hAuF]
   exact Finsupp.sum_nonneg fun E _ => nsmul_nonneg (isEffective_roundUp_tieBreakerBoundary h E) _
 
-end MMP.FourfoldProofs.Km3bStripRestrictedPolynomialNonzeroProof
+end MMP.FourfoldProofs.StripEulerPolynomialNonzero
 
 end
 
@@ -483,7 +483,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bStripRestrictedPolynomialNonzeroProof in
+open MMP.FourfoldProofs.StripEulerPolynomialNonzero in
 /-- **The restricted Euler characteristic function is not identically zero**
 (Kollár–Mori 3.4, Step 9). Let `(X, Δ, a, H)` be a rationality datum with nef threshold `r > 0`
 of `H` with respect to `K_X + Δ`, `p, q > 0` integers with `0 < aq - rp`, `(j₀, c)` a

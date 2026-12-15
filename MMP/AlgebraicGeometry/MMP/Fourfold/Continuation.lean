@@ -55,7 +55,7 @@ open CategoryTheory AlgebraicGeometry Opposite MMP.Mori MMP.Fourfold
 
 universe u
 
-namespace Proof_prop_oai4_continuation
+namespace RayContractionContinuation
 
 /-- Pull-backs along `f' ≫ g` of invertible sheaves are pull-backs along `f'`, so
 `f^* N¹(Z)_ℝ ⊆ f'^* N¹(Z')_ℝ` when `f = f' ≫ g`. -/
@@ -1418,11 +1418,11 @@ private theorem isCanonicalDivisor_flipTransform {X Z V : Scheme.{0}} [IsIntegra
     (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sZ (p ≫ sZ) hpb).symm.trans
       hnZ
   obtain ⟨ω, hω0, hω⟩ :=
-    Oai4C1.Main.exists_divisorOfForm_eq_transformDivisor hZ hX hfb hnZ hK
+    TerminalChainComparison.Main.exists_divisorOfForm_eq_transformDivisor hZ hX hfb hnZ hK
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor (p ≫ sZ) hV hnV
   have hbij := hpb.functionFieldMap_bijective
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sZ) hnZ
-  have hτ0 := Oai4C1.Main.pullbackRationalPluriForms_ne_zero p hbij hd hω0
+  have hτ0 := TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero p hbij hd hω0
   have hle := MMP.Positivity.linearlyEquivalent_divisorOfForm_zsmul hV hK₀ hτ0
   rw [one_zsmul] at hle
   have hsurj : Function.Surjective p := Surjective.surj
@@ -1505,7 +1505,7 @@ private theorem solution : ∀ {X Z : Scheme.{0}}
   exact (MMP.Mori.isProjectiveVariety_iff ℂ _).mpr
     ⟨hVn.1, hpproj.comp ((MMP.Mori.isProjectiveVariety_iff ℂ sZ).mp hZ).2⟩
 
-end Proof_prop_oai4_continuation
+end RayContractionContinuation
 
 end
 
@@ -1534,7 +1534,7 @@ public theorem IsContractionOfRay.exists_isPermittedStep {X Z : Scheme.{0}}
     ∃ (X' : Scheme.{0}) (_ : IsIntegral X') (_ : CompactSpace X') (_ : IsLocallyNoetherian X')
       (_ : IsNormal X') (sX' : X' ⟶ Spec (.of ℂ)) (fp : X' ⟶ Z),
       IsPermittedStep sX sZ sX' K B R f fp :=
-        by revert X Z sX sZ hX hdim K hK B hB R hR f hf hfb; first | exact Proof_prop_oai4_continuation.solution | exact Proof_prop_oai4_continuation.solution _ | exact Proof_prop_oai4_continuation.solution _ _ | exact Proof_prop_oai4_continuation.solution _ _ _ | exact Proof_prop_oai4_continuation.solution _ _ _ _
+        by revert X Z sX sZ hX hdim K hK B hB R hR f hf hfb; first | exact RayContractionContinuation.solution | exact RayContractionContinuation.solution _ | exact RayContractionContinuation.solution _ _ | exact RayContractionContinuation.solution _ _ _ | exact RayContractionContinuation.solution _ _ _ _
 
 end MMP.Fourfold
 

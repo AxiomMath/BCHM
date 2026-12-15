@@ -52,7 +52,7 @@ projective.
 
 section
 
-namespace Proof_lem_fourfold_birational_fourfold_radial_ray
+namespace RealKltRadialNeighbourhood
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Fourfold
 
@@ -463,7 +463,7 @@ private theorem solution
     (eq_zero_of_neg_eight_le ha ht0 ht (pair_nonneg_of_isRelativelyNef f hD c M hM hDM L hL)
       (hgap L hL n c M hM hDM) (hnegR _ hLR hL0) h8') u hu
 
-end Proof_lem_fourfold_birational_fourfold_radial_ray
+end RealKltRadialNeighbourhood
 
 end
 
@@ -513,7 +513,7 @@ public theorem forall_isExtremalRay_null_of_isRealKltPair_of_lt_div
     (hDM : Divisor.toRDivisor K + B = ∑ i, c i • Divisor.toRDivisor (M i)) :
     ∀ u ∈ R, ∑ i, c i * (haveI := (hM i).isInvertibleModule_divisorialSheaf
       RelativeNumericalCurveClasses.degree sY f (M i).divisorialSheaf u) = 0 :=
-        by revert Y Z sY sZ hY hZ f hf hYq K hK B hB0 hB hD a ha hgap C hC0 hC t ht0 ht R hR hneg n c M hM hDM; first | exact Proof_lem_fourfold_birational_fourfold_radial_ray.solution | exact Proof_lem_fourfold_birational_fourfold_radial_ray.solution _ | exact Proof_lem_fourfold_birational_fourfold_radial_ray.solution _ _ | exact Proof_lem_fourfold_birational_fourfold_radial_ray.solution _ _ _ | exact Proof_lem_fourfold_birational_fourfold_radial_ray.solution _ _ _ _
+        by revert Y Z sY sZ hY hZ f hf hYq K hK B hB0 hB hD a ha hgap C hC0 hC t ht0 ht R hR hneg n c M hM hDM; first | exact RealKltRadialNeighbourhood.solution | exact RealKltRadialNeighbourhood.solution _ | exact RealKltRadialNeighbourhood.solution _ _ | exact RealKltRadialNeighbourhood.solution _ _ _ | exact RealKltRadialNeighbourhood.solution _ _ _ _
 
 end MMP.Fourfold
 

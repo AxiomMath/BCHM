@@ -30,7 +30,7 @@ holds without any condition on `e(X, B)`.
 
 section
 
-namespace Proof_thm_mmp_index_threefold_klt_flip_termination
+namespace ThreefoldKltFlipTermination
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Flips MMP.Fourfold
 
@@ -101,7 +101,7 @@ private theorem solution :
     projectiveKltTerminationLevel _ X sX K B hproj hdim hQ hBeff hklt hB
       (hB.finite_smallDiscrepancySet sX).cast_ncard_eq.symm⟩
 
-end Proof_thm_mmp_index_threefold_klt_flip_termination
+end ThreefoldKltFlipTermination
 
 end
 
@@ -128,6 +128,6 @@ public theorem forall_projectiveKltTerminationLevel_and_terminates :
         (∀ i : ℕ, ((i + 1 : ℕ) : ℕ∞) < S.length →
           MMP.Mori.IsProjectiveVariety ℂ (S.baseStr i)) →
         S.Terminates :=
-          by first | exact Proof_thm_mmp_index_threefold_klt_flip_termination.solution | exact Proof_thm_mmp_index_threefold_klt_flip_termination.solution _ | exact Proof_thm_mmp_index_threefold_klt_flip_termination.solution _ _ | exact Proof_thm_mmp_index_threefold_klt_flip_termination.solution _ _ _ | exact Proof_thm_mmp_index_threefold_klt_flip_termination.solution _ _ _ _
+          by first | exact ThreefoldKltFlipTermination.solution | exact ThreefoldKltFlipTermination.solution _ | exact ThreefoldKltFlipTermination.solution _ _ | exact ThreefoldKltFlipTermination.solution _ _ _ | exact ThreefoldKltFlipTermination.solution _ _ _ _
 
 end MMP.Fourfold

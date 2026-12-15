@@ -64,7 +64,7 @@ Betti number takes finitely many values on each piece.
 
 open CategoryTheory Limits AlgebraicGeometry MMP.Analytic.ComplexPoints MMP
 
-namespace MMP.Proof_lem_fourfold_surface_family_resolution_betti_bound
+namespace MMP.SurfaceFamilyBettiBound
 
 /-- A *resolved stratum*: a smooth quasi-projective `S` over `ℂ` of pure relative dimension,
 with a smooth projective family of surfaces `q : Y ⟶ S`. -/
@@ -2364,11 +2364,11 @@ private theorem exists_strata {𝒵 T : Scheme.{0}} (h : 𝒵 ⟶ T) (sT : T ⟶
 
 end Stratification
 
-end MMP.Proof_lem_fourfold_surface_family_resolution_betti_bound
+end MMP.SurfaceFamilyBettiBound
 
 namespace MMP.Fourfold
 
-open MMP.Proof_lem_fourfold_surface_family_resolution_betti_bound
+open MMP.SurfaceFamilyBettiBound
 
 /-- **Bounded second Betti numbers of resolutions in a family of surfaces.** Let `h : 𝒵 ⟶ T` be
 a projective morphism of schemes over `ℂ`, with `T` reduced and quasi-projective over `ℂ`, and

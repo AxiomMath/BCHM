@@ -57,7 +57,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace Proof_lem_ami_valuative_bound
+namespace MultiplierIdealValuativeBound
 
 open MMP.Intersection
 
@@ -508,12 +508,12 @@ private theorem hasSNCSupport_of_joint_vb {X' X : Scheme.{u}}
   exact Finset.subset_biUnion_of_mem
     (fun j => (![F, MMP.Mori.Divisor.toRDivisor E] j).support) (Finset.mem_univ 0)
 
-end Proof_lem_ami_valuative_bound
+end MultiplierIdealValuativeBound
 
 namespace MMP.Flips.SmoothProperDivisorOver
 
 open MMP.Intersection (RCartierDivisor IsWeilRDivisorOf IsMultiplierIdeal IsLogDiscrepancy)
-open Proof_lem_ami_valuative_bound
+open MultiplierIdealValuativeBound
 open scoped TensorProduct
 
 local notation "IsLogDiscrepancy" => MMP.Intersection.IsLogDiscrepancy

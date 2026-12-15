@@ -90,7 +90,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_lem_km2c_exceptional_divisor_witness
+namespace RelativelyAmpleNonExceptionalDivisor
 
 open MMP.Mori
 
@@ -543,11 +543,11 @@ private theorem exists_isFinite_of_isProjectiveMorphism {S W : Scheme.{u}} {f : 
   obtain ⟨n, i, hi, hif⟩ := hf
   exact ⟨n, i, inferInstance, hif⟩
 
-end Proof_lem_km2c_exceptional_divisor_witness
+end RelativelyAmpleNonExceptionalDivisor
 
 namespace MMP.Mori
 
-open Proof_lem_km2c_exceptional_divisor_witness in
+open RelativelyAmpleNonExceptionalDivisor in
 /-- **An `f`-ample divisor without exceptional components** (Kollár–Mori, proof of 2.62).
 Let `f : Y ⟶ X` be a projective birational morphism of normal varieties over `k`, with `X`
 `ℚ`-factorial. There are an effective Cartier divisor `H` on `Y` with `𝒪_Y(H)` `f`-ample and no
@@ -574,7 +574,7 @@ public theorem exists_isRelativelyAmple_isPullback_transformDivisor_eq_add
   exists_isRelativelyAmple_isPullback_of_isFinite sX sY hX hY f hfs
     (isProper_of_isProjectiveMorphism f hfp) (exists_isFinite_of_isProjectiveMorphism hfp) hfb
 
-open Proof_lem_km2c_exceptional_divisor_witness in
+open RelativelyAmpleNonExceptionalDivisor in
 /-- **An effective exceptional divisor whose negative is relatively ample** (Kollár–Mori 2.62).
 Let `f : Y ⟶ X` be a projective birational morphism of normal varieties over `k`, with `X`
 `ℚ`-factorial. There are an effective `ℚ`-divisor `F` on `Y` whose components are all
@@ -598,7 +598,7 @@ public theorem exists_isRelativelyAmple_neg_smul_of_isExceptional
 
 end MMP.Mori
 
-namespace Proof_lem_km2c_finite_cover_cohomology_summand
+namespace FiniteCoverCohomologySummand
 
 open MonoidalCategory
 
@@ -624,11 +624,11 @@ private theorem nonempty_retract_pushforward_pullback
         ((congrArg (F ◁ ·) hτ).trans (MonoidalCategory.whiskerLeft_id F _)) }
   exact ⟨((ρ_ F).symm.retract.trans W).trans e.retract⟩
 
-end Proof_lem_km2c_finite_cover_cohomology_summand
+end FiniteCoverCohomologySummand
 
 namespace MMP.Mori
 
-open Proof_lem_km2c_finite_cover_cohomology_summand in
+open FiniteCoverCohomologySummand in
 /-- Let `π : Y ⟶ X` be a finite surjective morphism of varieties over a field `k` of
 characteristic zero, with `X` normal, and let `ℱ` be a quasi-coherent sheaf on `X`. Then
 `H^i(X, ℱ)` is a retract of `H^i(Y, π^* ℱ)` as a `k`-vector space for every `i`. In particular
@@ -649,7 +649,7 @@ public theorem nonempty_retract_cohomologyOverField_pullback_of_isFinite
 
 end MMP.Mori
 
-namespace Proof_lem_km2c_reflexive_power_reflexive
+namespace ReflexivePowerReflexive
 
 open Stacks.AlgebraicGeometry
 
@@ -660,11 +660,11 @@ private lemma isCoherent_tensorPower {X : Scheme.{u}} [IsLocallyNoetherian X] (L
   | 0 => CoherentTFAE.isCoherent_unit X
   | n + 1 => ReflexivePowers.isCoherent_tensorPower L inferInstance n
 
-end Proof_lem_km2c_reflexive_power_reflexive
+end ReflexivePowerReflexive
 
 namespace MMP.Mori
 
-open Stacks.AlgebraicGeometry.ReflexiveModules Proof_lem_km2c_reflexive_power_reflexive in
+open Stacks.AlgebraicGeometry.ReflexiveModules ReflexivePowerReflexive in
 /-- For a coherent torsion-free sheaf `L` of rank one on a normal variety, every reflexive power
 `L^{[i]}`, `i : ℤ`, is a reflexive coherent sheaf. -/
 @[mmp "lem_km2c_reflexive_power_reflexive"]
@@ -683,7 +683,7 @@ public theorem isCoherent_reflexivePow_and_isReflexive (k : Type u) [Field k]
 
 end MMP.Mori
 
-namespace Proof_lem_km2c_reflexive_power_unique
+namespace ReflexivePowerUnique
 
 open MMP.Mori Stacks.AlgebraicGeometry.ReflexiveModules
 
@@ -708,11 +708,11 @@ private lemma nonempty_iso_of_restrict_iso {X : Scheme.{u}} [IsIntegral X]
   exact ⟨(ObjectProperty.ι _).mapIso
     (E.fullyFaithfulFunctor.preimageIso ((ObjectProperty.fullyFaithfulι _).preimageIso β))⟩
 
-end Proof_lem_km2c_reflexive_power_unique
+end ReflexivePowerUnique
 
 namespace MMP.Mori
 
-open Stacks.AlgebraicGeometry.ReflexiveModules Proof_lem_km2c_reflexive_power_unique in
+open Stacks.AlgebraicGeometry.ReflexiveModules ReflexivePowerUnique in
 /-- On a normal variety, a reflexive coherent sheaf `𝒢` whose restriction to the locally free
 locus `X⁰` of a coherent torsion-free rank-one sheaf `L` is isomorphic to `(L|_{X⁰})^{⊗ i}` is
 isomorphic to the reflexive power `L^{[i]}`. -/
@@ -737,7 +737,7 @@ public theorem nonempty_iso_reflexivePow_of_isReflexive (k : Type u) [Field k]
 
 end MMP.Mori
 
-namespace Proof_lem_km2c_snc_criterion
+namespace SncOfSmoothSupports
 
 open Order
 
@@ -994,13 +994,13 @@ private lemma exists_stalk_idealSheaf_eq (k : Type u) [Field k] [CharZero k]
   exact nonpos_iff_eq_zero.mp
     ((ENat.add_le_add_iff_right ENat.one_ne_top).mp (by simpa using h1))
 
-end Proof_lem_km2c_snc_criterion
+end SncOfSmoothSupports
 
 namespace MMP.Mori
 
 namespace DivisorWithCoeffs
 
-open Proof_lem_km2c_snc_criterion in
+open SncOfSmoothSupports in
 /-- **Snc criterion.** Let `sY : Y ⟶ Spec k` be a smooth variety of dimension `n` and `G j`,
 `j ∈ ι`, finitely many effective Cartier divisors on `Y` such that for every non-empty `J` the
 scheme-theoretic intersection `⨆ j ∈ J, G j` is empty or smooth over `k` with every irreducible
@@ -1027,7 +1027,7 @@ public theorem isSNC_of_forall_smooth_iSup (k : Type u) [Field k] [IsAlgClosed k
         ∀ E, IdealSheafData.stalk E.1.idealSheaf x = Ideal.span {z (j E)} := by
     intro x
     obtain ⟨m, z, ι', hz, hι', hG'⟩ :=
-      Proof_lem_km2c_snc_criterion.exists_isRegularSystemOfParameters k sY hY n hdim G hG x
+      SncOfSmoothSupports.exists_isRegularSystemOfParameters k sY hY n hdim G hG x
     choose c hc using fun E : {E : MMP.Mori.PrimeDivisor Y // E ∈ D.support ∧ x ∈ E.support} =>
       exists_stalk_idealSheaf_eq k sY hY n hdim G hG D hD E.2.1 E.2.2
     refine ⟨m, z, fun E => ι' ⟨c E, (hc E).1⟩, hz, fun E E' h => ?_, fun E => ?_⟩
@@ -1043,7 +1043,7 @@ public theorem isSNC_of_forall_smooth_iSup (k : Type u) [Field k] [IsAlgClosed k
   -- and there `𝒪_{Y,η} / (G j)_η` is the residue field
   set η := P.genericPoint
   obtain ⟨m, z, ι', hz, hι', hG'⟩ :=
-      Proof_lem_km2c_snc_criterion.exists_isRegularSystemOfParameters k sY hY n hdim G hG η
+      SncOfSmoothSupports.exists_isRegularSystemOfParameters k sY hY n hdim G hG η
   obtain rfl : m = 1 := by
     have h := hz.2
     rw [ringKrullDim_stalk_eq_coheight, P.coheight_genericPoint] at h
@@ -1073,9 +1073,9 @@ end DivisorWithCoeffs
 
 end MMP.Mori
 
-namespace Proof_lem_km2c_exceptional_set_pure_codim_one
+namespace ExceptionalSetPureCodimOne
 
-open TopologicalSpace MMP.Mori Proof_lem_km2c_exceptional_divisor_witness
+open TopologicalSpace MMP.Mori RelativelyAmpleNonExceptionalDivisor
 
 /-- A closed set which is a finite union of irreducible closed sets of codimension one is of
 pure codimension one. -/
@@ -1516,11 +1516,11 @@ private theorem exists_finset_exceptionalSet_eq {k : Type u} [Field k] {X Y : Sc
   · rw [hEx, hs, Set.image_iUnion₂, Finset.set_biUnion_finset_image]
     exact Set.iUnion₂_congr fun E _ => himg E
 
-end Proof_lem_km2c_exceptional_set_pure_codim_one
+end ExceptionalSetPureCodimOne
 
 namespace MMP.Mori
 
-open Proof_lem_km2c_exceptional_set_pure_codim_one in
+open ExceptionalSetPureCodimOne in
 /-- **The exceptional set of a projective birational morphism to a `ℚ`-factorial variety is
 divisorial** (Kollár–Mori 2.63). If `f : Y ⟶ X` is a projective birational morphism of varieties
 over `k` and `X` is `ℚ`-factorial, then `exceptionalSet f` is empty or of pure codimension one. -/

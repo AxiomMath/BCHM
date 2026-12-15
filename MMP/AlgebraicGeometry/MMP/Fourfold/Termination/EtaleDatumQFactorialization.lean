@@ -45,7 +45,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_oai4_c2_small_q_factorialization
+namespace SmallQFactorialEtaleDatum
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -188,7 +188,7 @@ private theorem solution :
   obtain ⟨⟨s, hs⟩, -⟩ := (hexc P).mp hP
   simp at hs
 
-end Proof_lem_oai4_c2_small_q_factorialization
+end SmallQFactorialEtaleDatum
 
 end
 
@@ -211,7 +211,7 @@ public theorem exists_isSmallMorphism_isQFactorial
       (g : Y' ⟶ E.scheme),
       IsSmallMorphism (g ≫ E.map ≫ sY) (E.map ≫ sY) g ∧ IsProjectiveMorphism g ∧
         IsQFactorial (g ≫ E.map ≫ sY) :=
-          by revert Y Yt sY Θ T π hY b L E; first | exact Proof_lem_oai4_c2_small_q_factorialization.solution | exact Proof_lem_oai4_c2_small_q_factorialization.solution _ | exact Proof_lem_oai4_c2_small_q_factorialization.solution _ _ | exact Proof_lem_oai4_c2_small_q_factorialization.solution _ _ _ | exact Proof_lem_oai4_c2_small_q_factorialization.solution _ _ _ _
+          by revert Y Yt sY Θ T π hY b L E; first | exact SmallQFactorialEtaleDatum.solution | exact SmallQFactorialEtaleDatum.solution _ | exact SmallQFactorialEtaleDatum.solution _ _ | exact SmallQFactorialEtaleDatum.solution _ _ _ | exact SmallQFactorialEtaleDatum.solution _ _ _ _
 
 end MMP.Fourfold.LocalEtaleDatum
 

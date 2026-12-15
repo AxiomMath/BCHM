@@ -45,7 +45,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Mori
 
-namespace Proof_lem_fourfold_threefold_real_family_compactification
+namespace ThreefoldRealBoundaryCompactification
 
 attribute [local instance] AlgebraicGeometry.IsVariety.toIsIntegral
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -79,7 +79,7 @@ private theorem solution :
   exact ⟨Tbar, sTbar, ι, hι, Sbar, h1, h2, h3, fbar, j, hj, hTn, hTp, hιs, hfbar, hpb, hSp,
     hSbarQ, hk, fun Ψ => (hhull Ψ).trans (exists_congr fun Φ => and_congr_right fun _ => eq_comm)⟩
 
-end Proof_lem_fourfold_threefold_real_family_compactification
+end ThreefoldRealBoundaryCompactification
 
 end
 
@@ -119,6 +119,6 @@ public theorem IsRealKltPair.exists_compactification_isInSmallestRationalAffineH
             (Finsupp.mapDomain (OpenWeilRestriction.primeDivisorMap i) Θ) Φbar ↔
           ∃ Φ : RDivisor S, IsInSmallestRationalAffineHull Θ Φ ∧
             Finsupp.mapDomain (OpenWeilRestriction.primeDivisorMap i) Φ = Φbar :=
-              by revert T sT hT S f hf hSq hdim Θ hΘ0 hΘ; first | exact Proof_lem_fourfold_threefold_real_family_compactification.solution | exact Proof_lem_fourfold_threefold_real_family_compactification.solution _ | exact Proof_lem_fourfold_threefold_real_family_compactification.solution _ _ | exact Proof_lem_fourfold_threefold_real_family_compactification.solution _ _ _ | exact Proof_lem_fourfold_threefold_real_family_compactification.solution _ _ _ _
+              by revert T sT hT S f hf hSq hdim Θ hΘ0 hΘ; first | exact ThreefoldRealBoundaryCompactification.solution | exact ThreefoldRealBoundaryCompactification.solution _ | exact ThreefoldRealBoundaryCompactification.solution _ _ | exact ThreefoldRealBoundaryCompactification.solution _ _ _ | exact ThreefoldRealBoundaryCompactification.solution _ _ _ _
 
 end MMP.Fourfold

@@ -28,7 +28,7 @@ restriction of sections of `𝒪_Y(B' + ⌈A'⌉)` to `F` is surjective.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bStripRestrictionSurjectiveProof
+namespace MMP.FourfoldProofs.StripRestrictionSurjective
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -116,7 +116,7 @@ private theorem add_roundUp_toQDivisor_sub_sub_add {Y : Scheme.{0}} (B E KY : Di
   rw [Int.ceil_intCast_add]
   ring
 
-end MMP.FourfoldProofs.Km3bStripRestrictionSurjectiveProof
+end MMP.FourfoldProofs.StripRestrictionSurjective
 
 end
 
@@ -167,7 +167,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bStripRestrictionSurjectiveProof in
+open MMP.FourfoldProofs.StripRestrictionSurjective in
 /-- **Sections in the strip restrict onto the tie-breaking divisor** (Kollár–Mori 3.4, Step 8).
 Let `(X, Δ, a, H)` be a rationality datum with nef threshold `r` of `H` with respect to
 `K_X + Δ`, `p, q > 0` integers with `0 < aq - rp`, `(j₀, c)` a tie-breaker of a `(p, q)`-adapted

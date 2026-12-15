@@ -40,7 +40,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace MMP.FourfoldProofs.Oai4C3CoefficientMoveEchoUnchangedProof
+namespace MMP.FourfoldProofs.CoefficientMoveEchoUnchanged
 
 open MMP.Mori MMP.Fourfold MMP.Fourfold.StabilizedSmallKltTail
 
@@ -228,7 +228,7 @@ private theorem coeff_inverseTransformDivisor_iso {V W : Scheme.{0}} (e : V ≅ 
     (inverseTransformDivisor e.hom D).coeff P = D.coeff (mapOfIso e P) := by
   have htop : biregularLocus e.hom = ⊤ :=
     top_le_iff.mp (le_biregularLocus ((isBiregular_top_iff e.hom).mpr inferInstance))
-  exact MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint
+  exact MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint
     (genericPoint_mapOfIso e P).symm (by rw [htop]; trivial) D
 
 end Valuations
@@ -288,7 +288,7 @@ private theorem eq_of_isLabelCentre_some_zero {S : C.Label} {i : ℕ} (hm : 0 < 
   obtain ⟨w', hw', _, hP'⟩ := h'
   obtain rfl := corresponds_unique hw hw'
   have hb : IsBirationalMorphism ((C.junction i).p ≫ T.f i) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
       (T.isFourfoldStepDiagram i).isBirationalMorphism_minus
   exact eq_of_valuationOver_eq hX ((C.junction i).p ≫ T.f i) hb.functionFieldMap_bijective.2
     (hP.trans hP'.symm)
@@ -366,7 +366,7 @@ private theorem defaultWeight_coeff_eq {T : StabilizedSmallKltTail} (Q : Prepare
     change defaultWeight Q.scale ((Q.chain.junction (i + 1)).Θ.coeff (mapOfIso φ P)) = _
     rw [hΘ', coeff_inverseTransformDivisor_iso]
 
-end MMP.FourfoldProofs.Oai4C3CoefficientMoveEchoUnchangedProof
+end MMP.FourfoldProofs.CoefficientMoveEchoUnchanged
 
 end
 
@@ -380,7 +380,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 
-open MMP.FourfoldProofs.Oai4C3CoefficientMoveEchoUnchangedProof MMP.Mori MMP.Fourfold in
+open MMP.FourfoldProofs.CoefficientMoveEchoUnchanged MMP.Mori MMP.Fourfold in
 /-- On a prepared chain, for the coefficient-decrease move `(Y_i, Θ_i) ⇝ (Y_i, Θ_i')` of the
 `i`-th bridge, there is a finite set `E` of irreducible closed subsets of `Y_i` such that for
 every irreducible surface `V ∉ E` and every normalized divisorial valuation `v` of `ℂ(Y_i)` with

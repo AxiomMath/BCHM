@@ -61,7 +61,7 @@ variable {T : StabilizedTail}
 
 section Transport
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 variable {V W : Scheme.{0}} [IsIntegral V] [IsIntegral W]
 
@@ -220,7 +220,7 @@ private theorem exists_isIso_flipTargetMap_eq (C : TerminalChain T) (i : ℕ)
         (by omega : (C.bridge i).P.m = k.1 + 1))
     exact ⟨ψ.hom, ψ.isIso_hom, (Category.assoc _ _ _).symm⟩
 
-open MMP.Fourfold.Oai4C1.CommonModel in
+open MMP.Fourfold.TerminalChainComparison.CommonModel in
 /-- The extension of function fields `ℂ(Z) → ℂ(Y⁺)` of the target map of a flip move is
 surjective. -/
 private theorem functionFieldMap_targetMap_surjective (Q : PreparedChain T)

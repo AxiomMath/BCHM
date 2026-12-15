@@ -878,13 +878,13 @@ private theorem exists_isStage_lt (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
   haveI : IsDominant (ψ ≫ g) := by rw [hψg]; infer_instance
   haveI : IsDominant g := IsDominant.of_comp ψ g
   have hψb : IsBirationalMorphism ψ := by
-    refine MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational ψ
+    refine MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational ψ
       (AlgebraicGeometry.isBirational_of_surjective_functionFieldMap ψ fun t => ?_)
     obtain ⟨z, hz⟩ := hq.functionFieldMap_bijective.2 t
     exact ⟨functionFieldMap g z, by
-      rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply ψ g hψg, hz]⟩
+      rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply ψ g hψg, hz]⟩
   have hgb : IsBirationalMorphism g :=
-    MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left ψ g hψb (by rw [hψg]; exact hq)
+    MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left ψ g hψb (by rw [hψg]; exact hq)
   have hdimZ : topologicalKrullDim Z = 2 :=
     (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (g ≫ sX) hgb).symm.trans
       hdim
@@ -1125,7 +1125,7 @@ private theorem conclusion_of_isStage (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
     have hGq : (Γ - Δ).IsQCartier := isQCartier_of_isQFactorial _ hQ _
     refine MMP.Fourfold.QDivisor.isRelativelyNef_of_intersectionNumber_nonneg (q ≫ sX) hGq
       fun C hC => ?_
-    have hBn := MMP.Fourfold.Oai4C1.isQCartier_neg hB'
+    have hBn := MMP.Fourfold.TerminalChainComparison.isQCartier_neg hB'
     rw [MMP.Fourfold.intersectionNumber_congr (q ≫ sX) C.ι C.dim_le hGq (hA.add hBn) hsub,
       QDivisor.intersectionNumber_add' ℂ (q ≫ sX) C.ι C.dim_le _ _ hA hBn,
       MMP.Mori.QDivisor.intersectionNumber_neg ℂ (q ≫ sX) C.ι C.dim_le hB' hBn,

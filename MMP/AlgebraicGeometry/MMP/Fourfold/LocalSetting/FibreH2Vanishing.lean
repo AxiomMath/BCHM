@@ -17,7 +17,7 @@ The main result is `IsLocalSetting.subsingleton_H_two_pointSettingFibre`.
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Limits
 
-namespace MMP.Fold06.LemOai4LocalSchemeFibreVanishing
+namespace MMP.FibreH2Vanishing
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -184,7 +184,7 @@ private theorem isZero_rightDerived_pushforward_fibre [IsLocallyNoetherian Y] [I
 
 end Helpers
 
-end MMP.Fold06.LemOai4LocalSchemeFibreVanishing
+end MMP.FibreH2Vanishing
 
 end
 
@@ -199,7 +199,7 @@ open MMP.Mori
 variable {Y Yt : Scheme.{0}} [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
   {sY : Y ⟶ Spec (.of ℂ)} {Θ : QDivisor Y} {T : IrreducibleCloseds Y} {π : Yt ⟶ Y}
 
-open MMP.Fold06.LemOai4LocalSchemeFibreVanishing Stacks.FormalFunctions Stacks.Algebraization
+open MMP.FibreH2Vanishing Stacks.FormalFunctions Stacks.Algebraization
   Stacks.IntertwinedFiltration Stacks.Cohomology.FormalFunctions in
 /-- In a local setting `(Y, Θ, T, π)`, if the scheme fibre `F_y = Ỹ ×_Y Spec κ(y)` over a point
 `y ∈ Y` (closed or not) has dimension at most two, then `H²(F_y, 𝒪_{F_y}) = 0`. -/

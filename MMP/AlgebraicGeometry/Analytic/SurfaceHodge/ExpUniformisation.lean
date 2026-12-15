@@ -528,7 +528,7 @@ theorem exists_isZLattice_exponential_pinned_of_shortExact {C : Scheme.{0}}
   obtain ⟨J0, e0, hab, -⟩ := MMP.Conductor.exists_jacobian_of_isProjective f hproj hdim σ hσ
   haveI : IsProper J0.X.hom := hab.toIsProperVariety.toIsProper
   haveI : CompactSpace (space J0.X.hom) :=
-    MMP.Proof_lem_mmp_projective_corner_presentation.compactSpace_complexPoints J0.X.hom
+    MMP.CornerPresentation.compactSpace_complexPoints J0.X.hom
   obtain ⟨Φ, -, -, ⟨U, hU, h0, V, hbij, -⟩, hhom, hker', hsurj, hopen, -⟩ := huni J0 e0
   have hinj : Function.Injective fun x : ComplexPoints J0.X.hom =>
       (e0.hom.app (op (Over.mk (𝟙 _)))).hom (Over.homMk x.1 x.2) := by

@@ -197,7 +197,7 @@ universe u
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution MMP.Threefold.Resolution
 
-namespace MMP.Proofs.lem_mmp_threefold_smooth_blowup_picard
+namespace MMP.Proofs.SmoothBlowupPicard
 
 /-- The pull-back of Picard classes along a morphism of schemes, read on `Scheme.picardGroup`,
 is `Stacks.Picard.pullbackClassHom` of the underlying morphism of ringed spaces. -/
@@ -611,13 +611,13 @@ private theorem exists_pullbackClassHom_add_zsmul_picardClass_eq
   rw [hn]
   exact add_sub_cancel _ M
 
-end MMP.Proofs.lem_mmp_threefold_smooth_blowup_picard
+end MMP.Proofs.SmoothBlowupPicard
 
 namespace MMP.Threefold.Resolution
 
 @[expose] public section
 
-open MMP.Proofs.lem_mmp_threefold_smooth_blowup_picard in
+open MMP.Proofs.SmoothBlowupPicard in
 /-- **The Picard group of a smooth blow-up.** Let `Y` be a smooth variety over `k` and
 `Z = V(I)` a smooth irreducible closed subscheme of codimension `≥ 2`, with blow-up
 `π : V ⟶ Y` and exceptional divisor `E`. Then `Pic V = π^* Pic Y ⊕ ℤ [𝒪_V(E)]`: the map
@@ -703,7 +703,7 @@ universe u v
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP MMP.Threefold.Resolution MMP.Mori MMP.Resolution Stacks.AlgebraicGeometry
 
-namespace MMP.Proofs.lem_mmp_foundation_km_smooth_blowup_full_package
+namespace MMP.Proofs.SmoothBlowupCanonicalPicard
 
 attribute [local instance] MvPolynomial.gradedAlgebra
 
@@ -820,7 +820,7 @@ private theorem isCanonicalDivisor_divisorOfForm_of_smooth {k : Type v} [Field k
   exact ⟨hK₀.of_linearlyEquivalent hlin, fun K hK =>
     MMP.Flips.linearlyEquivalent_of_isCanonicalDivisor hS hK (hK₀.of_linearlyEquivalent hlin)⟩
 
-end MMP.Proofs.lem_mmp_foundation_km_smooth_blowup_full_package
+end MMP.Proofs.SmoothBlowupCanonicalPicard
 
 namespace MMP.Threefold.Resolution
 
@@ -828,8 +828,8 @@ namespace MMP.Threefold.Resolution
 
 attribute [local instance] MvPolynomial.gradedAlgebra
 
-open MMP.Proofs.lem_mmp_foundation_km_smooth_blowup_full_package
-  MMP.Proofs.lem_mmp_threefold_smooth_blowup_picard in
+open MMP.Proofs.SmoothBlowupCanonicalPicard
+  MMP.Proofs.SmoothBlowupPicard in
 /-- **The blow-up of a smooth variety along a smooth centre.** Let `Y` be a smooth variety over
 `k`, `Z = V(I)` a smooth irreducible closed subscheme of codimension `c ≥ 2`, and
 `π : X = Bl_Z Y ⟶ Y` the blow-up. Then `X` is a variety smooth over `k`; `π` is projective,
@@ -990,7 +990,7 @@ universe u uProof
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Mori
 
-namespace MMP.Proofs.lem_mmp_foundation_km_smooth_point_blowup
+namespace MMP.Proofs.SmoothPointBlowup
 
 attribute [local instance] MvPolynomial.gradedAlgebra
 
@@ -1119,13 +1119,13 @@ private theorem exists_iso_projSpace_of_isIso_subschemeι_comp {k : Type uProof}
   rw [reassoc_of% he₂, ← Scheme.Hom.fiber_fac_assoc, IsIso.inv_hom_id_assoc,
     exceptionalSubschemeMap, Scheme.IdealSheafData.subschemeMap_subschemeι_assoc]
 
-end MMP.Proofs.lem_mmp_foundation_km_smooth_point_blowup
+end MMP.Proofs.SmoothPointBlowup
 
 namespace MMP.Threefold.Resolution
 
 @[expose] public section
 
-open MMP.Proofs.lem_mmp_foundation_km_smooth_point_blowup in
+open MMP.Proofs.SmoothPointBlowup in
 /-- **The blow-up of a smooth variety at a closed point.** Let `X` be a variety of dimension
 `d ≥ 2`, smooth over an algebraically closed field `k`, let `x ∈ X` be a closed point, and let
 `π : B_x X ⟶ X` be the blow-up of the reduced point `x`. Then `B_x X` is a variety smooth over
@@ -1296,7 +1296,7 @@ universe uA uB uK uL uM
 
 open TensorProduct
 
-namespace MMP.Proofs.lem_mmp_foundation_reflexive_rank_one_flat_local_descent
+namespace MMP.Proofs.ReflexiveRankOneFlatDescent
 
 /-- For a flat `A`-algebra `B` and a finitely presented `A`-module `P`, the canonical
 isomorphism `B ⊗[A] Hom_A(P, A) ≃ Hom_B(B ⊗[A] P, B)`. -/
@@ -1532,13 +1532,13 @@ private theorem nonempty_linearEquiv_of_baseChange {A B : Type*} [CommRing A] [C
     at hφB
   exact ⟨LinearEquiv.ofBijective φ hφB⟩
 
-end MMP.Proofs.lem_mmp_foundation_reflexive_rank_one_flat_local_descent
+end MMP.Proofs.ReflexiveRankOneFlatDescent
 
 namespace MMP
 
 @[expose] public section
 
-open MMP.Proofs.lem_mmp_foundation_reflexive_rank_one_flat_local_descent in
+open MMP.Proofs.ReflexiveRankOneFlatDescent in
 /-- Let `A → B` be a flat local map of Noetherian integrally closed local domains with fraction
 fields `K → L`, and `M` a finite reflexive `A`-module of rank one. Then `B ⊗[A] M` is reflexive
 of rank one; it is free iff `M` is; base change commutes with the reflexive tensor product and
@@ -1632,7 +1632,7 @@ universe u
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP MMP.Flips MMP.Flips.ResolutionInputs MMP.Mori MMP.Resolution
 
-namespace MMP.Proofs.lem_mmp_foundation_snc_adapted_centre_blowup
+namespace MMP.Proofs.SNCAdaptedCentreBlowup
 
 /-- The generic point of a prime divisor does not lie on a centre of codimension at least two. -/
 private theorem genericPoint_notMem_support {Y : Scheme.{u}} (I : Y.IdealSheafData)
@@ -2681,13 +2681,13 @@ private theorem isSNCDivisor_birationalInverseTransform_add_exceptional
   rw [← Set.image_singleton]
   exact (blowUpToBase I).isClosedMap _ hp
 
-end MMP.Proofs.lem_mmp_foundation_snc_adapted_centre_blowup
+end MMP.Proofs.SNCAdaptedCentreBlowup
 
 namespace MMP.Flips.ResolutionInputs
 
 @[expose] public section
 
-open MMP.Proofs.lem_mmp_foundation_snc_adapted_centre_blowup in
+open MMP.Proofs.SNCAdaptedCentreBlowup in
 /-- **Blowing up a smooth centre adapted to an snc divisor.** Let `Y` be a smooth variety of
 dimension `n` over `k`, `B₁, …, B_s` distinct smooth prime divisors with `B₁ + ⋯ + B_s` snc, and
 `Z = V(I)` a smooth irreducible closed subscheme of codimension `c ≥ 2` with `s ≤ c`, such that at
@@ -2865,7 +2865,7 @@ end MMP.LcBpf
 
 open MMP.LcBpf
 
-namespace MMP.Proofs.lem_mmp_lc_bpf_smooth_blowup_unit
+namespace MMP.Proofs.SmoothBlowupUnit
 
 /-- The unit `𝒪_V ⟶ R b_* 𝒪_{V'}` is an isomorphism, expressed through cohomology sheaves. -/
 private def UnitIsIso {V' V : Scheme.{uProof}} (b : V' ⟶ V) : Prop :=
@@ -3227,13 +3227,13 @@ private theorem unitIsIso_smoothBlowup (k : Type uProof) [Field k] {W' W : Schem
   ⟨isIso_c_smoothBlowup k g sW I hW hI hsupp e he,
     isZero_rightDerived_smoothBlowup k g sW I hW hI e he⟩
 
-end MMP.Proofs.lem_mmp_lc_bpf_smooth_blowup_unit
+end MMP.Proofs.SmoothBlowupUnit
 
 namespace MMP.LcBpf
 
 @[expose] public section
 
-open MMP.Proofs.lem_mmp_lc_bpf_smooth_blowup_unit in
+open MMP.Proofs.SmoothBlowupUnit in
 /-- **Structure-sheaf vanishing for smooth-centre blow-ups.** Let `b : V' ⟶ V` be a finite
 composition of blow-ups `blowUpToBase I` of smooth varieties over `k` along smooth closed
 subschemes `V(I) ≠ V` (up to isomorphism over the base). Then the canonical map

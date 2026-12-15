@@ -83,7 +83,7 @@ public theorem exists_isLogResolution {k : Type u} [Field k] [CharZero k] {X : S
 
 end MMP.Mori
 
-namespace Proof_lem_km2a_negativity_lemma
+namespace NegativityLemmaCodimTwo
 
 section Intersection
 
@@ -372,11 +372,11 @@ private theorem isEffective_of_isRelativelyNef_neg (k : Type u) [Field k] {Y Z :
   exact ⟨isCartierCombination_zero, isCartierCombination_zero, fun C _ _ r₁ L₁ x₁ _ r₂ L₂ x₂
     h₁ h₂ => (IsRIntersectionNumber.eq_and_linear k sZ C).1 0 r₁ L₁ r₂ L₂ x₁ x₂ h₁ h₂⟩
 
-end Proof_lem_km2a_negativity_lemma
+end NegativityLemmaCodimTwo
 
 namespace MMP.Mori
 
-open Proof_lem_km2a_negativity_lemma
+open NegativityLemmaCodimTwo
 
 /-- **Negativity lemma.** Let `h : Z ⟶ Y` be a proper birational morphism of normal varieties
 over `k` and `B` a `ℚ`-Cartier `ℚ`-divisor on `Z` with `-B` `h`-nef. Then `B` is effective if
@@ -420,7 +420,7 @@ public theorem QDivisor.coeff_nonneg_of_isRelativelyNef_neg_of_codimension_eq_tw
 
 end MMP.Mori
 
-namespace Proof_lem_km2b_dlt_log_resolution_exists
+namespace DltLogResolution
 
 /-- The union of two closed subsets of pure codimension one is of pure codimension one. -/
 private theorem isPureCodimOne_sup {T : Type*} [TopologicalSpace T] {A B : Closeds T}
@@ -563,11 +563,11 @@ private theorem isSNCSubset_of_le {k : Type u} [Field k] {X : Scheme.{u}}
 
 end SNC
 
-end Proof_lem_km2b_dlt_log_resolution_exists
+end DltLogResolution
 
 namespace MMP.Mori
 
-open Proof_lem_km2b_dlt_log_resolution_exists
+open DltLogResolution
 
 /-- Let `X` be a normal variety over a field `k` of characteristic zero, `D` an `ℝ`-divisor on
 `X` and `Z ⊊ X` a closed subset. Then there is a log resolution `f : Y ⟶ X` of `(X, D)` such that

@@ -60,7 +60,7 @@ taken with respect to an arbitrary regular system of parameters and arbitrary lo
 
 universe u
 
-open AlgebraicGeometry CategoryTheory IsLocalRing MMP.Resolution.Kr1c
+open AlgebraicGeometry CategoryTheory IsLocalRing MMP.Resolution.PointBlowupCharts
 
 namespace MMP.Resolution
 
@@ -1109,7 +1109,7 @@ private theorem invariants {S₀ : Scheme.{u}} [IsNoetherian S₀]
     refine ⟨isNoetherian_of_iso (s.blowupIso j hlt),
       IsRegularLocalRing.of_ringEquiv (stalkEquiv (s.blowupIso j hlt).hom (s.p (j + 1))),
       (ringKrullDim_eq_of_ringEquiv (stalkEquiv _ _)).symm.trans (hDq hqcl), ?_⟩
-    rw [Kr1c.transformedSubscheme_succ s C₀ j hlt]
+    rw [PointBlowupCharts.transformedSubscheme_succ s C₀ j hlt]
     exact (hasPrincipalStalks_birationalTransform _ hR hD hP
       (by rw [hs.1 j hlt.le]; exact ENat.coe_ne_top m)).comap _
 
@@ -1349,7 +1349,7 @@ public theorem not_dvd_isLeadingTerm_of_isConstantMultiplicity
   obtain ⟨hN, hR, hD, hP⟩ := PointBlowupSequence.invariants hreg hdim C₀ hC hp₀C hm s hp₀ hs i hlt
   haveI := hN
   set φ := (s.blowupIso i hlt).hom
-  have hT := Kr1c.transformedSubscheme_succ s C₀ i hlt
+  have hT := PointBlowupCharts.transformedSubscheme_succ s C₀ i hlt
   have hmi : multAt (s.transformedSubscheme C₀ i) (s.p i) = m := hs.1 i hlt.le
   have hmi1 : multAt (s.transformedSubscheme C₀ (i + 1)) (s.p (i + 1)) = m := hs.1 (i + 1) hk
   have hqC : s.p (i + 1) ∈ (s.transformedSubscheme C₀ (i + 1)).support :=

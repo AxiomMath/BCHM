@@ -131,7 +131,7 @@ then shows that the program stops.
 
 ## Main results
 
-* `Proof_lem_fourfold_real_floor_program_below_one.solution`: the program exists, is finite,
+* `SncFloorProgramTerminationBelowOne.solution`: the program exists, is finite,
   and every step has a component of the floor negative on its ray.
 
 ## Implementation notes
@@ -163,7 +163,7 @@ section
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace Pointwise Topology MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_floor_program_below_one.LcCone
+namespace SncFloorProgramTerminationBelowOne.LcCone
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1221,14 +1221,14 @@ private theorem exists_relativeClosedConeOfCurves_eq_add_hull_of_isLogCanonicalP
     obtain ⟨-, v, -, hRv⟩ := (hRw i).1
     exact hno (Rs i) ⟨hD, (hRw i).1, neg_of_mem_ray ℓ hRv (hRw i).2 hi⟩
 
-end Proof_lem_fourfold_real_floor_program_below_one.LcCone
+end SncFloorProgramTerminationBelowOne.LcCone
 
 /-! ## A positive gap for the rational curves of a fixed lc polytope -/
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Fourfold
 open scoped TensorProduct
 
-namespace Proof_lem_fourfold_real_floor_program_below_one.PositiveGap
+namespace SncFloorProgramTerminationBelowOne.PositiveGap
 
 section Pairing
 
@@ -1592,7 +1592,7 @@ private theorem exists_pos_forall_isExtremalRay_exists_isRationalCurve_neg_eight
     have hpos' : 0 < ∑ j, r j * x j := by rw [← hx]; exact hpos
     exact (hgap x hxb hxint hpos').trans_eq hx.symm
 
-end Proof_lem_fourfold_real_floor_program_below_one.PositiveGap
+end SncFloorProgramTerminationBelowOne.PositiveGap
 
 /-! ## Radial null rays of a real lc nef adjoint -/
 
@@ -1600,7 +1600,7 @@ universe u
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace Filter Topology MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_floor_program_below_one.RadialNullRay
+namespace SncFloorProgramTerminationBelowOne.RadialNullRay
 
 section ErasedIntegral
 
@@ -1683,7 +1683,7 @@ private theorem isRIntersectionNumber_sum_degreeOn {D : RDivisor X} {m : ℕ} {r
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 variable [CompactSpace X]
 variable (sX) in
@@ -2509,13 +2509,13 @@ private theorem exists_pos_forall_isExtremalRay_null_of_isRealLcPair :
 
 end ErasedIntegral
 
-end Proof_lem_fourfold_real_floor_program_below_one.RadialNullRay
+end SncFloorProgramTerminationBelowOne.RadialNullRay
 
 /-! ## An attained real lc nef threshold -/
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_floor_program_below_one.NefThreshold
+namespace SncFloorProgramTerminationBelowOne.NefThreshold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -3026,11 +3026,11 @@ private theorem exists_isExtremalRay_nef_threshold_of_isRealLcPair : ∀ {X Z : 
     rw [← pairing_apply _ _ hM, pairing_eq_of_sum_eq hM hQ (hCM.symm.trans hCQ)]
     exact (hsign u hu hu0).1
 
-end Proof_lem_fourfold_real_floor_program_below_one.NefThreshold
+end SncFloorProgramTerminationBelowOne.NefThreshold
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Mori MMP.Flips
 
-namespace Proof_lem_fourfold_real_floor_program_below_one
+namespace SncFloorProgramTerminationBelowOne
 
 /-! ### Stages of the program -/
 
@@ -3384,7 +3384,7 @@ private theorem isRIntersectionNumber_sum (C : ProperCurve sX) {n : ℕ} (c : Fi
       (∑ i, c i * ((M i).degreeOn ℂ sX C.ι C.dim_le (hM i) : ℝ)) :=
   ⟨hM, fun i => (M i).degreeOn ℂ sX C.ι C.dim_le (hM i), rfl, fun i => by
     obtain ⟨d, hd⟩ := MMP.Flips.exists_isCartierIntersectionNumber C (M i) (hM i)
-    have h' := MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber hd
+    have h' := MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber hd
     dsimp only
     rw [← h']
     exact hd, rfl⟩
@@ -4275,7 +4275,7 @@ private theorem exists_isLogDiscrepancy_compDivisorOver (hW : IsNormalVariety �
     MMP.Threefold.Bridges.exists_isPullback_of_isDominant E.f (hL'c j)
   have hd := MMP.Mori.toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sW) hn
   have hωY : MMP.Mori.pullbackRationalPluriForms sW f ω ≠ 0 :=
-    MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero f hf.functionFieldMap_bijective
+    MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero f hf.functionFieldMap_bijective
       hd hω
   refine ⟨1 + (E.ordPullback (MMP.Mori.pullbackRationalPluriForms sW f ω) : ℝ) -
       ∑ j, r j * ((L'' j).coeff E.E : ℝ),
@@ -4697,7 +4697,7 @@ private theorem isCanonicalDivisor_transformDivisor_of_isContraction {f : Y ⟶ 
   have hY' : IsNormalVariety ℂ (f ≫ sW) := by
     rw [hf.comp_eq]; exact ⟨hf.isVariety_source, inferInstance⟩
   have hK' : K.IsCanonicalDivisor (f ≫ sW) 4 := by rw [hf.comp_eq]; exact hK
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hW hY' hbir hKW hK'
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hW hY' hbir hKW hK'
 
 /-- The strict transform of the exceptional prime divisor of a birational contraction is `none`:
 its image has codimension at least two. -/
@@ -4893,7 +4893,7 @@ private theorem exists_floor_flipTransform {Y' : Scheme.{0}} [IsIntegral Y'] [Co
   have hspec := flipTransformPrimeDivisor_spec hWn hf hfp
   have hφZ : MMP.Flips.RationalMap.IsOver π (fp ≫ h) φ := by
     show φ.compHom (fp ≫ h) = Scheme.Hom.toRationalMap π
-    rw [← MMP.Fourfold.Oai4C1.Main.compHom_compHom, hmod.2]
+    rw [← MMP.Fourfold.TerminalChainComparison.Main.compHom_compHom, hmod.2]
     show Scheme.Hom.toRationalMap (f ≫ h) = Scheme.Hom.toRationalMap π
     rw [hfh]
   have hφE : ∀ F, ¬ MMP.Flips.RationalMap.IsInverseExceptional φ F := by
@@ -7276,7 +7276,7 @@ private theorem solution
     · rw [hn'] at hn
       exact hn
 
-end Proof_lem_fourfold_real_floor_program_below_one
+end SncFloorProgramTerminationBelowOne
 
 end
 
@@ -7400,7 +7400,7 @@ public theorem IsRealLogMinimalModel.exists_finite_program_with_scaling
                   x < 0) ∧
       IsRelativelyNef ℂ (modelStr sY sYs n) (modelMap πY πYs n)
         (logCanonicalDivisor (divisorSeq KY KYs n) (divisorSeq BY BYs n)) :=
-          by revert X Y Z sX sY sZ π πY K B C N A α t KY BY φ hX hXs hZ hπ hdim hK hB hC hlc hsnc hCB hA hAB hAmple hAfloor hα hN hNB hnum ht₀ ht₁ hBY hY; first | exact Proof_lem_fourfold_real_floor_program_below_one.solution | exact Proof_lem_fourfold_real_floor_program_below_one.solution _ | exact Proof_lem_fourfold_real_floor_program_below_one.solution _ _ | exact Proof_lem_fourfold_real_floor_program_below_one.solution _ _ _ | exact Proof_lem_fourfold_real_floor_program_below_one.solution _ _ _ _
+          by revert X Y Z sX sY sZ π πY K B C N A α t KY BY φ hX hXs hZ hπ hdim hK hB hC hlc hsnc hCB hA hAB hAmple hAfloor hα hN hNB hnum ht₀ ht₁ hBY hY; first | exact SncFloorProgramTerminationBelowOne.solution | exact SncFloorProgramTerminationBelowOne.solution _ | exact SncFloorProgramTerminationBelowOne.solution _ _ | exact SncFloorProgramTerminationBelowOne.solution _ _ _ | exact SncFloorProgramTerminationBelowOne.solution _ _ _ _
 
 end MMP.Fourfold
 

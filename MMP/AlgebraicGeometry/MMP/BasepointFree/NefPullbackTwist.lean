@@ -36,7 +36,7 @@ change nefness, and it exists without moving `H` off the image of the generic po
 
 open AlgebraicGeometry CategoryTheory MMP.Mori MMP.Fourfold
 
-namespace MMP.FourfoldProofs.Km3bRelativeBpfMakeNefProof
+namespace MMP.FourfoldProofs.NefPullbackTwist
 
 variable {k : Type} [Field k] {X : Scheme.{0}}
 
@@ -261,7 +261,7 @@ private theorem isNef_add_nsmul_of_curveForm_nonneg [CompactSpace X] {D G : Divi
   push_cast at key ⊢
   exact_mod_cast key
 
-end MMP.FourfoldProofs.Km3bRelativeBpfMakeNefProof
+end MMP.FourfoldProofs.NefPullbackTwist
 
 end
 
@@ -273,7 +273,7 @@ open AlgebraicGeometry CategoryTheory
 
 namespace MMP.Mori
 
-open MMP.Fourfold MMP.FourfoldProofs.Km3bRelativeBpfMakeNefProof in
+open MMP.Fourfold MMP.FourfoldProofs.NefPullbackTwist in
 /-- **A large pull-back twist makes an `f`-nef divisor nef** (Kollár–Mori 3.26). Let
 `f : X ⟶ Y` be a morphism of projective varieties over an algebraically closed field `k` of
 characteristic zero, `(X, Δ)` a klt pair with `Δ ≥ 0` and canonical divisor `K`, `H` an ample

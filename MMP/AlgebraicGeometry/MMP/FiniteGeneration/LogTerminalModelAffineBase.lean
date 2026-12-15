@@ -687,7 +687,7 @@ private theorem isBirationalMorphism_of_isLogTerminalModel {Tb Sb Y : Scheme.{0}
       rw [Category.assoc, Category.assoc, hπbs, hψs, hcr.comp_eq_comp])
   have hy : IsBirationalMorphism (q ≫ ψ) := by
     rw [← hcomm]
-    exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hcr.isBirationalMorphism_fst hπbb
+    exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hcr.isBirationalMorphism_fst hπbb
   haveI : LocallyOfFiniteType ψ := inferInstance
   exact (MMP.KltCompactificationExistence.isBirationalMorphism_of_comp_birational q ψ hy).2
 

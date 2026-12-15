@@ -71,7 +71,7 @@ used, and `B` may be any commutative `S`-algebra. A finite `R`-algebra is integr
 
 section
 
-namespace MMP.Resolution.Proof_lem_kr1b_finiteness_reduce_to_polynomial_ring
+namespace MMP.Resolution.FinitenessReduceToPolynomialRing
 
 /-- Over an integral extension `S / R`, the integral closure of `S` in `B`, viewed as an
 `R`-subalgebra, is the integral closure of `R` in `B`. -/
@@ -81,11 +81,11 @@ private lemma restrictScalars_integralClosure_eq {R S B : Type*} [CommRing R] [C
     (integralClosure S B).restrictScalars R = integralClosure R B :=
   SetLike.ext fun x => ⟨isIntegral_trans x, IsIntegral.tower_top⟩
 
-end MMP.Resolution.Proof_lem_kr1b_finiteness_reduce_to_polynomial_ring
+end MMP.Resolution.FinitenessReduceToPolynomialRing
 
 namespace MMP
 
-open MMP.Resolution.Proof_lem_kr1b_finiteness_reduce_to_polynomial_ring in
+open MMP.Resolution.FinitenessReduceToPolynomialRing in
 /-- If `S` is integral over `R` and the integral closure of `R` in `B` is a finite `R`-module,
 then the integral closure of `S` in `B` is a finite `S`-module. -/
 @[mmp "lem_kr1b_finiteness_reduce_to_polynomial_ring"]
@@ -117,7 +117,7 @@ open CategoryTheory AlgebraicGeometry MMP MMP.Mori
 
 variable {S X : Scheme.{u}}
 
-namespace MMP.Resolution.Proof_lem_kr2a_birational_isomorphism_in_codimension_one
+namespace MMP.Resolution.BirationalIsoInCodimensionOne
 
 /-- If `g` agrees with the partial isomorphism `e` on `e.source`, then any representative `f`
 of the inverse rational map `e⁻¹` is a section of `g` over its domain. -/
@@ -207,11 +207,11 @@ private lemma isIso_morphismRestrict_domain [IsIntegral S] [IsReduced X] [S.IsSe
   · rw [← cancel_mono f.domain.ι, Category.assoc, morphismRestrict_ι, reassoc_of% hσ', hσ,
       Category.id_comp]
 
-end MMP.Resolution.Proof_lem_kr2a_birational_isomorphism_in_codimension_one
+end MMP.Resolution.BirationalIsoInCodimensionOne
 
 namespace MMP.Resolution
 
-open MMP.Resolution.Proof_lem_kr2a_birational_isomorphism_in_codimension_one in
+open MMP.Resolution.BirationalIsoInCodimensionOne in
 /-- **A proper birational morphism to a normal variety is an isomorphism in codimension one.**
 Let `g : S ⟶ X` be a proper birational morphism of varieties over a field `k` with `X` normal.
 Then there is an open `W ⊆ X` whose complement has codimension at least two such that
@@ -262,7 +262,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Mori
 
-namespace MMP.Resolution.Proof_lem_kr2a_finitely_many_exceptional_curves
+namespace MMP.Resolution.FinitelyManyExceptionalCurves
 
 /-- A strict chain of three specializations in a T₀ space bounds its dimension from below. -/
 private lemma three_le_topologicalKrullDim {T : Type*} [TopologicalSpace T] [T0Space T]
@@ -350,11 +350,11 @@ private lemma point_notMem_preimage {k : Type u} [Field k] {X Y : Scheme.{u}}
   rw [(isClosed_singleton_of_finite_closure_inter (f ⁻¹ᵁ V).isOpen hη hfin).closure_eq] at hx
   exact hne hx
 
-end MMP.Resolution.Proof_lem_kr2a_finitely_many_exceptional_curves
+end MMP.Resolution.FinitelyManyExceptionalCurves
 
 namespace MMP.Resolution
 
-open MMP.Resolution.Proof_lem_kr2a_finitely_many_exceptional_curves in
+open MMP.Resolution.FinitelyManyExceptionalCurves in
 /-- **A generically finite morphism from a surface contracts finitely many curves.** Let `X` be a
 variety over a field `k` of dimension at most two and `f : X ⟶ Y` a generically finite morphism
 (some open `V ⊆ Y` meeting `f(X)` has `f⁻¹(V) → V` finite). Then only finitely many proper curves
@@ -417,7 +417,7 @@ section
 
 open CategoryTheory AlgebraicGeometry IsLocalRing MMP.Resolution MMP.Resolution.Aux
 
-namespace MMP.Resolution.Proof_lem_kr3e_monomial_part_smooth_pullback
+namespace MMP.Resolution.MonomialPartSmoothPullback
 
 /-- Orders are preserved along a flat morphism whose stalk map carries the maximal ideal onto
 the maximal ideal. -/
@@ -617,11 +617,11 @@ private lemma exists_isComponent_of_isComponent_comap {k k' : Type u} [Field k] 
   simp only [monomialPartCoeff, if_pos hD', if_pos hcD]
   rw [multAt_comap_eq_of_map_maximalIdeal h _ hm, hgen]
 
-end MMP.Resolution.Proof_lem_kr3e_monomial_part_smooth_pullback
+end MMP.Resolution.MonomialPartSmoothPullback
 
 namespace MMP.Resolution
 
-open MMP.Resolution.Proof_lem_kr3e_monomial_part_smooth_pullback in
+open MMP.Resolution.MonomialPartSmoothPullback in
 /-- **The monomial part commutes with smooth pull-back** (Kollár Def.–Lemma 3.110). Let
 `(X, I, E)` be a triple over `k` and `h : Y → X` flat with reduced base changes, with `Y` smooth,
 of finite type and quasi-compact over a field `k'` — e.g. a smooth morphism from a smooth variety
@@ -749,7 +749,7 @@ open CategoryTheory AlgebraicGeometry MMP.Resolution MMP.Resolution.Aux
 
 variable {X : Scheme.{u}}
 
-namespace MMP.Resolution.Proof_lem_kr3e_monomial_decomposition_exists_unique
+namespace MMP.Resolution.MonomialDecompositionExistsUnique
 
 /-- In a discrete valuation ring the order of `𝔪ⁿ` is `n`. -/
 private theorem idealOrder_maximalIdeal_pow {R : Type*} [CommRing R] [IsDomain R]
@@ -959,11 +959,11 @@ private theorem isMonomialDecomposition_monomialPart {k : Type u} [Field k]
     (eq_top_of_toNat_idealOrder_maximalIdeal_pow_mul (right_ne_zero_of_mul hb) hord)
     ((genericPoint_mem_support_iff D _).2 hsub)
 
-end MMP.Resolution.Proof_lem_kr3e_monomial_decomposition_exists_unique
+end MMP.Resolution.MonomialDecompositionExistsUnique
 
 namespace MMP.Resolution
 
-open MMP.Resolution.Proof_lem_kr3e_monomial_decomposition_exists_unique in
+open MMP.Resolution.MonomialDecompositionExistsUnique in
 /-- For a triple `(X, I, E)`, a pair `(A, N)` is a monomial decomposition of `I` with respect to
 `E` if and only if `A` is the monomial part `A(I) = ∑ ord_{E^{ik}}(I)·E^{ik}` and `N` is the
 nonmonomial part `N(I)`; in particular `(A(I), N(I))` is the unique monomial decomposition. -/
@@ -1012,7 +1012,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Resolution
 
-namespace MMP.Resolution.Proof_lem_kr3e_nonmonomial_part_of_transform
+namespace MMP.Resolution.NonmonomialPartOfTransform
 
 open MMP.Flips.ResolutionInputs (stalk_mono)
 
@@ -1985,11 +1985,11 @@ private theorem exists_isMonomialDecomposition_controlledTransform :
 
 end Obligations
 
-end MMP.Resolution.Proof_lem_kr3e_nonmonomial_part_of_transform
+end MMP.Resolution.NonmonomialPartOfTransform
 
 namespace MMP.Resolution
 
-open MMP.Resolution.Proof_lem_kr3e_nonmonomial_part_of_transform in
+open MMP.Resolution.NonmonomialPartOfTransform in
 /-- **The nonmonomial part of a birational transform** (Kollár 3.111, Step 1). Let `(X, I, E)` be
 a triple, `m ≥ 1`, and `Z ⊆ X` a smooth closed subscheme having simple normal crossings with `E`
 such that `ord_{Z_j} N(I) ≥ m` along every irreducible component `Z_j` of `Z`. Then
@@ -2048,7 +2048,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Resolution
 open MMP.Resolution.ClosedBlowupSequence
 
-namespace MMP.Resolution.Proof_lem_kr3f_br_flat_pullback
+namespace MMP.Resolution.EmbeddedResolutionFlatPullback
 
 private theorem truncate_truncate {X : Scheme.{u}} (B : ClosedBlowupSequence X) (a b : ℕ) :
     (B.truncate a).truncate b = B.truncate (min a b) := by
@@ -2514,11 +2514,11 @@ private theorem activeLocus_eq_bot {X A : Scheme.{u}} (B : ClosedBlowupSequence 
     exact (hle x).trans hm
   · rfl
 
-end MMP.Resolution.Proof_lem_kr3f_br_flat_pullback
+end MMP.Resolution.EmbeddedResolutionFlatPullback
 
 namespace MMP.Resolution.Kollar
 
-open MMP.Resolution.Proof_lem_kr3f_br_flat_pullback in
+open MMP.Resolution.EmbeddedResolutionFlatPullback in
 /-- **The induced sequence commutes with flat pull-back along a commutative square.** Let
 `i : X ⟶ A` and `i' : X' ⟶ A'` be morphisms from disjoint unions of varieties over fields `k`,
 `k'`, and `i' ≫ h_A = f ≫ i` a commutative square with `h_A` and `f` flat. Then
@@ -2545,10 +2545,10 @@ public theorem embeddedResolutionSequence_pullback_of_flat_of_comm {k k' : Type 
       Category.assoc])
   unfold embeddedResolutionSequence
   rw [key, ← Kollar.pullback_truncate,
-    MMP.Resolution.Proof_lem_kr3f_br_flat_pullback.truncate_truncate,
+    MMP.Resolution.EmbeddedResolutionFlatPullback.truncate_truncate,
     min_eq_right (embeddedResolutionLength_pullback_le i hA f i' hsq B fun y ↦ (hT y).2)]
 
-open MMP.Resolution.Proof_lem_kr3f_br_flat_pullback in
+open MMP.Resolution.EmbeddedResolutionFlatPullback in
 /-- **The induced sequence commutes with flat pull-back, up to empty blow-ups.** For a
 commutative square `i' ≫ h_A = f ≫ i` with `h_A` and `f` flat, and `X`, `X'` disjoint unions of
 varieties, `(𝓑𝓡_{h_A^*𝐁}(X' ⊆ A'))^red = (f^*𝓑𝓡_𝐁(X ⊆ A))^red`. The square need not be
@@ -2587,7 +2587,7 @@ public theorem reduction_embeddedResolutionSequence_pullback_of_flat_of_comm {k 
   exact (pullbackReduced_truncate_of_isEmptyAt S _ r' hempty).trans
     (pullbackReduced_truncate_of_isEmptyAt S _ _ fun n hn ↦ hempty n (hr.trans hn)).symm
 
-open MMP.Resolution.Proof_lem_kr3f_br_flat_pullback in
+open MMP.Resolution.EmbeddedResolutionFlatPullback in
 /-- Along a flat surjective `f` in a commutative square `i' ≫ h_A = f ≫ i`, the length `r_X` of
 the sequence induced on `X` is at most the length `r_{X'}` of the sequence induced on `X'`; hence
 the truncation in `embeddedResolutionSequence_pullback_of_flat_of_comm` does nothing. -/

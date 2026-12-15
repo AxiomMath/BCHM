@@ -131,7 +131,7 @@ private theorem exists_strictTransform {k : Type u} [Field k] {X W : Scheme.{u}}
       P.coheight_genericPoint.le)
   have hpw : p (h'.hom ⟨P.genericPoint, hh'P⟩) = P.genericPoint :=
     apply_hom_eq_of_isInverse p e he1 h' (hh'.trans he2.symm) hh'P
-  exact ⟨E, h', hh'P, hh', Oai4C1.eq_of_map_eq_genericPoint hpb heq hpw, heq, hiso⟩
+  exact ⟨E, h', hh'P, hh', TerminalChainComparison.eq_of_map_eq_genericPoint hpb heq hpw, heq, hiso⟩
 
 /-- **The inverse of a resolution sends a prime divisor to its strict transform.** -/
 private theorem exists_transformPrimeDivisor_eq_some_of_isInverse {k : Type u} [Field k]
@@ -254,7 +254,7 @@ private theorem isRIntersectionNumber_sum_degreeOn (D : RDivisor X) {m : ℕ} (r
   have : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 end Normalization
 
@@ -1147,7 +1147,7 @@ private theorem exists_isRealLogMinimalModel_isRelativelyAmple_of_isQFactorial {
     exact ⟨by rw [hpW]; exact hWv, hpp.comp hXp.2⟩
   have hpq : p ≫ π = q ≫ πY := by
     have h1 : h.compHom (q ≫ πY) = π.toRationalMap := by
-      rw [← Oai4C1.Main.compHom_compHom, hφ]
+      rw [← TerminalChainComparison.Main.compHom_compHom, hφ]
       exact hweak.isOver
     exact (eq_comp_of_isInverse_of_compHom_eq hinv (q ≫ πY) π h1).symm
   /- the correspondence of prime divisors -/
@@ -1158,10 +1158,10 @@ private theorem exists_isRealLogMinimalModel_isRelativelyAmple_of_isQFactorial {
     exact ⟨P', h1, h2⟩
   have hp_uniq : ∀ {x y : W} {P : MMP.Mori.PrimeDivisor X}, p x = P.genericPoint →
       p y = P.genericPoint → x = y := fun hx hy =>
-    Oai4C1.eq_of_map_eq_genericPoint hpb hx hy
+    TerminalChainComparison.eq_of_map_eq_genericPoint hpb hx hy
   have hq_uniq : ∀ {x y : W} {F : MMP.Mori.PrimeDivisor Y}, q x = F.genericPoint →
       q y = F.genericPoint → x = y := fun hx hy =>
-    Oai4C1.eq_of_map_eq_genericPoint hqb hx hy
+    TerminalChainComparison.eq_of_map_eq_genericPoint hqb hx hy
   have hφP : ∀ (P : MMP.Mori.PrimeDivisor X) (P' : MMP.Mori.PrimeDivisor W)
       (F : MMP.Mori.PrimeDivisor Y), p P'.genericPoint = P.genericPoint →
       (transformPrimeDivisor φ P = some F ↔ q P'.genericPoint = F.genericPoint) := by
@@ -1445,7 +1445,7 @@ private theorem exists_isRealLogMinimalModel_isRelativelyAmple_of_isQFactorial {
     exact hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (p ≫ sX) hWnp hdimW
   obtain ⟨KW, hKW, hKWX⟩ :=
-    Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hWnp hpb hK hK₀
+    TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hWnp hpb hK hK₀
   have hKWY : transformDivisor q.toRationalMap KW = transformDivisor φ K :=
     (htrans K KW hKWX).symm
   have hKW' : KW.IsCanonicalDivisor sW nK := by rw [← hpW]; exact hKW
@@ -1503,7 +1503,7 @@ private theorem exists_isRealLogMinimalModel_isRelativelyAmple_of_isQFactorial {
     obtain ⟨K₀', hK₀'⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sY hYn hdimY
     haveI : LocallyOfFiniteType (q ≫ sY) := hWnq.1.toLocallyOfFiniteType
     rw [← hKWY]
-    exact Oai4C1.Main.isCanonicalDivisor_transformDivisor hYn hWnq hqb hK₀'
+    exact TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hYn hWnq hqb hK₀'
       (by rw [hqW]; exact hKW')
   have hYdlt : IsRealDltPair sY (transformDivisor φ (B + Hu)) := by
     have hE : ∀ x : Scheme.Opens.toScheme (X := Y) (⊤ : Closeds Y).compl, False :=

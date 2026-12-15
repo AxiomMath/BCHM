@@ -36,7 +36,7 @@ by exactness of `Pic Z → Pic X → ℤ`, by every line bundle of degree zero o
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bPicardNumberDropsProof
+namespace MMP.FourfoldProofs.PicardNumberDrop
 
 section Helpers
 
@@ -265,7 +265,7 @@ private theorem numericalPushforward_surjective (hX : MMP.Mori.IsVariety k sX)
 
 end Pushforward
 
-end MMP.FourfoldProofs.Km3bPicardNumberDropsProof
+end MMP.FourfoldProofs.PicardNumberDrop
 
 @[expose] public section
 
@@ -273,7 +273,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3bPicardNumberDropsProof in
+open MMP.FourfoldProofs.PicardNumberDrop in
 /-- **The Picard number drops by one** (Kollár–Mori 3.17). Let `X` be a projective variety over
 an algebraically closed field `k` of characteristic zero, `(X, Δ)` a klt pair with canonical
 divisor `K` and `Δ` effective, `R` an extremal ray of `NE̅(X)` with `(K + Δ) · z < 0` for every

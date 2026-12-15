@@ -241,7 +241,7 @@ theorem length_ne_top_of_isConstantMultiplicity
   have hdim : topologicalKrullDim S₀ = 2 :=
     topologicalKrullDim_eq_of_smoothOfRelativeDimension_over_field 2 sS
   obtain ⟨f, hfnzd, hfI⟩ :=
-    MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hC p₀
+    MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hC p₀
   have hmult : MMP.Resolution.multAt C₀ p₀ = m := by
     rw [← hp₀, ← multAt_comap_of_isIso s.zeroIso.hom]
     exact hs.1 0 zero_le
@@ -362,7 +362,7 @@ private theorem smoothOfRelativeDimension_blowUpToBase_comp {k : Type u} [Field 
         (topologicalKrullDimAt_eq_of_smoothOfRelativeDimension_over_field m
           (V.ι ≫ blowUpToBase I ≫ sX) y)
     let O : (blowUp I).Opens := (exceptionalIdeal I).support.compl
-    have := MMP.Resolution.Kr1c.isOpenImmersion_compl_exceptional I
+    have := MMP.Resolution.PointBlowupCharts.isOpenImmersion_compl_exceptional I
     have : SmoothOfRelativeDimension 2 (O.ι ≫ blowUpToBase I ≫ sX) := by
       rw [← Category.assoc]
       exact inferInstanceAs (SmoothOfRelativeDimension (0 + 2) _)
@@ -426,13 +426,13 @@ private theorem isEffectiveCartierDivisor_birationalTransform {S : Scheme.{u}}
     (Stacks.ResolutionOfSurfaces.isNoetherian_blowUp _).toIsLocallyNoetherian
   have hreg := hS.2.1 p
   have : IsNoetherianRing (S.presheaf.stalk p) := hreg.toIsNoetherian
-  have hPS := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hC
+  have hPS := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hC
   have hm : multAt C p ≠ ⊤ := by
     obtain ⟨g, hg, hspan⟩ := hPS p
     rw [multAt, hspan]
     exact mult_ne_top_of_ne_zero (nonZeroDivisors.ne_zero hg)
   exact Stacks.Divisors.isEffectiveCartierDivisor_of_stalk_isPrincipal_nonZeroDivisor _
-    fun x _ => MMP.Resolution.Kr1c.hasPrincipalStalks_birationalTransform hp hreg (hS.2.2 p hp)
+    fun x _ => MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_birationalTransform hp hreg (hS.2.2 p hp)
       hPS hm x
 
 /-- The birational transform of a reduced closed subscheme in the blow-up of a closed point is
@@ -444,7 +444,7 @@ private theorem isReduced_birationalTransform {S : Scheme.{u}} {p : S}
   let g := Limits.pullback.snd C.subschemeι (blowUpToBase I)
   let O : (blowUp I).Opens := (exceptionalIdeal I).support.compl
   -- off the exceptional curve, `C ×_S B` is an open subscheme of `C`
-  have := MMP.Resolution.Kr1c.isOpenImmersion_compl_exceptional I
+  have := MMP.Resolution.PointBlowupCharts.isOpenImmersion_compl_exceptional I
   have hsq : IsPullback ((g ⁻¹ᵁ O).ι ≫ Limits.pullback.fst C.subschemeι (blowUpToBase I))
       (g ∣_ O) C.subschemeι (O.ι ≫ blowUpToBase I) :=
     (isPullback_morphismRestrict g O).flip.paste_horiz
@@ -635,7 +635,7 @@ private theorem topologicalKrullDim_subscheme_eq_one {k : Type u} [Field k] {S :
   have hS := isRegularSurface_of_smoothOfRelativeDimension sS
   have : CompactSpace S := QuasiCompact.compactSpace_of_compactSpace sS
   have : CompactSpace C.subscheme := C.subschemeι.isClosedEmbedding.compactSpace
-  have hPS := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hC
+  have hPS := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hC
   -- at a closed point of the curve the local ring has dimension one
   have hcl : ∀ z : C.subscheme, IsClosed ({z} : Set C.subscheme) →
       ringKrullDim (C.subscheme.presheaf.stalk z) = 1 := by
@@ -921,7 +921,7 @@ private theorem hasSNCAt_vanishingIdeal_support_of_isRegularLocalRing {X : Schem
   · refine hasSNCAt_of_notMem_support _ ?_
     rwa [← SetLike.mem_coe, Scheme.IdealSheafData.coe_support_vanishingIdeal]
   have hq := hreg hxΓ
-  obtain ⟨g, hg, hspan⟩ := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hΓ x
+  obtain ⟨g, hg, hspan⟩ := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hΓ x
   have hg0 : g ≠ 0 := nonZeroDivisors.ne_zero hg
   have hgm : g ∈ maximalIdeal (X.presheaf.stalk x) := by
     have hne : IdealSheafData.stalk Γ x ≠ ⊤ := fun h =>
@@ -956,7 +956,7 @@ private theorem isEffectiveCartierDivisor_vanishingIdeal_support {X : Scheme.{u}
   have := hX x
   have := IsRegularLocalRing.isDomain (X.presheaf.stalk x)
   have := IsRegularLocalRing.uniqueFactorizationMonoid (X.presheaf.stalk x)
-  obtain ⟨a, ha, hspan⟩ := MMP.Resolution.Kr1c.hasPrincipalStalks_of_isEffectiveCartierDivisor hJ x
+  obtain ⟨a, ha, hspan⟩ := MMP.Resolution.PointBlowupCharts.hasPrincipalStalks_of_isEffectiveCartierDivisor hJ x
   obtain ⟨g, hg, hrad⟩ := exists_radical_span_singleton_eq (nonZeroDivisors.ne_zero ha)
   refine ⟨g, mem_nonZeroDivisors_of_ne_zero hg, ?_⟩
   rw [Scheme.IdealSheafData.vanishingIdeal_support, MMP.Resolution.stalk_radical, hspan, hrad]
@@ -990,7 +990,7 @@ private theorem isEffectiveCartierDivisor_comap_blowUpToBase {k : Type u} [Field
         (isIso_blowUp_restrict_compl_support I) (x := η) (by
           change blowUpToBase I η ∉ (I.support : Set W)
           intro h
-          exact hηE ((MMP.Resolution.Kr1c.mem_support_comap_iff _ _ _).2 h))
+          exact hηE ((MMP.Resolution.PointBlowupCharts.mem_support_comap_iff _ _ _).2 h))
     rw [← Scheme.Hom.germ_stalkMap_apply (blowUpToBase I) U η hηU] at h1
     have h2 : (W.presheaf.germ U (blowUpToBase I η) hηU).hom a = 0 :=
       (ConcreteCategory.injective_of_mono_of_preservesPullback
@@ -1281,7 +1281,7 @@ private theorem preimage_π {A : Set X} (hA : IsClosed A) :
     have ih := preimage_π hA i hlt.le fun j hj => hp j (Nat.lt_succ_of_lt hj)
     rw [ih]
     exact preimage_union_eq _ (blowUpToBase _).continuous
-      (Set.ext (MMP.Resolution.Kr1c.mem_support_exceptionalIdeal_iff _ (s.isClosed_p i hlt)))
+      (Set.ext (MMP.Resolution.PointBlowupCharts.mem_support_exceptionalIdeal_iff _ (s.isClosed_p i hlt)))
       (isClosed_strictSet s hA i)
       (Or.inl (hp i (Nat.lt_succ_self i)))
 

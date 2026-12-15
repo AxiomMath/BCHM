@@ -62,7 +62,7 @@ open MMP.SingularChain MMP.SingularCochain
 open MMP.Analytic MMP.Fourfold.Polarization
 open MMP.Analytic.CurveCupPositivity (stdSimplex_apply_nonneg stdSimplex_two_add)
 
-namespace MMP.FourfoldProofs.MmpConductorSurfaceH1PolarizationProof
+namespace MMP.FourfoldProofs.DegreeOneHodgeDecomposition
 
 /-! ### Line integrals of algebraic one-forms -/
 
@@ -2559,11 +2559,11 @@ private theorem existsUnique_decomposition (hn : n = 1 ∨ n = 2)
 
 end Decomposition
 
-end MMP.FourfoldProofs.MmpConductorSurfaceH1PolarizationProof
+end MMP.FourfoldProofs.DegreeOneHodgeDecomposition
 
 namespace MMP.Analytic
 
-open MMP.FourfoldProofs.MmpConductorSurfaceH1PolarizationProof
+open MMP.FourfoldProofs.DegreeOneHodgeDecomposition
 
 set_option maxRecDepth 8000 in
 /-- **The degree-one Hodge decomposition and its polarization on a smooth projective curve or

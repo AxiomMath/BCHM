@@ -41,7 +41,7 @@ stable base locus is `MMP.Mori.IsStableStripBaseLocus` with `ε = 1`, and `Z ≠
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.MmpFoundationKm3bRationalityIrrationalNonemptyWithSncContainmentProof
+namespace MMP.FourfoldProofs.StableStripBaseLocusProper
 
 /-- The evaluation of the image of `P ∈ ℚ[σ]` in `ℝ[σ]` at a rational point is the image of the
 evaluation of `P`. -/
@@ -189,11 +189,11 @@ private theorem exists_strip_eulerPolynomial_ne_zero {k : Type u} [Field k] {X :
   obtain ⟨x, y, hx, hy, h1, h2, hne⟩ := exists_strip_eval_ne_zero hP0 hPdeg hd.pos hr0 hrat N
   exact ⟨x, y, hx, hy, h1, h2, by rw [hP] at hne; exact_mod_cast hne⟩
 
-end MMP.FourfoldProofs.MmpFoundationKm3bRationalityIrrationalNonemptyWithSncContainmentProof
+end MMP.FourfoldProofs.StableStripBaseLocusProper
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.MmpFoundationKm3bRationalityIrrationalNonemptyWithSncContainmentProof in
+open MMP.FourfoldProofs.StableStripBaseLocusProper in
 /-- **The stable strip base locus is proper** (Kollár–Mori 3.4). Let `(X, Δ, a, H)` be a
 rationality datum of dimension `n` and `r > 0` the nef threshold of `H` with respect to
 `K_X + Δ`, and suppose `r ≠ u / v` for all integers `u, v` with `0 < v ≤ a(n + 1)`. If `Z` is a

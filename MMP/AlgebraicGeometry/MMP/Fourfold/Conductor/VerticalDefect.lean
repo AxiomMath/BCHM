@@ -100,7 +100,7 @@ open AlgebraicGeometry CategoryTheory TopologicalSpace MMP
 open MMP.Mori MMP.Fourfold
 open scoped MMP.SubschemeOver TensorProduct
 
-namespace Proof_lem_mmp_conductor_vertical_defect_spaces
+namespace VerticalDefectFiniteDimensional
 
 variable {Z Y : Scheme.{0}} [Z.Over (Spec (.of ℂ))] [IsComplexScheme Z] [CompactSpace Z]
   [IsLocallyNoetherian Z] [IsNormal Z] [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
@@ -1396,7 +1396,7 @@ private theorem finrank_verticalDefectOver_le [Y.Over (Spec (.of ℂ))]
     (verticalSurfaceClasses_eq_orientedSurfaceClasses hM) (verticalKernelOver_eq hM Q)]
   exact finrank_algebraicDefectOver_le hM hdim Q hQ To hTo
 
-end Proof_lem_mmp_conductor_vertical_defect_spaces
+end VerticalDefectFiniteDimensional
 
 end
 
@@ -1448,7 +1448,7 @@ public theorem finiteDimensional_componentHomology_and_verticalDefect
   haveI : LocallyOfFiniteType (Y ↘ Spec (.of ℂ)) := hY.toIsVariety.toLocallyOfFiniteType
   haveI : r.IsOver (Spec (.of ℂ)) := ⟨hcomp⟩
   haveI : IsProper r := isProper_of_isProjectiveMorphism r hres.2.2.2.1
-  open Proof_lem_mmp_conductor_vertical_defect_spaces in
+  open VerticalDefectFiniteDimensional in
   exact ⟨finiteDimensional_componentHomology hcomp hY hres,
     verticalSurfaceClasses_le_verticalKernel hres hdim,
     fun D hM => ⟨verticalKernel_eq_algebraicKernel hM hdim,

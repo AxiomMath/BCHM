@@ -86,7 +86,7 @@ conductor (`MMP.Fourfold.IsSdltAdjointPair.existsUnique_pullback_eq_of_mem_pread
 
 section
 
-namespace Proof_thm_mmp_surface_complemented_sdlt_relative_abundance
+namespace ComplementedSdltSurfaceAbundance
 
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold MMP.Mori MMP.Flips
 
@@ -2451,7 +2451,7 @@ private theorem solution :
     rw [hta₀ i hi₀, hge i hi, smul_smul, map_mul, map_mul,
       germToFunctionField_app_map (N.n i) hU'U₀ a₀]
 
-end Proof_thm_mmp_surface_complemented_sdlt_relative_abundance
+end ComplementedSdltSurfaceAbundance
 
 end
 
@@ -2502,7 +2502,7 @@ public theorem IsSdltAdjointPair.exists_isAdjointGeneratorOn_of_add_qLinearlyEqu
           (y = x → IsUnit a) ∧
           ∀ i (_ : Nonempty (N.n i ⁻¹ᵁ U')),
             t i = ((N.X i).germToFunctionField (N.n i ⁻¹ᵁ U')).hom ((N.n i).app U' a) • g i :=
-              by revert T sT hT N Δ Θ h hci Z sZ hZ f hf K hK hnef A hA hAq G hDG M hGM; first | exact Proof_thm_mmp_surface_complemented_sdlt_relative_abundance.solution | exact Proof_thm_mmp_surface_complemented_sdlt_relative_abundance.solution _ | exact Proof_thm_mmp_surface_complemented_sdlt_relative_abundance.solution _ _ | exact Proof_thm_mmp_surface_complemented_sdlt_relative_abundance.solution _ _ _ | exact Proof_thm_mmp_surface_complemented_sdlt_relative_abundance.solution _ _ _ _
+              by revert T sT hT N Δ Θ h hci Z sZ hZ f hf K hK hnef A hA hAq G hDG M hGM; first | exact ComplementedSdltSurfaceAbundance.solution | exact ComplementedSdltSurfaceAbundance.solution _ | exact ComplementedSdltSurfaceAbundance.solution _ _ | exact ComplementedSdltSurfaceAbundance.solution _ _ _ | exact ComplementedSdltSurfaceAbundance.solution _ _ _ _
 
 end MMP.Fourfold
 

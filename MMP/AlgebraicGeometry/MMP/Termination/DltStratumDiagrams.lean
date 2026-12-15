@@ -144,8 +144,8 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 namespace MMP.Fourfold
 
 open MMP.Mori MMP.Flips
-open MMP.Fourfold.Oai4C1.StepChain (specializes_of_map_specializes)
-open MMP.Fourfold.Oai4C1.Negativity (isCartierCombination_neg)
+open MMP.Fourfold.TerminalChainComparison.StepChain (specializes_of_map_specializes)
+open MMP.Fourfold.TerminalChainComparison.Negativity (isCartierCombination_neg)
 open MMP.Threefold.Resolution (inverseTransformPrimeDivisor_eq_some_of_map_genericPoint)
 open MMP.Mori.DivisorOver (isExceptional_iff_two_le_coheight)
 
@@ -750,7 +750,7 @@ private theorem transformDivisor_eq_flipTransform_of_small
     intro P
     have hcoh : Order.coheight (fm P.genericPoint) = 1 := by
       rw [MMP.Positivity.coheight_map_of_mem_biregularLocus fm
-        (Oai4C1.map_genericPoint_mem_biregularLocus hsmall P),
+        (TerminalChainComparison.map_genericPoint_mem_biregularLocus hsmall P),
         P.coheight_genericPoint]
     set Q : MMP.Mori.PrimeDivisor Z := AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hcoh
     have hQ : fm P.genericPoint = Q.genericPoint :=
@@ -806,7 +806,7 @@ private theorem transformDivisor_eq_flipTransform_of_small
         rw [hηE]
         exact (hom_apply_eq_of_comp_eq (hom_comp_eq_of_isOver hφ.2 ψ hψ)
           ⟨P.genericPoint, hPψ⟩).trans hQ
-      exact hV (h1 ▸ Oai4C1.map_genericPoint_mem_biregularLocus
+      exact hV (h1 ▸ TerminalChainComparison.map_genericPoint_mem_biregularLocus
         hsmall' E)
   change DivisorWithCoeffs.mapPrimeDivisors _ D = inverseTransformDivisor fp
     (MMP.Mori.RationalMap.transformDivisor (X := Xm) fm.toRationalMap D)
@@ -1544,7 +1544,7 @@ private theorem flipTransform_apply_of_map_genericPoint_eq [IsReduced X] [IsRedu
     (hV : fp P'.genericPoint ∈ biregularLocus fp) : flipTransform f fp D P' = D P := by
   have hcoh : Order.coheight (f P.genericPoint) = 1 := by
     rw [MMP.Positivity.coheight_map_of_mem_biregularLocus f
-      (Oai4C1.map_genericPoint_mem_biregularLocus hsmall P), P.coheight_genericPoint]
+      (TerminalChainComparison.map_genericPoint_mem_biregularLocus hsmall P), P.coheight_genericPoint]
   set Q : MMP.Mori.PrimeDivisor Z := AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hcoh
   have hQ : f P.genericPoint = Q.genericPoint :=
     (AlgebraicGeometry.PrimeDivisor.genericPoint_ofCoheightOne _ hcoh).symm
@@ -1562,7 +1562,7 @@ private theorem flipTransform_apply_of_map_genericPoint_eq [IsReduced X] [IsRedu
     have h1 := (MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff f E Q').mp hQ'1
     have h2 := (MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' fp Q' P').mp hQ'2
     exact AlgebraicGeometry.PrimeDivisor.genericPoint_injective <|
-      eq_of_map_eq_of_mem_biregularLocus (Oai4C1.map_genericPoint_mem_biregularLocus hsmall E)
+      eq_of_map_eq_of_mem_biregularLocus (TerminalChainComparison.map_genericPoint_mem_biregularLocus hsmall E)
         (h1.trans (h2.2.symm.trans h.symm))
 
 /-- **Strata of the flipped model come from strata of the model.** Let `f` be small, `f⁺` an
@@ -1725,7 +1725,7 @@ private theorem flipTransform_flipTransform [IsReduced X] [IsReduced X']
     (hle : biregularLocus f ≤ biregularLocus fp) {R : Type} [AddCommMonoid R]
     (D : DivisorWithCoeffs R X) : flipTransform fp f (flipTransform f fp D) = D := by
   ext P
-  have hPV := Oai4C1.map_genericPoint_mem_biregularLocus hs P
+  have hPV := TerminalChainComparison.map_genericPoint_mem_biregularLocus hs P
   obtain ⟨p, hp⟩ := exists_map_eq_of_mem_biregularLocus fp (hle hPV)
   have hcoh : Order.coheight p = 1 := by
     rw [← MMP.Positivity.coheight_map_of_mem_biregularLocus fp (hp ▸ hle hPV), hp,
@@ -2790,7 +2790,7 @@ private theorem exists_primeDivisor_of_isModificationOf {X X' Z' : Scheme.{0}}
   have hX'n : IsNormalVariety ℂ (fp ≫ sZ') := hfps ▸ hX'
   -- the prime divisor `Q` of `Z'` under `F'`
   have hF'V : fp F'.genericPoint ∈ biregularLocus fp :=
-    Oai4C1.map_genericPoint_mem_biregularLocus hsmall F'
+    TerminalChainComparison.map_genericPoint_mem_biregularLocus hsmall F'
   have hcoh : Order.coheight (fp F'.genericPoint) = 1 := by
     rw [MMP.Positivity.coheight_map_of_mem_biregularLocus fp hF'V, F'.coheight_genericPoint]
   set Q : MMP.Mori.PrimeDivisor Z' := AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hcoh
@@ -2913,7 +2913,7 @@ private theorem exists_isDiscrepancy_le_of_isModificationOf {X X' Z' : Scheme.{0
     refine Valuation.ext fun t => ?_
     change D'₁.E.divisorialValuation (functionFieldMap (D'₁.f ≫ fp) t) =
       D'₁.E.divisorialValuation (functionFieldMap D'₁.f (functionFieldMap fp t))
-    rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply D'₁.f fp rfl]
+    rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply D'₁.f fp rfl]
   obtain ⟨D₁, hD₁v, hn₁, hb₁, hp₁, hD₁v'⟩ :=
     MMP.Flips.ProperDivisorOver.exists_comap_functionFieldMap_valuation_eq hZ'.1 f hXn.1 hfb D''
   let D : DivisorOver ℂ sX := ⟨D₁.Y, D₁.f, hfs ▸ D₁.isNormalVariety, D₁.isBirationalMorphism, D₁.E⟩

@@ -895,7 +895,7 @@ private theorem coeff_inverseTransformDivisor_of_map_genericPoint {R : Type*} [A
     (inverseTransformDivisor p D).coeff P = D.coeff Q := by
   have hQ : inverseTransformPrimeDivisor p Q = some P :=
     (MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q P).2
-      ⟨MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hb Q, h⟩
+      ⟨MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hb Q, h⟩
   exact MMP.Positivity.mapPrimeDivisors_apply_of_forall_eq hQ (fun Q' hQ' =>
     AlgebraicGeometry.PrimeDivisor.genericPoint_injective
       (((MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p Q' P).1

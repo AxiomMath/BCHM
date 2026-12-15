@@ -1562,7 +1562,7 @@ private theorem exists_commonImage :
     obtain ⟨a, rfl⟩ := hφ u
     exact ⟨_, (stalkMap_comp_genericPoint_apply φ h a).symm⟩
   have hgb : IsBirationalMorphism g :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational g
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational g
       (isBirational_of_surjective_functionFieldMap g (hsurj g hs))
   haveI : LocallyOfFiniteType ((g' ≫ h) ≫ sZ) := by
     rw [hψ']; exact hS'.1.toLocallyOfFiniteType
@@ -1570,7 +1570,7 @@ private theorem exists_commonImage :
     haveI : LocallyOfFiniteType (g' ≫ h) := locallyOfFiniteType_of_comp _ sZ
     exact locallyOfFiniteType_of_comp g' h
   have hg'b : IsBirationalMorphism g' :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational g'
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational g'
       (isBirational_of_surjective_functionFieldMap g' (hsurj g' hs'))
   exact ⟨T, h, g, g', hTi, hTc, inferInstance, rfl, rfl, hgb, hg'b, hgη, hg'η⟩
 

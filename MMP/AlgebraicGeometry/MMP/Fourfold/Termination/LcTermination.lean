@@ -37,7 +37,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace Proof_prop_oai4_lc_lift
+namespace LcFourfoldTermination
 
 /-! ### Concatenating elementary steps -/
 
@@ -373,7 +373,7 @@ private theorem solution {X : Scheme.{0}} [IsIntegral X] [CompactSpace X]
   obtain ⟨i₀, hsmall⟩ := exists_isSmallMorphism hn hdim
   exact false_of_isSmallMorphism hn hdim i₀ hsmall
 
-end Proof_prop_oai4_lc_lift
+end LcFourfoldTermination
 
 end
 
@@ -390,7 +390,7 @@ birational steps `P.n` is not `⊤`. -/
 public theorem Program.n_ne_top {X : Scheme.{0}} [IsIntegral X] [CompactSpace X]
     [IsLocallyNoetherian X] [IsNormal X] {sX : X ⟶ Spec (.of ℂ)} {K : Divisor X}
     {B : QDivisor X} (hdim : topologicalKrullDim X = 4) (P : Program sX K B) : P.n ≠ ⊤ :=
-      by revert X sX K B hdim P; first | exact Proof_prop_oai4_lc_lift.solution | exact Proof_prop_oai4_lc_lift.solution _ | exact Proof_prop_oai4_lc_lift.solution _ _ | exact Proof_prop_oai4_lc_lift.solution _ _ _ | exact Proof_prop_oai4_lc_lift.solution _ _ _ _
+      by revert X sX K B hdim P; first | exact LcFourfoldTermination.solution | exact LcFourfoldTermination.solution _ | exact LcFourfoldTermination.solution _ _ | exact LcFourfoldTermination.solution _ _ _ | exact LcFourfoldTermination.solution _ _ _ _
 
 end MMP.Fourfold
 

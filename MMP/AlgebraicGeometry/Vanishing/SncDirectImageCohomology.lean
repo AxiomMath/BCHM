@@ -87,7 +87,7 @@ along its cycles and boundaries.
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Mori Opposite
 
-namespace MMP.FourfoldProofs.MmpLcBpfSncDirectImageVanishingProof
+namespace MMP.FourfoldProofs.SncDirectImageVanishing
 
 /-! ### Cohomology of a complex of acyclic objects -/
 
@@ -1828,7 +1828,7 @@ private theorem main (hL : Stacks.Ample.IsAmple X L) (d : ℕ) :
   · exact δ.isZero_coh_one hL h2 q
   · exact h2 p q hp1
 
-end MMP.FourfoldProofs.MmpLcBpfSncDirectImageVanishingProof
+end MMP.FourfoldProofs.SncDirectImageVanishing
 
 end
 
@@ -1902,12 +1902,12 @@ public theorem subsingleton_cohomologyOverField_rightDerived_pushforward_divisor
     (p q : ℕ) (hp : 0 < p) :
     Subsingleton (cohomologyOverField ℂ sX
       (((Scheme.Modules.pushforward f).rightDerived q).obj M.divisorialSheaf) p) := by
-  let δ : MMP.FourfoldProofs.MmpLcBpfSncDirectImageVanishingProof.Datum X sX L :=
+  let δ : MMP.FourfoldProofs.SncDirectImageVanishing.Datum X sX L :=
     { V := V, sV := sV, hVsm := hVsm, f := f, hfs := hfs, hfp := hfp, n := n, K := K, hK := hK,
       B := B, hB := hB, hB0 := hB0, hB1 := hB1, M := M, hM := hM, hlin := hlin }
   obtain ⟨d, hd⟩ := δ.exists_dim_le
   have h := ModuleCat.subsingleton_of_isZero
-    (MMP.FourfoldProofs.MmpLcBpfSncDirectImageVanishingProof.main hL d δ hd p q hp)
+    (MMP.FourfoldProofs.SncDirectImageVanishing.main hL d δ hd p q hp)
   exact h
 
 end MMP.Mori

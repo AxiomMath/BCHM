@@ -27,7 +27,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Fourfold.StabilizedTail
 
-namespace Proof_prop_mmp_indexc_terminal_chain_exists
+namespace ThreefoldTerminalChainExistence
 
 /-- A junction of `(X_i, B_i)` extracting exactly `I(X_i, B_i)`. -/
 private structure Stage (T : StabilizedTail) (i : ℕ) where
@@ -57,7 +57,7 @@ private theorem solution : ∀ (T : StabilizedTail), Nonempty (TerminalChain T) 
   ⟨⟨fun i => (stage T i).I, fun i => (stage T i).J,
     fun i => (exists_next T (stage T i)).choose_spec.some⟩⟩
 
-end Proof_prop_mmp_indexc_terminal_chain_exists
+end ThreefoldTerminalChainExistence
 
 end
 
@@ -76,7 +76,7 @@ namespace StabilizedTail
 by terminal bridges (`MMP.Fourfold.StabilizedTail.TerminalChain`). -/
 @[mmp "prop_mmp_indexc_terminal_chain_exists"]
 public theorem TerminalChain.nonempty (T : StabilizedTail) : Nonempty (TerminalChain T) :=
-  by revert T; exact Proof_prop_mmp_indexc_terminal_chain_exists.solution
+  by revert T; exact ThreefoldTerminalChainExistence.solution
 
 end StabilizedTail
 

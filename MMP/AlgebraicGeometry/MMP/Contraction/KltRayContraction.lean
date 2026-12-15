@@ -50,7 +50,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace MMP.FourfoldProofs.MmpProjectiveRationalKltRayContractionProof
+namespace MMP.FourfoldProofs.KltRayContraction
 
 section RelativePicardNumber
 
@@ -201,7 +201,7 @@ private theorem relativePicardNumberN1_eq_one [IsIntegral X] (T : ProperCurve sX
 
 end RelativePicardNumber
 
-end MMP.FourfoldProofs.MmpProjectiveRationalKltRayContractionProof
+end MMP.FourfoldProofs.KltRayContraction
 
 end
 
@@ -262,7 +262,7 @@ public theorem exists_isContractionOfRay_of_isKltPair
     ⟨⟨hXn, hZn, hψ.comp_eq, hproj, hsurj.surj, hψ.isIso_app⟩, hψ.isContractedBy_iff⟩,
     hψ.isProjectiveVariety_target, ?_, ?_⟩
   · refine
-      MMP.FourfoldProofs.MmpProjectiveRationalKltRayContractionProof.relativePicardNumberN1_eq_one ψ T
+      MMP.FourfoldProofs.KltRayContraction.relativePicardNumberN1_eq_one ψ T
         ?_ ?_ ?_
     · intro h
       simp [h] at hTneg
@@ -278,7 +278,7 @@ public theorem exists_isContractionOfRay_of_isKltPair
         OneCycle.degree_cycle, hE, Int.cast_zero, smul_zero] at h
       exact_mod_cast h.symm
     · rintro E M hM ⟨e⟩
-      rw [MMP.FourfoldProofs.MmpProjectiveRationalKltRayContractionProof.degree_eq_of_iso T e]
+      rw [MMP.FourfoldProofs.KltRayContraction.degree_eq_of_iso T e]
       exact ProperCurve.degree_pullback_eq_zero_of_isContractedBy ψ hψ.comp_eq T hTc M
   · refine MMP.Mori.hasRelativelyAmpleMultiple_neg_of_isExtremalRay sX sZ hXn hX
       hψ.isProjectiveVariety_target ⟨n, hK⟩ hQ hray (fun v hv hv0 => ?_) ψ hψ.comp_eq

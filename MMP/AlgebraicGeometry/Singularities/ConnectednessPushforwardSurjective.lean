@@ -186,7 +186,7 @@ end MMP.Flips
 
 /-! ### Surjectivity of the pushforward onto the cokernel -/
 
-namespace MMP.Fold06.LemFa17ConnectednessPushforwardSurjective
+namespace MMP.ConnectednessPushforwardSurjective
 
 /-- A left exact functor maps the second arrow of a short exact sequence to an epimorphism when
 its first right derived functor vanishes on the first term. -/
@@ -843,7 +843,7 @@ private theorem epi_pushforward_cokernel_π_of_isLogResolution
     (ShortComplex.ShortExact.mk' (ShortComplex.exact_of_g_is_cokernel _ (cokernelIsCokernel _))
       inferInstance inferInstance) hR1
 
-end MMP.Fold06.LemFa17ConnectednessPushforwardSurjective
+end MMP.ConnectednessPushforwardSurjective
 
 namespace MMP.Flips
 
@@ -880,7 +880,7 @@ public theorem epi_pushforward_cokernel_π_divisorialSheafInclusion_roundUp_sub_
     (hle : A.roundUp - F.roundDown ≤ A.roundUp) :
     Epi ((Scheme.Modules.pushforward (g ≫ h)).map
       (cokernel.π (Divisor.divisorialSheafInclusion hle))) :=
-  MMP.Fold06.LemFa17ConnectednessPushforwardSurjective.epi_pushforward_cokernel_π_of_isLogResolution
+  MMP.ConnectednessPushforwardSurjective.epi_pushforward_cokernel_π_of_isLogResolution
     hZ hX hhs hfib hK hKD hneg hnef hbig hg hY hgb e he hA hF hle
 
 end MMP.Flips

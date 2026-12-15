@@ -89,7 +89,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Mori MMP.Flips
 
-namespace Proof_lem_fourfold_terminal_comparison_program
+namespace TerminalComparisonProgram
 
 section Stages
 
@@ -277,7 +277,7 @@ private theorem residueFieldDegree_pos_ph {V T : Scheme.{0}} {sV : V ⟶ Spec (.
     {sT : T ⟶ Spec (.of ℂ)} [IsSeparated sT] [LocallyOfFiniteType sT] (u : V ⟶ T)
     (hu : u ≫ sT = sV) (Γ : ProperCurve sV) (h : ¬ Γ.IsContractedBy u) :
     0 < residueFieldDegree u Γ.point := by
-  have hnc := Oai4C1.not_exists_range_eq_singleton u Γ h
+  have hnc := TerminalChainComparison.not_exists_range_eq_singleton u Γ h
   set φ := Γ.ι ≫ u with hφdef
   have hφ : φ ≫ sT = Γ.ι ≫ sV := by rw [hφdef, Category.assoc, hu]
   have : IsProper (φ ≫ sT) := hφ ▸ inferInstance
@@ -1435,24 +1435,24 @@ private theorem isContractedBy_of_numericalClass_eq {X S : Scheme.{0}} {sX : X �
   by_contra hnc
   obtain ⟨H, hH⟩ := MMP.Mori.IsProjectiveVariety.exists_isAmple_cartierDivisorSheaf (sX := sS)
   have hpos := MMP.Threefold.Mori.degreeOn_cartierSheaf_pos_of_isAmple hS.toIsVariety H hH
-    ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+    ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
   have heq := (OneCycle.numericalClass_eq_iff.mp hCZ)
     ((Scheme.Modules.pullback π).obj (MMP.CartierDivisor.sheaf H))
   rw [← OneCycle.degree_pushforward π hπ, ← OneCycle.degree_pushforward π hπ,
     pushforward_eq_zero_of_mem_relativeOneCycles π hπ hZ, map_zero, OneCycle.pushforward_cycle,
-    cyclePushforwardOfPoint, dif_pos (Oai4C1.isProperCurve_map π hπ C hnc)] at heq
+    cyclePushforwardOfPoint, dif_pos (TerminalChainComparison.isProperCurve_map π hπ C hnc)] at heq
   have hd := residueFieldDegree_pos_ph π hπ C hnc
   have : OneCycle.degree ℝ sS (MMP.CartierDivisor.sheaf H)
-      (Finsupp.single ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+      (Finsupp.single ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
         (residueFieldDegree π C.point : ℝ)) =
       (residueFieldDegree π C.point : ℝ) *
-        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
           (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) := by
     rw [OneCycle.degree, Finsupp.linearCombination_single, smul_eq_mul]
     rfl
   rw [this] at heq
   have : (0 : ℝ) < (residueFieldDegree π C.point : ℝ) *
-      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
         (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) :=
     mul_pos (by exact_mod_cast hd) (by exact_mod_cast hpos)
   linarith
@@ -2526,7 +2526,7 @@ private theorem weakModel_step (hS : MMP.Mori.IsProjectiveVariety ℂ sS) (hZQ :
     intro hiso E₀ hE₀
     rw [hrep hiso]
     refine isExceptional_of_genericPoint_mem_exceptionalSet (f ≫ inv fp)
-      (MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfb
+      (MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfb
         (isBirationalMorphism_of_isIso _)) E₀ ?_
     refine exceptionalSet_subset_ph (f ≫ inv fp) ?_
     rw [flips_exceptionalSet_comp_iso, flips_exceptionalSet_eq_of_mori f hfb hE₀,
@@ -2544,7 +2544,7 @@ private theorem weakModel_step (hS : MMP.Mori.IsProjectiveVariety ℂ sS) (hZQ :
     rcases hstep.2.2.2.2.2 with ⟨⟨-, E₀, hE₀⟩, hiso, -, -⟩ | hfl
     · haveI := hiso
       refine Or.inl ⟨f ≫ inv fp, (hrep hiso).symm, ?_, ?_,
-        MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfb
+        MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfb
           (isBirationalMorphism_of_isIso _), E₀, ?_⟩
       · rw [Category.assoc, ← hstep.2.2.2.2.1, IsIso.inv_hom_id_assoc, hstep.2.2.1.comp_eq]
       · exact isNegativeExtremalContraction_comp_iso hnegw (inv fp)
@@ -2699,14 +2699,14 @@ private theorem weakModel_step (hS : MMP.Mori.IsProjectiveVariety ℂ sS) (hZQ :
         haveI : LocallyOfFiniteType sZ := hZv.1.toLocallyOfFiniteType
         haveI : CompactSpace Z := QuasiCompact.compactSpace_of_compactSpace sZ
         obtain ⟨n, hZdim⟩ :=
-          MMP.Fourfold.Oai4C1.Negativity.exists_topologicalKrullDim_eq_natCast sZ
+          MMP.Fourfold.TerminalChainComparison.Negativity.exists_topologicalKrullDim_eq_natCast sZ
         unfold MMP.Flips.ProperDivisorOver.IsExceptional at hex
         rw [MMP.Flips.ProperDivisorOver.center_eq_toDivisorOver_center,
           DivisorOver.center_eq_closure_genericPoint, hZdim] at hex
         have hd := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sZ
           (q₀ P₀.genericPoint)
         rw [hZdim] at hd
-        have h2 := (MMP.Fourfold.Oai4C1.Negativity.withBot_add_two_le_iff hd).mp hex
+        have h2 := (MMP.Fourfold.TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mp hex
         rw [← hFη, F.coheight_genericPoint] at h2
         exact absurd h2 (by decide)
       exact hpub.2 sW₀ p₀ q₀ h₀ hW₀ hp₀Y hq₀Z hp₀ hq₀ hp₀b hq₀b hinv₀ hhq₀ hGY₀ hGZ₀ G P₀
@@ -3302,7 +3302,7 @@ private theorem solution
 
 end
 
-end Proof_lem_fourfold_terminal_comparison_program
+end TerminalComparisonProgram
 
 end
 
@@ -3409,6 +3409,6 @@ public theorem IsRealTerminalPair.terminates_of_isNefWeakModel
         (logCanonicalDivisor (divisorSeq K KY n) (divisorSeq C CY n)) :=
           by
             revert Y S Z sY sS sZ π πZ K C φ hY hS hπ hYQ hdim hK hC hZ hZQ hcomp
-            exact Proof_lem_fourfold_terminal_comparison_program.solution
+            exact TerminalComparisonProgram.solution
 
 end MMP.Fourfold

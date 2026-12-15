@@ -46,7 +46,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Fourfold.StabilizedTail
   MMP.Mori
 
-namespace Proof_lem_mmp_indexb_varying_excess_bound
+namespace JunctionVaryingBranchExcessBound
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -447,7 +447,7 @@ private theorem solution : ∀ {T : StabilizedTail} (Q : PreparedChain T) {i : �
       hEfin fun v hv => (isExceptionalValuation_and_one_le_weight Q hi hw hv).2))
   exact_mod_cast (Nat.cast_le (α := ℕ∞)).1 (by exact_mod_cast hfinal)
 
-end Proof_lem_mmp_indexb_varying_excess_bound
+end JunctionVaryingBranchExcessBound
 
 end
 
@@ -501,7 +501,7 @@ public theorem varyingBranchExcess_le (Q : PreparedChain T) {i : ℕ} (hi : Q.st
             MMP.Intersection.IsCentre ℂ (Q.chain.modelStructure ⟨i, none⟩) v Z ∧
               ∃ y : Q.chain.model ⟨i, none⟩, IsClosed ({y} : Set (Q.chain.model ⟨i, none⟩)) ∧
                 (Z : Set (Q.chain.model ⟨i, none⟩)) = {y}), w v : ℕ) : ℤ) :=
-                  by revert Q i hi r hr d ρ hd hρ w hw; first | exact Proof_lem_mmp_indexb_varying_excess_bound.solution | exact Proof_lem_mmp_indexb_varying_excess_bound.solution _ | exact Proof_lem_mmp_indexb_varying_excess_bound.solution _ _ | exact Proof_lem_mmp_indexb_varying_excess_bound.solution _ _ _ | exact Proof_lem_mmp_indexb_varying_excess_bound.solution _ _ _ _
+                  by revert Q i hi r hr d ρ hd hρ w hw; first | exact JunctionVaryingBranchExcessBound.solution | exact JunctionVaryingBranchExcessBound.solution _ | exact JunctionVaryingBranchExcessBound.solution _ _ | exact JunctionVaryingBranchExcessBound.solution _ _ _ | exact JunctionVaryingBranchExcessBound.solution _ _ _ _
 
 end PreparedChain
 

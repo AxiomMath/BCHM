@@ -137,7 +137,7 @@ a dominating smooth fourfold.
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result. `H_n(-, ℚ)` is `MMP.Fourfold.RationalHomology`, the Borel–Moore
 homology of the complex points; the push-forward along the exceptional divisor is
 `MMP.Fourfold.componentHomologyMap`, and the class of a `ℚ`-divisor is
@@ -156,7 +156,7 @@ Stacks cycles and the Stacks project's Riemann–Roch for invertible modules on 
 
 open AlgebraicGeometry CategoryTheory
 
-namespace Proof_lem_mmp_conductor_blowup_exceptional_surface_kernel
+namespace BlowupExceptionalSurfaceKernel
 
 open TopologicalSpace MMP
 open scoped MMP.SubschemeOver
@@ -466,7 +466,7 @@ private theorem injective_pushforward_subschemeι_of_dimension_le {X : Scheme.{0
 
 end Centre
 
-end Proof_lem_mmp_conductor_blowup_exceptional_surface_kernel
+end BlowupExceptionalSurfaceKernel
 
 namespace MMP.Fourfold
 
@@ -476,7 +476,7 @@ open MMP.borelMooreHomology MMP.UnderlyingSpace
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-open Proof_lem_mmp_conductor_blowup_exceptional_surface_kernel
+open BlowupExceptionalSurfaceKernel
 
 /-- An ideal sheaf on an irreducible scheme whose support has codimension at least two
 everywhere is nonzero. -/

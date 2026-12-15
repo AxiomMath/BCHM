@@ -67,13 +67,13 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite Topological
 open MMP.Mori MMP.Mori.Divisor
 open MMP.Mori.Divisor.LogSpreadingProof MMP.FourfoldProofs.LogDegenerationProof
 open MMP.FourfoldProofs.FractionalLogComplexProof (TB δ proj_incl_of_ne isSMulRegular_of_basis_D)
-open MMP.Mori.Divisor.MmpRelativeLogFormsBasisProof (appLE_id flat_map injective_map_of_eq_basicOpen)
+open MMP.Mori.Divisor.RelativeLogFormsBasis (appLE_id flat_map injective_map_of_eq_basicOpen)
 
 attribute [local instance] HasDerivedCategory.standard
 
 universe u
 
-namespace Proof_thm_mmp_conductor_snc_restriction_degeneration
+namespace SncRestrictionDegeneration
 
 /-! ### Functions are determined off a relative snc divisor -/
 
@@ -13218,7 +13218,7 @@ private theorem solution : ∀ (n : ℕ) {Z : Scheme.{0}}
       exact hy
     exact surjective_sheafCohomology_map_homEquiv_symm n sZ hZ E hE i hi D q hiq hq A hrange j
 
-end Proof_thm_mmp_conductor_snc_restriction_degeneration
+end SncRestrictionDegeneration
 
 end
 
@@ -13293,6 +13293,6 @@ public theorem restrictionComplex_degenerates_and_surjective (n : ℕ) {Z : Sche
         0 ↔ g ∈ E.suppIdeal.ideal W) ∧
     ∀ j : ℕ, Function.Surjective
       ((MMP.Analytic.sheafCohomology (MMP.Analytic.Analytification.space sE) j).map c).hom := by
-  revert n Z sZ hZ E hE; exact Proof_thm_mmp_conductor_snc_restriction_degeneration.solution
+  revert n Z sZ hZ E hE; exact SncRestrictionDegeneration.solution
 
 end MMP.Mori.Divisor.IsRelativeSNC

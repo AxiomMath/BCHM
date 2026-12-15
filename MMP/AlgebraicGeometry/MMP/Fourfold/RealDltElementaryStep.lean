@@ -108,7 +108,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_dlt_fourfold_elementary_step
+namespace RealDltElementaryStepExists
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -3549,7 +3549,7 @@ private theorem solution
         exact mul_nonneg (Nat.cast_nonneg _) this
       · simp only [hdeg, dif_neg hpc, mul_zero, Finset.sum_const_zero, le_refl]
 
-end Proof_lem_fourfold_real_dlt_fourfold_elementary_step
+end RealDltElementaryStepExists
 
 end
 
@@ -3635,7 +3635,7 @@ public theorem IsRealDltPair.exists_isRelativeContractionOfFace_of_isExtremalRay
                 IsRealLcPair sX' (flipTransform f fp B') ∧
                   IsRelativelyNef ℂ sX' (fp ≫ h)
                     (logCanonicalDivisor (flipTransform f fp K) (flipTransform f fp B'))) :=
-                      by revert X S sX sS g K B R hX hS hg hXQ hdim hK hB hR hneg; first | exact Proof_lem_fourfold_real_dlt_fourfold_elementary_step.solution | exact Proof_lem_fourfold_real_dlt_fourfold_elementary_step.solution _ | exact Proof_lem_fourfold_real_dlt_fourfold_elementary_step.solution _ _ | exact Proof_lem_fourfold_real_dlt_fourfold_elementary_step.solution _ _ _ | exact Proof_lem_fourfold_real_dlt_fourfold_elementary_step.solution _ _ _ _
+                      by revert X S sX sS g K B R hX hS hg hXQ hdim hK hB hR hneg; first | exact RealDltElementaryStepExists.solution | exact RealDltElementaryStepExists.solution _ | exact RealDltElementaryStepExists.solution _ _ | exact RealDltElementaryStepExists.solution _ _ _ | exact RealDltElementaryStepExists.solution _ _ _ _
 
 end MMP.Fourfold
 

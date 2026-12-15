@@ -281,7 +281,7 @@ private theorem roundDown_nonneg {X : Scheme.{u}} (E : RDivisor X) (hE : 0 ≤ E
   rw [← h] at this
   exact this
 
-open Proof_thm_p09a_multiplier_ideal_independent_of_resolution in
+open MultiplierIdealIndependentOfResolution in
 /-- A multiplier ideal of `D` is computed on any proper birational morphism `μ` from a smooth
 variety on which the Weil divisor of a pull-back of `D` has simple normal crossing support. -/
 private theorem eq_multiplierIdealSections_of_isProper {k : Type u} [Field k] [CharZero k]

@@ -38,7 +38,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 
-namespace Proof_lem_mmp_indexc_bridge_exists
+namespace ThreefoldTerminalBridgeExistence
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -451,7 +451,7 @@ private theorem compIso_isOver [IsSeparated (Z ↘ ⊤_ Scheme)] :
 
 end Composite
 
-open MMP.Fourfold.Oai4C1 in
+open MMP.Fourfold.TerminalChainComparison in
 private theorem solution : ∀ {T : StabilizedTail} {i : ℕ}
     {I : Finset (Valuation (T.X i).functionField (WithZero (Multiplicative ℤ)))}
     (hI : (I : Set _) = lowDiscrepancySet (T.sX i) (T.B i))
@@ -543,7 +543,7 @@ private theorem solution : ∀ {T : StabilizedTail} {i : ℕ}
       rw [Main.compHom_compHom, Main.compHom_compHom, ← Category.assoc, he, hcomp]
       exact CommonModel.compHom_toRationalMap_of_isOver _ (compIso_isOver P' hb P'.m le_rfl) }⟩⟩
 
-end Proof_lem_mmp_indexc_bridge_exists
+end ThreefoldTerminalBridgeExistence
 
 end
 
@@ -572,7 +572,7 @@ public theorem exists_terminalBridge {T : StabilizedTail} {i : ℕ}
     ∃ (I' : Finset (Valuation (T.X (i + 1)).functionField (WithZero (Multiplicative ℤ))))
       (J' : CrepantJunction (T.sX (i + 1)) (T.B (i + 1)) I'),
       Nonempty (TerminalBridge i J J') :=
-  Proof_lem_mmp_indexc_bridge_exists.solution hI J
+  ThreefoldTerminalBridgeExistence.solution hI J
 
 end StabilizedTail
 

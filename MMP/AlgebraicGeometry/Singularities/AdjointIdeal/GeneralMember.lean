@@ -117,7 +117,7 @@ theorem coeff_principalDivisor_mk0 [CompactSpace X] (g : X.functionField) (hg : 
 
 end MMP.Mori
 
-namespace Proof_lem_mmp_adjoint_general_computing_member
+namespace AdjointGeneralComputingMember
 
 open TopologicalSpace MMP.Fourfold MMP.Mori
 open MMP.Mori.PrimeDivisor (ord_eq_ord_rationalFunctionsEquivFunctionField)
@@ -1022,12 +1022,12 @@ private theorem exists_polynomial_isReducedAdjointIdealOn {k : Type u} [Field k]
 
 end Bertini
 
-end Proof_lem_mmp_adjoint_general_computing_member
+end AdjointGeneralComputingMember
 
 namespace MMP.Fourfold
 
 open MMP.Mori
-open Proof_lem_mmp_adjoint_general_computing_member
+open AdjointGeneralComputingMember
 
 /-- **A general member computes the boundary-zero adjoint ideal.** Let `X` be a smooth variety
 over an algebraically closed field `k` of characteristic zero, projective over an affine variety

@@ -27,7 +27,7 @@ follows from `(B · C) = (1 / m) (D · C) ≥ 0`.
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], §3.1
 -/
 
-namespace MMP.FourfoldProofs.Km3aAmpleNefBigProof
+namespace MMP.FourfoldProofs.AmpleIsNefAndBig
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -55,7 +55,7 @@ private theorem isNef_of_toQDivisor_eq_smul [QuasiCompact sX] [IsLocallyNoetheri
   rw [QDivisor.intersectionNumber_eq_of_smul k sX i hC.le B hB hm D hD hmB]
   exact div_nonneg (by exact_mod_cast hN C i hC) m.cast_nonneg
 
-end MMP.FourfoldProofs.Km3aAmpleNefBigProof
+end MMP.FourfoldProofs.AmpleIsNefAndBig
 
 @[expose] public section
 
@@ -74,8 +74,8 @@ public theorem isNef_and_isBig_of_isAmple {k : Type} [Field k]
     {B : QDivisor Y} (hB : B.IsAmple) :
     B.IsNef k sY ∧ B.IsBig k sY := by
   obtain ⟨m, hm, D, hDB, hD, hA⟩ := hB
-  have hND := MMP.FourfoldProofs.Km3aAmpleNefBigProof.isNef_and_isBig_of_isAmple sY hD hA
-  exact ⟨MMP.FourfoldProofs.Km3aAmpleNefBigProof.isNef_of_toQDivisor_eq_smul sY hm hDB hND.1,
+  have hND := MMP.FourfoldProofs.AmpleIsNefAndBig.isNef_and_isBig_of_isAmple sY hD hA
+  exact ⟨MMP.FourfoldProofs.AmpleIsNefAndBig.isNef_of_toQDivisor_eq_smul sY hm hDB hND.1,
     m, hm, D, hDB, hD, hND.2⟩
 
 end QDivisor

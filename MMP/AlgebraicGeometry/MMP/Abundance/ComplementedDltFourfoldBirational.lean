@@ -67,7 +67,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good
+namespace ComplementedDltFourfoldGood
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -1369,7 +1369,7 @@ private theorem solution : ∀
       hlinY')
   exact Filter.eventually_of_mem (Ioo_mem_nhdsGT hδ₀) fun δ hδ' => hδ δ hδ'.1 hδ'.2
 
-end Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good
+end ComplementedDltFourfoldGood
 
 end
 
@@ -1404,7 +1404,7 @@ public theorem IsDltPair.isRelativelySemiample_of_add_qLinearlyEquivalent_pullba
     {H : QDivisor Z} (hHq : H.IsQCartier)
     (hgH : ∀ T : irreducibleComponents M, g (componentGenericPoint M T) ∉ H.supp)
     (hlin : (Divisor.toQDivisor K + B + A).QLinearlyEquivalent (H.pullback hHq hgH)) :
-    QDivisor.IsRelativelySemiample g (Divisor.toQDivisor K + B) := by revert M Z sM sZ hM hdim hQ K hK B hB hZ hZn g hgZ hg hgb hD A hA0 hAq hlc H hHq hgH hlin; first | exact Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good.solution | exact Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good.solution _ | exact Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good.solution _ _ | exact Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good.solution _ _ _ | exact Proof_thm_fourfold_nef_projective_birational_complemented_dlt_good.solution _ _ _ _
+    QDivisor.IsRelativelySemiample g (Divisor.toQDivisor K + B) := by revert M Z sM sZ hM hdim hQ K hK B hB hZ hZn g hgZ hg hgb hD A hA0 hAq hlc H hHq hgH hlin; first | exact ComplementedDltFourfoldGood.solution | exact ComplementedDltFourfoldGood.solution _ | exact ComplementedDltFourfoldGood.solution _ _ | exact ComplementedDltFourfoldGood.solution _ _ _ | exact ComplementedDltFourfoldGood.solution _ _ _ _
 
 end MMP.Fourfold
 

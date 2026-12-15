@@ -268,7 +268,7 @@ private theorem isRIntersectionNumber_sum_degreeOn {D : RDivisor X} {m : ℕ} {r
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 /-- Every value of `D · C` computed from a presentation `D = ∑ⱼ rⱼ Lⱼ` is
 `∑ⱼ rⱼ deg_C 𝒪_X(Lⱼ)`. -/
 private theorem IsRIntersectionNumber.eq_sum_degreeOn {D : RDivisor X} {m : ℕ}
@@ -3274,9 +3274,9 @@ private theorem isCanonicalDivisor_flipTransform (hX : IsNormalVariety ℂ sX)
   haveI : LocallyOfFiniteType (fp ≫ sZ) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sZ) n := by rw [hf.comp_eq]; exact hK
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sZ) n := by rw [hfp.comp_eq]; exact hK₀
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
   have hid : flipTransform fp fp KY = KY := by
@@ -8108,7 +8108,7 @@ private theorem exists_genericPoint_eq_of_not_isExceptionalPrimeDivisor {W Y : S
     rwa [P.coheight_genericPoint] at this
   have h2 : Order.coheight (p P.genericPoint) ≤ 1 := by
     by_contra! h2
-    exact hP (MMP.Fourfold.Oai4C1.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hY p hW
+    exact hP (MMP.Fourfold.TerminalChainComparison.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hY p hW
       hp P (Order.add_one_le_of_lt h2))
   have hco : Order.coheight (p P.genericPoint) = 1 := le_antisymm h2 h1
   exact ⟨AlgebraicGeometry.PrimeDivisor.ofCoheightOne _ hco,
@@ -8144,12 +8144,12 @@ private theorem valuation_eq_of_map_genericPoint_eq {Y Y' : Scheme.{0}} [IsInteg
   haveI := hh.isDominant
   haveI := hπ.isDominant
   haveI := hπh.isDominant
-  have hval := MMP.Fourfold.Oai4C1.CommonModel.valuationOver_eq_of_map_genericPoint π
+  have hval := MMP.Fourfold.TerminalChainComparison.CommonModel.valuationOver_eq_of_map_genericPoint π
     hπ.functionFieldMap_bijective.2 F G hFG
   refine Valuation.ext fun t => ?_
   change F.valuationOver (π ≫ h) t = G.valuationOver h t
   rw [PrimeDivisor.valuationOver_apply, PrimeDivisor.valuationOver_apply,
-    ← MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply π h rfl t,
+    ← MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply π h rfl t,
     ← PrimeDivisor.valuationOver_apply, hval]
 /-- Conversely, equal valuations over `X` force `π(η_F) = η_G`. -/
 private theorem map_genericPoint_eq_of_valuation_eq {Y Y' : Scheme.{0}} [IsIntegral Y]
@@ -8174,7 +8174,7 @@ private theorem map_genericPoint_eq_of_valuation_eq {Y Y' : Scheme.{0}} [IsInteg
     change F.valuationOver π (functionFieldMap h s) =
       G.valuationOver (𝟙 Y) (functionFieldMap h s)
     rw [PrimeDivisor.valuationOver_apply, PrimeDivisor.valuationOver_apply,
-      ← MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply π h rfl s] at *
+      ← MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply π h rfl s] at *
     rw [functionFieldMap_id_apply]
     exact h1
   exact MMP.Positivity.DivisorOver.map_genericPoint_eq_of_valuation_eq hY.1 hv'
@@ -8193,13 +8193,13 @@ private theorem two_le_coheight_of_isExceptionalPrimeDivisor {W Y : Scheme.{0}}
     (hP : MMP.Flips.IsExceptionalPrimeDivisor sY p P) :
     2 ≤ Order.coheight (p P.genericPoint) := by
   obtain ⟨_, _, _, hexc⟩ := hP
-  obtain ⟨n, hYdim⟩ := MMP.Fourfold.Oai4C1.Negativity.exists_topologicalKrullDim_eq_natCast sY
+  obtain ⟨n, hYdim⟩ := MMP.Fourfold.TerminalChainComparison.Negativity.exists_topologicalKrullDim_eq_natCast sY
   unfold MMP.Flips.ProperDivisorOver.IsExceptional at hexc
   rw [MMP.Flips.ProperDivisorOver.center_eq_toDivisorOver_center,
     DivisorOver.center_eq_closure_genericPoint, hYdim] at hexc
   have hd := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sY (p P.genericPoint)
   rw [hYdim] at hd
-  exact (MMP.Fourfold.Oai4C1.Negativity.withBot_add_two_le_iff hd).mp hexc
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.withBot_add_two_le_iff hd).mp hexc
 /-- The pull-back of a nonzero rational form along a birational morphism is nonzero. -/
 private theorem pullbackRationalPluriForms_ne_zero {Y : Scheme.{0}} [IsIntegral Y]
     [IsLocallyNoetherian Y] [IsNormal Y] [LocallyOfFiniteType sX] (hdim : topologicalKrullDim X = 3)
@@ -8207,7 +8207,7 @@ private theorem pullbackRationalPluriForms_ne_zero {Y : Scheme.{0}} [IsIntegral 
     haveI := hf.isDominant
     pullbackRationalPluriForms sX f ω ≠ 0 := by
   haveI := hf.isDominant
-  exact MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero f
+  exact MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero f
     hf.functionFieldMap_bijective (toNat_trdeg_functionField_of_topologicalKrullDim_eq hdim) hω
 
 section DisjointTransforms
@@ -9158,7 +9158,7 @@ private theorem exists_isRelativelyNef_model {Y : Scheme.{0}} [IsIntegral Y]
       haveI := hfb.isDominant
       haveI := hfpb.isDominant
       have hgb : IsBirationalMorphism (g i) :=
-        MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left (f i) (g i) hfb
+        MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left (f i) (g i) hfb
           (hcontr.comp_eq ▸ hbi)
       refine ⟨?_, ?_, fun (P' : MMP.Mori.PrimeDivisor (Yi i)) G hG => ?_⟩
       · show IsProjectiveMorphism (πY i)
@@ -9166,21 +9166,21 @@ private theorem exists_isRelativelyNef_model {Y : Scheme.{0}} [IsIntegral Y]
         exact hfpp.comp hcontr.isProjectiveMorphism
       · show IsBirationalMorphism (πY i)
         rw [← hfpg]
-        exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hfpb hgb
+        exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hfpb hgb
       have hG' : g i (fp i P'.genericPoint) = G.genericPoint := by
         have hG0 : πY i P'.genericPoint = G.genericPoint := hG
         rw [← hfpg, Scheme.Hom.comp_apply] at hG0
         exact hG0
       obtain ⟨Q, hQ, -⟩ :=
-        MMP.Fourfold.Oai4C1.BridgeComparison.exists_primeDivisor_of_map_eq_genericPoint hgb hG'
+        MMP.Fourfold.TerminalChainComparison.BridgeComparison.exists_primeDivisor_of_map_eq_genericPoint hgb hG'
       obtain ⟨Pm, -, hPm⟩ := MMP.Flips.exists_inverseTransformPrimeDivisor_eq_some (g := f i) Q
-        (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus (f i) hfb Q)
+        (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus (f i) hfb Q)
       have := Q.isDiscreteValuationRing_localRing
       have hcoef : (CY i).coeff P' = (divisorSeq C CY i).coeff Pm := by
         rw [hCY]
         exact MMP.Fourfold.flipTransform_apply_of_map_genericPoint
           hfb.functionFieldMap_bijective (fp i).surjective hPm hQ.symm
-          (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus (fp i) hfpb Q) _
+          (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus (fp i) hfpb Q) _
       have hPmG : modelMap p πY i Pm.genericPoint = G.genericPoint := by
         rw [← hcontr.comp_eq, Scheme.Hom.comp_apply, hPm, hQ, hG']
       obtain ⟨P, hP, hPc⟩ := htri Pm G hPmG
@@ -9273,8 +9273,8 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
   set C₀ : RDivisor U := inverseTransformDivisor p BY with hC₀def
   have hC₀ : ∀ (P : MMP.Mori.PrimeDivisor U) (Q : MMP.Mori.PrimeDivisor Y),
       p P.genericPoint = Q.genericPoint → C₀.coeff P = BY.coeff Q := fun P Q hPQ =>
-    MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint hPQ
-      (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hpb Q) BY
+    MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint hPQ
+      (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hpb Q) BY
   have hC₀ne : ∀ P : MMP.Mori.PrimeDivisor U, C₀.coeff P ≠ 0 →
       ∃ Q ∈ BY.support, inverseTransformPrimeDivisor p Q = some P := by
     intro P hP
@@ -9286,7 +9286,7 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
       rw [hC₀ P Q hQP] at hP
       exact Finsupp.mem_support_iff.mpr hP
     · push Not at hex
-      exact absurd (MMP.Fourfold.Oai4C1.mapPrimeDivisors_apply_eq_zero hex BY) hP
+      exact absurd (MMP.Fourfold.TerminalChainComparison.mapPrimeDivisors_apply_eq_zero hex BY) hP
   have hC₀Q : ∀ P : MMP.Mori.PrimeDivisor U, C₀.coeff P ≠ 0 →
       ∃ Q ∈ BY.support, inverseTransformPrimeDivisor p Q = some P ∧ C₀.coeff P = BY.coeff Q :=
     fun P hP => by
@@ -9328,7 +9328,7 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
   haveI : IsProper π := isProper_of_isProjectiveMorphism π hπp
   haveI : IsDominant π := hπb.isDominant
   have hh' : IsBirationalMorphism h' :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hπb hh
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp hπb hh
   haveI : IsDominant h' := hh'.isDominant
   have hh'p : IsProjectiveMorphism h' := hπp.comp hc.1
   haveI : IsProper h' := isProper_of_isProjectiveMorphism h' hh'p
@@ -9435,7 +9435,7 @@ private theorem exists_isCrepantModel_step (hX : MMP.Mori.IsProjectiveVariety �
     ?_, ?_⟩
   · rintro v ⟨G, rfl⟩
     obtain ⟨F, -, hF⟩ := MMP.Flips.exists_inverseTransformPrimeDivisor_eq_some
-      (g := π) G (MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus π hπb G)
+      (g := π) G (MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus π hπb G)
     exact ⟨F, valuation_eq_of_map_genericPoint_eq hY hh hπb hY'n hh' F G hF⟩
   by_cases hEq : ∀ P, BY'.coeff P = C'.coeff P
   · left
@@ -10035,7 +10035,7 @@ private theorem exists_isCanonicalDivisor_crepant {X Y : Scheme.{0}} {sX : X ⟶
       hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor (h ≫ sX) hY hdimY
   obtain ⟨KY, hKY, hKYK⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hY hh hK hK₀
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hXn hY hh hK hK₀
   obtain ⟨ω, hω0, hωK, hωKY⟩ :=
     MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq hXn hY hh hK hKY hKYK
   refine ⟨KY, hKY, hKYK, fun P => ?_⟩
@@ -10262,7 +10262,7 @@ private theorem isExceptional_iff_two_le_coheight {k : Type u} [Field k] {X : Sc
   rw [D.center_eq_toDivisorOver_center, D.toDivisorOver.center_eq_closure_genericPoint, hn]
   have h := MMP.Flips.topologicalKrullDim_closure_singleton_add_coheight sX (D.f D.E.genericPoint)
   rw [hn] at h
-  exact Oai4C1.Negativity.withBot_add_two_le_iff h
+  exact TerminalChainComparison.Negativity.withBot_add_two_le_iff h
 /-- **Transforms along `q ∘ p⁻¹`.** Let `p : V ⟶ Y` be proper with inverse `h`, and `q : V ⟶ T`,
 with `p`, `q` dominant and separated, inducing isomorphisms of function fields. If a prime divisor
 `E` of `V` lies over prime divisors `P` of `Y` and `F` of `T`, then `F` is the
@@ -10443,7 +10443,7 @@ private theorem exists_comparisonBoundary
   haveI : IsDominant g₀ := hg₀b.isDominant
   let q : W ⟶ Z := g₀ ≫ q₀
   have hqp : IsProjectiveMorphism q := IsProjectiveMorphism.comp hg₀p hq₀p
-  have hqb : IsBirationalMorphism q := Oai4C1.CommonModel.isBirationalMorphism_comp hg₀b hq₀b
+  have hqb : IsBirationalMorphism q := TerminalChainComparison.CommonModel.isBirationalMorphism_comp hg₀b hq₀b
   haveI : IsProper q := isProper_of_isProjectiveMorphism q hqp
   haveI : IsDominant q := hqb.isDominant
   have hpbij := hpb.functionFieldMap_bijective
@@ -10538,7 +10538,7 @@ private theorem exists_comparisonBoundary
           _ = ((hW.comp g₀.toRationalMap).comp p₀.toRationalMap).comp h₀ :=
               (Scheme.RationalMap.comp_assoc _ _ _).symm
           _ = h.toRationalMap.comp h₀ := comp_eq_comp_of_eq hk h₀
-      calc hW.compHom q = (hW.compHom g₀).compHom q₀ := (Oai4C1.Main.compHom_compHom _ _ _).symm
+      calc hW.compHom q = (hW.compHom g₀).compHom q₀ := (TerminalChainComparison.Main.compHom_compHom _ _ _).symm
         _ = (h.toRationalMap.comp h₀).compHom q₀ := by rw [h1]
         _ = h.toRationalMap.comp (h₀.compHom q₀) := comp_compHom _ _ _
         _ = h.toRationalMap.comp φ := by rw [hh₀]
@@ -10616,7 +10616,7 @@ private theorem exists_comparisonBoundary
         _ = p₀.toRationalMap.comp πX.toRationalMap :=
             (Scheme.RationalMap.comp_toRationalMap _ _).symm
         _ = p₀.toRationalMap.comp ((h₀.compHom q₀).compHom πZ) := by rw [hh₀, hφ.isOver]
-        _ = p₀.toRationalMap.comp (h₀.compHom (q₀ ≫ πZ)) := by rw [Oai4C1.Main.compHom_compHom]
+        _ = p₀.toRationalMap.comp (h₀.compHom (q₀ ≫ πZ)) := by rw [TerminalChainComparison.Main.compHom_compHom]
         _ = (p₀.toRationalMap.comp h₀).compHom (q₀ ≫ πZ) := (comp_compHom _ _ _).symm
         _ = (q₀ ≫ πZ).toRationalMap := by rw [hp₀inv, Scheme.RationalMap.id_compHom]
     have hpq : p ≫ (h ≫ πX) = q ≫ πZ := by
@@ -11034,7 +11034,7 @@ end
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_thm_fourfold_projective_real_threefold_program
+namespace RealKltThreefoldProgram
 
 open MMP.Fourfold MMP.Mori MMP.Flips
 open scoped TensorProduct
@@ -11309,7 +11309,7 @@ private theorem IsRIntersectionNumber.hasVal {D : RDivisor X} {m : ℕ} {r : Fin
   obtain ⟨hL, d, hD, hd, rfl⟩ := h
   refine ⟨m, r, L, hL, hD, Finset.sum_congr rfl fun j _ => ?_⟩
   rw [degree_numericalClass_cycle (hL j),
-    ← MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
+    ← MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
 
 /-- A presentation value on the class of a curve is an intersection number. -/
 private theorem HasVal.isRIntersectionNumber {D : RDivisor X} {C : ProperCurve sX} {v : ℝ}
@@ -11576,7 +11576,7 @@ private theorem residueFieldDegree_pos_ph {V T : Scheme.{0}} {sV : V ⟶ Spec (.
     {sT : T ⟶ Spec (.of ℂ)} [IsSeparated sT] [LocallyOfFiniteType sT] (u : V ⟶ T)
     (hu : u ≫ sT = sV) (Γ : ProperCurve sV) (h : ¬ Γ.IsContractedBy u) :
     0 < residueFieldDegree u Γ.point := by
-  have hnc := Oai4C1.not_exists_range_eq_singleton u Γ h
+  have hnc := TerminalChainComparison.not_exists_range_eq_singleton u Γ h
   set φ := Γ.ι ≫ u with hφdef
   have hφ : φ ≫ sT = Γ.ι ≫ sV := by rw [hφdef, Category.assoc, hu]
   have : IsProper (φ ≫ sT) := hφ ▸ inferInstance
@@ -11637,24 +11637,24 @@ private theorem isContractedBy_of_numericalClass_eq {X S : Scheme.{0}} {sX : X �
   by_contra hnc
   obtain ⟨H, hH⟩ := MMP.Mori.IsProjectiveVariety.exists_isAmple_cartierDivisorSheaf (sX := sS)
   have hpos := MMP.Threefold.Mori.degreeOn_cartierSheaf_pos_of_isAmple hS.toIsVariety H hH
-    ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+    ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
   have heq := (OneCycle.numericalClass_eq_iff.mp hCZ)
     ((Scheme.Modules.pullback π).obj (MMP.CartierDivisor.sheaf H))
   rw [← OneCycle.degree_pushforward π hπ, ← OneCycle.degree_pushforward π hπ,
     pushforward_eq_zero_of_mem_relativeOneCycles π hπ hZ, map_zero, OneCycle.pushforward_cycle,
-    cyclePushforwardOfPoint, dif_pos (Oai4C1.isProperCurve_map π hπ C hnc)] at heq
+    cyclePushforwardOfPoint, dif_pos (TerminalChainComparison.isProperCurve_map π hπ C hnc)] at heq
   have hd := residueFieldDegree_pos_ph π hπ C hnc
   have : OneCycle.degree ℝ sS (MMP.CartierDivisor.sheaf H)
-      (Finsupp.single ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+      (Finsupp.single ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
         (residueFieldDegree π C.point : ℝ)) =
       (residueFieldDegree π C.point : ℝ) *
-        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
           (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) := by
     rw [OneCycle.degree, Finsupp.linearCombination_single, smul_eq_mul]
     rfl
   rw [this] at heq
   have : (0 : ℝ) < (residueFieldDegree π C.point : ℝ) *
-      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
         (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) :=
     mul_pos (by exact_mod_cast hd) (by exact_mod_cast hpos)
   linarith
@@ -12486,7 +12486,7 @@ private theorem isCanonicalDivisor_flipTransform_of_isIso {X X' Zs : Scheme.{0}}
         IsIso.inv_hom_id]; rfl)
     rw [hfl, AlgebraicGeometry.PrimeDivisor.genericPoint_injective hPm.symm]
   rw [heq]
-  exact MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hX'v hgv hgb hK₀
+  exact MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hX'v hgv hgb hK₀
     (by rw [hgs]; exact hK)
 
 /-- A small birational contraction has exceptional locus of codimension at least two. -/
@@ -14328,7 +14328,7 @@ private theorem solution :
 
 end
 
-end Proof_thm_fourfold_projective_real_threefold_program
+end RealKltThreefoldProgram
 
 end
 
@@ -14399,6 +14399,6 @@ public theorem IsRealKltPair.exists_program_isRelativelyNef_or_isFibreType
             IsNegativeExtremalContraction ℂ (modelStr sX sYi n) sZ
               (logCanonicalDivisor (divisorSeq K KY n) (divisorSeq B BY n)) fn ∧
             topologicalKrullDim Z < topologicalKrullDim (modelSeq X Yi n)) :=
-              by revert X S sX sS g K B hX hS hg hXQ hdim hK hB0 hB; exact Proof_thm_fourfold_projective_real_threefold_program.solution
+              by revert X S sX sS g K B hX hS hg hXQ hdim hK hB0 hB; exact RealKltThreefoldProgram.solution
 
 end MMP.Fourfold

@@ -335,10 +335,10 @@ private theorem isCanonicalDivisor_transformDivisor_iv {X Y W U : Scheme.{0}}
       hpq.isBirationalMorphism_snd).trans hdW
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (p ≫ sX) hWp hdW
   obtain ⟨KY₀, hKY₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sY hY hnY
-  obtain ⟨KW, hKW, hpKW⟩ := MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq
+  obtain ⟨KW, hKW, hpKW⟩ := MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq
     hX hWp hpq.isBirationalMorphism_fst hK hK₀
   have hKWq : KW.IsCanonicalDivisor (q ≫ sY) n := by rw [hss]; exact hKW
-  have hcan := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hY hWq
+  have hcan := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hY hWq
     hpq.isBirationalMorphism_snd hKY₀ hKWq
   have heq : Mori.RationalMap.transformDivisor φ K =
       Mori.RationalMap.transformDivisor (X := W) q.toRationalMap KW := by

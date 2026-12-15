@@ -169,7 +169,7 @@ private theorem coeff_inverseTransformDivisor_iso {V W : Scheme.{0}} (e : V ≅ 
     (inverseTransformDivisor e.hom D).coeff P = D.coeff (primeDivisorEquivOfIso e P) := by
   have htop : biregularLocus e.hom = ⊤ :=
     top_le_iff.mp (le_biregularLocus ((isBiregular_top_iff e.hom).mpr inferInstance))
-  exact MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint
+  exact MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint
     (OpenWeilRestriction.genericPoint_primeDivisorMap e.hom P).symm (by rw [htop]; trivial) D
 
 /-! ### Label centres on the decreased pair -/
@@ -230,7 +230,7 @@ private theorem eq_of_isLabelCentre_some_zero {S : C.Label} {i : ℕ} (hm : 0 < 
   obtain ⟨w', hw', _, hP'⟩ := h'
   obtain rfl := isTransportedValuationFrom_unique hw hw'
   have hb : IsBirationalMorphism ((C.junction i).p ≫ T.f i) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
       (T.isThreefoldStepDiagram i).isBirationalMorphism_minus
   exact eq_of_valuationOver_eq hX ((C.junction i).p ≫ T.f i) hb.functionFieldMap_bijective.2
     (hP.trans hP'.symm)
@@ -261,7 +261,7 @@ end LabelCentre
 
 section IsoTransport
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 /-- **Pull-back of Cartier divisors along a composite**: `g^*(f^*L) = (f ∘ g)^*L`. -/
 private theorem isPullback_comp {X Y Z : Scheme.{0}} [IsIntegral X] [IsLocallyNoetherian X]

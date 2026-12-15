@@ -56,7 +56,7 @@ section
 
 universe u
 
-namespace Proof_lem_oai4_c3_flip_difference
+namespace SmallTerminalFlipDifficultyDifference
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold
   MMP.Fourfold.StabilizedSmallKltTail MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
@@ -2894,7 +2894,7 @@ private theorem solution {T : StabilizedSmallKltTail} (Q : PreparedChain T) (μ 
     rw [finsum_mem_eq_finite_toFinset_sum _ hA₀, Finset.sum_sub_distrib]
   linear_combination hSm - hSp + X1 + X2 - X3 - X4m + X4p + X5 - X6
 
-end Proof_lem_oai4_c3_flip_difference
+end SmallTerminalFlipDifficultyDifference
 
 end
 
@@ -2919,6 +2919,6 @@ public theorem difficulty_sub_eq_finsum_flipBadSet (μ : Q.FlipMove) (D D' : ℤ
         v'.comap (functionFieldMap μ.targetMap) = v.comap (functionFieldMap μ.sourceMap) ∧
           Q.chain.IsValuationWeight Q.scale μ.target.1 v' (w' v)) :
     D - D' = ∑ᶠ v ∈ Q.flipBadSet μ, ((w v : ℤ) - w' v) :=
-  Proof_lem_oai4_c3_flip_difference.solution Q μ D D' hD hD' w w' hw hw'
+  SmallTerminalFlipDifficultyDifference.solution Q μ D D' hD hD' w w' hw hw'
 
 end MMP.Fourfold.StabilizedSmallKltTail.PreparedChain

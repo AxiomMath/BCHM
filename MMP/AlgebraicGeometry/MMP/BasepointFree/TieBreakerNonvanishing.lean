@@ -41,7 +41,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3aBpfNonvanishingOnDivisorProof
+namespace MMP.FourfoldProofs.BasepointFreeTieBreakerNonvanishing
 
 section Relation
 
@@ -432,7 +432,7 @@ private theorem isNonvanishingDatum_restrictPrimeDivisor {k : Type} [Field k] [I
       isNef_add := hnef
       isBig_add := hbig }
 
-end MMP.FourfoldProofs.Km3aBpfNonvanishingOnDivisorProof
+end MMP.FourfoldProofs.BasepointFreeTieBreakerNonvanishing
 
 end
 
@@ -444,7 +444,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3aBpfNonvanishingOnDivisorProof in
+open MMP.FourfoldProofs.BasepointFreeTieBreakerNonvanishing in
 /-- **Non-vanishing on the tie-breaking divisor** (Kollár–Mori 3.2, Step 5). Let
 `(f; F_•; a_•; p_•; r_•)` be an `m`-adapted resolution of a basepoint-free datum `(X, Δ, D, a)`
 with a tie-breaker `(j', c)`, let `A = ∑_{j ≠ j'} (-c r_j + a_j - p_j) F_j` be its test boundary
@@ -483,7 +483,7 @@ theorem IsBasepointFreeTieBreaker.exists_nontrivial_cohomologyOverField_restrict
   set A := tieBreakerBoundary F (fun j ↦ (rj j : ℚ)) aj pj j' c
   have hsmF : IsSmoothScheme (ι ≫ f ≫ sX) :=
     h.isSNC.1 (F j')
-      (MMP.FourfoldProofs.Km3aBpfNonvanishingOnDivisorProof.mem_support_sum_single_one h.injective j')
+      (MMP.FourfoldProofs.BasepointFreeTieBreakerNonvanishing.mem_support_sum_single_one h.injective j')
   haveI : IsIntegral (F j').idealSheaf.subscheme := (F j').integral
   haveI : Smooth (ι ≫ f ≫ sX) := (isSmoothScheme_iff _).mp hsmF
   haveI : AlgebraicGeometry.IsVariety k (ι ≫ f ≫ sX) := ⟨⟩

@@ -30,7 +30,7 @@ normal, quasi-compact scheme, for Cartier divisors `D` (with `𝒪(D)` ample) an
 open CategoryTheory
 open AlgebraicGeometry hiding PrimeDivisor
 
-namespace MMP.FourfoldProofs.Km3aNonvanishingThresholdProof
+namespace MMP.FourfoldProofs.NonvanishingTieBreaker
 
 open MMP.Mori
 
@@ -128,7 +128,7 @@ private theorem sum_single_add_piSingle {ι : Type*} [Fintype ι] [DecidableEq �
   · subst hE; simp [DivisorWithCoeffs.coeff_single_self]
   · simp [DivisorWithCoeffs.coeff_single_of_ne hE]
 
-end MMP.FourfoldProofs.Km3aNonvanishingThresholdProof
+end MMP.FourfoldProofs.NonvanishingTieBreaker
 
 end
 
@@ -192,10 +192,10 @@ public theorem IsNonvanishingAdaptedResolution.exists_isNonvanishingTieBreaker
   have hrj' : 0 < r j' := (Finset.mem_filter.1 hj').2
   obtain ⟨hB, B', hB', hA⟩ := h.isAmple_half
   obtain ⟨η, hη, hηε, hamp⟩ :=
-    MMP.FourfoldProofs.Km3aNonvanishingThresholdProof.exists_isAmple_sub_smul hA
+    MMP.FourfoldProofs.NonvanishingTieBreaker.exists_isAmple_sub_smul hA
       (MMP.Threefold.Mori.isCartier_single_of_isSmoothScheme
         h.isLogResolution.isSmoothScheme (F j')) (sub_pos.2 (h.lt_one_add j'))
-  have hlt := MMP.FourfoldProofs.Km3aNonvanishingThresholdProof.div_mul_lt_one_add_sub h.lt_one_add
+  have hlt := MMP.FourfoldProofs.NonvanishingTieBreaker.div_mul_lt_one_add_sub h.lt_one_add
     h.nonneg_r hrj' (fun j hj => hmin j (by simpa using hj)) hη
   refine ⟨p + Pi.single j' η, j', (1 + b j' - p j' - η) / r j',
     { h with
@@ -203,7 +203,7 @@ public theorem IsNonvanishingAdaptedResolution.exists_isNonvanishingTieBreaker
         rw [Pi.add_apply, Pi.single_apply]; split_ifs <;> linarith [h.pos_p j]
       lt_one_add := fun j => ?_
       isAmple_half := ⟨hB, B', hB', by
-        rwa [MMP.FourfoldProofs.Km3aNonvanishingThresholdProof.sum_single_add_piSingle, ← sub_sub]⟩ },
+        rwa [MMP.FourfoldProofs.NonvanishingTieBreaker.sum_single_add_piSingle, ← sub_sub]⟩ },
     div_pos (by linarith) hrj', ?_, hrj', ?_, fun j hj => ?_⟩
   · rcases eq_or_ne j j' with rfl | hj
     · simp only [Pi.add_apply, Pi.single_eq_same]; linarith

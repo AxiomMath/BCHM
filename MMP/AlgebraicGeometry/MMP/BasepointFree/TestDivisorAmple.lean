@@ -37,7 +37,7 @@ is then proved coefficientwise from the definition of the discrepancy and algebr
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], 3.2 Step 3
 -/
 
-namespace MMP.FourfoldProofs.Km3aBpfTestDivisorAmpleProof
+namespace MMP.FourfoldProofs.BasepointFreeTestDivisorAmple
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -755,7 +755,7 @@ private theorem isAmple_of_isTieBreakerTestDivisor_aux
     QDivisor.isAmple_of_numericallyEquivalent_add_of_isNef (f ≫ sX) hA hNnef hequiv M hM G hG'
       (hcart G)⟩
 
-end MMP.FourfoldProofs.Km3aBpfTestDivisorAmpleProof
+end MMP.FourfoldProofs.BasepointFreeTestDivisorAmple
 
 end
 
@@ -810,7 +810,7 @@ public theorem IsBasepointFreeAdaptedResolution.isAmple_of_isTieBreakerTestDivis
     {KY : Divisor Y} {b c : ℚ} {N : QDivisor Y} (hc : 0 ≤ c) (hb : c * m + a ≤ b)
     (hN : IsTieBreakerTestDivisor sX n D f KY F (fun j ↦ (rj j : ℚ)) aj pj b c N) :
     N.IsAmple :=
-  MMP.FourfoldProofs.Km3aBpfTestDivisorAmpleProof.isAmple_of_isTieBreakerTestDivisor_aux h hc hb
+  MMP.FourfoldProofs.BasepointFreeTestDivisorAmple.isAmple_of_isTieBreakerTestDivisor_aux h hc hb
     hN
 
 end MMP.Mori

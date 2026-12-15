@@ -113,7 +113,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_thm_fourfold_real_plt_special_termination_scaling
+namespace RealPltFlipSpecialTermination
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -157,7 +157,7 @@ private theorem isCartierIntersectionNumber_degreeOn {X : Scheme.{0}} [IsLocally
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 /-- `D · C = ∑ r_j (L_j · C)` for a presentation `D = ∑ r_j L_j` by Cartier divisors. -/
 private theorem isRIntersectionNumber_sum_degreeOn {X : Scheme.{0}} [IsLocallyNoetherian X]
@@ -853,7 +853,7 @@ private theorem residueFieldDegree_pos_of_not_isContractedBy {V T : Scheme.{0}}
   obtain ⟨H, hH, hHa⟩ := MMP.ProgramBaseChange.exists_isAmple_of_isProjectiveVariety hT
   refine Nat.pos_of_ne_zero fun h0 => hc ?_
   refine MMP.ProgramBaseChange.isContractedBy_of_degree_pullback_eq_zero φ hφ H hHa c ?_
-  rw [c.degree_pullback φ hφ H, dif_pos (MMP.Fourfold.Oai4C1.isProperCurve_map φ hφ c hc), h0]
+  rw [c.degree_pullback φ hφ H, dif_pos (MMP.Fourfold.TerminalChainComparison.isProperCurve_map φ hφ c hc), h0]
   simp
 
 /-- On a curve not contracted by `φ`, an `ℝ`-Cartier pull-back has the residue degree times the
@@ -910,7 +910,7 @@ private theorem exists_isRIntersectionNumber_pullback_sign {V T Z : Scheme.{0}} 
   · obtain ⟨m, r, L, h0⟩ := isRIntersectionNumber_zero_of_isRCartierPullback sV sT
       ⟨hT.1, inferInstance⟩ φ hφ hG cV hc
     exact ⟨m, r, L, 0, h0, by simp, fun h => absurd hc h⟩
-  · set c' : ProperCurve sT := ⟨_, MMP.Fourfold.Oai4C1.isProperCurve_map φ hφ cV hc⟩
+  · set c' : ProperCurve sT := ⟨_, MMP.Fourfold.TerminalChainComparison.isProperCurve_map φ hφ cV hc⟩
     obtain ⟨m, r, L, L', y, hx, hy⟩ :=
       exists_isRIntersectionNumber_of_isRCartierPullback sV sT φ hφ hG cV c' rfl
     have hc' : c'.IsContractedBy u := by
@@ -2828,10 +2828,10 @@ private theorem isNumericallyTrivialOver_of_isRCartierPullback {X Z : Scheme.{0}
 private theorem isBirationalMorphism_comp_isIso {X Y Y' : Scheme.{0}} (g : X ⟶ Y) (e : Y ⟶ Y')
     [IsIso e] (hg : IsBirationalMorphism g) : IsBirationalMorphism (g ≫ e) := by
   obtain ⟨U, hU, hUi⟩ :=
-    MMP.Fourfold.Oai4C1.CommonModel.exists_isOpenImmersion_of_isBirationalMorphism hg
+    MMP.Fourfold.TerminalChainComparison.CommonModel.exists_isOpenImmersion_of_isBirationalMorphism hg
   haveI := hg.isDominant
   haveI : IsOpenImmersion (U.ι ≫ g ≫ e) := by rw [← Category.assoc]; infer_instance
-  exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isOpenImmersion (g ≫ e) U hU
+  exact MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isOpenImmersion (g ≫ e) U hU
 
 /-- **The stratum map of a flip.** For a step `X ⟶ Z ⟵ X⁺` of a real flip sequence retaining the
 prime divisor `S` as `S⁺`, the flip induces a birational map `S ⤏ S⁺` over `Z`: both map
@@ -2963,7 +2963,7 @@ private theorem pos_mul_of_isPoincareResidue {X T Zi : Scheme.{0}} [IsIntegral X
     refine ⟨fun hz => ι.isClosedEmbedding.injective (h z hz), fun hz => ?_⟩
     rw [Set.mem_singleton_iff] at hz
     exact hz ▸ subset_closure rfl
-  set c' : ProperCurve sX := ⟨ι c.point, MMP.Fourfold.Oai4C1.isProperCurve_map ι rfl c hcι⟩
+  set c' : ProperCurve sX := ⟨ι c.point, MMP.Fourfold.TerminalChainComparison.isProperCurve_map ι rfl c hcι⟩
   have hc' : c'.IsContractedBy f := by
     intro z hz
     have hz' : z ∈ ι.base '' closure {c.point} := by
@@ -3352,7 +3352,7 @@ private theorem exists_bigCore {X Zb : Scheme.{0}} [IsIntegral X] [CompactSpace 
     obtain ⟨E, hE, -, -⟩ := MMP.Positivity.exists_isIso_stalkMap_forall_transformDivisor_apply.{0, 0} hTv
       hVq.1 hpb Q
     rw [(hiff Q E hE).mpr rfl, ((MMP.ProgramBaseChange.inverseTransformPrimeDivisor_eq_some_iff' p
-      Q E).mpr ⟨MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus p hpb Q, hE⟩)]
+      Q E).mpr ⟨MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus p hpb Q, hE⟩)]
   have heq : ∀ D : RDivisor S.idealSheaf.subscheme,
       MMP.Mori.RationalMap.transformDivisor φ D = MMP.Mori.inverseTransformDivisor p D := by
     intro D
@@ -3838,7 +3838,7 @@ private theorem solution
     (hQ (i + 1)) (hflip i) (C i) (lam i) (hlam i) (by simpa only [hCtr] using hcrep i) (S i)
     (S (i + 1)) (hS i) (hN i hi).1 (hN i hi).2⟩
 
-end Proof_thm_fourfold_real_plt_special_termination_scaling
+end RealPltFlipSpecialTermination
 
 end
 
@@ -3920,6 +3920,6 @@ public theorem eventually_disjoint_exceptionalSet_of_realPltFlip_scaling
       Disjoint (MMP.Mori.exceptionalSet (f i) : Set (X i)) ((S i).support : Set (X i)) ∧
       Disjoint (MMP.Mori.exceptionalSet (fp i) : Set (X (i + 1)))
         ((S (i + 1)).support : Set (X (i + 1))) :=
-          by revert X sX K B C Z sZ f fp Z₀ sZ₀ hZ₀ π g hπ hfg hfpg hK hproj hQ hdim hflip hplt hC hCtr lam hlam hlam_anti hnef hplt_upper hcrep S hSB hSC hS X₀ sX₀ hX₀ hX₀p S₀ A₀ hA₀ hAamp hAS ψ ψinv hψ hψk hψinvk hψS hord hAB; exact Proof_thm_fourfold_real_plt_special_termination_scaling.solution
+          by revert X sX K B C Z sZ f fp Z₀ sZ₀ hZ₀ π g hπ hfg hfpg hK hproj hQ hdim hflip hplt hC hCtr lam hlam hlam_anti hnef hplt_upper hcrep S hSB hSC hS X₀ sX₀ hX₀ hX₀p S₀ A₀ hA₀ hAamp hAS ψ ψinv hψ hψk hψinvk hψS hord hAB; exact RealPltFlipSpecialTermination.solution
 
 end MMP.Fourfold

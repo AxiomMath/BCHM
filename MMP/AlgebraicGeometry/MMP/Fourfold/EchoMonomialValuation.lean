@@ -64,7 +64,7 @@ section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
 
-namespace MMP.Proofs.lem_fourfold_curve_normalization_pic_surjective
+namespace MMP.Proofs.CurveNormalizationPicSurjective
 
 /-- A finite locally free module of nonzero constant rank on a nonempty scheme is not zero. -/
 private theorem not_isZero_of_isFiniteLocallyFreeOfRank {X : Scheme.{u}} [Nonempty X]
@@ -206,11 +206,11 @@ private theorem nontrivial_cohomologyOverField_one {k : Type u} [Field k] [Perfe
       hC.le (by norm_num)) hcoker
   exact @Function.Surjective.nontrivial _ _ hT _ hsurj
 
-end MMP.Proofs.lem_fourfold_curve_normalization_pic_surjective
+end MMP.Proofs.CurveNormalizationPicSurjective
 
 namespace MMP.Fourfold
 
-open MMP.Proofs.lem_fourfold_curve_normalization_pic_surjective in
+open MMP.Proofs.CurveNormalizationPicSurjective in
 /-- **Invertible sheaves lift from the normalization of a curve.** Let `C` be an integral
 projective curve over a perfect field `k`, with structure morphism `f`, and let
 `ν : Cᵛ ⟶ C` be its normalization. Then every invertible sheaf on `Cᵛ` is the pullback along `ν`
@@ -245,7 +245,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
 open MMP MMP.Mori MMP.Fourfold
 
-namespace MMP.Proofs.lem_fourfold_strict_fixed_coefficient_persists
+namespace MMP.Proofs.StrictFixedCoefficientPersists
 
 /-- The pull-back of an affine family of real Cartier divisors is affine: in the coordinates of
 `t -ᵥ δ` with respect to a basis `b`, `P t = P δ + ∑ᵢ cᵢ • (P (bᵢ +ᵥ δ) - P δ)`. -/
@@ -297,7 +297,7 @@ private theorem continuous_coeff_of_isRCartierPullback {X Y : Scheme.{u}} [IsLoc
   exact (continuous_apply i).comp ((b.equivFun.toLinearMap.continuous_of_finiteDimensional).comp
     (continuous_id.vsub continuous_const))
 
-end MMP.Proofs.lem_fourfold_strict_fixed_coefficient_persists
+end MMP.Proofs.StrictFixedCoefficientPersists
 
 namespace MMP.Fourfold
 
@@ -307,7 +307,7 @@ variable {k : Type u} [Field k] {X Y T Z : Scheme.{u}} {sX : X ⟶ Spec (.of k)}
   [IsLocallyNoetherian X] [IsNormal X] [IsLocallyNoetherian Y] [IsNormal Y]
   [IsLocallyNoetherian T] [IsNormal T] [CompactSpace X] [CompactSpace Y] [CompactSpace T]
 
-open MMP.Proofs.lem_fourfold_strict_fixed_coefficient_persists in
+open MMP.Proofs.StrictFixedCoefficientPersists in
 /-- **Persistence of strict exceptional fixed coefficients.** Let `p : T ⟶ X`, `q : T ⟶ Y` be
 proper birational morphisms of normal varieties over `Z` (`p ≫ fX = q ≫ fY`), let `D`, `D'` be
 affine families over a finite-dimensional real affine space `V` of real Cartier divisors on `X`,
@@ -373,7 +373,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Mori MMP.Fourfold
 
-namespace MMP.Proofs.lem_mmp_indexc_bad_locus_positive_fibres
+namespace MMP.Proofs.BadLocusPositiveFibres
 
 /-- A proper birational morphism of complex varieties onto a normal variety is an isomorphism
 over a neighbourhood of every point whose fibre has dimension at most `0`. -/
@@ -389,14 +389,14 @@ private lemma mem_biregularLocus_of_topologicalKrullDim_le {U R : Scheme.{0}}
   exact le_biregularLocus (V := ⟨_, hO⟩) hiso
     (MMP.Resolution.Bridges.finite_preimage_singleton_of_topologicalKrullDim_le f z hz)
 
-end MMP.Proofs.lem_mmp_indexc_bad_locus_positive_fibres
+end MMP.Proofs.BadLocusPositiveFibres
 
 namespace MMP.Fourfold
 
 variable {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSpace Xm] [IsLocallyNoetherian Xm]
   [IsNormal Xm] [IsIntegral Xp] [CompactSpace Xp] [IsLocallyNoetherian Xp] [IsNormal Xp]
 
-open MMP.Proofs.lem_mmp_indexc_bad_locus_positive_fibres in
+open MMP.Proofs.BadLocusPositiveFibres in
 /-- In a threefold step diagram `(X⁻, B⁻) → Z ← (X⁺, B⁺)`, every closed point `z` of the bad
 locus `badLocusBase fm fp` has a positive-dimensional fibre under `f⁻` or under `f⁺`. -/
 @[mmp "lem_mmp_indexc_bad_locus_positive_fibres"]
@@ -425,7 +425,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Mori MMP.Fourfold
 
-namespace MMP.Proofs.lem_mmp_indexc_lost_divisor_in_bad_locus
+namespace MMP.Proofs.LostDivisorInBadLocus
 
 /-- A morphism which is an isomorphism over an open `V` preserves the coheight of points
 lying over `V`. -/
@@ -489,7 +489,7 @@ private lemma coheight_centre_eq_one {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [Com
     ← heq, ← coheight_eq_of_isBiregular fm (isBiregular_commonBiregularLocus_left fm fp) hηU,
     E.coheight_genericPoint]
 
-end MMP.Proofs.lem_mmp_indexc_lost_divisor_in_bad_locus
+end MMP.Proofs.LostDivisorInBadLocus
 
 namespace MMP.Fourfold
 
@@ -497,7 +497,7 @@ variable {Xm Xp Z : Scheme.{0}} [IsIntegral Xm] [CompactSpace Xm] [IsLocallyNoet
   [IsNormal Xm] [IsIntegral Xp] [CompactSpace Xp] [IsLocallyNoetherian Xp] [IsNormal Xp]
   [IsIntegral Z]
 
-open MMP.Proofs.lem_mmp_indexc_lost_divisor_in_bad_locus in
+open MMP.Proofs.LostDivisorInBadLocus in
 /-- In a threefold step diagram `(X⁻, B⁻) → Z ← (X⁺, B⁺)`, a prime divisor `E` of `X⁻` whose
 valuation `ord_E` corresponds to a valuation of `k(X⁺)` exceptional over `X⁺` lies in the
 negative-side bad locus `W⁻ = (f⁻)⁻¹(Σ)`. -/
@@ -535,7 +535,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 open scoped WithZero
 open IsLocalRing
 
-namespace MMP.Proofs.lem_mmp_indexd_echo_is_monomial
+namespace MMP.Proofs.EchoIsMonomialValuation
 
 /-! ### Echo ideals are weighted monomial ideals -/
 
@@ -1693,12 +1693,12 @@ private theorem isEcho_iff_exists_isMonomialValuationOfWeight
     exact ⟨hY, codimension_eq_two V ht, (mem_oneLabelSmoothLocus_iff.1 hη).1, ht, hj,
       (hYval ξ).2 hv⟩
 
-end MMP.Proofs.lem_mmp_indexd_echo_is_monomial
+end MMP.Proofs.EchoIsMonomialValuation
 
 namespace MMP.Fourfold
 
 open Classical in
-open MMP.Proofs.lem_mmp_indexd_echo_is_monomial in
+open MMP.Proofs.EchoIsMonomialValuation in
 /-- **Echoes are monomial valuations.** Let `Y` be a normal threefold over `k` with labels `L`,
 `S ∈ L`, `V ⊆ S` an irreducible closed curve whose generic point `η_V` lies in the one-label
 smooth locus, `x` a local equation of `S` at `η_V` and `j ≥ 1`. Then there are `t ∈ 𝒪_{Y,η_V}`
@@ -1789,9 +1789,9 @@ open scoped WithZero
 variable {k : Type*} [Field k] {Y : Scheme} {sY : Y ⟶ Spec (.of k)} [IsIntegral Y]
   {L : Finset (MMP.Mori.PrimeDivisor Y)} {S : MMP.Mori.PrimeDivisor Y} {V : IrreducibleCloseds Y}
 
-namespace MMP.Proofs.lem_mmp_indexd_echo_exists
+namespace MMP.Proofs.EchoExistsUnique
 
-open MMP.Proofs.lem_mmp_indexd_echo_is_monomial (span_pair_eq_maximalIdeal
+open MMP.Proofs.EchoIsMonomialValuation (span_pair_eq_maximalIdeal
   mem_maximalIdeal_notMem_sq_of_regular ringKrullDim_stalk_genericPoint_eq_two
   exists_isRegularSystemOfParameters_pair echoIdeal_eq_monomialIdeal)
 
@@ -1942,11 +1942,11 @@ private lemma exists_isEcho (hY : MMP.Mori.IsNormalVariety k sY)
       MMP.Resolution.monomialIdeal t x j 0 := Ideal.subset_span ⟨0, 0, le_rfl, by simp⟩
   exact (isGreatest_iff_iSup_eq ⟨0, by simpa using Ideal.mul_mem_left _ f h1⟩).2 hM
 
-end MMP.Proofs.lem_mmp_indexd_echo_exists
+end MMP.Proofs.EchoExistsUnique
 
 namespace MMP.Fourfold
 
-open MMP.Proofs.lem_mmp_indexd_echo_exists in
+open MMP.Proofs.EchoExistsUnique in
 /-- **Echoes exist and are unique.** Let `Y` be a normal threefold over `k` with labels `L`,
 `S ∈ L`, and `V ⊆ S` an irreducible closed curve whose generic point lies in the one-label
 smooth locus. Then for every `j ≥ 1` there is exactly one echo `ξ_j` of order `j` of `S` at

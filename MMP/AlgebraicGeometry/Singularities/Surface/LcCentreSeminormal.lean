@@ -124,7 +124,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
 open MMP.Intersection.Scheme.Modules (IsLineBundle)
 open MMP.Mori
 
-namespace Proof_lem_mmp_surface_lc_centre_curve_functions
+namespace SurfaceLcCentreCurveFunctions
 
 /-- Restricting a section of a module twice is restricting it once. -/
 private theorem map_map_homOfLE {X : Scheme.{0}} (L : X.Modules) {P Q R : X.Opens} (h₁ : Q ≤ P)
@@ -1113,7 +1113,7 @@ private theorem exists_app_eq_of_notMem_basicOpen
     CategoryTheory.Functor.map_id]
   rfl
 
-end Proof_lem_mmp_surface_lc_centre_curve_functions
+end SurfaceLcCentreCurveFunctions
 
 end
 
@@ -1122,7 +1122,7 @@ open MMP.Intersection.Scheme.Modules (IsLineBundle)
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_surface_lc_centre_curve_functions in
+open SurfaceLcCentreCurveFunctions in
 /-- **Seminormality of a union of lc centres on a surface.** Let `(X, B)` be an lc pair, with
 effective `ℚ`-boundary `B` and canonical divisor `K`, on a normal projective complex surface `X`.
 Let `S` be a finite set of lc centres of `(X, B)` of dimension at most one, `W` the reduced closed

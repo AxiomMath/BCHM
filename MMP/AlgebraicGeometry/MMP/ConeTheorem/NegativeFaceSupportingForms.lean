@@ -36,7 +36,7 @@ topology as a finite-dimensional real vector space.
 
 open CategoryTheory AlgebraicGeometry TensorProduct MMP.Mori MMP.Positivity
 
-namespace MMP.FourfoldProofs.Km3bNegativeFaceSupportingConeProof
+namespace MMP.FourfoldProofs.NegativeFaceSupportingForms
 
 /-- If `G` is positive and `K` negative on the nonzero elements of a closed cone `F`, then
 `K + εG` is still negative on `F ∖ {0}` for some `ε > 0`: `K` attains a negative maximum on the
@@ -170,7 +170,7 @@ private theorem supportingForms_of_coneDatum {N : Type} [AddCommGroup N] [Module
   exact IsExtremalFace.supportingForms_nonempty_isOpen (isCone_coe C) C.convex hCcl hCs hC' hC'c
     hC'cl (fun z hz => hz.1) v hvC hsum hFext hFc hFC'
 
-end MMP.FourfoldProofs.Km3bNegativeFaceSupportingConeProof
+end MMP.FourfoldProofs.NegativeFaceSupportingForms
 
 end
 
@@ -247,7 +247,7 @@ public theorem supportingForms_nonempty_isOpen_of_isNegativeExtremalFace {k : Ty
   obtain ⟨_, _, hbij, -, D, hDcone, hDform, -⟩ :=
     exists_coneDatum_numericalCurveLattice_of_isKltPair hklt hΔ hnef (a := (m : ℤ))
       (by exact_mod_cast hm) hCart
-  refine MMP.FourfoldProofs.Km3bNegativeFaceSupportingConeProof.supportingForms_of_coneDatum D
+  refine MMP.FourfoldProofs.NegativeFaceSupportingForms.supportingForms_of_coneDatum D
     (LinearEquiv.ofBijective _ hbij) _ hDcone.symm _ (fun w => ?_) hF
   induction w using TensorProduct.induction_on with
   | zero => simp

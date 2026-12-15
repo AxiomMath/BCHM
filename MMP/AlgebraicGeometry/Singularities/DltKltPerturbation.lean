@@ -71,7 +71,7 @@ Thresholds `ε₀` are rational. In the perturbation result the linear equivalen
 is between integral divisors `E = mD` and `E₁ = mΔ₁`, and "no component of `D` is a component of
 `⌊Δ⌋`" is the disjointness of the supports of `D` and `⌊Δ⌋`. Bertini's theorem enters through
 `MMP.Mori.exists_polynomial_zeroDivisor_eq_sum_isSNC`, on the smooth snc locus. Each result's
-auxiliary lemmas live in a namespace `Proof_<tag>` named after its label, opened only for
+auxiliary lemmas live in a namespace of its own, named after the result, opened only for
 that result.
 
 ## References
@@ -84,7 +84,7 @@ that result.
 
 universe u
 
-namespace Proof_lem_km2b_klt_add_small_multiple
+namespace KltAddSmallMultiple
 
 open CategoryTheory AlgebraicGeometry MMP.Mori Filter Topology
 
@@ -160,11 +160,11 @@ private theorem eventually_neg_one_lt_discrep_add_smul {k : Type u} [Field k] [I
       not_isExceptional_of_topologicalKrullDim_le_one hP.2.1.topologicalKrullDim_eq (by omega) D hD]
     exact EReal.coe_lt_top (-1)
 
-end Proof_lem_km2b_klt_add_small_multiple
+end KltAddSmallMultiple
 
 namespace MMP.Mori
 
-open CategoryTheory AlgebraicGeometry Filter Topology Proof_lem_km2b_klt_add_small_multiple
+open CategoryTheory AlgebraicGeometry Filter Topology KltAddSmallMultiple
 
 /-- **Klt is open under adding a small multiple** (Kollár–Mori 2.35(2)). Let `(X, Δ)` be a klt
 pair, with canonical divisor `K` of dimension `n`, over an algebraically closed field of
@@ -188,7 +188,7 @@ public theorem IsKltPair.exists_forall_isKltPair_add_smul {k : Type u} [Field k]
 
 end MMP.Mori
 
-namespace Proof_prop_km2b_dlt_klt_iff_round_down_zero
+namespace DltKltIffRoundDownZero
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori
 
@@ -257,12 +257,12 @@ private theorem neg_le_or_discrep_restrictOpen_le {k : Type u} [Field k] [IsAlgC
     rw [DivisorWithCoeffs.coeff_restrictOpen]
     exact Or.inl (neg_le_neg (hc _))
 
-end Proof_prop_km2b_dlt_klt_iff_round_down_zero
+end DltKltIffRoundDownZero
 
 namespace MMP.Mori
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
-open Proof_prop_km2b_dlt_klt_iff_round_down_zero
+open DltKltIffRoundDownZero
 
 /-- **Dlt versus klt** (Kollár–Mori, Proposition 2.41). Let `(X, Δ)` be a dlt pair, with
 canonical divisor `K` of dimension `n`, over an algebraically closed field of characteristic
@@ -306,7 +306,7 @@ public theorem IsDltPair.isKltPair_iff_roundDown_eq_zero {k : Type u} [Field k] 
 
 end MMP.Mori
 
-namespace Proof_prop_km2b_dlt_perturbation_dlt
+namespace DltPerturbationDlt
 
 open CategoryTheory TopologicalSpace MMP.Mori
 open AlgebraicGeometry hiding PrimeDivisor
@@ -1372,13 +1372,13 @@ private theorem coeff_lt_one_of_not_nonempty_inter {k : Type u} [Field k] [IsAlg
   rw [ha.eq_neg_coeff_of_ofPrimeDivisor hX] at h1
   linarith
 
-end Proof_prop_km2b_dlt_perturbation_dlt
+end DltPerturbationDlt
 
 /-! ### The main argument -/
 
 namespace MMP.Mori
 
-open CategoryTheory AlgebraicGeometry TopologicalSpace Proof_prop_km2b_dlt_perturbation_dlt
+open CategoryTheory AlgebraicGeometry TopologicalSpace DltPerturbationDlt
 
 /-- **Perturbing a dlt pair by an ample divisor** (Kollár–Mori 2.43). Let `(X, Δ)` be a dlt
 pair, with canonical divisor `K` of dimension `n`, on a quasi-projective variety over an

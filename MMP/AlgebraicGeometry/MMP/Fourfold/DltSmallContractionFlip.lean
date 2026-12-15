@@ -45,7 +45,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_dlt_elementary_step_fourfold
+namespace DltSmallContractionFlipExists
 
 section
 
@@ -133,7 +133,7 @@ private theorem solution :
 
 end
 
-end Proof_lem_fourfold_dlt_elementary_step_fourfold
+end DltSmallContractionFlipExists
 
 end
 
@@ -161,7 +161,7 @@ public theorem IsProjectiveQFactorialDltPair.exists_isFlipOf_of_isSmallMorphism
       (_ : IsNormal U') (sU' : U' ⟶ Spec (.of ℂ)) (fp : U' ⟶ V),
       fp ≫ sV = sU' ∧ IsFlipOf sU sV sU' (Divisor.toQDivisor K + Δ) f fp ∧
         IsProjectiveQFactorialDltPair sU' (flipTransform f fp K) (flipTransform f fp Δ) :=
-          by revert U V sU sV K Δ hU hdim R hR f hf hsmall hV hρ hamp; first | exact Proof_lem_fourfold_dlt_elementary_step_fourfold.solution | exact Proof_lem_fourfold_dlt_elementary_step_fourfold.solution _ | exact Proof_lem_fourfold_dlt_elementary_step_fourfold.solution _ _ | exact Proof_lem_fourfold_dlt_elementary_step_fourfold.solution _ _ _ | exact Proof_lem_fourfold_dlt_elementary_step_fourfold.solution _ _ _ _
+          by revert U V sU sV K Δ hU hdim R hR f hf hsmall hV hρ hamp; first | exact DltSmallContractionFlipExists.solution | exact DltSmallContractionFlipExists.solution _ | exact DltSmallContractionFlipExists.solution _ _ | exact DltSmallContractionFlipExists.solution _ _ _ | exact DltSmallContractionFlipExists.solution _ _ _ _
 
 end MMP.Fourfold
 

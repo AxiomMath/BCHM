@@ -34,7 +34,7 @@ invertible sheaf on `X` of degree `0` on the curves of `R` is a pull-back along 
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3cDivisorialContractionQfactorialOverKProof
+namespace MMP.FourfoldProofs.DivisorialContractionQFactorial
 
 section Helpers
 
@@ -276,7 +276,7 @@ theorem isQFactorial_of_forall_degree_eq_zero_pullback {k : Type} [Field k] {X :
   rw [Int.toNat_of_nonneg (by omega), neg_smul]
   exact hBc.neg
 
-end MMP.FourfoldProofs.Km3cDivisorialContractionQfactorialOverKProof
+end MMP.FourfoldProofs.DivisorialContractionQFactorial
 
 end
 
@@ -328,7 +328,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3cDivisorialContractionQfactorialOverKProof in
+open MMP.FourfoldProofs.DivisorialContractionQFactorial in
 /-- **Divisorial contractions with the pullback property** (Kollár–Mori, Corollary 3.18). Let
 `X` be a normal `ℚ`-factorial projective variety over an algebraically closed field `k` of
 characteristic zero and `g : X ⟶ Z` a divisorial contraction of the extremal ray `R` of `NE̅(X)`

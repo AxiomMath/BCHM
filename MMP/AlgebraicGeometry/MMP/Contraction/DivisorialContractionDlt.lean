@@ -130,7 +130,7 @@ theorem transformDivisor_apply_eq_of_apply_genericPoint_eq {k : Type} [Field k]
   obtain ⟨P₀, h0, -, htr⟩ :=
     MMP.Positivity.exists_isIso_stalkMap_forall_transformDivisor_apply hX'v hXv' hgb P'
   have : IsIso (g ∣_ biregularLocus g) := isBiregular_biregularLocus g
-  have hP' := MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus g hgb P'
+  have hP' := MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus g hgb P'
   rw [htr]
   congr 1
   exact AlgebraicGeometry.PrimeDivisor.genericPoint_injective
@@ -270,7 +270,7 @@ theorem IsPairWith.neg_one_lt_of_not_isExceptional_of_isBirationalMorphism {k : 
       transformDivisor_apply_eq_of_apply_genericPoint_eq hpair'.1 hXv' hgb Δ hP,
     ← hb.eq_neg_coeff_of_ofPrimeDivisor hpair.1]
   exact hZ _ b (DivisorOver.center_subset_compl _ (hU P.genericPoint
-    (hP ▸ MMP.Fourfold.Oai4C1.genericPoint_mem_biregularLocus g hgb P') (hP.trans hx'P'.symm))) hb
+    (hP ▸ MMP.Fourfold.TerminalChainComparison.genericPoint_mem_biregularLocus g hgb P') (hP.trans hx'P'.symm))) hb
 
 /-- For a proper birational morphism `g : X ⟶ X'` of normal varieties onto a `ℚ`-factorial
 variety, the transform `(X', g_* Δ)` of a pair `(X, Δ)`, with canonical divisor `g_* K`, is a
@@ -294,7 +294,7 @@ theorem IsPairWith.isPairWith_transformDivisor {k : Type} [Field k] [PerfectFiel
     rw [MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX' (g ≫ sX') hgb]
     exact hK.topologicalKrullDim_eq
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sX' hX'v hdimX'
-  exact ⟨hX'v, MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hX'v hXv' hgb hK₀ hKg,
+  exact ⟨hX'v, MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hX'v hXv' hgb hK₀ hKg,
     MMP.Fourfold.isQCartier_of_isQFactorial sX' hX'Q _⟩
 
 /-- Let `(X, Δ)` be a dlt pair and `g : X ⟶ X'` a proper birational morphism of normal varieties

@@ -37,7 +37,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_thm_mmp_projective_threefold_flip_termination
+namespace ThreefoldDltProgramTermination
 
 attribute [local instance] AlgebraicGeometry.IsVariety.toIsIntegral
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
@@ -159,7 +159,7 @@ private theorem solution :
     hstep.isRelativeContractionOfFace.isProjectiveMorphism hstep.isRelativeContractionOfFace.comp_eq
     (P.isRelativeDltModel i (hle i)).comp_eq hP.1
 
-end Proof_thm_mmp_projective_threefold_flip_termination
+end ThreefoldDltProgramTermination
 
 end
 
@@ -184,6 +184,6 @@ public theorem RelativeDltProgram.IsProjective.n_ne_top_of_isFlip
         (QDivisor.toRDivisor (Divisor.toQDivisor (divisorSeq K P.KY i) + divisorSeq B P.BY i))
         (P.f i) (P.fp i) (P.φ i)) :
     P.n ≠ ⊤ :=
-      by revert X S sX sS π K B P hP hdim hflip; first | exact Proof_thm_mmp_projective_threefold_flip_termination.solution | exact Proof_thm_mmp_projective_threefold_flip_termination.solution _ | exact Proof_thm_mmp_projective_threefold_flip_termination.solution _ _ | exact Proof_thm_mmp_projective_threefold_flip_termination.solution _ _ _ | exact Proof_thm_mmp_projective_threefold_flip_termination.solution _ _ _ _
+      by revert X S sX sS π K B P hP hdim hflip; first | exact ThreefoldDltProgramTermination.solution | exact ThreefoldDltProgramTermination.solution _ | exact ThreefoldDltProgramTermination.solution _ _ | exact ThreefoldDltProgramTermination.solution _ _ _ | exact ThreefoldDltProgramTermination.solution _ _ _ _
 
 end MMP.Fourfold

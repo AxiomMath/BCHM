@@ -40,7 +40,7 @@ The canonical divisor `K_Y` is chosen as `div(g^*ω)` for a rational top form `�
 
 open CategoryTheory AlgebraicGeometry MMP.Mori Opposite
 
-namespace MMP.FourfoldProofs.Km3bRationalityStripVanishingProof
+namespace MMP.FourfoldProofs.StripVanishing
 
 section Sections
 
@@ -471,7 +471,7 @@ private theorem exists_isCanonicalDivisor_toQDivisor_eq_smul [CompactSpace X]
 
 end Crepant
 
-end MMP.FourfoldProofs.Km3bRationalityStripVanishingProof
+end MMP.FourfoldProofs.StripVanishing
 
 end
 
@@ -512,7 +512,7 @@ characteristic zero, as Kawamata–Viehweg vanishing requires.
 
 @[expose] public section
 
-open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.Km3bRationalityStripVanishingProof
+open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.StripVanishing
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

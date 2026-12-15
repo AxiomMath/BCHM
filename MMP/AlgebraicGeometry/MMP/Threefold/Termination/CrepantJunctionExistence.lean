@@ -20,7 +20,7 @@ exists.
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold MMP.Mori
 
-namespace MMP.Fold06.LemMmpIndexcJunctionExists
+namespace MMP.CrepantJunctionExistence
 
 /-- In a klt pair every valuation with a log discrepancy has positive log discrepancy. -/
 private lemma IsKltPair.pos_of_isValuationLogDiscrepancy {X : Scheme.{0}} [IsIntegral X]
@@ -63,7 +63,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [IsLocallyNoether
     isExceptional_iff := hexc
     Θ_eq := ⟨fun s ↦ 1 - ΔV.coeff (E s), fun s ↦ by push_cast; exact hdisc s, rfl⟩ }⟩
 
-end MMP.Fold06.LemMmpIndexcJunctionExists
+end MMP.CrepantJunctionExistence
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
@@ -84,4 +84,4 @@ public theorem CrepantJunction.nonempty {X : Scheme.{0}} [IsIntegral X] [IsLocal
     (hX : MMP.Mori.IsProjectiveVariety ℂ sX) (hdim : topologicalKrullDim X = 3)
     (hB : 0 ≤ B) (hklt : IsKltPair sX B) (hI : (I : Set _) ⊆ lowDiscrepancySet sX B) :
     Nonempty (CrepantJunction sX B I) :=
-  MMP.Fold06.LemMmpIndexcJunctionExists.solution hX hdim hB hklt hI
+  MMP.CrepantJunctionExistence.solution hX hdim hB hklt hI

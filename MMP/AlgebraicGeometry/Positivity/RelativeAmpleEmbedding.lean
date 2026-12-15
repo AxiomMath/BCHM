@@ -69,7 +69,7 @@ open Stacks.Chow.GenuineChern Stacks.Tag01VMVeryAmple
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Proofs.lem_mmp_foundation_fa2_ample_powers_complete_relative_embedding
+namespace MMP.Proofs.AmplePowersCompleteRelativeEmbedding
 
 /-- A morphism out of an inverse image is determined by its values on pulled-back sections. -/
 private theorem hom_ext_unitSection {X Y : Scheme.{u}} (r : X ⟶ Y) {M : Y.Modules} {N : X.Modules}
@@ -604,13 +604,13 @@ private noncomputable def nsmulIso {V : Scheme.{u}} [IsLocallyNoetherian V] [IsN
       Stacks.Ample.tensorPowModuleAddIso V A.divisorialSheaf (n : ℤ) 1 ≪≫
       eqToIso (by push_cast; rfl)
 
-end MMP.Proofs.lem_mmp_foundation_fa2_ample_powers_complete_relative_embedding
+end MMP.Proofs.AmplePowersCompleteRelativeEmbedding
 
 namespace MMP.Flips
 
 section RelativeEvaluation
 
-open MMP.Proofs.lem_mmp_foundation_fa2_ample_powers_complete_relative_embedding
+open MMP.Proofs.AmplePowersCompleteRelativeEmbedding
 
 variable {X S : Scheme.{u}} (f : X ⟶ S)
 
@@ -665,7 +665,7 @@ public theorem tautologicalMap_relativeEvaluationTwistIso :
 
 end RelativeEvaluation
 
-open MMP.Proofs.lem_mmp_foundation_fa2_ample_powers_complete_relative_embedding in
+open MMP.Proofs.AmplePowersCompleteRelativeEmbedding in
 /-- Let `h : V ⟶ Z` be a proper morphism of varieties over `k` and `A` an `h`-ample Cartier
 divisor on `V`. For all sufficiently large `m`, the evaluation map `h^* h_* 𝒪_V(mA) ⟶ 𝒪_V(mA)`
 is an epimorphism (`mA` is `h`-free), and the morphism
@@ -746,7 +746,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
 open AlgebraicGeometry.SheafOfModules (IsInvertible)
 open Stacks.AlgebraicGeometry.ModuleLimits
 
-namespace MMP.Proofs.lem_mmp_foundation_invertible_sheaf_filtered_descent
+namespace MMP.Proofs.InvertibleSheafFilteredDescent
 
 variable {A : CommRingCat.{u}} {Z : Scheme.{u}} (f : Z ⟶ Spec A)
     {J : Type u} [Category.{v} J] (R : J ⥤ Under A) (c : Cocone R)
@@ -958,11 +958,11 @@ private lemma stage_map_op {j k : J} (g : j ⟶ k) :
         (Spec.map (R.map g).right) (𝟙 _) (by simp)
         (by rw [Category.comp_id, ← Spec.map_comp, Under.w]) := rfl
 
-end MMP.Proofs.lem_mmp_foundation_invertible_sheaf_filtered_descent
+end MMP.Proofs.InvertibleSheafFilteredDescent
 
 namespace MMP
 
-open MMP.Proofs.lem_mmp_foundation_invertible_sheaf_filtered_descent in
+open MMP.Proofs.InvertibleSheafFilteredDescent in
 /-- Let `f : Z ⟶ Spec A` be quasi-compact and quasi-separated and let `c` be a colimit cocone of a
 filtered diagram `R` of `A`-algebras, with point `B`. Every invertible sheaf on `Z ×_A Spec B` is
 isomorphic to the pullback of an invertible sheaf on some `Z ×_A Spec R_j`, and every isomorphism
@@ -1104,7 +1104,7 @@ section
 
 open MvPolynomial IsLocalRing
 
-namespace MMP.Proofs.lem_mmp_resolution_weighted_monomial_valuation
+namespace MMP.Proofs.WeightedMonomialValuation
 
 section Local
 
@@ -1572,11 +1572,11 @@ private theorem existsUnique_extend {S : Type*} [CommRing S] [Nontrivial S] (K :
 
 end Local
 
-end MMP.Proofs.lem_mmp_resolution_weighted_monomial_valuation
+end MMP.Proofs.WeightedMonomialValuation
 
 namespace MMP.Resolution
 
-open MMP.Proofs.lem_mmp_resolution_weighted_monomial_valuation in
+open MMP.Proofs.WeightedMonomialValuation in
 /-- Let `(x, y)` be a regular system of parameters of a two-dimensional regular local ring `R`
 with fraction field `K`, and `w ≥ 1`. The weighted order `v = monomialValuation x y w` is finite on
 nonzero elements, satisfies `v (s * t) = v s + v t` and `min (v s) (v t) ≤ v (s + t)`, and there is

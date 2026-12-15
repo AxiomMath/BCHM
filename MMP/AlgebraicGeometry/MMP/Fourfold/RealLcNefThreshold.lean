@@ -54,7 +54,7 @@ section
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_fourfold_nef_threshold
+namespace RealLcNefThresholdAttained
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -585,7 +585,7 @@ private theorem solution : ∀ {X Z : Scheme.{0}} [IsIntegral X] [CompactSpace X
     rw [← pairing_apply _ _ hM, pairing_eq_of_sum_eq hM hQ (hCM.symm.trans hCQ)]
     exact (hsign u hu hu0).1
 
-end Proof_lem_fourfold_real_fourfold_nef_threshold
+end RealLcNefThresholdAttained
 
 end
 
@@ -630,7 +630,7 @@ public theorem exists_isExtremalRay_nef_threshold_of_isRealLcPair
           C = ∑ i, c i • Divisor.toRDivisor (M i) →
           ∀ u ∈ R, u ≠ 0 → 0 < ∑ i, c i * (haveI := (hM i).isInvertibleModule_divisorialSheaf
             RelativeNumericalCurveClasses.degree sX f (M i).divisorialSheaf u)) :=
-              by revert X Z sX sZ hX hZ f hf hXq K hK B C hB hC t₀ ht₀ hlc hnef hnot; first | exact Proof_lem_fourfold_real_fourfold_nef_threshold.solution | exact Proof_lem_fourfold_real_fourfold_nef_threshold.solution _ | exact Proof_lem_fourfold_real_fourfold_nef_threshold.solution _ _ | exact Proof_lem_fourfold_real_fourfold_nef_threshold.solution _ _ _ | exact Proof_lem_fourfold_real_fourfold_nef_threshold.solution _ _ _ _
+              by revert X Z sX sZ hX hZ f hf hXq K hK B C hB hC t₀ ht₀ hlc hnef hnot; first | exact RealLcNefThresholdAttained.solution | exact RealLcNefThresholdAttained.solution _ | exact RealLcNefThresholdAttained.solution _ _ | exact RealLcNefThresholdAttained.solution _ _ _ | exact RealLcNefThresholdAttained.solution _ _ _ _
 
 end MMP.Fourfold
 

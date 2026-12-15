@@ -66,7 +66,7 @@ open scoped WithZero
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace Proof_lem_oai4_ceiling_error
+namespace SurfaceCeilingErrorBound
 
 /-! ### Centres of labels -/
 
@@ -651,11 +651,11 @@ private theorem finite_setOf_isCentre_and_ne_zero {T : StabilizedSmallKltTail}
   obtain ⟨a, ⟨n, D, -, hD, hlogD⟩, ha⟩ := (hw u hcen).exists_eq_zero_iff Q.isAdmissibleScale.pos
   exact ⟨(hw u hcen).isExceptionalValuation, hcen, a, not_le.1 (mt ha.2 hw0), n, D, hD, hlogD⟩
 
-end Proof_lem_oai4_ceiling_error
+end SurfaceCeilingErrorBound
 
 namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 
-open Proof_lem_oai4_ceiling_error
+open SurfaceCeilingErrorBound
 
 /-- On a model `(Y, Θ)` of a prepared chain, at an irreducible surface `V ⊆ Y`,
 `∑_{c_Y(v) = V} w_v - ∑_h r_{V,h} d_h ≥ -max{r_V^var - 1, 0}`, where `w_v` is the weight

@@ -50,7 +50,7 @@ trace on `Y`.
 
 ## Implementation notes
 
-Each result's auxiliary lemmas live in a namespace `Proof_<tag>` named after its label,
+Each result's auxiliary lemmas live in a namespace of its own, named after the result,
 opened only for that result; some helpers (strict transforms on a common resolution) appear in
 both namespaces. The canonical divisors are chosen compatibly through a canonical divisor `K_W`
 of the resolution, so the identities hold as equalities of divisors. Pull-backs are the
@@ -71,7 +71,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_fourfold_projective_lc_log_model_comparison
+namespace LogMinimalModelAdjointComparison
 
 open MMP.Mori MMP.Fourfold
 
@@ -1171,11 +1171,11 @@ private theorem exists_strictTransform_comp {k : Type u} [Field k] {X M W : Sche
 
 end Exceptional
 
-end Proof_lem_fourfold_projective_lc_log_model_comparison
+end LogMinimalModelAdjointComparison
 
 namespace MMP.Fourfold
 
-open Proof_lem_fourfold_projective_lc_log_model_comparison
+open LogMinimalModelAdjointComparison
 
 open MMP.Mori
 
@@ -1375,9 +1375,9 @@ public theorem IsLogMinimalModel.nonneg_sub_and_isExceptionalPrimeDivisor
 
 end MMP.Fourfold
 
-namespace Proof_lem_fourfold_theta_identity_on_model
+namespace ThetaIdentityOnModel
 
-open Proof_lem_fourfold_projective_lc_log_model_comparison (isSeparated_toTerminal
+open LogMinimalModelAdjointComparison (isSeparated_toTerminal
   partialMap_fromFunctionField_eq specMap_functionFieldMap_fromFunctionField_of_isInverse
   withBot_add_two_le_iff)
 
@@ -1764,11 +1764,11 @@ private theorem coeff_eq_zero_of_isRealLcPair {k : Type u} [Field k] [PerfectFie
 
 end LogDiscrepancy
 
-end Proof_lem_fourfold_theta_identity_on_model
+end ThetaIdentityOnModel
 
 namespace MMP.Fourfold
 
-open Proof_lem_fourfold_theta_identity_on_model MMP.Flips
+open ThetaIdentityOnModel MMP.Flips
 
 open MMP.Mori
 
@@ -1851,7 +1851,7 @@ public theorem exists_isNumericallyEquivalentOver_logCanonicalDivisor_of_isRealL
     module
   have hpq : p ≫ π = q ≫ πY := by
     have : IsSeparated sZ := hZp.toIsSeparated
-    have := Proof_lem_fourfold_projective_lc_log_model_comparison.isSeparated_toTerminal sZ
+    have := LogMinimalModelAdjointComparison.isSeparated_toTerminal sZ
     exact comp_eq_comp_of_isOver hR.isInverse hR.compHom_eq hY.isOver
   have hWp : MMP.Mori.IsProjectiveVariety k sW := by
     have hpr : IsProjectiveMorphism (p ≫ sX) :=

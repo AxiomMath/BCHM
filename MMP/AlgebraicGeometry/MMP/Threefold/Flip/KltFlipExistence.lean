@@ -15,7 +15,7 @@ Proves `exists_isFlip_of_isKltPair`.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
-namespace MMP.Fold06.ThmFourfoldProjectiveKltFlip3
+namespace MMP.ThreefoldKltFlipExistence
 
 private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X]
     [IsLocallyNoetherian X] [IsNormal X] (sX : X ⟶ Spec (.of ℂ)) (K : Divisor X)
@@ -34,7 +34,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X]
     ⟨hf.isNormalVariety_source, hf.isNormalVariety_target, hf.comp_eq, hf.isProper,
       hf.isBirationalMorphism, hf.two_le_codimension⟩
 
-end MMP.Fold06.ThmFourfoldProjectiveKltFlip3
+end MMP.ThreefoldKltFlipExistence
 
 open CategoryTheory AlgebraicGeometry
 
@@ -59,6 +59,6 @@ public theorem exists_isFlip_of_isKltPair {X : Scheme.{0}} [IsIntegral X] [Compa
     (hfR : IsContractionOfRay sX sZ R f) (hf : IsFlippingContraction sX sZ K B f) :
     ∃ (X' : Scheme.{0}) (_ : CompactSpace X') (_ : IsLocallyNoetherian X') (_ : IsNormal X')
       (sX' : X' ⟶ Spec (.of ℂ)) (fp : X' ⟶ Z), IsFlip sX sZ sX' K B f fp :=
-  MMP.Fold06.ThmFourfoldProjectiveKltFlip3.solution sX K B hX hdim hQ hK hB sZ R f hR hfR hf
+  MMP.ThreefoldKltFlipExistence.solution sX K B hX hdim hQ hK hB sZ R f hR hfR hf
 
 end MMP.Fourfold

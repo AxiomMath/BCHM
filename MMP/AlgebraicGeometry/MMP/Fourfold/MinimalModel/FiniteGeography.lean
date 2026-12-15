@@ -147,7 +147,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Fourfold MMP.Mori MMP.Flips
 
-namespace Proof_thm_fourfold_birational_fourfold_geography
+namespace BirationalBaseFiniteGeography
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -3084,7 +3084,7 @@ private theorem Model.isSetting (hS : IsSetting sX sZ π KX) (M : Model sX sZ π
   refine ⟨hYp, hZp, hS.isNormalVariety_base, M.comp_eq,
     MMP.isProjectiveMorphism_of_isProper_of_isQuasiProjectiveVariety M.sY sZ M.πY M.comp_eq,
     ?_, by rw [← hdimY, hdimW, hS.dim_eq], M.isQFactorial, M.isCanonicalDivisor⟩
-  refine MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left M.q M.πY hqb ?_
+  refine MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left M.q M.πY hqb ?_
   rw [hpq]
   exact isBirationalMorphism_comp hpb hS.isBirationalMorphism
 
@@ -3258,10 +3258,10 @@ private theorem isBirationalMorphism_of_comp_right {A B C : Scheme.{0}} [IsInteg
     [IsDominant g] (hgh : IsBirationalMorphism (g ≫ h)) : IsBirationalMorphism g := by
   haveI := hgh.isDominant
   haveI : IsDominant h := IsDominant.of_comp g h
-  refine MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_of_isBirational g
+  refine MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational g
     (AlgebraicGeometry.isBirational_of_surjective_functionFieldMap g fun t => ?_)
   obtain ⟨z, hz⟩ := hgh.functionFieldMap_bijective.2 t
-  exact ⟨functionFieldMap h z, by rw [MMP.Fourfold.Oai4C1.functionFieldMap_comp_apply g h rfl, hz]⟩
+  exact ⟨functionFieldMap h z, by rw [MMP.Fourfold.TerminalChainComparison.functionFieldMap_comp_apply g h rfl, hz]⟩
 
 /-- Two morphisms to a separated scheme agreeing after a dominant morphism of reduced schemes
 agree. -/
@@ -4746,7 +4746,7 @@ private theorem solution :
   obtain ⟨hmodel, hklt, -⟩ := (P (f j)).valid β hβ hβF
   exact ⟨j, hmodel, hklt⟩
 
-end Proof_thm_fourfold_birational_fourfold_geography
+end BirationalBaseFiniteGeography
 
 end
 
@@ -4785,7 +4785,7 @@ public theorem exists_finite_isRealLogMinimalModel_of_mem_convexHull
         IsRealLogMinimalModel sX (sY j) sZ π (πY j) KX B (KY j)
           (MMP.Mori.RationalMap.transformDivisor (φ j) B) (φ j) ∧
         IsRealKltPair (sY j) (MMP.Mori.RationalMap.transformDivisor (φ j) B) :=
-          by revert X Z sX sZ π KX V hX hZ hZn hπ hπp hπb hdim hXq hKX hV hVklt; first | exact Proof_thm_fourfold_birational_fourfold_geography.solution | exact Proof_thm_fourfold_birational_fourfold_geography.solution _ | exact Proof_thm_fourfold_birational_fourfold_geography.solution _ _ | exact Proof_thm_fourfold_birational_fourfold_geography.solution _ _ _ | exact Proof_thm_fourfold_birational_fourfold_geography.solution _ _ _ _
+          by revert X Z sX sZ π KX V hX hZ hZn hπ hπp hπb hdim hXq hKX hV hVklt; first | exact BirationalBaseFiniteGeography.solution | exact BirationalBaseFiniteGeography.solution _ | exact BirationalBaseFiniteGeography.solution _ _ | exact BirationalBaseFiniteGeography.solution _ _ _ | exact BirationalBaseFiniteGeography.solution _ _ _ _
 
 end MMP.Fourfold
 

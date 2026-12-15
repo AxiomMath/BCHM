@@ -59,7 +59,7 @@ through an inverse `ψ` of `p`. A common projective model of `Z₁` and `Z₂` o
 variety with projective birational morphisms `p_i : W ⟶ Z_i` and a rational map `h : Y ⤏ W` with
 `p_i ∘ h = φ_i`. The canonical divisor of `Z_i` is `φ_{i*} K_Y`, so the two adjoints are cut out
 by one rational top form. The auxiliary lemmas of the proofs live in the namespaces
-`Proof_lem_fa2_common_model_exists` and `Proof_lem_fourfold_two_weak_models_crepant`.
+`SmoothCommonModel` and `NefWeakModelsCrepant`.
 
 ## References
 
@@ -73,7 +73,7 @@ open CategoryTheory AlgebraicGeometry
 
 universe u
 
-namespace Proof_lem_fa2_common_model_exists
+namespace SmoothCommonModel
 
 open CategoryTheory.Limits
 
@@ -188,11 +188,11 @@ private theorem exists_isOpenImmersion_lift {W Γ O : Scheme.{u}} [Nonempty W]
 
 end
 
-end Proof_lem_fa2_common_model_exists
+end SmoothCommonModel
 
 namespace MMP.Flips
 
-open CategoryTheory.Limits Proof_lem_fa2_common_model_exists
+open CategoryTheory.Limits SmoothCommonModel
 
 /-- **Smooth common model of a modification over a base.** Let `X`, `Y` be normal varieties
 and `Z` a variety over a field `k` of characteristic zero, `f : X ⟶ Z` and `g : Y ⟶ Z` proper
@@ -262,7 +262,7 @@ public theorem IsModificationOf.exists_smooth_common_model {k : Type u} [Field k
 
 end MMP.Flips
 
-namespace Proof_lem_fourfold_two_weak_models_crepant
+namespace NefWeakModelsCrepant
 
 open MMP.Mori MMP.Fourfold
 
@@ -1777,11 +1777,11 @@ private theorem isNefModelEquivalent_of_isNefWeakModel [CharZero k] [IsSeparated
 
 end Comparison
 
-end Proof_lem_fourfold_two_weak_models_crepant
+end NefWeakModelsCrepant
 
 namespace MMP.Fourfold
 
-open MMP.Mori Proof_lem_fourfold_two_weak_models_crepant
+open MMP.Mori NefWeakModelsCrepant
 
 /-- **Two nef weak models are crepant.** Let `φ₁ : Y ⤏ Z₁` and `φ₂ : Y ⤏ Z₂` be nef weak models
 over a separated base `S` of the same pair `(Y, C)` with canonical divisor `K_Y`. Then

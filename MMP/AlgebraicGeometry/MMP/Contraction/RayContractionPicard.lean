@@ -38,7 +38,7 @@ injective with image the hyperplane `[C]^⊥`.
 * [J. Kollár, S. Mori, *Birational geometry of algebraic varieties*][KollarMori], Corollary 3.17
 -/
 
-namespace MMP.FourfoldProofs.Km3cRayContractionPicardOverKProof
+namespace MMP.FourfoldProofs.RayContractionPicard
 
 open CategoryTheory AlgebraicGeometry MMP.Mori TopologicalSpace
 
@@ -337,7 +337,7 @@ private lemma ker_pushforward_le_span [IsIntegral X] [IsSeparated sZ] [LocallyOf
 
 end Kernel
 
-end MMP.FourfoldProofs.Km3cRayContractionPicardOverKProof
+end MMP.FourfoldProofs.RayContractionPicard
 
 end
 
@@ -384,7 +384,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.Km3cRayContractionPicardOverKProof in
+open MMP.FourfoldProofs.RayContractionPicard in
 /-- **Contractions of extremal rays with the pullback property** (Kollár–Mori 3.17). Let `X` be
 a normal projective variety over an algebraically closed field `k` of characteristic zero, `R` an
 extremal ray of `NE̅(X)`, and `g : X ⟶ Z` a contraction of `R` such that every invertible sheaf

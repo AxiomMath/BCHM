@@ -44,7 +44,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.IndexdJunctionStrictDrop
+namespace MMP.JunctionDifficultyStrictDrop
 
 open MMP.Fourfold MMP.Fourfold.StabilizedTail MMP.Fourfold.StabilizedTail.PreparedChain
 
@@ -609,13 +609,13 @@ private theorem bridge_le {T : StabilizedTail} (Q : PreparedChain T) {i : ℕ} (
     (flip_step Q hi ⟨k, hk'⟩ (isFalse hnot) hwk hEk (u' := uY') hrel hwY'
       (hi.trans i.le_succ) hD')
 
-end MMP.IndexdJunctionStrictDrop
+end MMP.JunctionDifficultyStrictDrop
 
 namespace MMP.Fourfold.StabilizedTail.PreparedChain
 
 variable {T : StabilizedTail}
 
-open MMP.IndexdJunctionStrictDrop MMP.Fourfold MMP.Fourfold.StabilizedTail IsLocalRing in
+open MMP.JunctionDifficultyStrictDrop MMP.Fourfold MMP.Fourfold.StabilizedTail IsLocalRing in
 /-- **Strict drop at a positive-side bad curve.** On a prepared chain starting at `Y_{i₀}`, let
 `i ≥ i₀` and let `V ⊆ X_{i+1}` be an irreducible curve contained in the positive-side bad locus
 `W_i⁺` such that `X_{i+1}` is smooth at `η_V` and `mld_{η_V}(X_{i+1}, B_{i+1}) > 1`. Then the

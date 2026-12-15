@@ -742,7 +742,7 @@ private theorem card_support_eq_two {Y : Scheme.{u}} {f : Y ⟶ X} [QuasiCompact
   rcases hcase with ⟨-, -, m, hm, hsum, -⟩ | ⟨hn', pt, Γe, e, hext, he, -, -, h0, h1⟩
   · -- the `n = 0` branch: `∑ mult_P C = 2` over the components `C` of `B`
     have hm1 : ∀ C ∈ B.support, 1 ≤ m C := fun C hC => by
-      have := MMP.Resolution.Kr1c.one_le_multAt_of_mem_support (hB.2.1 C hC)
+      have := MMP.Resolution.PointBlowupCharts.one_le_multAt_of_mem_support (hB.2.1 C hC)
       rw [hm C hC] at this
       exact_mod_cast this
     have hsumN : ∑ C ∈ B.support, m C = 2 := by

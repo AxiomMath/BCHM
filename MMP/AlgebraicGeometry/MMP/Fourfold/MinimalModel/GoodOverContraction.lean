@@ -45,7 +45,7 @@ section
 
 open CategoryTheory AlgebraicGeometry
 
-namespace Proof_lem_oai4_c3_good_minimal_model_exists
+namespace GoodMinimalModelOverContraction
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -149,7 +149,7 @@ private theorem solution :
     hM.isGoodLogMinimalModel_of_add_qLinearlyEquivalent_pullback hX hdim hZ hZn hdimZ
       hf.comp_eq hf.isProjectiveMorphism hfb hK4 (fun P => hB.2.1 P) hA0 hAq hlc hHq hfH hlin hMp⟩
 
-end Proof_lem_oai4_c3_good_minimal_model_exists
+end GoodMinimalModelOverContraction
 
 end
 
@@ -181,7 +181,7 @@ public theorem IsLogCanonicalPair.exists_isGoodLogMinimalModel_of_isContraction
       (_ : IsNormal M) (sM : M ⟶ Spec (.of ℂ)) (_ : LocallyOfFiniteType sM)
       (_ : QuasiCompact sM) (πM : M ⟶ Z) (KM : Divisor M) (BM : QDivisor M)
       (φ : X.RationalMap M), IsGoodLogMinimalModel sX sZ sM f πM B KM BM φ :=
-        by revert X Z sX sZ hX hdim B hB K hK hZ f hf hfb hamp; first | exact Proof_lem_oai4_c3_good_minimal_model_exists.solution | exact Proof_lem_oai4_c3_good_minimal_model_exists.solution _ | exact Proof_lem_oai4_c3_good_minimal_model_exists.solution _ _ | exact Proof_lem_oai4_c3_good_minimal_model_exists.solution _ _ _ | exact Proof_lem_oai4_c3_good_minimal_model_exists.solution _ _ _ _
+        by revert X Z sX sZ hX hdim B hB K hK hZ f hf hfb hamp; first | exact GoodMinimalModelOverContraction.solution | exact GoodMinimalModelOverContraction.solution _ | exact GoodMinimalModelOverContraction.solution _ _ | exact GoodMinimalModelOverContraction.solution _ _ _ | exact GoodMinimalModelOverContraction.solution _ _ _ _
 
 end MMP.Fourfold
 

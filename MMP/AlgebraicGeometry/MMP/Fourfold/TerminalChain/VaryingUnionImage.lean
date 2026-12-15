@@ -48,7 +48,7 @@ private theorem corresponds_unique
   | j + 1, _, _, ⟨ζ₁, h₁, t₁⟩, ⟨ζ₂, h₂, t₂⟩ => by
     obtain rfl := corresponds_unique h₁ h₂
     have hb := (T.isFourfoldStepDiagram j).isSmallMorphism_plus.isBirationalMorphism
-    exact MMP.Fourfold.Oai4C1.valuation_eq_of_comap_eq hb.functionFieldMap_bijective.2
+    exact MMP.Fourfold.TerminalChainComparison.valuation_eq_of_comap_eq hb.functionFieldMap_bijective.2
       (t₁.trans t₂.symm)
 
 /-- In `WithBot ℕ∞`, `a + 3 ≤ 4` forces `a ≤ 1`. -/

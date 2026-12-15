@@ -37,7 +37,7 @@ open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.IndexdJunctionNonincreasing
+namespace MMP.JunctionDifficultyNonincreasing
 
 /-- On a threefold, an irreducible closed subset of dimension at most one has codimension at
 least two. -/
@@ -151,11 +151,11 @@ private theorem le_of_isDifficulty_bridge {T : StabilizedTail} (Q : PreparedChai
       (le_of_isDifficulty_flip Q hi _
         (Q.chain.flipTarget_of_lt (k := ⟨k, by omega⟩) hlt).symm hE hF)
 
-end MMP.IndexdJunctionNonincreasing
+end MMP.JunctionDifficultyNonincreasing
 
 namespace MMP.Fourfold.StabilizedTail.PreparedChain
 
-open MMP.IndexdJunctionNonincreasing
+open MMP.JunctionDifficultyNonincreasing
 
 variable {T : StabilizedTail}
 

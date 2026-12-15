@@ -34,7 +34,7 @@ section
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Fourfold
   MMP.Fourfold.StabilizedSmallKltTail
 
-namespace Proof_lem_oai4_c3_junction_nonincreasing
+namespace JunctionDifficultyAntitone
 
 variable {T : StabilizedSmallKltTail}
 
@@ -151,7 +151,7 @@ private theorem difficulty_bridge_le (Q : PreparedChain T) {i : ℕ} (hi : Q.sta
       (y := ⟨⟨i, some ⟨k + 1, hk⟩⟩, hi⟩) ?_ hE' hE
     simp only [TerminalChain.next, hk, ↓reduceDIte]
 
-end Proof_lem_oai4_c3_junction_nonincreasing
+end JunctionDifficultyAntitone
 
 end
 
@@ -161,7 +161,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 
 variable {T : StabilizedSmallKltTail} (Q : PreparedChain T)
 
-open Proof_lem_oai4_c3_junction_nonincreasing in
+open JunctionDifficultyAntitone in
 /-- On a prepared chain, the difficulty of consecutive junctions does not increase:
 for `i ≥ i₀`, if `D = 𝒟(Y_i, Θ_i)` and `D' = 𝒟(Y_{i+1}, Θ_{i+1})` then `D' ≤ D`. -/
 @[mmp "lem_oai4_c3_junction_nonincreasing"]

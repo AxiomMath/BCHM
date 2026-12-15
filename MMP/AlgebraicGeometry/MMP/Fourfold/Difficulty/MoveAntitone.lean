@@ -46,7 +46,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_prop_oai4_difficulty_ii
+namespace MoveDifficultyAntitone
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -454,7 +454,7 @@ private theorem difficulty_le_of_flipMove (μ : Q.FlipMove) {D D' : ℤ}
     exact sub_nonneg.2 (by exact_mod_cast this)
   linarith
 
-end Proof_prop_oai4_difficulty_ii
+end MoveDifficultyAntitone
 
 end
 
@@ -464,7 +464,7 @@ namespace MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 
 variable {T : StabilizedSmallKltTail} (Q : PreparedChain T)
 
-open MMP.Mori Proof_prop_oai4_difficulty_ii in
+open MMP.Mori MoveDifficultyAntitone in
 /-- On a prepared chain, the difficulty does not increase along a move of a bridge: if `y` is
 the model following the model `x` (`MMP.Fourfold.StabilizedSmallKltTail.TerminalChain.next`),
 so that `x ⤏ y` is a coefficient decrease or a small terminal flip, and `D = 𝒟(x)`,

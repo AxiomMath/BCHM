@@ -35,7 +35,7 @@ to `U₀ ⟶ U` for any open neighbourhood `U₀ ⊆ j⁻¹(U)` of `y`.
 
 * `MMP.Flips.exists_surfaceModel_of_codimension_two`
 * `isLogResolution_of_isPullback_of_flat`, in the namespace
-  `Proof_lem_mmp_normal_boundary_codimension_two_surface_model`: a log resolution base changes
+  `NormalBoundaryCodimTwoSurfaceModel`: a log resolution base changes
   along a flat, formally unramified morphism, through any cartesian square with integral corner,
   to a log resolution of the flat pull-back.
 
@@ -59,7 +59,7 @@ universe u v
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry IsLocalRing
 
-namespace Proof_lem_mmp_normal_boundary_codimension_two_surface_model
+namespace NormalBoundaryCodimTwoSurfaceModel
 
 open MMP MMP.Flips
 open MMP.Mori hiding IsLogResolution
@@ -4883,13 +4883,13 @@ private theorem isLogTerminal_pullback_of_flat {k κ : Type v} [Field k] [CharZe
 
 end LogTerminalTransport
 
-end Proof_lem_mmp_normal_boundary_codimension_two_surface_model
+end NormalBoundaryCodimTwoSurfaceModel
 
 namespace MMP.Flips
 
 open MMP.Mori
 
-open Proof_lem_mmp_normal_boundary_codimension_two_surface_model in
+open NormalBoundaryCodimTwoSurfaceModel in
 /-- Let `X` be a normal variety over an algebraically closed field `k` of characteristic zero,
 `S` a prime divisor of `X` which is normal, and `P` a point of `S` with `dim 𝒪_{S,P} = 1`. Let
 `H` be a strict henselization of `A = 𝒪_{X,P}` with residue field `κsep` and `R = Ĥ`. Then there

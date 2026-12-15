@@ -45,7 +45,7 @@ it is nonnegative on nef divisors and vanishes on principal divisors.
 
 @[expose] public section
 
-namespace MMP.FourfoldProofs.Km3aNonvanishingTestDivisorAmpleProof
+namespace MMP.FourfoldProofs.NonvanishingTestDivisorAmple
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
@@ -292,9 +292,9 @@ private theorem numericallyEquivalent_testDivisor {k : Type} [Field k] [IsAlgClo
   simp only [map_add, map_sub, map_neg, map_smul, smul_eq_mul] at eB eW ⊢
   linear_combination (a + c * q - c * a) * eD - c * eR - c * eM - (1 - c) * eB - eW + eKY
 
-end MMP.FourfoldProofs.Km3aNonvanishingTestDivisorAmpleProof
+end MMP.FourfoldProofs.NonvanishingTestDivisorAmple
 
-open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.Km3aNonvanishingTestDivisorAmpleProof
+open CategoryTheory AlgebraicGeometry MMP.FourfoldProofs.NonvanishingTestDivisorAmple
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 

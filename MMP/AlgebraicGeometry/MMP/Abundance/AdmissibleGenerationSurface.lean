@@ -47,7 +47,7 @@ section
 open CategoryTheory AlgebraicGeometry MMP MMP.Fourfold
 open MMP.Mori
 
-namespace Proof_thm_fourfold_semiample_surface_admissible_systems_generate
+namespace SemiampleSurfaceAdmissibleGeneration
 
 private theorem solution
     {I : Type*} [Finite I] {S : I → Scheme.{0}} [∀ i, IsIntegral (S i)]
@@ -81,7 +81,7 @@ private theorem solution
   obtain ⟨c, rfl⟩ : ∃ c, m = c * (N * M) := ⟨m / (N * M), (Nat.div_mul_cancel hm).symm⟩
   exact hadm c (Nat.pos_of_mul_pos_right R.setting.pos) R i x
 
-end Proof_thm_fourfold_semiample_surface_admissible_systems_generate
+end SemiampleSurfaceAdmissibleGeneration
 
 end
 
@@ -114,7 +114,7 @@ public theorem exists_generatesOn_of_mem_admissibleSections
           GeneratesOn (B i) m V
             ((s i : logPluricanonicalSections (sS i) 2 m (B i)) :
               RationalPluriForms (sS i) 2 m) :=
-                by revert I S sS hS hdim hQ B hB hdlt K hK hsemi; first | exact Proof_thm_fourfold_semiample_surface_admissible_systems_generate.solution | exact Proof_thm_fourfold_semiample_surface_admissible_systems_generate.solution _ | exact Proof_thm_fourfold_semiample_surface_admissible_systems_generate.solution _ _ | exact Proof_thm_fourfold_semiample_surface_admissible_systems_generate.solution _ _ _ | exact Proof_thm_fourfold_semiample_surface_admissible_systems_generate.solution _ _ _ _
+                by revert I S sS hS hdim hQ B hB hdlt K hK hsemi; first | exact SemiampleSurfaceAdmissibleGeneration.solution | exact SemiampleSurfaceAdmissibleGeneration.solution _ | exact SemiampleSurfaceAdmissibleGeneration.solution _ _ | exact SemiampleSurfaceAdmissibleGeneration.solution _ _ _ | exact SemiampleSurfaceAdmissibleGeneration.solution _ _ _ _
 
 end MMP.Fourfold
 

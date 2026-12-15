@@ -94,7 +94,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Fourfold MMP.Mori MMP.Flips
 
-namespace Proof_lem_fourfold_real_terminal_program_over_birational_base
+namespace TerminalProgramOverBirationalBase
 
 section
 
@@ -1179,7 +1179,7 @@ private theorem residueFieldDegree_pos_ph {V T : Scheme.{0}} {sV : V ⟶ Spec (.
     {sT : T ⟶ Spec (.of ℂ)} [IsSeparated sT] [LocallyOfFiniteType sT] (u : V ⟶ T)
     (hu : u ≫ sT = sV) (Γ : ProperCurve sV) (h : ¬ Γ.IsContractedBy u) :
     0 < residueFieldDegree u Γ.point := by
-  have hnc := Oai4C1.not_exists_range_eq_singleton u Γ h
+  have hnc := TerminalChainComparison.not_exists_range_eq_singleton u Γ h
   set φ := Γ.ι ≫ u with hφdef
   have hφ : φ ≫ sT = Γ.ι ≫ sV := by rw [hφdef, Category.assoc, hu]
   have : IsProper (φ ≫ sT) := hφ ▸ inferInstance
@@ -1241,24 +1241,24 @@ private theorem isContractedBy_of_numericalClass_eq {X S : Scheme.{0}} {sX : X �
   by_contra hnc
   obtain ⟨H, hH⟩ := MMP.Mori.IsProjectiveVariety.exists_isAmple_cartierDivisorSheaf (sX := sS)
   have hpos := MMP.Threefold.Mori.degreeOn_cartierSheaf_pos_of_isAmple hS.toIsVariety H hH
-    ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+    ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
   have heq := (OneCycle.numericalClass_eq_iff.mp hCZ)
     ((Scheme.Modules.pullback π).obj (MMP.CartierDivisor.sheaf H))
   rw [← OneCycle.degree_pushforward π hπ, ← OneCycle.degree_pushforward π hπ,
     pushforward_eq_zero_of_mem_relativeOneCycles π hπ hZ, map_zero, OneCycle.pushforward_cycle,
-    cyclePushforwardOfPoint, dif_pos (Oai4C1.isProperCurve_map π hπ C hnc)] at heq
+    cyclePushforwardOfPoint, dif_pos (TerminalChainComparison.isProperCurve_map π hπ C hnc)] at heq
   have hd := residueFieldDegree_pos_ph π hπ C hnc
   have : OneCycle.degree ℝ sS (MMP.CartierDivisor.sheaf H)
-      (Finsupp.single ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩
+      (Finsupp.single ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩
         (residueFieldDegree π C.point : ℝ)) =
       (residueFieldDegree π C.point : ℝ) *
-        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+        (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
           (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) := by
     rw [OneCycle.degree, Finsupp.linearCombination_single, smul_eq_mul]
     rfl
   rw [this] at heq
   have : (0 : ℝ) < (residueFieldDegree π C.point : ℝ) *
-      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, Oai4C1.isProperCurve_map π hπ C hnc⟩)
+      (degreeOn ℂ sS (ProperCurve.ι ⟨π C.point, TerminalChainComparison.isProperCurve_map π hπ C hnc⟩)
         (ProperCurve.dim_le _) (MMP.CartierDivisor.sheaf H) : ℝ) :=
     mul_pos (by exact_mod_cast hd) (by exact_mod_cast hpos)
   linarith
@@ -1842,7 +1842,7 @@ private theorem solution
 
 end
 
-end Proof_lem_fourfold_real_terminal_program_over_birational_base
+end TerminalProgramOverBirationalBase
 
 end
 
@@ -1931,7 +1931,7 @@ public theorem IsRealTerminalPair.terminates_of_isBirationalMorphism
               (divisorSeq C CY i) (KY i) (CY i) (f i) (fp i))) ∧
       IsRelativelyNef ℂ (modelStr sY sYi n) (modelMap h πY n)
         (logCanonicalDivisor (divisorSeq K KY n) (divisorSeq C CY n)) :=
-  Proof_lem_fourfold_real_terminal_program_over_birational_base.solution hY hX hh hhp hhb hYQ
+  TerminalProgramOverBirationalBase.solution hY hX hh hhp hhb hYQ
     hdim hdimX hK hC hCX
 
 end MMP.Fourfold

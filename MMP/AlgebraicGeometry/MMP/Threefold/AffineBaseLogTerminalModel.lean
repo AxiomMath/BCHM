@@ -116,7 +116,7 @@ section
 
 open CategoryTheory AlgebraicGeometry Opposite MMP.Fourfold MMP.Mori
 
-namespace Proof_thm_fourfold_birational_affine_threefold_f3
+namespace ThreefoldAffineBaseLogTerminalModel
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -4690,7 +4690,7 @@ private theorem solution
     exists_fixedParts hSQ hdim hT hTa hf hfp hfb hΘ hklt hK,
     finiteGeneration hSQ hdim hT hTa hf hfp hfb hΘ hklt hK⟩
 
-end Proof_thm_fourfold_birational_affine_threefold_f3
+end ThreefoldAffineBaseLogTerminalModel
 
 end
 
@@ -4759,6 +4759,6 @@ public theorem IsRealKltPair.exists_logTerminalModel_of_isBirationalMorphism_of_
       ∃ G : Finset (Polynomial ((rationalFunctionsPresheaf S).obj (op ⊤))),
         (K.canonicalRing sS hK Θq : Set (Polynomial ((rationalFunctionsPresheaf S).obj (op ⊤)))) =
           Subring.closure (Set.range (relativeConstantsMap f) ∪ ↑G)) :=
-            by revert S T sS sT f hSQ hdim hT hTa hf hfp hfb Θ hΘ hklt K hK; first | exact Proof_thm_fourfold_birational_affine_threefold_f3.solution | exact Proof_thm_fourfold_birational_affine_threefold_f3.solution _ | exact Proof_thm_fourfold_birational_affine_threefold_f3.solution _ _ | exact Proof_thm_fourfold_birational_affine_threefold_f3.solution _ _ _ | exact Proof_thm_fourfold_birational_affine_threefold_f3.solution _ _ _ _
+            by revert S T sS sT f hSQ hdim hT hTa hf hfp hfb Θ hΘ hklt K hK; first | exact ThreefoldAffineBaseLogTerminalModel.solution | exact ThreefoldAffineBaseLogTerminalModel.solution _ | exact ThreefoldAffineBaseLogTerminalModel.solution _ _ | exact ThreefoldAffineBaseLogTerminalModel.solution _ _ _ | exact ThreefoldAffineBaseLogTerminalModel.solution _ _ _ _
 
 end MMP.Fourfold

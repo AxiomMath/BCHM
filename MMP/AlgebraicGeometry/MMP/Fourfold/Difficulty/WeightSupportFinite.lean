@@ -277,7 +277,7 @@ private theorem coeff_inverseTransformDivisor_iso {V W : Scheme.{0}} (e : V ≅ 
     (inverseTransformDivisor e.hom D).coeff P = D.coeff (primeDivisorEquivOfIso e P) := by
   have htop : biregularLocus e.hom = ⊤ :=
     top_le_iff.mp (le_biregularLocus ((isBiregular_top_iff e.hom).mpr inferInstance))
-  exact MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint
+  exact MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint
     (OpenWeilRestriction.genericPoint_primeDivisorMap e.hom P).symm (by rw [htop]; trivial) D
 
 /-! ### Label centres on the decreased pair -/
@@ -339,7 +339,7 @@ private theorem eq_of_isLabelCentre_some_zero {S : C.Label} {i : ℕ} (hm : 0 < 
   obtain ⟨w', hw', _, hP'⟩ := h'
   obtain rfl := isTransportedValuationFrom_unique hw hw'
   have hb : IsBirationalMorphism ((C.junction i).p ≫ T.f i) :=
-    MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
+    MMP.Fourfold.TerminalChainComparison.CommonModel.isBirationalMorphism_comp (C.junction i).isBirationalMorphism
       (T.isThreefoldStepDiagram i).isBirationalMorphism_minus
   exact eq_of_valuationOver_eq hX ((C.junction i).p ≫ T.f i) hb.functionFieldMap_bijective.2
     (hP.trans hP'.symm)
@@ -387,7 +387,7 @@ end LabelCentre
 
 section IsoTransport
 
-open MMP.Fourfold.Oai4C1.CommonModel
+open MMP.Fourfold.TerminalChainComparison.CommonModel
 
 /-- **Pull-back of rational forms along a composite**: `g^*(f^*τ) = (f ∘ g)^*τ`, for
 morphisms inducing isomorphisms of function fields. -/
@@ -510,13 +510,13 @@ private theorem eq_of_isLogDiscrepancy_of_iso [CompactSpace V] (φ : V ≅ W)
   have h1 : MMP.Intersection.IsLogDiscrepancy sW n (QDivisor.toRDivisor B') Dφ
       (1 + (Dφ.ordPullback ω : ℝ) - ∑ i, r i * (M i).coeff Dφ.E) :=
     ⟨hW, hpφ, ω, hω, ⟨K', hK', hK'c⟩, m, r, C, M, hCc, hdec, fun i => ⟨_,
-      MMP.Fourfold.Oai4C1.TwoEnds.divisor_isPullback_comp (hL i) (hM i) (fun Z =>
+      MMP.Fourfold.TerminalChainComparison.TwoEnds.divisor_isPullback_comp (hL i) (hM i) (fun Z =>
       MMP.Threefold.Bridges.map_componentGenericPoint_notMem_supp (D.f ≫ φ.hom) (C i) Z)⟩, rfl⟩
   have e1 := MMP.Threefold.Bridges.IsLogDiscrepancy.eq_of_valuation_eq ha' h1
     (hv.trans (valuation_compOpen φ.hom rfl D).symm)
   -- the same data, pulled back to `V`
   have hne : pullbackRationalPluriForms sW φ.hom ω ≠ 0 :=
-    MMP.Fourfold.Oai4C1.Main.pullbackRationalPluriForms_ne_zero φ.hom hbij hd hω
+    MMP.Fourfold.TerminalChainComparison.Main.pullbackRationalPluriForms_ne_zero φ.hom hbij hd hω
   have hcan : (divisorOfForm (pullbackRationalPluriForms sW φ.hom ω)).IsCanonicalDivisor
       (φ.hom ≫ sW) n := by
     have := MMP.Positivity.linearlyEquivalent_divisorOfForm_zsmul hV hK₀ hne

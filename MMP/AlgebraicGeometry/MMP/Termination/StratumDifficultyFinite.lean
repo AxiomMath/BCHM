@@ -27,7 +27,7 @@ finitely many valuations of negative discrepancy lie off `⌊B_S⌋`.
 
 open CategoryTheory AlgebraicGeometry
 
-namespace MMP.Fold06.LemMmpStratumDifficultyFinite
+namespace MMP.StratumDifficultyFinite
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -414,7 +414,7 @@ private theorem adjunctionPairDifficulty_ne_top (h : MMP.Intersection.IsDltPair 
 
 end Klt
 
-end MMP.Fold06.LemMmpStratumDifficultyFinite
+end MMP.StratumDifficultyFinite
 
 open CategoryTheory AlgebraicGeometry
 
@@ -438,12 +438,12 @@ public theorem difficulty_ne_top {k : Type} [Field k] [IsAlgClosed k] [CharZero 
     (hcoeff : ∀ P, B.coeff P ≠ 0 → B.coeff P ∈ I)
     {S : Scheme.{0}} {ι : S ⟶ X} {BS : QDivisor S} (F : StratumAdjunctionData sX B ι BS) :
     F.difficulty I ≠ ⊤ := by
-  have hS := MMP.Fold06.LemMmpStratumDifficultyFinite.isDltPair_of_stratumAdjunctionData hB F
+  have hS := MMP.StratumDifficultyFinite.isDltPair_of_stratumAdjunctionData hB F
   haveI : IsIntegral S := F.isNormalVariety.1.toIsIntegral
   haveI : IsNormal S := F.isNormalVariety.2
-  haveI := MMP.Fold06.LemMmpStratumDifficultyFinite.isLocallyNoetherian_of_isNormalVariety
+  haveI := MMP.StratumDifficultyFinite.isLocallyNoetherian_of_isNormalVariety
     F.isNormalVariety
-  exact MMP.Fold06.LemMmpStratumDifficultyFinite.adjunctionPairDifficulty_ne_top hS
+  exact MMP.StratumDifficultyFinite.adjunctionPairDifficulty_ne_top hS
     fun b hb => (hI b hb).1
 
 end MMP.Fourfold.StratumAdjunctionData

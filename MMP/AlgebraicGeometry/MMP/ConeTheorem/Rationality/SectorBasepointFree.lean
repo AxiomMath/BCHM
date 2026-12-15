@@ -44,7 +44,7 @@ out is `∑ (b_i + m_i) g_i` with `m_i ≥ 0`.
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3bSectorBasepointFreeProof
+namespace MMP.FourfoldProofs.SectorBasepointFree
 
 /-- The lattice points of the cone spanned by `(a, δ)` and `(a, ρ)` are those with
 `δx ≤ ay ≤ ρx`. -/
@@ -232,9 +232,9 @@ private theorem exists_isBasepointFree_nsmul_stripDivisor [IsAlgClosed k] [CharZ
 
 end Geometry
 
-end MMP.FourfoldProofs.Km3bSectorBasepointFreeProof
+end MMP.FourfoldProofs.SectorBasepointFree
 
-open MMP.FourfoldProofs.Km3bSectorBasepointFreeProof
+open MMP.FourfoldProofs.SectorBasepointFree
 
 namespace MMP.Mori
 

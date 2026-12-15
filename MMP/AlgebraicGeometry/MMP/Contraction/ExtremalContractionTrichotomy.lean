@@ -51,7 +51,7 @@ at least two, or it contains a prime divisor, which is all of `Ex(f)` by `ℚ`-f
 
 The relative Picard number is `MMP.Flips.relativePicardNumber`; FA 6.5 is stated over any field
 rather than `ℂ`. "Exactly one of three" is the disjunction of the three cases together with the
-three pairwise exclusions. Each result's auxiliary lemmas live in a namespace `Proof_<tag>`,
+three pairwise exclusions. Each result's auxiliary lemmas live in a namespace of its own,
 opened only for that result.
 
 ## References
@@ -68,7 +68,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_fa6_extremal_birational_contraction_divisor
+namespace ExtremalContractionExceptionalDivisor
 
 open MMP.Mori MMP.Flips
 
@@ -380,11 +380,11 @@ private theorem exceptionalSet_subset_of_forall_isContractedBy {k : Type u} [Fie
     (mem_closedPoints_iff.mp hyc) (exceptionalSet_subset f hyEx)
   exact closure_minimal (Set.singleton_subset_iff.mpr (hCZ C hC)) hZ hyC
 
-end Proof_lem_fa6_extremal_birational_contraction_divisor
+end ExtremalContractionExceptionalDivisor
 
 namespace MMP.Flips
 
-open Proof_lem_fa6_extremal_birational_contraction_divisor
+open ExtremalContractionExceptionalDivisor
 
 /-- **The exceptional locus of a divisorial extremal contraction** (FA 6.5). Let `V` be a
 `ℚ`-factorial variety over `k` and `φ : V ⟶ W` a projective birational contraction onto a normal
@@ -418,7 +418,7 @@ public theorem exists_primeDivisor_exceptionalSet_eq_support_of_not_isSmall
 
 end MMP.Flips
 
-namespace Proof_prop_km2a_extremal_contraction_trichotomy
+namespace ExtremalRayContractionTrichotomy
 
 open MMP.Mori TopologicalSpace
 
@@ -559,11 +559,11 @@ private theorem exists_primeDivisor_support_subset {X : Scheme.{u}} [Irreducible
     AlgebraicGeometry.PrimeDivisor.genericPoint_ofCoheightOne]
   exact Z.isClosed.closure_subset_iff.mpr (Set.singleton_subset_iff.mpr hzZ)
 
-end Proof_prop_km2a_extremal_contraction_trichotomy
+end ExtremalRayContractionTrichotomy
 
 namespace MMP.Mori
 
-open Proof_prop_km2a_extremal_contraction_trichotomy
+open ExtremalRayContractionTrichotomy
 
 /-- **Trichotomy of extremal contractions.** Let `X` be a normal projective `ℚ`-factorial variety
 over `k` and `f : X ⟶ Y` a contraction of an extremal ray `R ⊆ NE̅(X)`. Then exactly one of the

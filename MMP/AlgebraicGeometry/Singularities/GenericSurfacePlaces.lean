@@ -240,7 +240,7 @@ at `V`, preserving log discrepancies.
 
 universe u
 
-namespace Proof_lem_mmp_fourfold_generic_surface_preserves_places
+namespace GenericSurfacePreservesPlaces
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 open MMP.Mori (QDivisor DivisorOver IsNormalVariety)
@@ -4606,7 +4606,7 @@ private theorem genericFibre_places
       exact (isLogDiscrepancy_genSurface_iff sX hB hx hU hxU t htt hBS D hDp hDc DU hDUp hDUv
         hDUx hdimX hvar hdimS a).2 h1
 
-end Proof_lem_mmp_fourfold_generic_surface_preserves_places
+end GenericSurfacePreservesPlaces
 
 end
 
@@ -4667,6 +4667,6 @@ public theorem exists_genericFibre_bijOn_valuation_center
             D.valuation = ξ ∧ (D.center : Set S) = {x}}, ∀ a : ℝ,
           IsValuationLogDiscrepancy sS BS ξ a ↔
             IsValuationLogDiscrepancy sX B (ξ.comap (functionFieldMap (ι ≫ U.ι))) a :=
-  Proof_lem_mmp_fourfold_generic_surface_preserves_places.genericFibre_places sX hB hX V hV
+  GenericSurfacePreservesPlaces.genericFibre_places sX hB hX V hV
 
 end MMP.Fourfold

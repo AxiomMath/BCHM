@@ -1287,7 +1287,7 @@ private theorem fmr_kodaira {W : Scheme.{0}} {sW : W ⟶ Spec (.of ℂ)} [IsInte
         Module.rank ℂ (((i * c) • P).roundDown.divisorialSubmodule ⊤)) :
     ∃ m : ℕ, 0 < m ∧ ∃ D A E : Divisor W, Divisor.toQDivisor D = (m : ℚ) • P ∧
       ∃ hA : A.IsCartier, A.IsAmple hA ∧ 0 ≤ A ∧ 0 ≤ E ∧ D.LinearlyEquivalent (A + E) :=
-  open MMP.FourfoldProofs.Km2cEulerCharacteristicNumericalProof in by
+  open MMP.FourfoldProofs.EulerCharacteristicNumerical in by
   classical
   haveI : IsNoetherian W := ⟨⟩
   have hPV := (Mori.isProjectiveVariety_iff ℂ sW).1 hW

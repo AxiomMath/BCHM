@@ -329,7 +329,7 @@ private def edgeSubgroup {Z Y : Scheme.{0}} {F : Divisor Z} {I : Type}
 
 section Excision
 
-open MMP.UnderlyingSpace MMP.Proof_lem_mmp_conductor_ordinary_normalization_excision
+open MMP.UnderlyingSpace MMP.NormalizationExcision
 open CategoryTheory.Limits
 
 /-- Push-forward along `f` then `g` is push-forward along `h` when `f ≫ g = h`. -/

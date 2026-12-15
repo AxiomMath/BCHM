@@ -226,10 +226,10 @@ does not lower discrepancies, and that the models of a terminal chain are termin
   transforms and inverse transforms of divisors are computed coefficientwise from this.
 * *Negativity.* If `h : Z ⟶ Y` is a proper birational morphism of normal varieties and `-B` is
   nef over `Y` with `h_* B` effective, then `B` is effective
-  (`MMP.Fourfold.Oai4C1.Negativity.nonneg_of_transformDivisor_nonneg`).
+  (`MMP.Fourfold.TerminalChainComparison.Negativity.nonneg_of_transformDivisor_nonneg`).
 * *Common models.* Finitely many proper birational models of a normal variety over a field of
   characteristic zero are dominated by a common smooth projective model
-  (`MMP.Fourfold.Oai4C1.CommonModel.exists_smooth_projective_model`), on which the strict
+  (`MMP.Fourfold.TerminalChainComparison.CommonModel.exists_smooth_projective_model`), on which the strict
   transforms of prime divisors keep their valuations.
 * *Finite chains of step diagrams.* Along a chain `V_0 → T_0 ← V_1 → ⋯ ← V_m` of fourfold step
   diagrams dominated by a common model `W`, the comparison divisor
@@ -238,28 +238,28 @@ does not lower discrepancies, and that the models of a terminal chain are termin
 
 ## Main definitions
 
-* `MMP.Fourfold.Oai4C1.CommonModel.partialIsoOfIsOpenImmersion`: the partial isomorphism
+* `MMP.Fourfold.TerminalChainComparison.CommonModel.partialIsoOfIsOpenImmersion`: the partial isomorphism
   `U ≅ f(U)` of a dominant morphism which is an open immersion on a dense open `U`.
 
 ## Main results
 
-* `MMP.Fourfold.Oai4C1.intersectionNumber_isPullback_eq_mul`,
-  `MMP.Fourfold.Oai4C1.intersectionNumber_isPullback_eq_zero`: the projection formula for
+* `MMP.Fourfold.TerminalChainComparison.intersectionNumber_isPullback_eq_mul`,
+  `MMP.Fourfold.TerminalChainComparison.intersectionNumber_isPullback_eq_zero`: the projection formula for
   pull-backs of `ℚ`-Cartier `ℚ`-divisors on proper curves.
-* `MMP.Fourfold.Oai4C1.transformDivisor_apply_of_map_genericPoint`,
-  `MMP.Fourfold.Oai4C1.inverseTransformDivisor_apply_of_map_genericPoint`: coefficients of
+* `MMP.Fourfold.TerminalChainComparison.transformDivisor_apply_of_map_genericPoint`,
+  `MMP.Fourfold.TerminalChainComparison.inverseTransformDivisor_apply_of_map_genericPoint`: coefficients of
   transforms along birational morphisms.
-* `MMP.Fourfold.Oai4C1.Negativity.nonneg_of_transformDivisor_nonneg`: the negativity lemma.
-* `MMP.Fourfold.Oai4C1.CommonModel.exists_common_model`,
-  `MMP.Fourfold.Oai4C1.CommonModel.exists_smooth_projective_model`: common normal and smooth
+* `MMP.Fourfold.TerminalChainComparison.Negativity.nonneg_of_transformDivisor_nonneg`: the negativity lemma.
+* `MMP.Fourfold.TerminalChainComparison.CommonModel.exists_common_model`,
+  `MMP.Fourfold.TerminalChainComparison.CommonModel.exists_smooth_projective_model`: common normal and smooth
   projective models.
-* `MMP.Fourfold.Oai4C1.StepChain.transformDivisor_pullback_sub_pullback_eq_zero`: the comparison
+* `MMP.Fourfold.TerminalChainComparison.StepChain.transformDivisor_pullback_sub_pullback_eq_zero`: the comparison
   divisor of a finite chain of step diagrams is exceptional over its end.
-* `MMP.Fourfold.Oai4C1.ProgramComparison.pullback_sub_pullback_succ_nonneg`: the comparison
+* `MMP.Fourfold.TerminalChainComparison.ProgramComparison.pullback_sub_pullback_succ_nonneg`: the comparison
   divisor of one step of a program is effective.
-* `MMP.Fourfold.Oai4C1.BridgeComparison.coeff_isPullback_eq_of_isLogDiscrepancy`: the log
+* `MMP.Fourfold.TerminalChainComparison.BridgeComparison.coeff_isPullback_eq_of_isLogDiscrepancy`: the log
   discrepancy of a divisor over `X` read off a model with compatible canonical divisors.
-* `MMP.Fourfold.Oai4C1.comp_eq_toBase_of_compHom_eq`: a morphism from the end of a finite
+* `MMP.Fourfold.TerminalChainComparison.comp_eq_toBase_of_compHom_eq`: a morphism from the end of a finite
   relative program compatible with its structure as rational maps lies over the base.
 
 ## References
@@ -270,7 +270,7 @@ does not lower discrepancies, and that the models of a terminal chain are termin
 
 @[expose] public section
 
-namespace MMP.Fourfold.Oai4C1
+namespace MMP.Fourfold.TerminalChainComparison
 
 section
 
@@ -2200,4 +2200,4 @@ theorem comp_eq_toBase_of_compHom_eq {V Z X : Scheme.{0}} [IsIntegral V]
 
 end
 
-end MMP.Fourfold.Oai4C1
+end MMP.Fourfold.TerminalChainComparison

@@ -12,7 +12,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori
 
-namespace MMP.FourfoldProofs.Km3aBpfStableBaseLocusEmptyProof
+namespace MMP.FourfoldProofs.BasepointFreeStableBaseLocusEmpty
 
 /-- The coefficient of `F i` in `∑ j, r_j F_j` is `r_i`, for an injective family `F`. -/
 private theorem coeff_sum_single {Y : Scheme.{0}} {s : ℕ} {F : Fin s → MMP.Mori.PrimeDivisor Y}
@@ -45,7 +45,7 @@ private theorem image_subset_baseLocus {k : Type} [Field k] {X : Scheme.{0}} [Is
     ((Divisor.isCartier_principalDivisor _).add (h.isCartier.nsmul m))
     (Divisor.zeroDivisor_nonneg _ σ hσ) hpb] at hyZ
 
-end MMP.FourfoldProofs.Km3aBpfStableBaseLocusEmptyProof
+end MMP.FourfoldProofs.BasepointFreeStableBaseLocusEmpty
 
 end
 
@@ -106,7 +106,7 @@ public theorem IsBasepointFreeDatum.stableBaseLocusOfPowers_eq_bot
   rw [natCast_zsmul]
   change _ ⊆ ((D.baseLocusOfMultiple (s ^ u) : _) : Set X)
   rw [hu₀ u ((le_max_left _ _).trans (le_max_left _ _)), ← hBm]
-  exact MMP.FourfoldProofs.Km3aBpfStableBaseLocusEmptyProof.image_subset_baseLocus ht
+  exact MMP.FourfoldProofs.BasepointFreeStableBaseLocusEmpty.image_subset_baseLocus ht
 
 end MMP.Mori
 

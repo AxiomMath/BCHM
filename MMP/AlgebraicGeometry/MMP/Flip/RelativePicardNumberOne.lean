@@ -44,7 +44,7 @@ model `X₂ ⟶ S` is determined by its composite to `S`.
 
 The uniqueness of rational maps is stated for schemes in `Scheme.{0}`, the universe of the
 comparison of morphisms through a proper birational morphism on which it rests,
-`MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq`.
+`MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq`.
 -/
 
 public section
@@ -258,7 +258,7 @@ theorem IsBirationalMorphism.rationalMap_eq_of_compHom_eq {X₁ X₂ S : Scheme.
   haveI : IsDominant ((X₁.homOfLE hl ≫ g.hom) ≫ π₂) := by
     rw [Category.assoc, e₁]; infer_instance
   have key : X₁.homOfLE hl ≫ g.hom = X₁.homOfLE hr ≫ g'.hom :=
-    MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq hπ₂ (by rw [Category.assoc, Category.assoc, e₁, e₂])
+    MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq hπ₂ (by rw [Category.assoc, Category.assoc, e₁, e₂])
   exact key
 
 end MMP.Mori

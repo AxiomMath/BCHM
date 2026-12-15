@@ -73,12 +73,12 @@ public section
 
 universe u
 
-namespace Proof_lem_bfd_geometric_generic_fibre_log_resolution
+namespace GeometricGenericFibreLogResolution
 
 open MMP MMP.Flips
 open MMP.Mori hiding IsLogResolution
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry IsLocalRing
-open Proof_lem_mmp_normal_boundary_codimension_two_surface_model (coheight_map_eq)
+open NormalBoundaryCodimTwoSurfaceModel (coheight_map_eq)
 
 /-- The square of geometric generic fibres over a birational base change of generic fibres is
 cartesian when the induced map of Stein fields is an isomorphism. -/
@@ -293,11 +293,11 @@ private theorem charZero_residueField_stalk {k : Type u} [Field k] [CharZero k] 
   letI := stalkAlgebra sX x
   exact charZero_of_injective_algebraMap (algebraMap k _).injective
 
-end Proof_lem_bfd_geometric_generic_fibre_log_resolution
+end GeometricGenericFibreLogResolution
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
-open Proof_lem_bfd_geometric_generic_fibre_log_resolution
-open Proof_lem_mmp_normal_boundary_codimension_two_surface_model
+open GeometricGenericFibreLogResolution
+open NormalBoundaryCodimTwoSurfaceModel
   (isLogResolution_of_isPullback_of_flat)
 
 namespace MMP.Flips

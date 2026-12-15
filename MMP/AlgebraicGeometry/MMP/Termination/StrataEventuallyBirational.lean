@@ -73,7 +73,7 @@ open AlgebraicGeometry hiding PrimeDivisor IsProjectiveVariety
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
-namespace MMP.Fold06.LemMmpStrataEventuallyBirational
+namespace MMP.StrataEventuallyBirational
 
 section CrepantStrata
 
@@ -2238,7 +2238,7 @@ private theorem ncard_isDltStratum_flipTransform_le {X X' Z : Scheme.{0}}
 
 end OneFlip
 
-end MMP.Fold06.LemMmpStrataEventuallyBirational
+end MMP.StrataEventuallyBirational
 
 end
 
@@ -2292,10 +2292,10 @@ public theorem exists_forall_ge_not_subset_exceptionalSet_of_isDltStratum {k : T
       intro hi
       have hi' : ((i + 1 : ℕ) : ℕ∞) < L := hi.resolve_left (Nat.succ_ne_zero i)
       rw [hB i hi']
-      exact (MMP.Fold06.LemMmpStrataEventuallyBirational.isDltPair_and_map_mem_biregularLocus
+      exact (MMP.StrataEventuallyBirational.isDltPair_and_map_mem_biregularLocus
         (hK i hi') (hflip i hi') (ih (Or.inr (hle i hi')))).1
   have key := fun i (hi : ((i + 1 : ℕ) : ℕ∞) < L) =>
-    hB i hi ▸ MMP.Fold06.LemMmpStrataEventuallyBirational.ncard_isDltStratum_flipTransform_le
+    hB i hi ▸ MMP.StrataEventuallyBirational.ncard_isDltStratum_flipTransform_le
       (hK i hi) (hflip i hi) (hdlt i (Or.inr (hle i hi)))
   by_cases hL : L = ⊤
   · subst hL

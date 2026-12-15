@@ -137,7 +137,7 @@ Cartier multiple `mP`, and `a P = (a / m) (mP)`. -/
 private theorem isCartierCombination_of_isQFactorial {k : Type} [Field k]
     {sX : X ⟶ Spec (.of k)} (hQ : IsQFactorial sX) (D : RDivisor X) : IsCartierCombination D := by
   induction D using Finsupp.induction_linear with
-  | zero => exact MMP.Fourfold.Oai4C1.Negativity.isCartierCombination_zero
+  | zero => exact MMP.Fourfold.TerminalChainComparison.Negativity.isCartierCombination_zero
   | add A B hA hB => exact MMP.Flips.isCartierCombination_add hA hB
   | single P a =>
     obtain ⟨m, hm, hc⟩ := hQ.2 (Finsupp.single P 1)
@@ -167,7 +167,7 @@ private theorem isNumericallyTrivialOver_iff {g : X ⟶ Y} {N : RDivisor X} :
       ∀ C : ProperCurve sX, C.IsContractedBy g → ∀ (m : ℕ) (r : Fin m → ℝ)
         (L : Fin m → Divisor X) (x : ℝ), IsRIntersectionNumber k sX N r L C x → x = 0 := by
   refine ⟨fun h => ⟨h.1, fun C hC m r L x hx => ?_⟩,
-    fun h => ⟨h.1, MMP.Fourfold.Oai4C1.Negativity.isCartierCombination_zero,
+    fun h => ⟨h.1, MMP.Fourfold.TerminalChainComparison.Negativity.isCartierCombination_zero,
       fun C hC m₁ r₁ L₁ x₁ m₂ r₂ L₂ x₂ hx₁ hx₂ => ?_⟩⟩
   · exact h.2.2 C hC m r L x 0 Fin.elim0 Fin.elim0 0 hx (isRIntersectionNumber_zero C)
   · rw [h.2 C hC _ _ _ _ hx₁, (IsRIntersectionNumber.eq_and_linear k sX C).1 _ _ _ _ _ _ _ hx₂
@@ -750,7 +750,7 @@ private theorem sum_mul_degreeOn_eq_zero_of_pullback {k : Type} [Field k] {X Z T
     rw [Divisor.degreeOn_congr (hDl_eq l) _ (((h₁ l).isCartier (hEc l)).add
       (Divisor.isCartier_principalDivisor _)),
       degreeOn_add_principalDivisor A ((h₁ l).isCartier (hEc l)) _,
-      MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_mul f hfZ (hEc l) (h₁ l) A Γ' hAΓ.symm]
+      MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_mul f hfZ (hEc l) (h₁ l) A Γ' hAΓ.symm]
   have hS := hsumA A hAc
   simp only [hdegA, Int.cast_mul, Int.cast_natCast] at hS
   have hpos : (0 : ℝ) < residueFieldDegree f A.point := by
@@ -787,12 +787,12 @@ private theorem sum_mul_degreeOn_pullback_add_principalDivisor_eq_zero {k : Type
   simp only [degreeOn_add_principalDivisor C' ((h₂ _).isCartier (hEc _))]
   by_cases hc : C'.IsContractedBy fp
   · refine Finset.sum_eq_zero fun l _ => ?_
-    rw [MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_zero fp rfl (hEc l) (h₂ l) C' hc]
+    rw [MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_zero fp rfl (hEc l) (h₂ l) C' hc]
     simp
-  set Γ' : ProperCurve sZ := ⟨fp C'.point, MMP.Fourfold.Oai4C1.isProperCurve_map fp rfl C' hc⟩
-  simp only [fun l => MMP.Fourfold.Oai4C1.degreeOn_isPullback_eq_mul fp rfl (hEc l) (h₂ l) C' Γ'
+  set Γ' : ProperCurve sZ := ⟨fp C'.point, MMP.Fourfold.TerminalChainComparison.isProperCurve_map fp rfl C' hc⟩
+  simp only [fun l => MMP.Fourfold.TerminalChainComparison.degreeOn_isPullback_eq_mul fp rfl (hEc l) (h₂ l) C' Γ'
     rfl]
-  have hS := hE Γ' (MMP.Fourfold.Oai4C1.isContractedBy_map fp rfl g C' hc hC')
+  have hS := hE Γ' (MMP.Fourfold.TerminalChainComparison.isContractedBy_map fp rfl g C' hc hC')
   push_cast
   rw [← mul_zero (residueFieldDegree fp C'.point : ℝ), ← hS, Finset.mul_sum]
   exact Finset.sum_congr rfl fun l _ => by ring

@@ -313,7 +313,7 @@ private theorem eq_zero_of_degreeOn_eq_zero {W T : Scheme.{0}} (sW : W ⟶ Spec 
     refine ⟨1, ![c], ![D], fun j => by fin_cases j; exact hD, hpres c, fun C _ x hx => ?_⟩
     obtain ⟨hL, d, -, hd, rfl⟩ := hx
     have h0 : d 0 = 0 := by
-      rw [Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd 0)]
+      rw [TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd 0)]
       exact hdeg C
     simp [h0]
   have hcomb : ∀ c : ℝ, IsCartierCombination (c • B) := by
@@ -605,7 +605,7 @@ public theorem linearIndependent_divisorClass_of_isExceptional {S T : Scheme.{0}
     rw [Category.assoc, comp_over q (Spec (.of ℂ))]
     exact hWproj.isProjective
   have hrqb : MMP.Mori.IsBirationalMorphism (r ≫ q) :=
-    Oai4C1.CommonModel.isBirationalMorphism_comp hrb hqb
+    TerminalChainComparison.CommonModel.isBirationalMorphism_comp hrb hqb
   have hF0 : F = 0 := eq_zero_of_divisorClass_eq_zero hWproj hWsm hW3 hWn hTn (r ≫ q)
     (by rw [Category.assoc, comp_over q (Spec (.of ℂ))]; rfl) hrqp hrqb F hF hexcF
   -- the coefficient of `F` at `P̃_i` is `g_i`

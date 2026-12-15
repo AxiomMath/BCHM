@@ -128,7 +128,7 @@ open scoped MMP.SubschemeOver
 open Stacks.Chow (fieldChowSituation relativeDimension integralComponentAt
   componentMultiplicity cycleAssociatedToClosedSubscheme)
 
-namespace Proof_lem_mmp_conductor_generic_kernel_restriction
+namespace GenericKernelRestriction
 
 variable {Z Y : Scheme.{0}} [Z.Over (Spec (.of ℂ))] [IsComplexScheme Z] [CompactSpace Z]
   [IsLocallyNoetherian Z] [IsNormal Z] [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
@@ -5641,7 +5641,7 @@ private theorem solution
   rw [e.finrank_eq, Module.finrank_pi_fintype, finsum_eq_sum_of_fintype]
   exact Finset.sum_congr rfl fun T _ ↦ finrank_flatForms hM T.2.1 T.2.2 (hTo T).2
 
-end Proof_lem_mmp_conductor_generic_kernel_restriction
+end GenericKernelRestriction
 
 end
 
@@ -5722,6 +5722,6 @@ public theorem IsCurvePointExceptionalModel.exists_linearMap_curveLocalSystemDua
                       ((higherDirectImageGerm (resolutionAnalyticMap sY r) 2 _ hV).hom α))) •
                 fundamentalClass p hp) ∧
         Module.finrank ℚ M = ∑ᶠ T, curveLocalSystemRank sY (To T) :=
-  Proof_lem_mmp_conductor_generic_kernel_restriction.solution hM
+  GenericKernelRestriction.solution hM
 
 end MMP.Fourfold

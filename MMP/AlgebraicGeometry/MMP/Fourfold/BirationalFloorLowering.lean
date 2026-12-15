@@ -89,7 +89,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_fourfold_nef_dlt_birational_floor_lowering
+namespace NefDltBirationalFloorLowering
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -655,7 +655,7 @@ private theorem isCartierIntersectionNumber_degreeOn (C : ProperCurve sX) (L : D
   haveI : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := hL.isInvertibleModule_divisorialSheaf
-  exact (MMP.Fourfold.Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (MMP.Fourfold.TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 /-- A `ℚ`-divisor `D` with `Dm = m D` is `(1 / m) Dm` as an `ℝ`-divisor. -/
 private theorem toRDivisor_eq_sum_of_toQDivisor_eq {X : Scheme.{0}} {D : QDivisor X}
@@ -1757,11 +1757,11 @@ private theorem step {X₁ X₂ W Z : Scheme.{0}} [IsIntegral X₁] [CompactSpac
   obtain ⟨KW₀, hKW₀⟩ := MMP.Mori.exists_isCanonicalDivisor sW hWn (n := 4) (by exact_mod_cast hdimW)
   have hKW : Divisor.IsCanonicalDivisor sW 4
       (MMP.Mori.RationalMap.transformDivisor (X := X₁) f.toRationalMap K₁) :=
-    MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hWn hX₁n hfb hKW₀ hK₁
+    MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hWn hX₁n hfb hKW₀ hK₁
   obtain ⟨K₂₀, hK₂₀⟩ := MMP.Mori.exists_isCanonicalDivisor (fp ≫ sW) hX₂n (n := 4)
     (by exact_mod_cast hdim₂)
   obtain ⟨K'', hK'', hK''eq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq
       hWn hX₂n hfpb hKW hK₂₀
   have hK₂eq : MMP.Mori.RationalMap.transformDivisor ψ K₁ = K'' :=
     transformDivisor_injective_of_forall_exists hX₂n hWn rfl hfpb hfpQ (by rw [hT1, hK''eq])
@@ -1948,7 +1948,7 @@ private theorem isRelativelyNef_of_isRelativelyAmple_spec {X Z : Scheme.{0}} [Is
   refine ⟨m, r, L, fun j => (hL j).1, hA, fun C _ x hx => ?_⟩
   obtain ⟨hL', d, -, hd, rfl⟩ := hx
   refine Finset.sum_nonneg fun j _ => mul_nonneg (hr j).le ?_
-  rw [MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
+  rw [MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd j)]
   exact_mod_cast (degreeOn_pos_of_isRelativelyAmpleCartier (hL j) C
     fun x _ => Subsingleton.elim _ _).le
 
@@ -2255,7 +2255,7 @@ private theorem isRelativelyNef_toRDivisor {f : X ⟶ Y} {D : QDivisor X}
       Finsupp.sum_single_index (by simp)] at key
     simp only [smul_eq_mul, mul_one] at key
     rw [Fin.sum_univ_one,
-      MMP.Fourfold.Oai4C1.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd 0)]
+      MMP.Fourfold.TerminalChainComparison.Negativity.eq_degreeOn_of_isCartierIntersectionNumber (hd 0)]
     exact (by exact_mod_cast key :
       (0 : ℝ) ≤ ((1 / N : ℚ) : ℝ) * (L.degreeOn k sX C.ι C.dim_le hLc : ℝ))
 
@@ -2904,7 +2904,7 @@ private theorem solution
         haveI := hWn.1.toIsIntegral
         haveI := hlft i (by omega)
         have hgWb : IsBirationalMorphism (gW i) :=
-          MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left (f i) (gW i) hfb
+          MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left (f i) (gW i) hfb
             (hfg ▸ ih (by omega))
         have := MMP.Mori.isBirationalMorphism_comp hfpb hgWb
         rw [hfpg] at this
@@ -2914,7 +2914,7 @@ private theorem solution
       obtain ⟨-, -, hfg, -, -⟩ := hstep i hi
       haveI := hWn.1.toIsIntegral
       haveI := hlft i hi
-      exact MMP.Fourfold.Oai4C1.Main.isBirationalMorphism_of_comp_left (f i) (gW i) hfb
+      exact MMP.Fourfold.TerminalChainComparison.Main.isBirationalMorphism_of_comp_left (f i) (gW i) hfb
         (hfg ▸ hπb i hi.le)
     -- a common smooth projective model of all the models over `Z`
     haveI : AlgebraicGeometry.IsVariety ℂ sZ := hZn.1
@@ -2978,7 +2978,7 @@ private theorem solution
         (isProjectiveMorphism_of_isProjectiveVariety hW hZ _ hgWs)
       haveI : IsDominant ((pr i hi.le ≫ f i) ≫ gW i) := by
         rw [Category.assoc, hfg, hprw i hi.le]; exact hw'b.isDominant
-      refine MMP.Fourfold.Oai4C1.Main.eq_of_comp_eq (hgWb i hi) ?_
+      refine MMP.Fourfold.TerminalChainComparison.Main.eq_of_comp_eq (hgWb i hi) ?_
       have e1 : (pr i hi.le ≫ f i) ≫ gW i = w' := by rw [Category.assoc, hfg, hprw i hi.le]
       have e2 : pr (i + 1) hi ≫ (fp i ≫ gW i) = w' :=
         (congrArg (fun x => pr (i + 1) hi ≫ x) hfpg).trans (hprw (i + 1) hi)
@@ -3073,7 +3073,7 @@ private theorem solution
           (hprb 0 h0n)]
         exact_mod_cast hdim)
     haveI : LocallyOfFiniteType (pr 0 h0n ≫ sX) := (hW'j 0 h0n).1.toLocallyOfFiniteType
-    obtain ⟨KW, hKW, hKWp⟩ := MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq
+    obtain ⟨KW, hKW, hKWp⟩ := MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq
       hQ.1 (f := pr 0 h0n) (hW'j 0 h0n) (hprb 0 h0n) hK hK₀
     have hKWn : MMP.Mori.RationalMap.transformDivisor (pr n le_rfl).toRationalMap KW = KK n := by
       rw [hchain n le_rfl]
@@ -3164,7 +3164,7 @@ private theorem solution
           effective := fun P => by simp
           isExceptional := fun P hP => absurd (by simp) hP }
 
-end Proof_lem_fourfold_nef_dlt_birational_floor_lowering
+end NefDltBirationalFloorLowering
 
 end
 
@@ -3234,7 +3234,7 @@ public theorem IsDltPair.exists_relativeDltProgram_sub_smul_roundDown
           IsLogComparisonResolution sX (modelStr sX P.sY P.n.toNat) sW φ K
             (QDivisor.toRDivisor B) (divisorSeq K P.KY P.n.toNat)
             (QDivisor.toRDivisor (divisorSeq B BU P.n.toNat)) p q h G G :=
-              by revert X Z sX sZ hX hdim hQ K hK B hB hZ hZn hdimZ g hgZ hg hgb hD; first | exact Proof_lem_fourfold_nef_dlt_birational_floor_lowering.solution | exact Proof_lem_fourfold_nef_dlt_birational_floor_lowering.solution _ | exact Proof_lem_fourfold_nef_dlt_birational_floor_lowering.solution _ _ | exact Proof_lem_fourfold_nef_dlt_birational_floor_lowering.solution _ _ _ | exact Proof_lem_fourfold_nef_dlt_birational_floor_lowering.solution _ _ _ _
+              by revert X Z sX sZ hX hdim hQ K hK B hB hZ hZn hdimZ g hgZ hg hgb hD; first | exact NefDltBirationalFloorLowering.solution | exact NefDltBirationalFloorLowering.solution _ | exact NefDltBirationalFloorLowering.solution _ _ | exact NefDltBirationalFloorLowering.solution _ _ _ | exact NefDltBirationalFloorLowering.solution _ _ _ _
 
 end MMP.Fourfold
 

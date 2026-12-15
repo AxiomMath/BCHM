@@ -38,7 +38,7 @@ The proof avoids a smooth resolution, which need not exist over an arbitrary fie
 divisor gives a nonnegative weight vector on which the matrix `((Dᵢ · Cⱼ))` of Cartier multiples
 `Dᵢ` of the contracted curves is strictly negative, so the matrix is invertible; a continuous
 coordinate map then identifies the cone spanned by the classes with the closed orthant. Its
-auxiliary lemmas live in the namespace `Proof_lem_mmp_surface_birational_cone_simplicial`,
+auxiliary lemmas live in the namespace `SurfaceBirationalConeSimplicial`,
 opened only for the main result.
 
 ## References
@@ -55,7 +55,7 @@ attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 universe u
 
-namespace Proof_lem_mmp_surface_birational_cone_simplicial
+namespace SurfaceBirationalConeSimplicial
 
 open MMP.Mori
 
@@ -377,11 +377,11 @@ private theorem det_degreeOn_ne_zero [QuasiCompact sS] [IsLocallyNoetherian S] [
 
 end Geometry
 
-end Proof_lem_mmp_surface_birational_cone_simplicial
+end SurfaceBirationalConeSimplicial
 
 namespace MMP.Mori
 
-open Proof_lem_mmp_surface_birational_cone_simplicial
+open SurfaceBirationalConeSimplicial
 
 /-- **The relative cone of a birational morphism of `ℚ`-factorial surfaces is simplicial.** Let
 `g : S ⟶ T` be a projective birational morphism of normal quasi-projective surfaces over `k`,

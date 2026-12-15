@@ -87,7 +87,7 @@ Two free multiples `p^e L` and `q^f L` with `p ≠ q` primes then give freeness 
 
 section
 
-namespace Proof_thm_mmp_projective_fourfold_lc_basepoint_free
+namespace LcFourfoldBasepointFree
 
 open CategoryTheory AlgebraicGeometry Filter TopologicalSpace MonoidalCategory
 open MMP.Mori (Divisor QDivisor DivisorOver)
@@ -1535,7 +1535,7 @@ private theorem solution : ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X] 
       (stableBaseLocusOfPowers_eq_bot sX hX hdim hK hlc hL ha₀ ha hcen (by norm_num))
   · exact exists_isBasepointFree_nsmul_of_klt sX hX hdim hK hlc hL ha₀ ha (not_exists.mp hcen)
 
-end Proof_thm_mmp_projective_fourfold_lc_basepoint_free
+end LcFourfoldBasepointFree
 
 end
 
@@ -1557,7 +1557,7 @@ public theorem IsLogCanonicalPair.exists_isBasepointFree_nsmul
     {L : Divisor X} (hL : L.IsNef ℂ sX) {a : ℚ} (ha₀ : 0 < a)
     (ha : (a • Divisor.toQDivisor L - (Divisor.toQDivisor K + B)).IsAmple) :
     ∃ m₀ : ℕ, ∀ m : ℕ, m₀ ≤ m → (m • L).IsBasepointFree :=
-      by revert X sX hX hdim B hlc n K hK L hL a ha₀ ha; first | exact Proof_thm_mmp_projective_fourfold_lc_basepoint_free.solution | exact Proof_thm_mmp_projective_fourfold_lc_basepoint_free.solution _ | exact Proof_thm_mmp_projective_fourfold_lc_basepoint_free.solution _ _ | exact Proof_thm_mmp_projective_fourfold_lc_basepoint_free.solution _ _ _ | exact Proof_thm_mmp_projective_fourfold_lc_basepoint_free.solution _ _ _ _
+      by revert X sX hX hdim B hlc n K hK L hL a ha₀ ha; first | exact LcFourfoldBasepointFree.solution | exact LcFourfoldBasepointFree.solution _ | exact LcFourfoldBasepointFree.solution _ _ | exact LcFourfoldBasepointFree.solution _ _ _ | exact LcFourfoldBasepointFree.solution _ _ _ _
 
 end MMP.Intersection
 

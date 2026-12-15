@@ -73,7 +73,7 @@ private theorem coeff_nonneg_of_not_isExceptionalPrimeDivisor_real {k : Type u} 
   have hbij := hhb.functionFieldMap_bijective
   have hle : Order.coheight (h P.genericPoint) ≤ 1 := by
     by_contra hlt
-    exact hP (MMP.Fourfold.Oai4C1.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hY h hZ
+    exact hP (MMP.Fourfold.TerminalChainComparison.Negativity.isExceptionalPrimeDivisor_of_two_le_coheight hY h hZ
       hhb P (Order.add_one_le_of_lt (not_le.mp hlt)))
   haveI : ValuationRing (Y.presheaf.stalk (h P.genericPoint)) := by
     rcases lt_or_eq_of_le hle with h0 | h1
@@ -222,7 +222,7 @@ private theorem nonneg_and_exceptional_of_transformDivisor_nonneg
           simpa using hMq i
         exact hpb'.degreeOn_eq_zero_of_not_isProperCurve hqY (hM i) _ C hc
       simp [this]
-  have hEeff := MMP.Fourfold.Oai4C1.Negativity.isEffective_of_isRelativelyNef_neg k sX
+  have hEeff := MMP.Fourfold.TerminalChainComparison.Negativity.isEffective_of_isRelativelyNef_neg k sX
     (p ≫ sX) hX hW p rfl hpq.isBirationalMorphism_fst hnefE
     (fun P hP => coeff_nonneg_of_not_isExceptionalPrimeDivisor_real hX p hW
       hpq.isBirationalMorphism_fst hpush P hP)

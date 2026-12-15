@@ -206,7 +206,7 @@ definitions so that the algebra in the total ring is carried out on them directl
 open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite MMP.Mori.Divisor
 open MMP.Mori (Divisor)
 
-namespace MMP.Mori.Divisor.MmpRelativeLogFormsBasisProof
+namespace MMP.Mori.Divisor.RelativeLogFormsBasis
 
 /-! ### Products of anticommuting square-zero elements -/
 
@@ -1893,7 +1893,7 @@ private theorem relativeLogForms_basis_of_le [SmoothOfRelativeDimension n f]
 
 end Chart
 
-end MMP.Mori.Divisor.MmpRelativeLogFormsBasisProof
+end MMP.Mori.Divisor.RelativeLogFormsBasis
 
 end
 
@@ -1996,7 +1996,7 @@ public theorem relativeLogForms_free_and_deRhamD_mem (n : ℕ) {X S : Scheme.{u}
         Function.Injective (fun c => combo (h • c)) ∧
         (∀ ω, ω ∈ relativeLogForms n f D hD D.suppIdeal p W' ↔
           ∃ c, B.incl (p : ℤ) ω = combo (h • c)) :=
-  open MmpRelativeLogFormsBasisProof in
+  open RelativeLogFormsBasis in
   ⟨fun p W'' ω => ⟨deRham_mem_relativeLogForms_top f D n hD p W'' ω,
       deRham_mem_relativeLogForms_suppIdeal f D n hD p W'' ω⟩,
     fun x W V e t _ hb r hr j _ hjD hDW s hs p W' hW' => relativeLogForms_basis_of_le D hD e hb

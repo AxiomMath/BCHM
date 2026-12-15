@@ -268,7 +268,7 @@ theorem formallyEtale_presheaf_map {W₁ W₂ : X.affineOpens} (h : (W₂ : X.Op
     letI := (X.presheaf.map (homOfLE h).op).hom.toAlgebra
     Algebra.FormallyEtale Γ(X, W₁) Γ(X, W₂) := by
   have := HasRingHomProperty.appLE @Etale (𝟙 X) inferInstance W₁ W₂ h
-  rw [MMP.Mori.Divisor.MmpRelativeLogFormsBasisProof.appLE_id] at this
+  rw [MMP.Mori.Divisor.RelativeLogFormsBasis.appLE_id] at this
   exact this.formallyEtale
 
 omit [SmoothOfRelativeDimension n f] in

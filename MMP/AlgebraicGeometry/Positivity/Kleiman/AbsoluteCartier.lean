@@ -31,7 +31,7 @@ of the linear form `NumericalCurveClasses.intersectionNumber` of the `ℝ`-Carti
 
 open AlgebraicGeometry CategoryTheory RingedSpaceModuleAdjunction MMP.Mori
 
-namespace MMP.FourfoldProofs.MmpFoundationCharZeroAbsoluteCartierKleimanProof
+namespace MMP.FourfoldProofs.AbsoluteCartierKleiman
 
 variable {k : Type} [Field k] {X : Scheme.{0}} (sX : X ⟶ Spec (.of k))
 
@@ -115,7 +115,7 @@ private theorem isRelativelyAmple_iff_isAmple (L : X.Modules)
     exact Stacks.SectionExtension.isAmple_pullbackModule (sX ⁻¹ᵁ ⊤).ι L h
       (Or.inl ⟨inferInstance, inferInstance⟩)
 
-end MMP.FourfoldProofs.MmpFoundationCharZeroAbsoluteCartierKleimanProof
+end MMP.FourfoldProofs.AbsoluteCartierKleiman
 
 end
 
@@ -127,7 +127,7 @@ open AlgebraicGeometry CategoryTheory
 
 namespace MMP.Mori
 
-open MMP.FourfoldProofs.MmpFoundationCharZeroAbsoluteCartierKleimanProof in
+open MMP.FourfoldProofs.AbsoluteCartierKleiman in
 /-- **Kleiman's criterion.** On a projective variety `X` over an algebraically closed field of
 characteristic zero, a Cartier divisor `D` is ample if and only if `(D · z) > 0` for every
 nonzero class `z` of the closed cone of curves `NE̅(X)`. -/

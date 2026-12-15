@@ -697,7 +697,7 @@ private theorem isRIntersectionNumber_of_eq_sum_degreeOn (D : RDivisor X) {m : �
   have : IsProper ((ν ≫ C.ι) ≫ sX) := by rw [Category.assoc]; infer_instance
   have := QuasiCompact.compactSpace_of_compactSpace sX
   have := (hL j).isInvertibleModule_divisorialSheaf
-  exact (Oai4C1.Negativity.degreeOn_normalization C hν hdim _).symm
+  exact (TerminalChainComparison.Negativity.degreeOn_normalization C hν hdim _).symm
 
 end CurveNormalization
 
@@ -1069,7 +1069,7 @@ private theorem normalization_hom_spec (hflip : IsFlip k sX sZ sX' E φ φp g)
     · rw [genericPoints_eq_singleton, Set.mem_singleton_iff] at hx
       subst hx
       exact hiso
-  exact ⟨hstr, hprop, Oai4C1.CommonModel.isBirationalMorphism_of_isBirational ψ hbir⟩
+  exact ⟨hstr, hprop, TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational ψ hbir⟩
 
 end FlipNormalization
 
@@ -1761,7 +1761,7 @@ private theorem intersectionNumber_eq_zero_of_eq_zero {C₀ C : ProperCurve sX}
     (hC₀ : C₀.IsContractedBy f) (hC : C.IsContractedBy f) {L : QDivisor X} (hL : L.IsQCartier)
     (h : L.intersectionNumber ℂ sX C₀.ι C₀.dim_le hL = 0) :
     L.intersectionNumber ℂ sX C.ι C.dim_le hL = 0 := by
-  have hL' := Oai4C1.isQCartier_neg hL
+  have hL' := TerminalChainComparison.isQCartier_neg hL
   rcases lt_trichotomy (L.intersectionNumber ℂ sX C.ι C.dim_le hL) 0 with hlt | heq | hgt
   · have := intersectionNumber_pos_of_pos hX hZ hf hfp hρ hC hC₀ hL'
       (by rw [QDivisor.intersectionNumber_neg ℂ sX C.ι C.dim_le hL hL']; linarith)
@@ -1812,9 +1812,9 @@ private theorem isCanonicalDivisor_flipTransform (hX : IsNormalVariety ℂ sX)
   haveI : LocallyOfFiniteType (fp ≫ sZ) := hX'n.1.toLocallyOfFiniteType
   have hK1 : K.IsCanonicalDivisor (f ≫ sZ) n := by rwa [hf.comp_eq]
   have hK₀' : K₀.IsCanonicalDivisor (fp ≫ sZ) n := by rwa [hfp.comp_eq]
-  have h1 := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
+  have h1 := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZ hXn hfb hKZ hK1
   obtain ⟨KY, hKY, hKYeq⟩ :=
-    MMP.Fourfold.Oai4C1.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
+    MMP.Fourfold.TerminalChainComparison.Main.exists_isCanonicalDivisor_transformDivisor_eq hZ hX'n hfpb h1 hK₀'
   have heq : flipTransform f fp K = flipTransform fp fp KY := by
     simp only [flipTransform, AddMonoidHom.coe_comp, Function.comp_apply, hKYeq]
   have hid : flipTransform fp fp KY = KY := by

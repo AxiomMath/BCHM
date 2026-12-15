@@ -81,7 +81,7 @@ theorem invertibleCurveDegree_eq_zero_of_isIntegral_of_mapCoeff_algebraicFirstCh
   have : IsFinite (normalizationOverField ℂ p) := isFinite_normalizationOverField ℂ p
   have : IsDominant (normalizationOverField ℂ p) := isDominant_normalizationOverField ℂ p
   have hbir : MMP.Mori.IsBirationalMorphism (normalizationOverField ℂ p) :=
-    Oai4C1.CommonModel.isBirationalMorphism_of_isBirational _
+    TerminalChainComparison.CommonModel.isBirationalMorphism_of_isBirational _
       (Scheme.isBirational_normalization C hX)
   have hdim' : topologicalKrullDim (normalizationSchemeOverField ℂ p) = 1 :=
     (normalizationModel' ℂ p).isCurve.topologicalKrullDim_eq_one
@@ -102,7 +102,7 @@ theorem invertibleCurveDegree_eq_zero_of_isIntegral_of_mapCoeff_algebraicFirstCh
     exact absurd h0 (by decide)
   have key := curveDegree_pullback_eq_degreeOver_mul ℂ (normalizationOverField ℂ p ≫ p) p
     (normalizationOverField ℂ p) rfl hnc N 1
-  rw [Oai4C1.Negativity.degreeOver_eq_one _ hbir, Nat.cast_one, one_mul] at key
+  rw [TerminalChainComparison.Negativity.degreeOver_eq_one _ hbir, Nat.cast_one, one_mul] at key
   rw [invertibleCurveDegree_eq_curveDegree_one, ← key,
     ← invertibleCurveDegree_eq_curveDegree_one]
   let : (normalizationSchemeOverField ℂ p).Over (Spec (.of ℂ)) :=

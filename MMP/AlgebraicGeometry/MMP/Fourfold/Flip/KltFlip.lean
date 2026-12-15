@@ -44,7 +44,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace MMP.Mori MMP.Fourfold
 
-namespace Proof_thm_fourfold_projective_klt_flip_4
+namespace ProjectiveKltFourfoldFlip
 
 private theorem solution :
     ∀ {X : Scheme.{0}} [IsIntegral X] [CompactSpace X] [IsLocallyNoetherian X] [IsNormal X]
@@ -61,7 +61,7 @@ private theorem solution :
   exact exists_isFlip_of_projectiveFloorProgramInputs_of_isContractionOfRay
     projectiveFloorProgramInputs_four sX hX hQ (by exact_mod_cast hdim) hklt hK hR sZ hf hsmall
 
-end Proof_thm_fourfold_projective_klt_flip_4
+end ProjectiveKltFourfoldFlip
 
 end
 
@@ -86,7 +86,7 @@ public theorem exists_isFlip_of_isKltPair_of_isContractionOfRay
     (hsmall : IsSmallMorphism sX sZ f) :
     ∃ (Xp : Scheme.{0}) (_ : CompactSpace Xp) (_ : IsLocallyNoetherian Xp) (_ : IsNormal Xp)
       (sXp : Xp ⟶ Spec (.of ℂ)) (fp : Xp ⟶ Z), IsFlip sX sZ sXp K B f fp :=
-        by revert X sX hX hQ hdim B hklt n K hK R hR Z sZ f hf hsmall; first | exact Proof_thm_fourfold_projective_klt_flip_4.solution | exact Proof_thm_fourfold_projective_klt_flip_4.solution _ | exact Proof_thm_fourfold_projective_klt_flip_4.solution _ _ | exact Proof_thm_fourfold_projective_klt_flip_4.solution _ _ _ | exact Proof_thm_fourfold_projective_klt_flip_4.solution _ _ _ _
+        by revert X sX hX hQ hdim B hklt n K hK R hR Z sZ f hf hsmall; first | exact ProjectiveKltFourfoldFlip.solution | exact ProjectiveKltFourfoldFlip.solution _ | exact ProjectiveKltFourfoldFlip.solution _ _ | exact ProjectiveKltFourfoldFlip.solution _ _ _ | exact ProjectiveKltFourfoldFlip.solution _ _ _ _
 
 end MMP.Fourfold
 

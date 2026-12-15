@@ -52,7 +52,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_lem_oai4_c3_varying_branch_excess_bound
+namespace VaryingBranchExcessBound
 
 open MMP.Fourfold MMP.Mori MMP.Fourfold.StabilizedSmallKltTail
 
@@ -370,7 +370,7 @@ private theorem solution : ∀ {T : StabilizedSmallKltTail} (Q : PreparedChain T
     rw [hρS]
     exact Nat.le_mul_of_pos_left _ (hd1 S)
 
-end Proof_lem_oai4_c3_varying_branch_excess_bound
+end VaryingBranchExcessBound
 
 end
 
@@ -416,7 +416,7 @@ public theorem sum_varyingBranchNumber_sub_one_le {i : ℕ} (hi : Q.start ≤ i)
           ∃ Z : IrreducibleCloseds (Q.chain.model ⟨i, none⟩),
             MMP.Intersection.IsCentre ℂ (Q.chain.modelStructure ⟨i, none⟩) v Z ∧
               3 ≤ codimension Z), w v : ℕ) : ℤ) :=
-                by revert i hi r hr d ρ hd hρ w hw; first | exact Proof_lem_oai4_c3_varying_branch_excess_bound.solution | exact Proof_lem_oai4_c3_varying_branch_excess_bound.solution _ | exact Proof_lem_oai4_c3_varying_branch_excess_bound.solution _ _ | exact Proof_lem_oai4_c3_varying_branch_excess_bound.solution _ _ _ | exact Proof_lem_oai4_c3_varying_branch_excess_bound.solution _ _ _ _
+                by revert i hi r hr d ρ hd hρ w hw; first | exact VaryingBranchExcessBound.solution | exact VaryingBranchExcessBound.solution _ | exact VaryingBranchExcessBound.solution _ _ | exact VaryingBranchExcessBound.solution _ _ _ | exact VaryingBranchExcessBound.solution _ _ _ _
 
 end MMP.Fourfold.StabilizedSmallKltTail.PreparedChain
 

@@ -38,7 +38,7 @@ section
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 
-namespace Proof_thm_oai4_klt_termination
+namespace KltFourfoldTermination
 
 open MMP.Mori MMP.Fourfold
 
@@ -222,7 +222,7 @@ private theorem solution : ∀ {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)}
   exact StepSequence.badLocusBaseAt_ne_bot (stepSequence hdim P hn) i
     (P.isPermittedStep i (hn ▸ ENat.coe_lt_top i)).relativePicardNumber_eq_one hi
 
-end Proof_thm_oai4_klt_termination
+end KltFourfoldTermination
 
 end
 
@@ -241,7 +241,7 @@ public theorem Program.n_ne_top_of_isKltPair {X : Scheme.{0}} {sX : X ⟶ Spec (
     [IsIntegral X] [CompactSpace X] [IsLocallyNoetherian X] [IsNormal X]
     {K : Divisor X} {B : QDivisor X} (hdim : topologicalKrullDim X = 4)
     (hB : IsKltPair sX B) (P : Program sX K B) : P.n ≠ ⊤ :=
-      by revert X sX K B hdim hB P; first | exact Proof_thm_oai4_klt_termination.solution | exact Proof_thm_oai4_klt_termination.solution _ | exact Proof_thm_oai4_klt_termination.solution _ _ | exact Proof_thm_oai4_klt_termination.solution _ _ _ | exact Proof_thm_oai4_klt_termination.solution _ _ _ _
+      by revert X sX K B hdim hB P; first | exact KltFourfoldTermination.solution | exact KltFourfoldTermination.solution _ | exact KltFourfoldTermination.solution _ _ | exact KltFourfoldTermination.solution _ _ _ | exact KltFourfoldTermination.solution _ _ _ _
 
 end MMP.Fourfold
 

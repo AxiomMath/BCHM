@@ -90,7 +90,7 @@ an algebraically closed field of characteristic zero; the source works over `ℂ
 
 section
 
-namespace Proof_lem_fourfold_crepant_snc_stratum_section_reduction
+namespace SncFloorStratumSectionReduction
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 
@@ -7570,7 +7570,7 @@ private theorem exists_isSNCStratum_bijective_restriction {k : Type} [Field k] [
     bijective_restriction_of_isBirationalMorphism hB hC hKX hKY h hh hproj hbir hcrep ιW hW ιZ hZ
       hZst j g hFst hg hgb m hm hden⟩
 
-end Proof_lem_fourfold_crepant_snc_stratum_section_reduction
+end SncFloorStratumSectionReduction
 
 end
 
@@ -7581,7 +7581,7 @@ namespace MMP.Fourfold
 open MMP.Mori
 
 open scoped Classical in
-open Proof_lem_fourfold_crepant_snc_stratum_section_reduction in
+open SncFloorStratumSectionReduction in
 /-- **A floor stratum has a section-equivalent substratum birational to its image.** Let
 `h : Y ⟶ X` be a projective birational morphism over `k` of smooth projective varieties carrying
 snc subboundaries `C`, `B` (`MMP.Fourfold.IsSNCSubboundaryPair`) with `K_Y + C = h^*(K_X + B)`

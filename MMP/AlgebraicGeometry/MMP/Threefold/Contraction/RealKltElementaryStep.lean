@@ -88,7 +88,7 @@ section
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Flips MMP.Fourfold
 
-namespace Proof_lem_fourfold_real_klt_elementary_step
+namespace ThreefoldRealKltElementaryStep
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
@@ -713,7 +713,7 @@ private theorem isRealKltPair_transformDivisor (hXQ : IsQFactorial sX) (hZQ : Is
   have hdimXZ := MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sZ (f ≫ sZ) hfb
   obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sZ hZv
     (hdimXZ.trans hKn.topologicalKrullDim_eq)
-  have hKZ := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZv hXv hfb hK₀ hKn
+  have hKZ := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZv hXv hfb hK₀ hKn
   obtain ⟨ω, -, hωZ, hωX⟩ :=
     MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq hZv hXv hfb hKZ hKn rfl
   set KZ := RationalMap.transformDivisor (X := X) f.toRationalMap K with hKZdef
@@ -1261,7 +1261,7 @@ private theorem exists_isRealFlipStep (hX : MMP.Mori.IsProjectiveVariety ℂ sX)
     have hdimXZ := MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sZ (f ≫ sZ) hfb
     obtain ⟨K₀, hK₀⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety sZ hZv
       (hdimXZ.trans hKnZ.topologicalKrullDim_eq)
-    have hKZ := MMP.Fourfold.Oai4C1.Main.isCanonicalDivisor_transformDivisor hZv hXvZ hfb hK₀ hKnZ
+    have hKZ := MMP.Fourfold.TerminalChainComparison.Main.isCanonicalDivisor_transformDivisor hZv hXvZ hfb hK₀ hKnZ
     obtain ⟨ω, -, -, hωX⟩ :=
       MMP.Positivity.exists_divisorOfForm_eq_of_transformDivisor_eq hZv hXvZ hfb hKZ hKnZ rfl
     have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sZ)
@@ -1428,7 +1428,7 @@ private theorem solution
     exact exists_isRealFlipStep hX hXQ hdim hKn hB0 hB (hvklt j₀) hRabs hfR hZp hamp T hRT r L
       hL hD hDabs hNE hsm
 
-end Proof_lem_fourfold_real_klt_elementary_step
+end ThreefoldRealKltElementaryStep
 
 end
 
@@ -1478,6 +1478,6 @@ public theorem IsRealKltPair.exists_isRelativeContractionOfFace_of_not_isRelativ
             IsRealFlipStep sX sZ sX' K B K' (flipTransform f fp B) f fp ∧
               MMP.Mori.IsProjectiveVariety ℂ sX' ∧ IsQFactorial sX' ∧
               topologicalKrullDim X' = 3 ∧ IsRealKltPair sX' (flipTransform f fp B)) :=
-  Proof_lem_fourfold_real_klt_elementary_step.solution hX hS hg hXQ hdim hK hB0 hB hnef
+  ThreefoldRealKltElementaryStep.solution hX hS hg hXQ hdim hK hB0 hB hnef
 
 end MMP.Fourfold

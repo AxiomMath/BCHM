@@ -26,7 +26,7 @@ divisorial; realizing `v` by a prime divisor `E` on a smooth projective model `W
 (`MMP.Resolution.exists_isSmoothScheme_isProjectiveMorphism_forall_valuation_eq`), the étale base
 change of `W` shows `e = 1`. For injectivity, each valuation is `ord_{E'}` for a prime divisor of
 `W ×_{Y_0} Y_e` over the generic point of `E` and over `η'`, and since `κ(q η') ≅ κ(η')` there is
-only one such point. The auxiliary lemmas live in the namespaces `Proof_<tag>`.
+only one such point. Each result has its own namespace of auxiliary lemmas.
 
 ## References
 
@@ -37,7 +37,7 @@ only one such point. The auxiliary lemmas live in the namespaces `Proof_<tag>`.
 
 universe u
 
-namespace Proof_lem_oai4_local_restriction_injective_b
+namespace EtaleValuationRestriction
 
 open CategoryTheory TopologicalSpace AlgebraicGeometry MMP.Intersection
 
@@ -115,12 +115,12 @@ private lemma map_genericPoint_eq_of_comap_valuation_eq {k : Type u} [Field k]
     exact (IsLocalRing.mem_maximalIdeal _).2 fun hu =>
       (IsLocalRing.mem_maximalIdeal _).1 ha (isUnit_of_map_unit _ _ hu)
 
-end Proof_lem_oai4_local_restriction_injective_b
+end EtaleValuationRestriction
 
 namespace MMP.Intersection
 
 open CategoryTheory TopologicalSpace AlgebraicGeometry
-open Proof_lem_oai4_local_restriction_injective_b
+open EtaleValuationRestriction
 
 /-- **Restriction of a divisorial valuation along an étale map.** Let `q : Y_e ⟶ Y_0` be a
 dominant étale morphism of normal varieties over a field `k` of characteristic zero, and let
@@ -151,7 +151,7 @@ public theorem isCentre_comap_functionFieldMap_of_etale {k : Type u} [Field k] [
 
 end MMP.Intersection
 
-namespace Proof_lem_oai4_local_restriction_injective
+namespace EtaleValuationRestrictionInjective
 
 open CategoryTheory CategoryTheory.Limits TopologicalSpace AlgebraicGeometry MMP.Intersection
 
@@ -221,12 +221,12 @@ private lemma exists_primeDivisor_pullback_of_isCentre {k : Type u} [Field k]
     exact (E'.divisorialValuation_algebraMap_lt_one_iff _).2
       (map_nonunit ((pullback.snd μ q).stalkMap E'.genericPoint).hom a ha)
 
-end Proof_lem_oai4_local_restriction_injective
+end EtaleValuationRestrictionInjective
 
 namespace MMP.Intersection
 
 open CategoryTheory CategoryTheory.Limits TopologicalSpace AlgebraicGeometry
-open Proof_lem_oai4_local_restriction_injective
+open EtaleValuationRestrictionInjective
 
 /-- **Restriction of divisorial valuations along an étale map is injective.** Let
 `q : Y_e ⟶ Y_0` be a dominant étale morphism of normal varieties over a field `k` of
@@ -254,7 +254,7 @@ public theorem injOn_comap_functionFieldMap_of_etale {k : Type u} [Field k] [Cha
       ⟨closure {q.base η'}, isIrreducible_singleton.closure, isClosed_closure⟩ rfl w₁ hw₁
   have hvc : MMP.Flips.HasNonemptyCenter k s₀ (w₁.comap (functionFieldMap q)) := by
     rw [hFv]
-    exact Proof_lem_oai4_local_restriction_injective_b.hasNonemptyCenter_valuation F hFp
+    exact EtaleValuationRestriction.hasNonemptyCenter_valuation F hFp
   haveI : ∀ i : Empty, IsProper ((fun i => i.elim : ∀ i : Empty, Empty.elim i ⟶ Y₀) i) :=
     fun i => i.elim
   obtain ⟨W, μ, hW, hμb, -, hWsm, hμp, -, hE, -⟩ :=

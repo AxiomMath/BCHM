@@ -14,7 +14,7 @@ The restriction of a local system to a punctured curve splits (`isSplitEpi_local
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
 
-namespace MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSplit
+namespace MMP.CurvePuncturedRestrictionSplit
 
 open MMP.Fourfold
 
@@ -604,14 +604,14 @@ private lemma transportRel_transport {Z : TopCat.{0}} {𝓛 : TopCat.Sheaf (Modu
 
 end LocalSetting
 
-end MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSplit
+end MMP.CurvePuncturedRestrictionSplit
 
 attribute [-instance] AlgebraicGeometry.IsVariety.toIsIntegral
 
 namespace MMP.Fourfold
 
 open MMP.Mori MMP.Analytic MMP.Analytic.ComplexPoints
-open MMP.Fold06.LemMmpConductorCurvePuncturedRestrictionSplit
+open MMP.CurvePuncturedRestrictionSplit
 
 /-- In a local setting `(Y, Θ, T, π)`, for every `π`-adapted open `T° ⊆ T`, the restriction map
 `r : (R²π_* ℚ_Ỹ)|_{T°} ⟶ (R²j_* ℚ_{Y_reg})|_{T°}` is a split epimorphism: some morphism
