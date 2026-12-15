@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.ProjectiveSpace.NoetherNormalization
 
 /-!
-Helpers of card `lem_tzn1_qt_proj_projective_veronese_natural`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_proj_projective_veronese_natural` is a card.
+Compatibility of the Veronese isomorphism with the charts `awayι`, used for naturality of
+the Veronese isomorphism of `Proj` (`VeroneseProjIsoNatural.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_proj_projective_veronese_natural
+namespace MMP.VeroneseProjIsoNaturality
 
 universe u
 
@@ -53,4 +53,4 @@ theorem awayι_comp_veroneseProjIso_hom {A σ : Type u} [CommRing A] [SetLike σ
       Proj.awayι 𝒮 f hf he := veroneseChart_comp_veroneseProjInv 𝒮 d hd f he hf
   rw [← h1, Category.assoc, Iso.inv_hom_id, Category.comp_id]
 
-end Helpers_lem_tzn1_qt_proj_projective_veronese_natural
+end MMP.VeroneseProjIsoNaturality

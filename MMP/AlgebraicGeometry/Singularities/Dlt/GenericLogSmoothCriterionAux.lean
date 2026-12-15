@@ -14,5 +14,5 @@ a simple normal crossing divisor is local). Only a deprecated alias for a former
 public section
 
 @[deprecated MMP.Intersection.reducedDivisor_restrictOpen (since := "2026-11-28")]
-alias Helpers_lem_bcv_dlt_generic_log_smooth.reducedDivisor_restrictOpen :=
+alias MMP.DltGenericLogSmooth.reducedDivisor_restrictOpen :=
   MMP.Intersection.reducedDivisor_restrictOpen

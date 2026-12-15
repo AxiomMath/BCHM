@@ -236,11 +236,11 @@ theorem RingHom.RespectsIso.of_ringEquiv_comm
 /-! Deprecated aliases of the names under which these results were first stated. -/
 
 @[deprecated AddMonoidAlgebra.nonempty_linearEquiv_mapDomain (since := "2026-11-28")]
-alias Helpers_lem_tsr_ak_isogeny_etale.nonempty_linearEquiv_mapDomain :=
+alias MMP.TorusIsogenyEtale.nonempty_linearEquiv_mapDomain :=
   AddMonoidAlgebra.nonempty_linearEquiv_mapDomain
 
 @[deprecated AddMonoidAlgebra.finite_and_etale_mapDomain (since := "2026-11-28")]
-alias Helpers_lem_tsr_ak_isogeny_etale.finite_and_etale_mapDomain :=
+alias MMP.TorusIsogenyEtale.finite_and_etale_mapDomain :=
   AddMonoidAlgebra.finite_and_etale_mapDomain
 
 end

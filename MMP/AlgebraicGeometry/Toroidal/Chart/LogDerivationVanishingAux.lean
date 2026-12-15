@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_centred_chart_vanishing`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_centred_chart_vanishing` is a card.
+Evaluated derivations and formally unramified maps, used to show that logarithmic derivations vanish
+at a point of a toroidal chart (`MMP/AlgebraicGeometry/Toroidal/Chart/LogDerivationVanishing.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_centred_chart_vanishing
+namespace MMP.LogDerivationVanishing
 
 universe u
 
@@ -100,4 +100,4 @@ end Kill
 
 end
 
-end Helpers_lem_tzn1_centred_chart_vanishing
+end MMP.LogDerivationVanishing

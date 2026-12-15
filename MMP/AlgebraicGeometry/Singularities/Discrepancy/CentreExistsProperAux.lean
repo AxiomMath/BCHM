@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.Surface.LogDiscrepancyVector
 
 /-!
-Helpers of card `lem_bcv_scaling_centre_projective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_centre_projective` is a card.
+The generic point of a scheme through `fromSpecStalk`, used to show that divisors over a proper
+variety have a centre (`CentreExistsProper.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_centre_projective
+namespace MMP.CentreExistsProper
 
 universe u
 
@@ -42,4 +42,4 @@ theorem fromSpecStalk_genericPoint_comp {k : Type u} [Field k]
   rfl
 
 
-end Helpers_lem_bcv_scaling_centre_projective
+end MMP.CentreExistsProper

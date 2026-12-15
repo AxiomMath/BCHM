@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijectiveAux
 public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
-Helpers of card `lem_tzn1_qt_smooth_branches`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_smooth_branches` is a card.
+Henselizations, minimal primes and stalk maps of morphisms, used to describe the branches along a
+strict smooth morphism (`MMP/AlgebraicGeometry/Toroidal/LogSmooth/StrictSmoothBranches.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_smooth_branches
+namespace MMP.StrictSmoothBranches
 
 universe u v₁ v₂
 
@@ -63,9 +63,9 @@ theorem eq_of_comp_eq_of_isHenselization {R S : Type*} [CommRing R] [IsLocalRing
   have hres : Function.Surjective (ResidueField.map (algebraMap R Rh)) :=
     (IsHenselization.residueField_map_bijective (R := R) (Rh := Rh)).2
   haveI hFl : IsLocalHom F :=
-    Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_of_isHenselization_compat (R := R) γ F hF
+    MMP.EtalePluricanonicalOrder.isLocalHom_of_isHenselization_compat (R := R) γ F hF
   haveI hGl : IsLocalHom G :=
-    Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_of_isHenselization_compat (R := R) γ G hG
+    MMP.EtalePluricanonicalOrder.isLocalHom_of_isHenselization_compat (R := R) γ G hG
   have cF : ∀ r : R, F (algebraMap R Rh r) = algebraMap R Sh r :=
     fun r => congrArg (fun φ => φ r) hF
   have cG : ∀ r : R, G (algebraMap R Rh r) = algebraMap R Sh r :=
@@ -91,7 +91,7 @@ theorem minimalPrimes_map_eq_image {A B : Type*} [CommRing A] [CommRing B]
   constructor
   · intro hq
     let e : A ≃+* B := RingEquiv.ofBijective g hg
-    have h1 := Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux
+    have h1 := MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux
       e.symm.toRingHom e.symm.bijective _ hq
     have h2 : Ideal.map e.symm.toRingHom (Ideal.map g E) = E := by
       rw [Ideal.map_map]
@@ -105,7 +105,7 @@ theorem minimalPrimes_map_eq_image {A B : Type*} [CommRing A] [CommRing B]
       ext b; exact e.apply_symm_apply b
     rw [this, Ideal.map_id]
   · rintro ⟨p, hp, rfl⟩
-    exact Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux g hg E hp
+    exact MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux g hg E hp
 
 /-- `γ : 𝒪_{Y,y} → 𝒪_{X,x}` is the stalk map of `φ` at `x`, where `φ x = y`: it is compatible with
 the germ maps. The point `y` is allowed to be only propositionally equal to `φ x`. -/
@@ -217,4 +217,4 @@ theorem IsStalkMapAt.comp_ringOf {R : Type u} [CommRing R] {X Z : Scheme.{u}}
 
 end SmoothBranchesAux
 
-end Helpers_lem_tzn1_qt_smooth_branches
+end MMP.StrictSmoothBranches

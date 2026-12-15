@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_chart_roots`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_chart_roots` is a card.
+Algebras adjoining roots of a family of units, which are finite, étale and faithfully flat when the
+order is invertible, used to adjoin roots of units (`AdjoinRootsOfUnits.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_chart_roots
+namespace MMP.AdjoinRootsOfUnits
 
 open MvPolynomial
 
@@ -257,4 +257,4 @@ theorem finite_etale_faithfullyFlat_of_subsingleton {R : Type*} [CommRing R]
 
 end aux
 
-end Helpers_lem_tzn1_base_change_chart_roots
+end MMP.AdjoinRootsOfUnits

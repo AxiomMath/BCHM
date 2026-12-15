@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_chart_rank`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_chart_rank` is a card.
+Ranks of Grothendieck groups and quotients, used to compute the rank of a toroidal chart
+(`MMP/AlgebraicGeometry/Toroidal/Chart/Rank.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_chart_rank
+namespace MMP.ToroidalChartRank
 
 universe u v
 
@@ -145,4 +145,4 @@ lemma finrank_grothendieck_finsupp_nat (ι : Type*) [Fintype ι] :
   rw [e.finrank_eq, Module.finrank_finsupp_self]
 
 
-end Helpers_lem_tzn1_log_derivations_chart_rank
+end MMP.ToroidalChartRank

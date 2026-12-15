@@ -224,7 +224,7 @@ public theorem IsEtaleBaseChange.isTameAt_of_isTameAt_comap {k : Type u} [Field 
   · show p₀.base (e.base o) = p₀.base w₀'
     rw [ho]
   · rw [Scheme.IdealSheafData.comap_comp, Scheme.IdealSheafData.comap_comp, hgen,
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image', ← Set.range_comp]
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image', ← Set.range_comp]
     rfl
   · intro i x hx
     have hx1 : Uo.ι.base x ∈ ((O₁.basicOpen (g i) : Set O₁))ᶜ := by

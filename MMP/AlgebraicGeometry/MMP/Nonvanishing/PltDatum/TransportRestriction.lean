@@ -125,7 +125,7 @@ private theorem rho_germ {X : Scheme.{u}} [IsIntegral X] (O : X.Opens) (h : gene
       algebraMap Γ(X, O) _ s := by
   funext Z
   have hZ : componentGenericPoint X Z.1 ∈ O := Z.2
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     O s h Z.1 hZ
   change ((rationalFunctionsEquivFunctionField X).symm _ ) Z.1 = X.presheaf.germ O _ hZ s
   exact this
@@ -181,9 +181,9 @@ private theorem exists_rho_eq_of_iso (f : A ≅ B) (V : A.Opens) (r : Γ(A, V)) 
   · have h1 : genericPoint B ∉ f.inv ⁻¹ᵁ V := fun h => hV (by
       change f.inv (genericPoint B) ∈ V at h
       rwa [map_genericPoint_of_isDominant] at h)
-    haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+    haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
       _ h1
-    haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+    haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
       ((𝟙 A) ⁻¹ᵁ V) hV
     exact ⟨0, Subsingleton.elim _ _, Subsingleton.elim _ _⟩
 
@@ -198,9 +198,9 @@ private theorem rho_mem_iff_of_iso (f : A ≅ B) (E : Divisor A) (E' : Divisor B
         E'.divisorialSubmodule (f.inv ⁻¹ᵁ V) ↔
       restrictFunctionField A ((𝟙 A) ⁻¹ᵁ V) (funFieldEquiv f c) ∈
         E.divisorialSubmodule ((𝟙 A) ⁻¹ᵁ V) := by
-  refine (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' E'
+  refine (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' E'
     (f.inv ⁻¹ᵁ V) c).trans (Iff.trans ?_
-    (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' E ((𝟙 A) ⁻¹ᵁ V)
+    (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' E ((𝟙 A) ⁻¹ᵁ V)
       (funFieldEquiv f c)).symm)
   have hord : ∀ (P : Mori.PrimeDivisor A) (Q : Mori.PrimeDivisor B),
       f.hom P.genericPoint = Q.genericPoint →

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_etale_completions`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_etale_completions` is a card.
+Lifting along nilpotent thickenings and adic completions, for completed local rings of étale maps.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/CompletedLocalRingIso.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_etale_completions
+namespace MMP.EtaleCotangentCriterion
 
 universe u
 
@@ -576,4 +576,4 @@ theorem residueFieldMap_surjective {k : Type u} [Field k] [IsAlgClosed k]
   rw [← hw, h2]
   rfl
 
-end Helpers_lem_tzn1_qt_etale_completions
+end MMP.EtaleCotangentCriterion

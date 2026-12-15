@@ -523,7 +523,7 @@ private theorem lcThresholdOver_eq_one_of_mem {k : Type u} [Field k] [CharZero k
   haveI : Nonempty ((μ ≫ f) ⁻¹ᵁ U₀) := ⟨⟨x₀, by change (μ ≫ f) x₀ ∈ U₀; rw [hx₀]; exact hηU₀⟩⟩
   haveI : Nonempty U₀ := ⟨⟨_, hηU₀⟩⟩
   haveI : IsDominant ((μ ≫ f) ∣_ U₀) :=
-    (Helpers_lem_bqp_restrict_big.isDominant_morphismRestrict_iff (μ ≫ f) U₀).2 inferInstance
+    (MMP.EtaleCompletedLocalRing.isDominant_morphismRestrict_iff (μ ≫ f) U₀).2 inferInstance
   haveI : CompactSpace ((μ ≫ f) ⁻¹ᵁ U₀) :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   have hB0 : ∀ Z : irreducibleComponents ((μ ≫ f) ⁻¹ᵁ U₀),

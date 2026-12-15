@@ -175,7 +175,7 @@ private theorem exists_etale_of_derivation_matrix {S' T X : Scheme.{u}} [IsAffin
       Etale (N.ι ≫ AffineSpace.homOfVector (ψ ≫ (𝔸(ι; T) ↘ T)) z') := by
   classical
   obtain ⟨E, hEX, hEC⟩ :=
-    Helpers_lem_tzn1_al_local_desingularization_parameters.exists_ringEquiv_coord' (ι := ι) T
+    MMP.ClosedSubschemeRelativeParameters.exists_ringEquiv_coord' (ι := ι) T
   set π : 𝔸(ι; T) ⟶ T := 𝔸(ι; T) ↘ T with hπ
   set ψ' : X ⟶ 𝔸(ι; T) := AffineSpace.homOfVector (ψ ≫ π) z' with hψ'
   have hψ'π : ψ' ≫ π = ψ ≫ π := AffineSpace.homOfVector_over _ _
@@ -261,8 +261,8 @@ private theorem exists_etale_of_derivation_matrix {S' T X : Scheme.{u}} [IsAffin
   have hψNet : RingHom.Etale ψN.appTop.hom := HasRingHomProperty.appTop @Etale ψN inferInstance
   have hζ : ζ.toRingHom.FormallyEtale :=
     RingHom.FormallyEtale.comp
-      (Helpers_lem_tzn1_al_local_desingularization_coordinates_independent.ringEquiv_formallyEtale E)
-      (Helpers_lem_tzn1_al_local_desingularization_coordinates_independent.ringHom_etale_formallyEtale
+      (MMP.PulledBackCoordinatesIndependent.ringEquiv_formallyEtale E)
+      (MMP.PulledBackCoordinatesIndependent.ringHom_etale_formallyEtale
         hψNet)
   have hD'ζ : ∀ l k, D' l (ζ (MvPolynomial.X k)) = if l = k then 1 else 0 := by
     intro l k
@@ -313,7 +313,7 @@ private theorem exists_etale_of_derivation_matrix {S' T X : Scheme.{u}} [IsAffin
 
 /-! ### Derivations of a chart kill the pullbacks of the model over the monoid algebra -/
 
-open Helpers_lem_tzn1_log_derivations_chart_uniqueness in
+open MMP.ChartDerivationExt in
 private theorem kill_M0 {K A0 AQ : CommRingCat.{u}} (β : A0 ⟶ AQ) {Vs B : Scheme.{u}}
     (a : Vs ⟶ Spec A0) (e : Vs ⟶ B) [IsOpenImmersion e] (sB : B ⟶ Spec K) (κ : K ⟶ AQ)
     (hk : prQ β a PEmpty.{u+1} ≫ Spec.map κ = prV β a PEmpty.{u+1} ≫ e ≫ sB)
@@ -654,7 +654,7 @@ private theorem exists_new_chart_data_aux {U S T : Scheme.{u}} {m n : ℕ} (hn :
       ((ψt ≫ πT) ≫ fT).c := fun l => R l.down
   have hkill : ∀ l (r : Γ(T, ⊤)), dd (D l) ⊤ ((ψt ≫ πT).appTop r) = 0 := by
     intro l r
-    have := Helpers_lem_tzn1_log_derivations_chart_uniqueness.kill_pullback (𝟙 N0.toScheme)
+    have := MMP.ChartDerivationExt.kill_pullback (𝟙 N0.toScheme)
       (ψt ≫ πT) fT ((ψt ≫ πT) ≫ fT) (by simp) (D l) ⊤ r
     exact this
   have hD : ∀ l k : ULift.{u} (Fin m), dd (D l) ⊤ (ψt.appTop (AffineSpace.coord T k)) =
@@ -777,7 +777,7 @@ private theorem exists_new_chart_data_aux {U S T : Scheme.{u}} {m n : ℕ} (hn :
       rw [hcoordNew, MMP.germ_appLE σ hle' (τ i) (Set.mem_univ x')]
       exact (Scheme.Hom.germ_stalkMap_apply σ U₁ x' hxU₁ (τ i)).symm
     refine ⟨hgerm, ?_⟩
-    rw [Helpers_lem_tzn1_al_local_desingularization_parameters.evaluation_eq_zero_iff_germ_mem
+    rw [MMP.ClosedSubschemeRelativeParameters.evaluation_eq_zero_iff_germ_mem
       ((N.ι ≫ ψ'') ≫ g) x']
     show N.toScheme.presheaf.germ ⊤ x' trivial
       (((N.ι ≫ ψ'') ≫ g).appTop (AffineSpace.coord S ⟨Fin.castLE hn i⟩)) ∈ _
@@ -831,7 +831,7 @@ private noncomputable abbrev chartBase {k : Type u} [Field k] {B W : Scheme.{u}}
       CommRingCat.of (AddMonoidAlgebra k (ULift.{u} (Fin c.r) →₀ ℕ)) ⟶ Γ(c.V.toScheme, ⊤)))
     (Spec.map (CommRingCat.ofHom (AddMonoidAlgebra.mapDomainRingHom k c.θ)))
 
-open Helpers_lem_tzn1_log_derivations_chart_uniqueness in
+open MMP.ChartDerivationExt in
 /-- A derivation of `𝒪_U` relative to `B` which kills the monomials `χ^q` is a derivation relative
 to the model `V ×_{𝔸^r} 𝔸_Q` of the chart. -/
 private theorem exists_rebase {k : Type u} [Field k] {B W : Scheme.{u}} {sB : B ⟶ Spec (.of k)}

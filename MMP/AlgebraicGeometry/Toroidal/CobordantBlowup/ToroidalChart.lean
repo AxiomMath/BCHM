@@ -2006,13 +2006,13 @@ private theorem boundary_ideal_eq {k : Type u} [CommRing k] {Γm : Type u} [AddC
       (⟨φ'.base ⁻¹' (I.support : Set W'), I.support.isClosed.preimage φ'.continuous⟩ :
         TopologicalSpace.Closeds X) := by
     rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := I)]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth φ' _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth φ' _ _ rfl
   have h2 : (monoidToricBoundary k Γm).comap kmap = Scheme.IdealSheafData.vanishingIdeal
       (⟨kmap.base ⁻¹' ((monoidToricBoundary k Γm).support : Set _),
         (monoidToricBoundary k Γm).support.isClosed.preimage kmap.continuous⟩ :
         TopologicalSpace.Closeds X) := by
     unfold monoidToricBoundary
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth kmap _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth kmap _ _ rfl
   rw [h1, h2]
   congr 1
   refine TopologicalSpace.Closeds.ext ?_

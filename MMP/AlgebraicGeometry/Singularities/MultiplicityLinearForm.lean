@@ -218,9 +218,9 @@ theorem exists_isDiscrepancy_of_isCartierCombination [PerfectField k]
   obtain ⟨m, r, L, hLc, hsum⟩ := id hKD
   rw [← hDiv] at hsum
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_non_klt_centres_strata.exists_isDiscrepancyWith_of_presentation_aux hX
+    MMP.NonKltCentresStrata.exists_isDiscrepancyWith_of_presentation_aux hX
       hK.topologicalKrullDim_eq hω0 hLc hsum E
-  exact ⟨a, hK, hKD, Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' E,
+  exact ⟨a, hK, hKD, MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' E,
     E, ω, m, r, L, rfl, hDiv, ha⟩
 
 end Multiplicity

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Positivity.NumericallyTrivialNef
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforwardSections
 
 /-!
-Helpers of card `lem_bfm_cover_local`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_cover_local` is a card.
+Compositions of rational maps, positive bounds and klt implies log canonical, used to cover a klt
+polytope by log terminal models near a point.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_cover_local
+namespace MMP.KltPolytopeLocalCover
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -72,4 +72,4 @@ theorem compHom_compHom' {X Y Z T : Scheme.{0}} (Ï† : X.RationalMap Y) (f : Y âŸ
   rfl
 
 
-end Helpers_lem_bfm_cover_local
+end MMP.KltPolytopeLocalCover

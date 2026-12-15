@@ -314,7 +314,7 @@ private theorem GenFibre.dict [IsIntegral Z] [IsLocallyNoetherian Z] [IsNormal Z
       ≠ 0 := by
     refine (map_ne_zero_iff _ (bijective_functionFieldMap_of_isIso ι).1).2 ?_
     exact (u.isUnit.map (rationalFunctionsEquivFunctionField Z)).ne_zero
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' E ⊤
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' E ⊤
     (functionFieldMap ι (rationalFunctionsEquivFunctionField Z (u : RationalFunctions Z)))
   have key' : (rationalFunctionsPresheafTopEquiv W).symm
         ((rationalFunctionsEquivFunctionField W).symm
@@ -340,7 +340,7 @@ private theorem GenFibre.dict [IsIntegral Z] [IsLocallyNoetherian Z] [IsNormal Z
     haveI := hι.isIso_stalkMap P.genericPoint
     rw [MMP.Positivity.ord_functionFieldMap_of_isIso ι P (hι.pd P)
       (hι.genericPoint_pd P).symm,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
   constructor
   · intro h P
     right

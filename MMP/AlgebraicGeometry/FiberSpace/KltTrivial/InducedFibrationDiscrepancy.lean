@@ -118,7 +118,7 @@ private theorem coeff_principal_aux {X Y : Scheme.{u}} [IsIntegral X]
             (rationalFunctionsEquivFunctionField X).toRingHom)).toMonoidHom φ)) P : ℤ) =
       Y.ord (functionFieldMap π (rationalFunctionsEquivFunctionField X φ)) P.genericPoint := by
   rw [MMP.Mori.coeff_principalDivisor,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
   congr 1
   change (rationalFunctionsEquivFunctionField Y)
       ((rationalFunctionsEquivFunctionField Y).symm
@@ -229,7 +229,7 @@ public theorem IsKltTrivialFibration.eq_of_isDiscrepancyWith_of_isInducedFibrati
   simp only [DivisorWithCoeffs.coeff_add, DivisorWithCoeffs.coeff_smul, smul_eq_mul,
     coeff_sum_smul_toRDivisor, Divisor.coeff_toRDivisor, hq0] at hc
   have hord := coeff_principal_aux (E.f ≫ νX) φ E.E
-  rw [Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply] at hord
+  rw [MMP.EtaleHenselization.functionFieldMap_comp_apply] at hord
   show a = _
   rw [hadef, hc, hord]
   ring

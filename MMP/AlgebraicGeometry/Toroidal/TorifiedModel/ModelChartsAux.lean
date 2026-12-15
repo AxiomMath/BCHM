@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_model_charts`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_model_charts` is a card.
+Lemmas on germs, divisibility and flat base change, used to describe the charts of the normalized
+blow-up of a chart model along a monomial ideal (`ModelCharts.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_model_charts
+namespace MMP.TorifiedModelCharts
 
 universe u
 
@@ -154,4 +154,4 @@ theorem exists_iso_preimage_pullback_aux
         rw [← Category.assoc, morphismRestrict_ι, Category.assoc]
       _ = _ := by rw [← h1]
 
-end Helpers_lem_tzn1_qt_model_torific_model_charts
+end MMP.TorifiedModelCharts

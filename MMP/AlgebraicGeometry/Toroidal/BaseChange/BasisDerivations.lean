@@ -152,7 +152,7 @@ private theorem defect_eq_zero_of_etale {M : Scheme.{u}} (ψ : U ⟶ M) [Etale �
     defect γU D₁ D₂ U₁ x = 0 := by
   have hα : (ψ.appLE N U₁ h).hom.Etale :=
     HasRingHomProperty.appLE @Etale ψ inferInstance ⟨N, hN⟩ ⟨U₁, hU₁⟩ h
-  have key := Helpers_lem_tzn1_log_derivations_chart_base_change.eq_of_etale
+  have key := MMP.DerivationsOfBaseChange.eq_of_etale
     (ψ.appLE N U₁ h).hom (γU.app U₁).hom hα (defectHom γU D₁ D₂ U₁) 0
     (fun x y => defect_mul γU D₁ D₂ U₁ x y) (fun x y => by simp)
     (fun b => by
@@ -165,8 +165,8 @@ private theorem defect_app_vs {M Vs : Scheme.{u}} (ψ : U ⟶ M) (p : M ⟶ Vs) 
     [IsOpenImmersion e] (E : ψ ≫ p ≫ e = tU) (β : B'' ⟶ B) (hγ : γU ≫ tU = t'' ≫ β)
     (Y : Vs.Opens) (r : Γ(Vs, Y)) :
     defect γU D₁ D₂ (ψ ⁻¹ᵁ (p ⁻¹ᵁ Y)) (ψ.app (p ⁻¹ᵁ Y) (p.app Y r)) = 0 := by
-  have h1 := Helpers_lem_tzn1_log_derivations_chart_uniqueness.kill_pullback ψ p e tU E D₁ Y r
-  have h2 := Helpers_lem_tzn1_log_derivations_chart_uniqueness.kill_pullback (γU ≫ ψ) p e
+  have h1 := MMP.ChartDerivationExt.kill_pullback ψ p e tU E D₁ Y r
+  have h2 := MMP.ChartDerivationExt.kill_pullback (γU ≫ ψ) p e
     (γU ≫ tU) (by rw [Category.assoc, E]) (weaken' D₂ β (γU ≫ tU) hγ.symm) Y r
   change dd D₁ _ _ = 0 at h1
   change dd (weaken' D₂ β (γU ≫ tU) hγ.symm) _ _ = 0 at h2
@@ -239,7 +239,7 @@ end Defect
 
 section Model
 
-open Helpers_lem_tzn1_log_derivations_chart_uniqueness
+open MMP.ChartDerivationExt
 
 variable {U U'' B B'' : Scheme.{u}} {tU : U ⟶ B} {t'' : U'' ⟶ B''} (γU : U'' ⟶ U)
   (D₁ : (PresheafOfModulesOfCommRing.unit U.presheaf).Derivation tU.c)
@@ -371,19 +371,19 @@ private theorem defect_eq_zero_of_chart (c : ToroidalChartOverBase sB DB f DW w)
   let κ : CommRingCat.of k ⟶ CommRingCat.of (AddMonoidAlgebra k c.Q) :=
     CommRingCat.ofHom (algebraMap k _)
   have hκ : κ₀ ≫ β = κ :=
-    Helpers_lem_tzn1_log_derivations_chart_uniqueness.algebraMap_comp_mapDomain k _ _ c.θ
+    MMP.ChartDerivationExt.algebraMap_comp_mapDomain k _ _ c.θ
   have hφ : κ₀ ≫ φu = (Scheme.ΓSpecIso (.of k)).inv ≫ (c.V.ι ≫ sB).appTop := by
     refine CommRingCat.hom_ext (RingHom.ext fun x => ?_)
     exact MvPolynomial.eval₂Hom_C _ _ x
-  have hk := Helpers_lem_tzn1_log_derivations_chart_uniqueness.hk_aux β φu
+  have hk := MMP.ChartDerivationExt.hk_aux β φu
     (ULift.{u} (Fin c.m)) κ₀ κ hκ (c.V.ι ≫ sB) hφ
-  have hE : c.ψ ≫ Helpers_lem_tzn1_log_derivations_chart_uniqueness.prV β
+  have hE : c.ψ ≫ MMP.ChartDerivationExt.prV β
       (c.V.toScheme.toSpecΓ ≫ Spec.map φu) (ULift.{u} (Fin c.m)) ≫ c.V.ι = c.φ ≫ f :=
     c.pr_comp_ψ
   exact defect_eq_zero_chart γU D₁ D₂ β (c.V.toScheme.toSpecΓ ≫ Spec.map φu)
     (ULift.{u} (Fin c.m)) c.V.ι sB κ hk
     (Set.range (AddMonoidAlgebra.of' k c.Q))
-    (Helpers_lem_tzn1_log_derivations_chart_uniqueness.closure_of'_union_range k c.Q)
+    (MMP.ChartDerivationExt.closure_of'_union_range k c.Q)
     c.ψ hE βB hγ (fun i => hz i.down) (by rintro x ⟨q, rfl⟩; exact hχ q) U₀ x
 
 end Chart

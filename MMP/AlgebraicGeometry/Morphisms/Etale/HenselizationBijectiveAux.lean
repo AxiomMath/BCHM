@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationColimit
 
 /-!
-Helpers of card `lem_tzn1_cb_henselization_etale`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_henselization_etale` is a card.
+Local homomorphisms of henselizations and ind-étale maps, used for henselizations along étale maps.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/HenselizationBijective.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_henselization_etale
+namespace MMP.EtalePluricanonicalOrder
 
 universe u v w
 
@@ -175,4 +175,4 @@ theorem residueField_map_stalkMap_surjective {k : Type u} [Field k] [IsAlgClosed
   obtain ⟨z, hz⟩ := hb.2 y
   exact ⟨a z, hz⟩
 
-end Helpers_lem_tzn1_cb_henselization_etale
+end MMP.EtalePluricanonicalOrder

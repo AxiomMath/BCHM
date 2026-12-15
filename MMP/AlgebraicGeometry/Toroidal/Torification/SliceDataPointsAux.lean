@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_slice_data_points`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_slice_data_points` is a card.
+The graph of an action is a pullback, used to lift points through a cartesian square over an action
+map (`SliceDataPoints.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_slice_data_points
+namespace MMP.ActionPullbackPointLift
 
 universe u
 
@@ -55,4 +55,4 @@ theorem isPullback_graph_aux {C : Type*} [Category C] [CartesianMonoidalCategory
   · intro s m h1 h2
     rw [← h1]; simp
 
-end Helpers_lem_tzn1_qt_torific_slice_data_points
+end MMP.ActionPullbackPointLift

@@ -91,7 +91,7 @@ private theorem exists_theta_aux (h : IsMMPStep sX sU sZ sY π n K Δ R f πZ fY
   exact exists_bijective_ringHom_of_specMap_eq φ.fromFunctionField p q
     hpq.isBirationalMorphism_fst.functionFieldMap_bijective
     hpq.isBirationalMorphism_snd.functionFieldMap_bijective
-    (Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    (MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       φ p q hh hinv hq)
 
 /-- A step is a map over `ℂ`: at the generic point, `φ` followed by `s_Y` is `s_X`. -/
@@ -110,7 +110,7 @@ private theorem step_over_aux (h : IsMMPStep sX sU sZ sY π n K Δ R f πZ fY φ
       ← Scheme.Hom.toRationalMap_comp, hπs]
   have h1 := congrArg Scheme.RationalMap.fromFunctionField hover
   rw [MMP.Flips.RationalMap.fromFunctionField_compHom,
-    Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at h1
+    MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at h1
   exact h1
 
 end Step
@@ -181,18 +181,18 @@ private theorem specMap_comp_fromFunctionField_of_isInverse_aux {X M : Scheme.{0
     Spec.map (CommRingCat.ofHom θ) ≫ ψ.fromFunctionField = X.fromSpecStalk (genericPoint X) := by
   obtain ⟨e, he1, he2⟩ := hinv
   have hx : genericPoint X ∈ e.source :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense e.dense_source
+    MMP.NonPositiveSections.genericPoint_mem_of_dense e.dense_source
   have hy : genericPoint M ∈ e.target :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense e.dense_target
+    MMP.NonPositiveSections.genericPoint_mem_of_dense e.dense_target
   have hφ : φ.fromFunctionField = e.source.fromSpecStalkOfMem (genericPoint X) hx ≫
       e.iso.hom ≫ e.target.ι := by
     rw [← he1, Scheme.RationalMap.fromFunctionField_toRationalMap,
-      Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' _ hx]
+      MMP.NonPositiveSections.partialMap_fromFunctionField_eq' _ hx]
     rfl
   have hψ : ψ.fromFunctionField = e.target.fromSpecStalkOfMem (genericPoint M) hy ≫
       e.iso.inv ≫ e.source.ι := by
     rw [← he2, Scheme.RationalMap.fromFunctionField_toRationalMap,
-      Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' _ hy]
+      MMP.NonPositiveSections.partialMap_fromFunctionField_eq' _ hy]
     rfl
   have c1 : Spec.map (CommRingCat.ofHom θ) ≫ e.target.fromSpecStalkOfMem (genericPoint M) hy =
       e.source.fromSpecStalkOfMem (genericPoint X) hx ≫ e.iso.hom := by

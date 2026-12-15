@@ -145,7 +145,7 @@ private theorem radical_comap_eq_self {X Y : Scheme.{u}} (g : Y ⟶ X) [Smooth g
       (⟨g.base ⁻¹' (D.support : Set X), D.support.isClosed.preimage g.continuous⟩ :
         TopologicalSpace.Closeds Y) := by
     conv_lhs => rw [h1]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth g _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth g _ _ rfl
   rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := D.comap g), Scheme.IdealSheafData.support_comap]
   rw [h2]
   congr 1

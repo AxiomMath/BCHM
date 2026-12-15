@@ -83,7 +83,7 @@ private theorem isUnit_appTop_mapDomain_single {k : Type u} [Field k] {G : Type 
       (AddMonoidAlgebra.single n 1) = AddMonoidAlgebra.of' k G (w : G) := by
     simp [AddMonoidAlgebra.of', hw]
   rw [this]
-  exact Helpers_lem_tzn1_qt_drop_units.isUnit_of'_addUnit w
+  exact MMP.DropUnitBaseCoordinates.isUnit_of'_addUnit w
 
 private theorem isBaseChart_restrict_aux {k : Type u} [Field k] {B : Scheme.{u}}
     {sB : B ⟶ Spec (.of k)} {D : Mori.Divisor B} {b : B} {V : B.Opens} {r : ℕ}
@@ -125,7 +125,7 @@ private theorem isBaseChart_restrict_aux {k : Type u} [Field k] {B : Scheme.{u}}
   have hWsm : Smooth (AffineSpace.homOfVector (W.ι ≫ sB)
       (fun a : ULift.{u} (Fin r') => W.topIso.inv.hom
         (B.presheaf.map (homOfLE hWV).op (u (σ a.down).1)))) := by
-    refine Helpers_lem_tsr_snc_chart_exists.smooth_homOfVector_restrict sB V W hWV ⊤
+    refine MMP.SncChartExistence.smooth_homOfVector_restrict sB V W hWV ⊤
       (fun _ => trivial) (σ := ULift.{u} (Fin r')) (fun a => u (σ a.down).1) ?_
     infer_instance
   have hWsm' := MMP.smooth_toSpecΓ_comp_eval₂ (W.ι ≫ sB) _ hWsm

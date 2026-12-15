@@ -124,11 +124,11 @@ private theorem smooth_tor_hom' {k : Type u} [Field k] (e : ℕ) :
   | succ e ih =>
     haveI := ih
     haveI : Smooth ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom :=
-      Helpers_lem_tzn1_al_centre_descends_euler.smooth_spec_laurent k
+      MMP.TorusFactorEulerDerivation.smooth_spec_laurent k
     haveI : Smooth (snd (Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X
         ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have h : ((Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X ⊗
         (Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom =
@@ -466,7 +466,7 @@ public theorem CobordantSequence.exists_isReducedPullback_of_smooth {k : Type u}
       obtain ⟨actZ', hres', smul_comp_σ', smul_s', hactZ'⟩ :=
         exists_lifted_aux (Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
           (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) m).X
-          (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k m) hσ' hactZ comap_wsI'
+          (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k m) hσ' hactZ comap_wsI'
       obtain ⟨h', h1, h2⟩ := exists_induced_map hK.pos hσ hσ'
       have hZ' := hσ'.isLogSmoothOver hZ hK'
       refine ⟨m + 1, Z', σ' ≫ fZ, _, actZ', _, 

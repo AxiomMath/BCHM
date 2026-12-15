@@ -108,7 +108,7 @@ end Reynolds
 
 section LocalIso
 
-open Helpers_lem_tzn1_qt_etale_completions IsLocalRing
+open MMP.EtaleCotangentCriterion IsLocalRing
 
 variable {P Q : Type*} [CommRing P] [CommRing Q] [Algebra P Q] [IsLocalRing P] [IsLocalRing Q]
   [IsLocalHom (algebraMap P Q)] [Algebra.FormallyEtale P Q]
@@ -188,7 +188,7 @@ end LocalIso
 
 section Approx
 
-open Helpers_lem_tzn1_qt_etale_completions IsLocalRing
+open MMP.EtaleCotangentCriterion IsLocalRing
 
 private theorem exists_ringEquiv_adicCompletion_of_bijective_phi {A B : Type*} [CommRing A]
     [CommRing B] [Algebra A B] [IsLocalRing A] [IsLocalRing B] [IsLocalHom (algebraMap A B)]

@@ -88,7 +88,7 @@ private theorem eigen_component_iff {W : Scheme.{u}} [IsIntegral W] (f : W ⟶ W
   have hZ : ∀ Z : irreducibleComponents W,
       algebraMap (W.presheaf.stalk (componentGenericPoint W Z)) W.functionField
         ((rationalFunctionsEquivFunctionField W).symm u Z) = u := fun Z =>
-    Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+    MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
       Z u
   rw [← hinj.eq_iff, map_mul, hZ Z']
   have h1 : algebraMap (W.presheaf.stalk (componentGenericPoint W Z')) W.functionField
@@ -138,7 +138,7 @@ private theorem finite_not_nonneg {W : Scheme.{u}} [IsIntegral W] [IsLocallyNoet
   apply hQ
   have h1 : W.ord u Q.genericPoint = 0 := by
     rw [← hψ,
-      ← Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+      ← MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
     exact hcon.1
   have h2 : K.coeff Q = 0 := hcon.2
   rw [h1, h2]
@@ -243,7 +243,7 @@ public theorem mem_stalk_fibrePowerEigensheaf_iff_ord_add_coeff_nonneg
         (widePullback T (fun _ : Fin s => V) (fun _ => h) : Scheme.{u}),
       componentGenericPoint _ Z ∈ WidePullback.base (fun _ : Fin s => h) ⁻¹ᵁ U := by
     intro U hU Z
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z]
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq Z]
     change WidePullback.base (fun _ : Fin s => h) (genericPoint _) ∈ U
     rwa [map_genericPoint_of_isDominant]
   let Z0 : irreducibleComponents
@@ -269,7 +269,7 @@ public theorem mem_stalk_fibrePowerEigensheaf_iff_ord_add_coeff_nonneg
             ((WidePullback.base (fun _ : Fin s => h) ≫ sT).appTop.hom
               ((Scheme.ΓSpecIso (.of k)).inv.hom (∏ i, ((g i : kˣ) : k)))) * u))) := by
     intro U hU
-    refine and_congr (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' _
+    refine and_congr (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' _
       (WidePullback.base (fun _ : Fin s => h) ⁻¹ᵁ U) u)
       ?_
     constructor
@@ -277,7 +277,7 @@ public theorem mem_stalk_fibrePowerEigensheaf_iff_ord_add_coeff_nonneg
       have e : (widePullbackAut (B := T) (Y := fun _ : Fin s => V) (fun _ => h)
           (fun i => gV (g i)) (fun i => hgV (g i))).hom (componentGenericPoint _ Z0) =
           componentGenericPoint _ Z0 := by
-        rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z0]
+        rw [MMP.NonPositiveSections.componentGenericPoint_eq Z0]
         exact map_genericPoint_of_isDominant _
       exact (eigen_component_iff _ _ u Z0 Z0 e).1 (H g Z0 Z0 (hη U hU Z0) (hη U hU Z0) e)
     · intro H g Z' Z hZ' hZ e

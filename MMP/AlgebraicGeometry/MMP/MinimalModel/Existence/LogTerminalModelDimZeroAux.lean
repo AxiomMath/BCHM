@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bmn_c_zero`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bmn_c_zero` is a card.
+The rational map of the identity is the identity, used for the existence of log terminal models in
+dimension zero (`MMP/AlgebraicGeometry/MMP/MinimalModel/Existence/LogTerminalModelDimZero.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bmn_c_zero
+namespace MMP.LogTerminalModelDimZero
 
 open CategoryTheory AlgebraicGeometry
 
@@ -25,4 +25,4 @@ theorem toRationalMap_refl (X : Scheme.{0}) :
     simp [Scheme.PartialMap.restrict, Scheme.PartialMap.id]
     rfl⟩
 
-end Helpers_lem_bmn_c_zero
+end MMP.LogTerminalModelDimZero

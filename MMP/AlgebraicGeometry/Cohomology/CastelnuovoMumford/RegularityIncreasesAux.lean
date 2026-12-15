@@ -7,20 +7,20 @@ public import MMP.AlgebraicGeometry.Cohomology.CastelnuovoMumford.MumfordStepVan
 public import MMP.AlgebraicGeometry.Cohomology.ProperCoherentSections
 
 /-!
-Helpers of card `lem_wpos_regularity_increases`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_wpos_regularity_increases` is a card.
+Isomorphisms between tensor powers of an invertible sheaf and its dual, used to show that
+regularity increases (`RegularityIncreases.lean` in the same folder).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_wpos_regularity_increases
+namespace MMP.RegularityIncreases
 
 universe u
 
 open CategoryTheory Limits AlgebraicGeometry MonoidalCategory
-open Stacks.RelativeVeryAmple Helpers_lem_wpos_mumford_step_vanishing
-open Helpers_lem_wpos_mumford_step_vanishing
-open Stacks.RelativeVeryAmple Helpers_lem_wpos_mumford_step_vanishing
+open Stacks.RelativeVeryAmple MMP.MumfordStepVanishing
+open MMP.MumfordStepVanishing
+open Stacks.RelativeVeryAmple MMP.MumfordStepVanishing
 
 
 
@@ -123,4 +123,4 @@ section Step'
 
 end Step'
 
-end Helpers_lem_wpos_regularity_increases
+end MMP.RegularityIncreases

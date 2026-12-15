@@ -193,7 +193,7 @@ private theorem adaptedAt_replaceChart (c : ToroidalChartOverBase sB DB f DW w)
   intro e
   refine weightedSectionIdeal_comap_comp_eq K c.φ σ hd (genSet c d n q)
     (genSet (ParamCrit.replaceChart c σ ψ' hψet hψ x' hx') d n q) ?_ hc e
-  rw [Helpers_lem_tzn1_al_local_desingularization_parameters.comap_ofIdealTop_span_openImmersion,
+  rw [MMP.ClosedSubschemeRelativeParameters.comap_ofIdealTop_span_openImmersion,
     genSet_image_openImmersion c d n q σ ψ' hψ hco]
   rfl
 

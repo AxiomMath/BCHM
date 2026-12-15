@@ -86,7 +86,7 @@ private theorem transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor {k : 
     Mori.RationalMap.transformPrimeDivisor (X := W) q.toRationalMap Q = none := by
   rcases hq : Mori.RationalMap.transformPrimeDivisor (X := W) q.toRationalMap Q with _ | F
   · rfl
-  · exact (Helpers_lem_voc_sections_non_positive.false_of_isExceptionalPrimeDivisor sY
+  · exact (MMP.NonPositiveSections.false_of_isExceptionalPrimeDivisor sY
       ((MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff q Q F).1 hq) h).elim
 
 section ExceptionalAux
@@ -245,7 +245,7 @@ public theorem IsLogTerminalModel.isInRelativeDivisorialStableBase_iff_transform
   obtain ⟨hh, hinv, hcomp⟩ := hres.exists_isInverse_compHom
   have hbc := hμ.isNegative.isBirationalContractionOver
   have hpq : p ≫ π = q ≫ πY :=
-    Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver μ p q hh hinv hcomp hbc.isOver
+    MMP.NonPositiveSections.comp_eq_comp_of_isOver μ p q hh hinv hcomp hbc.isOver
   have hqE : Mori.RationalMap.transformDivisor (X := W) q.toRationalMap (pD - qD') = 0 := by
     conv_lhs => rw [← Finsupp.sum_single (pD - qD')]
     rw [Finsupp.sum, map_sum]

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.Basic
 
 /-!
-Helpers of card `lem_tsr_res2_snc_chartwise`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_snc_chartwise` is a card.
+Generic points, smoothness and local noetherianity, used to show that the normalized blow-up of the
+normal crossing ideal is chartwise toric (`NormalCrossingBlowupChartwiseToric.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_snc_chartwise
+namespace MMP.NormalCrossingBlowupToric
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori
@@ -77,4 +77,4 @@ theorem mem_range_iso_comp_aux {X S : Scheme.{0}} (U : X.Opens) (e : S ≅ U.toS
 
 end LocalData
 
-end Helpers_lem_tsr_res2_snc_chartwise
+end MMP.NormalCrossingBlowupToric

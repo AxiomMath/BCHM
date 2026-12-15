@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bcv_bounded_in_rational_simplex`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_bounded_in_rational_simplex` is a card.
+The vector span of an affine image of a range, used to put bounded sets of a rational affine
+subspace in a rational simplex.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_bounded_in_rational_simplex
+namespace MMP.BoundedInRationalSimplex
 
 universe u
 
@@ -41,4 +41,4 @@ lemma vectorSpan_range_affine {V : Type*} [AddCommGroup V] [Module ‚Ñù V] {n : ‚
 
 
 
-end Helpers_lem_bcv_bounded_in_rational_simplex
+end MMP.BoundedInRationalSimplex

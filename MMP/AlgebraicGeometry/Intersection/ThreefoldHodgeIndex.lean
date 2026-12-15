@@ -24,12 +24,12 @@ public import MMP.AlgebraicGeometry.Chow.CycleClassGenericPoint
 public import MMP.AlgebraicGeometry.Divisor.CartierDivisorSheafSections
 
 /-!
-# thm mmp conductor threefold divisor index
+# The Hodge index inequality on a threefold
 
-Chain fold of: `thm_mmp_conductor_threefold_divisor_index`.
+The Hodge index inequality on a smooth projective threefold.
 -/
 
-/-! ### `thm_mmp_conductor_threefold_divisor_index` -/
+/-! ### The Hodge index inequality on a threefold -/
 
 open CategoryTheory AlgebraicGeometry
 

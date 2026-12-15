@@ -11,13 +11,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyExistence
 
 /-!
-Helpers of card `lem_bcv_model_negative_klt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_model_negative_klt` is a card.
+Proper divisors over a variety, used to show that non-positive birational contractions preserve klt
+singularities (`MMP/AlgebraicGeometry/MMP/MinimalModel/NonPositiveContractionKlt.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_model_negative_klt
+namespace MMP.NonPositiveContractionKlt
 
 universe u
 
@@ -39,4 +39,4 @@ theorem exists_properDivisorOver_of_eq_aux {W : Scheme.{u}} [IsIntegral W]
   subst h
   exact ⟨D, rfl⟩
 
-end Helpers_lem_bcv_model_negative_klt
+end MMP.NonPositiveContractionKlt

@@ -338,8 +338,8 @@ private theorem functionFieldMap_toNormalization_fromNormalization {X : Scheme.{
       X.fromSpecStalk (genericPoint X) with hj
   have hcomp : j.toNormalization ≫ j.fromNormalization = j := j.toNormalization_fromNormalization
   haveI : IsDominant j := by rw [← hcomp]; infer_instance
-  rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply j.toNormalization
-    j.fromNormalization a, Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hcomp a]
+  rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply j.toNormalization
+    j.fromNormalization a, MMP.EtaleHenselization.functionFieldMap_congr hcomp a]
   exact functionFieldMap_specField (AdjoinRoot p) a
 
 /-- The map of function fields of `Spec L ⟶ X̃` is surjective. -/
@@ -516,7 +516,7 @@ private theorem pullbackRationalFunction_eq_rootFunction_pow {k : Type u} [Field
   apply (rationalFunctionsEquivFunctionField V).injective
   rw [rf_pullbackRationalFunction, Units.val_pow_eq_pow_val, map_pow,
     rootFunction_pow_eq sX b φ ρ,
-    Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+    MMP.EtaleHenselization.functionFieldMap_comp_apply]
 
 /-- The divisor-level core of the adjunction formula: if `D` pulls back to `G + (1/b) div φ` along
 `f`, and to `E + K` along `α`, with `p ≫ f = h ≫ α`, and `p^* φ = ψ^b`, then

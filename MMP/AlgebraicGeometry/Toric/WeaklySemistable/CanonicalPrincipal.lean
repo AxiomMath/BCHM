@@ -161,7 +161,7 @@ private theorem ord_character_eq_aux {ι : Type*} [Fintype ι] [DecidableEq ι]
     intro s
     rw [hε s]
     funext Z
-    exact (Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    exact (MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
       (X := Xσ) ⊤ ((Scheme.ΓSpecIso (CommRingCat.of Rσ)).inv.hom s) trivial Z trivial).symm
   set χ : (Xσ).functionField := ε (AddMonoidAlgebra.of' k M ψ) with hχdef
   have hχ0 : χ ≠ 0 := by
@@ -183,7 +183,7 @@ private theorem ord_character_eq_aux {ι : Type*} [Fintype ι] [DecidableEq ι]
   have key := PointedCone.IsRationalPolyhedral.coeff_principalDivisor_character p hσ hσs ψ A B
     hB0 hAB hu.unit hφ Γ
   have hord : Γ.ord hu.unit = Scheme.ord χ Γ.genericPoint := by
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Γ
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Γ
       hu.unit]
     congr 1
     rw [IsUnit.unit_spec, RingEquiv.apply_symm_apply]

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_set_exists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_set_exists` is a card.
+The diagonalizable group scheme, its action on an affine open and values of characters, used for the
+existence of torific families (`TorificFamilyExists.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_set_exists
+namespace MMP.TorificFamilyExistence
 
 universe u
 
@@ -159,4 +159,4 @@ theorem ev_zero (t : 𝟙_ (Over (Spec (.of k))) ⟶ Gm k M) : ev t (0 : M) = 1 
 
 end restrict
 
-end Helpers_lem_tzn1_qt_torific_set_exists
+end MMP.TorificFamilyExistence

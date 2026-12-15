@@ -84,7 +84,7 @@ public theorem IsNormalizedBaseChange.orderReductionClass {k : Type u} [Field k]
     obtain ⟨c'', hV, hm', ϑ, ε, ι, γ, H⟩ :=
       ToroidalChartOverBase.exists_chart_of_isNormalizedBaseChange_derivations hW hβ hbc w'' c
     obtain ⟨-, h2, h3, -, h5, -⟩ := H
-    obtain ⟨e, -⟩ := Helpers_lem_tzn1_base_change_derivations_chart_equality.exists_linearEquiv_forms
+    obtain ⟨e, -⟩ := MMP.BaseChangeChartDerivativeIdeal.exists_linearEquiv_forms
       (k := k) c.θ c''.θ ϑ ι h2 h3 h5
     have e1 := c''.m_add_finrank_addMonoidHom_eq_relativeLogDimension k
     have e2 := c.m_add_finrank_addMonoidHom_eq_relativeLogDimension k

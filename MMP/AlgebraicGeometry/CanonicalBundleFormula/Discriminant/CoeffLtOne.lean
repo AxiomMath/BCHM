@@ -138,23 +138,23 @@ private theorem coeff_lt_one_of_model_of_model {k : Type u} [Field k] [PerfectFi
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX)
     hK.topologicalKrullDim_eq
   have hΩ' : pullbackRationalPluriForms sX νX Ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero νX
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero νX
       hνX.functionFieldMap_bijective hd hΩ
-  have hK' := (Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+  have hK' := (MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
     hX hΩ hK νX hX' hνX).1
   have hKB' : IsCartierCombination (Divisor.toRDivisor
       (divisorOfForm (pullbackRationalPluriForms sX νX Ω)) + B') :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hRC1).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hRC1).2
   have hd' := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := νX ≫ sX)
     hK'.topologicalKrullDim_eq
   have hΩ'' : pullbackRationalPluriForms (νX ≫ sX) μ (pullbackRationalPluriForms sX νX Ω) ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero μ
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero μ
       hμ.functionFieldMap_bijective hd' hΩ'
-  have hK'' := (Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+  have hK'' := (MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
     hX' hΩ' hK' μ hX'' hμ).1
   have hKB'' : IsCartierCombination (Divisor.toRDivisor (divisorOfForm
       (pullbackRationalPluriForms (νX ≫ sX) μ (pullbackRationalPluriForms sX νX Ω))) + B'') :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hRC2).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hRC2).2
   have h1 := isDiscrepancy_divisorialValuation hX''
     (pullbackRationalPluriForms (νX ≫ sX) μ (pullbackRationalPluriForms sX νX Ω)) hΩ'' hK'' hKB''
     E
@@ -170,7 +170,7 @@ private theorem coeff_lt_one_of_model_of_model {k : Type u} [Field k] [PerfectFi
   have hval₁ : E₁.valuation = E₀.valuation.comap (functionFieldMap μ) := by
     rw [hval₀]; rfl
   have hKB : IsCartierCombination (Divisor.toRDivisor (divisorOfForm Ω) + B) :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hRC1).1
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hRC1).1
   have h3 := (isDiscrepancy_comap_functionFieldMap_iff hX hΩ hK hKB νX hX' hνX hRC1 hK' E₁
     (-B''.coeff E)).2 (by rw [hval₁]; exact h2)
   have := hlog _ _ ⟨-B''.coeff E, h3, rfl⟩
@@ -226,7 +226,7 @@ private theorem valuation_eq_comap_restrict_aux {k : Type u} [Field k] {X : Sche
   have := hY.isNormal
   have := hY.isLocallyNoetherian
   have : IsDominant (D.f ∣_ U) := hf.isDominant
-  have := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  have := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -273,28 +273,28 @@ private theorem isSubLcOverGenericPoint_of_forall_pos {k : Type u} [Field k] [Pe
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX)
     hK.topologicalKrullDim_eq
   have hΩ' : pullbackRationalPluriForms sX νX Ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero νX
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero νX
       hνX.functionFieldMap_bijective hd hΩ
-  have hK' := (Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+  have hK' := (MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
     hX hΩ hK νX hX' hνX).1
   have hKB' : IsCartierCombination (Divisor.toRDivisor
       (divisorOfForm (pullbackRationalPluriForms sX νX Ω)) + B') :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hRC1).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hRC1).2
   have hKB : IsCartierCombination (Divisor.toRDivisor (divisorOfForm Ω) + B) :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hRC1).1
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hRC1).1
   have hne : Nonempty (f' ⁻¹ᵁ (⊤ : W.Opens)) := ⟨⟨genericPoint X', trivial⟩⟩
   refine ⟨hKB', ⊤, hne, ?_⟩
   haveI : IsNoetherian X' := {}
   haveI hCV : CompactSpace (f' ⁻¹ᵁ (⊤ : W.Opens)) :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   haveI : IsDominant (f' ⁻¹ᵁ (⊤ : W.Opens)).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsIntegral (f' ⁻¹ᵁ (⊤ : W.Opens)).toScheme := inferInstance
   unfold IsSubLcOver
   refine ⟨hX', hK', ?_, ?_⟩
-  · have h1 := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen
+  · have h1 := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen
       (f' ⁻¹ᵁ (⊤ : W.Opens)) hKB'
-    have h2 := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+    have h2 := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
       h1).2
     rw [restrictOpen_toRDivisor_add_aux] at h2
     exact h2
@@ -310,7 +310,7 @@ private theorem isSubLcOverGenericPoint_of_forall_pos {k : Type u} [Field k] [Pe
     have hFF : F = (ProperDivisorOver.mk ⟨_, E.f ∣_ (f' ⁻¹ᵁ (⊤ : W.Opens)), hY', hf', E'⟩
         (by haveI := E.isProper; infer_instance)).valuation :=
       valuation_eq_of_comap_eq_aux
-        (Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective _).2 (hF.trans hval)
+        (MMP.DltLogCanonical.functionFieldMap_ι_bijective _).2 (hF.trans hval)
     rw [hFF] at hb
     have hb' := (ProperDivisorOver.isLogDiscrepancy_restrict_iff hX' hK' hKB' E _ hcen hY' hf' E'
       hE' b).1 hb
@@ -400,9 +400,9 @@ public theorem IsKltTrivialFibration.discriminant_lt_one_of_isInducedFibration {
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX)
     hK.topologicalKrullDim_eq
   have hΩ' : pullbackRationalPluriForms sX νX Ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero νX
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero νX
       hbirν.functionFieldMap_bijective hd hΩnz
-  have hK' := (Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+  have hK' := (MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
     hX hΩnz hK νX hX'v hbirν).1
   obtain ⟨U₀, P₀, hU₀, hP₀c, hP₀P, X'', hXi, hXl, hXn, μ, hμp, hμ, -, hXv, hXs, hrest⟩ :=
     IsSubLcOverGenericPoint.exists_snc_resolution_near_primeDivisor (sX := νX ≫ sX) f'

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_etale_cotangent_criterion`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_etale_cotangent_criterion` is a card.
+Formal étaleness from residue fields and étale localisation, used for the cotangent criterion.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/CotangentCriterion.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_etale_cotangent_criterion
+namespace MMP.EtaleDerivationExtension
 
 universe u
 
@@ -175,4 +175,4 @@ theorem exists_etale_of_formallyEtale_stalkMap {X Y S : Scheme.{u}} (f : X ⟶ Y
       (Scheme.Hom.appLE (X.basicOpen r).ι (X.basicOpen r) ⊤ e2))
   exact RingHom.Etale.stableUnderComposition _ _ hET hiso
 
-end Helpers_lem_tzn1_etale_cotangent_criterion
+end MMP.EtaleDerivationExtension

@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Intersection.QCartierCurveProjection
 
 /-!
-Helpers of card `lem_bcv_model_pushforward_linear_equivalence`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_model_pushforward_linear_equivalence` is a card.
+Cartier divisors whose transform is a given divisor, used to show that push-forward preserves
+`ℝ`-linear equivalence (`Birational/PushforwardLinearEquivalence.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_model_pushforward_linear_equivalence
+namespace MMP.PushforwardLinearEquivalence
 
 universe u
 
@@ -65,4 +65,4 @@ theorem exists_cartier_eq_transformDivisor
       (hMc.add (Divisor.isCartier_principalDivisor ψ)) hG⟩
   exact ⟨Divisor.LinearlyEquivalent.divisorialSheafIso ⟨ψ, by simp⟩ ≪≫ eM⟩
 
-end Helpers_lem_bcv_model_pushforward_linear_equivalence
+end MMP.PushforwardLinearEquivalence

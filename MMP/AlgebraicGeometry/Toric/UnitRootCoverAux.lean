@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.Etale.AddMonoidAlgebra
 
 /-!
-Helpers of card `lem_tzn1_centred_chart_root_cover`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_centred_chart_root_cover` is a card.
+Pushouts of monoid algebras and injectivity of tensor maps, used to extract roots of the units
+of a toric monoid (`MMP/AlgebraicGeometry/Toric/UnitRootCover.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_centred_chart_root_cover
+namespace MMP.UnitRootCover
 
 universe u
 
@@ -79,4 +79,4 @@ lemma nsmul_injective_tensor (G : Type*) [AddCommGroup G] [Module.IsTorsionFree 
 
 end TensorAux
 
-end Helpers_lem_tzn1_centred_chart_root_cover
+end MMP.UnitRootCover

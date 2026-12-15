@@ -323,7 +323,7 @@ public theorem IsToroidalCentre.isCentrePushforward_of_tubular_chart {k : Type u
       infer_instance
     rw [hTb, ← Scheme.IdealSheafData.comap_comp]
     rw [hTb, ← Scheme.IdealSheafData.comap_comp] at hDW
-    exact Helpers_lem_tzn1_submanifold_chart.radical_comap_eq_of_comap_eq (DW.comap φG) Tb
+    exact MMP.SubmanifoldToroidalChart.radical_comap_eq_of_comap_eq (DW.comap φG) Tb
       (𝟙 G) _ (by rw [Scheme.IdealSheafData.comap_id]; exact hDW)
   have hset : {i : ULift.{u} (Fin (cH.m + 1)) | i.down.val < min (n + 1) (cH.m + 1)} =
       {i | i.down.val < n + 1} := by
@@ -377,7 +377,7 @@ public theorem IsToroidalCentre.isCentrePushforward_of_tubular_chart {k : Type u
           I.subschemeι.appTop (ψG.appTop (AffineSpace.coord (pullback uV θA)
             (⟨0⟩ : ULift.{u} (Fin (cH.m + 1))))) = 0 := by
         rintro I rfl
-        exact Helpers_lem_tzn1_submanifold_chart.appTop_subschemeι_ofIdealTop_eq_zero _
+        exact MMP.SubmanifoldToroidalChart.appTop_subschemeι_ofIdealTop_eq_zero _
           (Set.mem_singleton _)
       exact key _ hHG
     let gensH : Set Γ(cH.U, ⊤) := (fun i : ULift.{u} (Fin cH.m) ↦
@@ -390,8 +390,8 @@ public theorem IsToroidalCentre.isCentrePushforward_of_tubular_chart {k : Type u
     have hK : KG.comap (H.comap φG).subschemeι =
         (Scheme.IdealSheafData.ofIdealTop (Ideal.span gensH)).comap ε := by
       show (Scheme.IdealSheafData.ofIdealTop _).comap _ = _
-      rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
-        Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image']
+      rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
+        MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image']
       rw [span_image_restrict_succ_eq (H.comap φG).subschemeι ε ψG cH.ψ (pullback.snd uV θA)
         (fun j ↦ (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k cH.Q))).inv
           (AddMonoidAlgebra.single (q j) 1)) hd hvan hψε]

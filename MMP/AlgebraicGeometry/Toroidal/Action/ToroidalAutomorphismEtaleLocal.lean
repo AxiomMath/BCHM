@@ -382,7 +382,7 @@ public theorem isToroidalEndomorphismAt_iff_of_etale {k : Type u} [Field k] [IsA
     simpa [CommRingCat.hom_comp, RingHom.comp_assoc] using e
   have hI : (IdealSheafData.stalk D' x').radical =
       ((IdealSheafData.stalk D (g x')).map (g.stalkMap x').hom).radical := by
-    rw [hD, radical_stalk_radical, Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux]
+    rw [hD, radical_stalk_radical, MMP.MonomialBranches.stalk_comap_aux]
   change ToroidalCond ((X'.presheaf.stalkCongr (.of_eq hx'.symm)).hom ≫ h'.stalkMap x').hom
       (IdealSheafData.stalk D' x') ↔
     ToroidalCond ((X.presheaf.stalkCongr (.of_eq hx.symm)).hom ≫ h.stalkMap (g x')).hom

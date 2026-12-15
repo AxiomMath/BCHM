@@ -62,7 +62,7 @@ private theorem toricMorphism_comp_structure {R : Type*} {N N' : Type*} {M M' : 
       Spec.map (CommRingCat.ofHom
         (algebraMap k (supportedSubalgebra k (toricMonoid A p σ)))) := by
   unfold toricMorphism
-  exact Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _ _
+  exact MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _ _
 
 /-- A scheme locally of finite type over a field whose closed points all lie in the smooth locus
 is smooth: the complement of the smooth locus is closed and has no closed point. -/
@@ -123,7 +123,7 @@ private theorem fst_mem_smoothLocus_of_iso_pullback {k : Type u} [Field k]
   have hy : r ∈ smoothLocus (gR ≫ sX) := by
     rw [hgR]
     exact mem_smoothLocus_iff.2 ⟨⊤, trivial, inferInstance⟩
-  have key := Helpers_lem_tsr_smooth_chart.smoothLocus_base_of_mem_comp sX gR r hy
+  have key := MMP.ExistsSmoothToroidalChart.smoothLocus_base_of_mem_comp sX gR r hy
   have : gR.base r = (pullback.fst ρ g).base x := by
     show (pullback.fst ρ g).base (θ.inv.base ((pullback.snd ι (pullback.fst ρ' h)).base r)) = _
     rw [hr2]
@@ -167,9 +167,9 @@ private noncomputable def supportedEquiv (k : Type*) [CommSemiring k] {M₁ M₂
       have := (h (e.symm m)).2
       simp only [AddEquiv.apply_symm_apply] at this
       exact (h _).2 (by simpa using hm)))
-    (AlgHom.ext fun x => Subtype.ext (Helpers_lem_tsr_smooth_chart.mapDomain_equiv_symm e _))
+    (AlgHom.ext fun x => Subtype.ext (MMP.ExistsSmoothToroidalChart.mapDomain_equiv_symm e _))
     (AlgHom.ext fun x => Subtype.ext
-      (Helpers_lem_tsr_smooth_chart.mapDomain_equiv_symm e.symm (x : AddMonoidAlgebra k M₁)))
+      (MMP.ExistsSmoothToroidalChart.mapDomain_equiv_symm e.symm (x : AddMonoidAlgebra k M₁)))
 
 /-- **Smooth cones give smooth affine toric varieties**, for the lattice `Hom(N, ℤ)` in the
 smallest universe: it is compared with the lattice `ULift (Hom(N, ℤ))` in the universe of `k`. -/

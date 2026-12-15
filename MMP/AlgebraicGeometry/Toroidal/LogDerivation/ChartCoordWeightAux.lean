@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_chart_existence`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_chart_existence` is a card.
+Weight derivations of monoid algebras and their extension to affine charts, used to construct the
+coordinate and weight derivations of a toroidal chart (`ChartCoordWeight.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_chart_existence
+namespace MMP.ChartCoordWeightDerivation
 
 universe u
 
@@ -426,4 +426,4 @@ theorem uV_comp {k : Type u} [Field k] {r : ℕ} {Vs : Scheme.{u}}
   rw [this]
   exact toSpecΓ_comp_map' g
 
-end Helpers_lem_tzn1_log_derivations_chart_existence
+end MMP.ChartCoordWeightDerivation

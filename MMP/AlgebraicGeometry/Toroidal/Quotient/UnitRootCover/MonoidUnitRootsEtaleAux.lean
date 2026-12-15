@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.Etale.AddMonoidAlgebra
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_unit_roots`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_unit_roots` is a card.
+The map from a monoid into its rationalized group completion, used to show that adjoining roots of
+units of a toric monoid is étale (`MonoidUnitRootsEtale.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_unit_roots
+namespace MMP.ToricMonoidUnitRootsEtale
 
 universe u v
 
@@ -53,4 +53,4 @@ lemma iotaHom_apply {P : Type v} [AddCommMonoid P] (p : P) :
 
 
 
-end Helpers_lem_tzn1_qt_drop_units_unit_roots
+end MMP.ToricMonoidUnitRootsEtale

@@ -496,7 +496,7 @@ public theorem Divisor.IsMobileOver.exists_isLogResolution_rLinearlyEquivalentOv
         (x := g P.genericPoint) ?_ hmem
       rw [ringKrullDim_stalk_eq_coheight]
       exact_mod_cast hle
-    exact (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+    exact (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
       hXnv hYnv hg P).2 h2
   · intro i
     refine ⟨1, fun _ => 1, fun _ => M i, fun _ => L' i, fun _ => hXcart _, ?_,

@@ -100,13 +100,13 @@ private theorem isToricAddMonoid_of_addEquiv {A B : Type u} [AddCommMonoid A] [A
     Algebra.GrothendieckAddGroup.lift (Algebra.GrothendieckAddGroup.of.comp E.toAddMonoidHom)
   have hΦ : ∀ b, Φ (Algebra.GrothendieckAddGroup.of b) =
       Algebra.GrothendieckAddGroup.of (E.symm b) :=
-    fun b => Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux _ b
+    fun b => MMP.ToroidalChartRank.lift_of_aux _ b
   have hΨ : ∀ a, Ψ (Algebra.GrothendieckAddGroup.of a) =
       Algebra.GrothendieckAddGroup.of (E a) :=
-    fun a => Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux _ a
+    fun a => MMP.ToroidalChartRank.lift_of_aux _ a
   have hΨΦ : ∀ x, Ψ (Φ x) = x := by
     intro x
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_log_derivations_chart_rank.exists_of_sub_aux x
+    obtain ⟨a, b, rfl⟩ := MMP.ToroidalChartRank.exists_of_sub_aux x
     rw [map_sub Φ, map_sub Ψ, hΦ, hΦ, hΨ, hΨ, E.apply_symm_apply, E.apply_symm_apply]
   obtain ⟨y, hy⟩ := hx
   have h1 : n • Φ x = Algebra.GrothendieckAddGroup.of (E.symm y) := by
@@ -129,7 +129,7 @@ private theorem exists_finset_closure_eq_top' (Q : Type u) [AddCommMonoid Q] [Is
   rw [Subtype.range_coe]
   exact eq_top_iff.2 fun x _ => key x (by rw [hs]; trivial)
 
-open Helpers_lem_tzn1_log_derivations_chart_rank in
+open MMP.ToroidalChartRank in
 private theorem map_localized_eq {k : Type u} [Field k] {G : Type u} [AddCommGroup G]
     (Pμ : AddSubmonoid G) (F : AddSubmonoid Pμ) :
     let e : Algebra.GrothendieckAddGroup Pμ →+ G :=
@@ -197,7 +197,7 @@ private theorem localization_monoid_part (k : Type u) [Field k] {G : Type u} [Ad
     with hQx
   let e : Algebra.GrothendieckAddGroup Pμ →+ G := Algebra.GrothendieckAddGroup.lift Pμ.subtype
   have he : ∀ x : Pμ, e (Algebra.GrothendieckAddGroup.of x) = x := fun x =>
-    Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux _ x
+    MMP.ToroidalChartRank.lift_of_aux _ x
   let Eq : Qx ≃+ P' :=
     (AddSubmonoid.equivMapOfInjective Qx e hinj).trans (AddEquiv.addSubmonoidCongr hmap)
   have hEq : ∀ y : Qx, (Eq y : G) = e y := fun y => rfl
@@ -763,8 +763,8 @@ public theorem isToricAddMonoid_and_exists_dividing_of_localization_faceOfPoint
           rw [if_pos hc, hj]
         rw [hpi]
         refine ⟨(hpl j).2 (0, Finsupp.single i 1) hj.symm, ?_⟩
-        rw [map_sub, Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux,
-          Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux, (hpl j).1, hj, sub_self]
+        rw [map_sub, MMP.ToroidalChartRank.lift_of_aux,
+          MMP.ToroidalChartRank.lift_of_aux, (hpl j).1, hj, sub_self]
       · have hc' : χ (0, Finsupp.single i 1) = 0 := not_not.1 hc
         have hpi : pi = 0 := by
           show (if χ (0, Finsupp.single i 1) ≠ 0 then pl (χ (0, Finsupp.single i 1)) else 0) = _
@@ -772,6 +772,6 @@ public theorem isToricAddMonoid_and_exists_dividing_of_localization_faceOfPoint
         rw [hpi]
         refine ⟨?_, ?_⟩
         · rw [map_zero, sub_zero]; exact hPle (hP _)
-        · rw [map_zero, sub_zero, Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux, hc']
+        · rw [map_zero, sub_zero, MMP.ToroidalChartRank.lift_of_aux, hc']
 
 end MMP

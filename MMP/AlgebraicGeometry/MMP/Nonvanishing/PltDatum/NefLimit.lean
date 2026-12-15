@@ -250,7 +250,7 @@ private theorem isRestriction_transformDivisor_iso {W W' S S' : Scheme.{u}}
       (fun Z => by
         have := hgen' i Z
         rwa [hjj] at this)
-    have h3 := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom hjj.symm
+    have h3 := MMP.DltLogCanonical.isPullback_of_eq_hom hjj.symm
       (hB' := hgen' i) h2
     rw [Divisor.IsPullback.eq (hLc i) h1 h3] at hQ
     exact hQ
@@ -280,7 +280,7 @@ private theorem isRestriction_restrictOpen {Z S : Scheme.{u}} [IsIntegral Z]
     {P_O : Mori.PrimeDivisor O} (hP : OpenWeilRestriction.primeDivisorMap O.ι P_O = P)
     {D : RDivisor Z} {G : RDivisor S} (h : RDivisor.IsRestriction j₀ P D G) :
     RDivisor.IsRestriction j P_O (DivisorWithCoeffs.restrictOpen O D) G := by
-  haveI : IsDominant O.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O
+  haveI : IsDominant O.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O
   obtain ⟨m, r, L, L', hLc, hLP, hD, hpb, hG⟩ := h
   choose hB hpbS using hpb
   have hgen : ∀ i, ∀ Z : irreducibleComponents S,
@@ -290,7 +290,7 @@ private theorem isRestriction_restrictOpen {Z S : Scheme.{u}} [IsIntegral Z]
     refine hB i Z ?_
     rwa [← hj]
   refine ⟨m, r, fun i => DivisorWithCoeffs.restrictOpen O (L i), L',
-    fun i => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc i) O, ?_, ?_, ?_, hG⟩
+    fun i => MMP.DltLogCanonical.isCartier_restrictOpen (hLc i) O, ?_, ?_, ?_, hG⟩
   · intro i
     rw [DivisorWithCoeffs.coeff_restrictOpen, hP]
     exact hLP i
@@ -304,14 +304,14 @@ private theorem isRestriction_restrictOpen {Z S : Scheme.{u}} [IsIntegral Z]
   · intro i
     refine ⟨hgen i, ?_⟩
     obtain ⟨Q, hQ⟩ :=
-      (Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc i) O).exists_isPullback
+      (MMP.DltLogCanonical.isCartier_restrictOpen (hLc i) O).exists_isPullback
         (f := j) (hgen i)
     have h1 := Divisor.IsPullback.comp (hLc i)
-      (Helpers_lem_bcv_model_dlt_lc.isPullback_ι_restrictOpen O (hLc i)) hQ
+      (MMP.DltLogCanonical.isPullback_ι_restrictOpen O (hLc i)) hQ
       (fun Z => by
         have := hB i Z
         rwa [← hj] at this)
-    have h2 := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom hj (hB' := hB i) h1
+    have h2 := MMP.DltLogCanonical.isPullback_of_eq_hom hj (hB' := hB i) h1
     rw [Divisor.IsPullback.eq (hLc i) h2 (hpbS i)] at hQ
     exact hQ
 
@@ -322,7 +322,7 @@ private theorem comp_fromFunctionField {X Z Z' : Scheme.{u}} [IsIntegral X] [Non
     (hu : u ≫ g.domain.ι = f.fromFunctionField) :
     (f.comp g).fromFunctionField = u ≫ g.hom := by
   have hx : genericPoint X ∈ f.domain :=
-    Helpers_lem_bcv_poly_pushforward_prime.genericPoint_mem_domain f
+    MMP.PushforwardPrimeDivisor.genericPoint_mem_domain f
   let cp : Spec X.functionField := IsLocalRing.closedPoint X.functionField
   have hcl : f.domain.fromSpecStalkOfMem (genericPoint X) hx cp = ⟨genericPoint X, hx⟩ := by
     apply Subtype.ext
@@ -395,18 +395,18 @@ private theorem iota_comp_base {X Z Z' S : Scheme.{u}} [IsIntegral X] [IsIntegra
   haveI : IsDominant f.hom := (Scheme.PartialMap.isDominant_toRationalMap_iff f).mp inferInstance
   rw [Scheme.RationalMap.toRationalMap_comp] at hχ
   have hx : genericPoint X ∈ f.domain :=
-    Helpers_lem_bcv_poly_pushforward_prime.genericPoint_mem_domain f
+    MMP.PushforwardPrimeDivisor.genericPoint_mem_domain f
   have h1 : f.fromFunctionField ≫ sZ = X.fromSpecStalk (genericPoint X) ≫ sX := by
     have := congrArg Scheme.RationalMap.fromFunctionField hψ
     rw [MMP.Flips.RationalMap.fromFunctionField_compHom,
-      Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom',
+      MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom',
       Scheme.RationalMap.fromFunctionField_toRationalMap] at this
     exact this
   have h2 : (f.comp g).fromFunctionField ≫ sZ' = X.fromSpecStalk (genericPoint X) ≫ sX := by
     have := congrArg Scheme.RationalMap.fromFunctionField hψ'
     rw [← hχ] at this
     rw [MMP.Flips.RationalMap.fromFunctionField_compHom,
-      Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom',
+      MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom',
       Scheme.RationalMap.fromFunctionField_toRationalMap] at this
     exact this
   haveI : IsDominant (f.domain.fromSpecStalkOfMem (genericPoint X) hx) :=
@@ -686,7 +686,7 @@ private theorem isRelativelyNef_of_isRestriction_of_agreesNear
   rw [hGe]
   exact isRelativelyNef_of_transformDivisor_iso τ hτb r L' hL'c hnefsum
 
-open Helpers_lem_bcv_poly_pushforward_prime in
+open MMP.PushforwardPrimeDivisor in
 /-- A birational map of integral schemes identifies their function fields. -/
 private theorem exists_functionField_hom' {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
     {h : X.RationalMap Y} (hh : Mori.RationalMap.IsBirational h) :

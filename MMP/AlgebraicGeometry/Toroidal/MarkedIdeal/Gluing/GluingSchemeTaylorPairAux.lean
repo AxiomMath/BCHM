@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_mk_gluing_pair`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_mk_gluing_pair` is a card.
+Taylor expansions along iterated derivations and germs on the gluing scheme, used to show that the
+gluing scheme of two maximal contact elements carries a Taylor pair (`GluingSchemeTaylorPair.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_mk_gluing_pair
+namespace MMP.GluingSchemeTaylorPair
 
 universe u
 
@@ -755,4 +755,4 @@ theorem fst_base_eq_snd_base_of_mem_range_lift {U M Z : Scheme.{u}} (ψ₁ ψ₂
 
 end Misc
 
-end Helpers_lem_tzn1_mk_gluing_pair
+end MMP.GluingSchemeTaylorPair

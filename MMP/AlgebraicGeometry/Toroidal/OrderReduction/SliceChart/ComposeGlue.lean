@@ -95,7 +95,7 @@ private lemma sigmaCover_whiskerLeft {S : Scheme.{u}} (G : Over S) {𝓑 : Type 
     {Yb : 𝓑 → Over S} {Y : Over S} {ι : ∀ b, Yb b ⟶ Y}
     (h : SigmaCover (Y := fun b => (Yb b).left) (fun b => (ι b).left)) :
     SigmaCover (Y := fun b => (G ⊗ Yb b).left) (fun b => (G ◁ ι b).left) := by
-  have hpb := fun b => Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux
+  have hpb := fun b => MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux
     G (ι b)
   have hw : ∀ b (a' : (G ⊗ Yb b).left), (snd G Y).left ((G ◁ ι b).left a') =
       (ι b).left ((snd G (Yb b)).left a') := fun b a' => by
@@ -449,7 +449,7 @@ private theorem exists_comp_aux (DW : W.IdealSheafData) (DZ : Z.IdealSheafData)
       e.hom.left ≫ ρ.fS = σ.fS ∧ σ.DS = ρ.DS.comap e.hom.left ∧
       σ.ρ = (G' ⊗ G'') ◁ e.hom ≫ (α_ G' G'' (Over.mk (ρ.fS ≫ sB))).hom ≫ G' ◁ ρ.ρ ≫ Φ ∧
       (Surjective Φ.left → Surjective ρ.ρ.left → Surjective σ.ρ.left) := by
-  have hpb := Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux
+  have hpb := MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux
     G' ρ.ρ
   haveI : IsIso (α_ G' G'' (Over.mk (ρ.fS ≫ sB))).hom.left :=
     inferInstanceAs (IsIso ((Over.forget _).map (α_ G' G'' (Over.mk (ρ.fS ≫ sB))).hom))

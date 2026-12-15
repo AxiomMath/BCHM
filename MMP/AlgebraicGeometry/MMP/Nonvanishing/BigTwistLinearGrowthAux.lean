@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSystem
 
 /-!
-Helpers of card `lem_nud_p_linear`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_nud_p_linear` is a card.
+A prime divisor is not the generic point of an integral scheme, used for the linear growth of
+sections twisted by a big divisor.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_nud_p_linear
+namespace MMP.BigTwistLinearGrowth
 
 open CategoryTheory AlgebraicGeometry
 
@@ -46,4 +46,4 @@ theorem genericPoint_ne_genericPoint_aux (P : PrimeDivisor X) :
 end Aux
 
 
-end Helpers_lem_nud_p_linear
+end MMP.BigTwistLinearGrowth

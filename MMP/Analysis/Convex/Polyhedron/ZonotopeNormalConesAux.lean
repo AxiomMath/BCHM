@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_flatten_zonotope`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_flatten_zonotope` is a card.
+The lattice points of a zonotope attached to a finite set of integer vectors, used to describe the
+normal cones of a lattice zonotope (`ZonotopeNormalCones.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_flatten_zonotope
+namespace MMP.ZonotopeNormalCones
 
 
 open Classical in
@@ -55,4 +55,4 @@ lemma zonoPt_flip {I : Type*} (M T : Finset (I → ℤ)) (m : I → ℤ) (hm : m
   simp only [Finset.sum_ite_eq', hm, if_true]
   ring
 
-end Helpers_lem_tzn1_or_flatten_zonotope
+end MMP.ZonotopeNormalCones

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_face_splitting`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_face_splitting` is a card.
+The subgroups attached to a face of a toric monoid and their finite generation, used to split off
+the group of the face (`FaceGroupSplitting.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_face_splitting
+namespace MMP.ToricFaceGroupSplitting
 
 universe u
 
@@ -125,4 +125,4 @@ theorem mem_Qbar_iff {Q : Type*} [AddCommMonoid Q] (F : AddSubmonoid Q)
 
 
 
-end Helpers_lem_tzn1_or_face_splitting
+end MMP.ToricFaceGroupSplitting

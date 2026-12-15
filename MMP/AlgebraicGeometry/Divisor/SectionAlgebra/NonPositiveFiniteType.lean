@@ -42,7 +42,7 @@ universe u
 
 namespace MMP.BCHM.RationalMap
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive Helpers_lem_voc_section_algebra_non_positive
+open MMP.Mori MMP.NonPositiveSections MMP.NonPositiveSectionAlgebra
 
 /-- Finite generation is invariant under an isomorphism of the algebras, when the isomorphism is
 induced coefficientwise by bijections `κ₁ : F → K₁`, `κ₂ : F → K₂` which identify the two

@@ -234,7 +234,7 @@ public theorem ExistenceOfLogTerminalModels.coveringProperty_of_forall_lt {n d :
     (hdat.isKawamataLogTerminal Δ hΔ).2.2.1
   have hclosed2 : IsClosed {t : ι → ℝ | (Divisor.toRDivisor K + α t).IsPseudoEffectiveOver π} := by
     have hDc : ∀ i, IsCartierCombination (v i - v₀) := fun i => by
-      have := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_sub'
+      have := MMP.ExceptionalTransform.isCartierCombination_sub'
         (hCart _ (hvC i)) (hCart _ (hvC i₀))
       rwa [add_sub_add_left_eq_sub] at this
     have h := RDivisor.isClosed_setOf_isPseudoEffectiveOver_add_sum_smul

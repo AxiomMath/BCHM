@@ -16,7 +16,7 @@ proper neighbourhood deformations (`HasProperNeighbourhoodDeformations X`): insi
 neighbourhood `M` of `X` there are a closed neighbourhood `N` of `X`, a proper retraction
 `r : N → X` and a proper homotopy `G : N × [0, 1] → Y`, with values in `M`, from the inclusion to
 `r`. This is the setting of the cap product of [BT] 3.1.7 for the oriented real manifolds of
-`thm_ext_c19_poincare_alexander_duality`.
+Poincaré–Alexander duality.
 
 No imbedding of `Y` in some `ℝᴺ` is used. Give `Y` a proper metric
 (`exists_metricSpace_properSpace`). The set `S = X × ℝ ∪ Y × {0}` is closed and locally

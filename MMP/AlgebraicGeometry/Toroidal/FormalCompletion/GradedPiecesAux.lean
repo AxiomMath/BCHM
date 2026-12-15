@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_formal_grading_pieces`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_formal_grading_pieces` is a card.
+Adic Cauchy sequences, relation ideals and projections to graded pieces of monoid algebras, used to
+describe the completed graded pieces of graded local models (`GradedPieces.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_formal_grading_pieces
+namespace MMP.CompletedGradedPieces
 
 universe u
 
@@ -401,4 +401,4 @@ theorem cls_eq_iff {G : Type*} [AddCommGroup G] (H : AddSubgroup G) (a b : G) :
 end Chart
 
 
-end Helpers_lem_tzn1_or_formal_grading_pieces
+end MMP.CompletedGradedPieces

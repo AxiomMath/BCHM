@@ -44,7 +44,7 @@ open MMP.Mori
 
 section Helpers
 
-open Helpers_lem_bcv_model_dlt_lc
+open MMP.DltLogCanonical
 
 /-- The coefficients of the pull-backs of one Cartier divisor `L` along `f` and `f'` agree at
 prime divisors of opens `U ⊆ X`, `U' ⊆ X'` matched by an isomorphism `e : U ≅ U'` over `Z`. -/

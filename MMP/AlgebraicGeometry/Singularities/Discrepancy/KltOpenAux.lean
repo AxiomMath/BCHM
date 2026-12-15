@@ -12,13 +12,13 @@ public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints
 
 /-!
-Helpers of card `lem_bcv_klt_open`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_klt_open` is a card.
+A uniform positive bound for finitely many small perturbations, used to show that klt is
+open in effective `ℝ`-Cartier directions (`KltOpen.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_klt_open
+namespace MMP.KltOpenSmallPerturbation
 
 universe u
 
@@ -56,4 +56,4 @@ end Geometry
 
 
 
-end Helpers_lem_bcv_klt_open
+end MMP.KltOpenSmallPerturbation

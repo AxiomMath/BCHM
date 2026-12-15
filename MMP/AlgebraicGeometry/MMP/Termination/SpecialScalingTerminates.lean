@@ -304,7 +304,7 @@ end Seq
 
 section Composite
 
-open MMP.Fourfold Helpers_lem_bnv_negative_perturbation
+open MMP.Fourfold MMP.NegativityNefPerturbation
 
 /-- The push-forward of divisors commutes with the change of coefficients `ℤ → ℝ`. -/
 private theorem transformDivisor_toRDivisor_aux' {X' Y' : Scheme.{0}} (φ : X'.RationalMap Y')
@@ -925,7 +925,7 @@ private theorem coeff_ne_zero_of_isExceptionalPrimeDivisor_of_curves
   haveI : MMP.Mori.IsVariety k sX := hX
   haveI : MMP.Mori.IsVariety k (f ≫ sX) := hYv
   obtain ⟨n, hn⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim (f ≫ sX)
+    MMP.ExceptionalTransform.exists_nat_topologicalKrullDim (f ≫ sX)
   have hnX : topologicalKrullDim X = n :=
     (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (f ≫ sX) hfb).trans hn
   have hexc' : topologicalKrullDim (closure ({f E.genericPoint} : Set X)) + 2 ≤ n := by
@@ -1790,7 +1790,7 @@ private theorem exists_neg_of_contracted (s : St sU n α) (r : RayData s)
       rw [degree_relativeClass_eq_degreeOn (L₂ j) (hL₂ j) Γ hΓπ]
     rwa [e] at h
   obtain ⟨m₃, ρ₃, L₃, hL₃, he₃⟩ := exists_presentation (s.hQ.isCartierCombination s.C0)
-  obtain ⟨y, hy⟩ := Helpers_lem_bnv_negative_perturbation.exists_isRIntersectionNumber'
+  obtain ⟨y, hy⟩ := MMP.NegativityNefPerturbation.exists_isRIntersectionNumber'
     (k := ℂ) (sX := s.sX) ρ₃ L₃ hL₃ he₃ Γ
   have hsum := hwd.2 (Divisor.toRDivisor s.K + (s.A + s.B)) s.C0 (fun j => -ρ₁ j) L₁ ρ₃ L₃ _ y
     1 (r.l * s.c) hxK hy
@@ -1802,7 +1802,7 @@ private theorem exists_neg_of_contracted (s : St sU n α) (r : RayData s)
     push Not at hcon
     nlinarith
   obtain ⟨m₄, ρ₄, L₄, hL₄, he₄⟩ := exists_presentation (s.hQ.isCartierCombination s.D)
-  obtain ⟨xD, hxD⟩ := Helpers_lem_bnv_negative_perturbation.exists_isRIntersectionNumber'
+  obtain ⟨xD, hxD⟩ := MMP.NegativityNefPerturbation.exists_isRIntersectionNumber'
     (k := ℂ) (sX := s.sX) ρ₄ L₄ hL₄ he₄ Γ
   have hsum2 := hwd.2 s.D s.C0 ρ₄ L₄ ρ₃ L₃ xD y 1 α hxD hy
   rw [one_smul] at hsum2
@@ -1887,7 +1887,7 @@ private theorem divisorial_data (s : St sU n α) (r : RayData s)
   have hQexc : IsExceptionalPrimeDivisor r.sZ r.f Q := by
     by_contra hnot
     obtain ⟨P, -, -, htr⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hZn r.f hW hbir Q hnot
     have := htr (Finsupp.single Q (1 : ℝ))
     rw [Mori.RationalMap.transformDivisor_single, hQ] at this
@@ -2204,8 +2204,8 @@ private theorem flip_notIsoNear (s : St sU n α) (r : RayData s)
   haveI : LocallyOfFiniteType (O'.ι ≫ sY) := hO'n.1.toLocallyOfFiniteType
   haveI : IsLocallyNoetherian O'.toScheme :=
     LocallyOfFiniteType.isLocallyNoetherian (O'.ι ≫ sY)
-  haveI : IsDominant O.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O
-  haveI : IsDominant O'.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O'
+  haveI : IsDominant O.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O
+  haveI : IsDominant O'.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O'
   haveI : IsDominant ι.hom := inferInstance
   haveI : IsOpenImmersion (ι.hom ≫ O'.ι) := inferInstance
   haveI : IsDominant (ι.hom ≫ O'.ι) := inferInstance
@@ -2238,7 +2238,7 @@ private theorem flip_notIsoNear (s : St sU n α) (r : RayData s)
   -- the divisors
   have hMc : IsCartierCombination (Divisor.toRDivisor s.K + (s.A + s.B)) :=
     s.hQ.isCartierCombination _
-  have hpb1 := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen O hMc
+  have hpb1 := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen O hMc
   have hM'c : IsCartierCombination (Mori.RationalMap.transformDivisor φ
       (Divisor.toRDivisor s.K + (s.A + s.B))) := hfl.isFlip.isCartierCombination_transform
   have hamp' : IsRelativelyAmple fp (Mori.RationalMap.transformDivisor φ
@@ -2292,8 +2292,8 @@ private theorem flip_notIsoNear (s : St sU n α) (r : RayData s)
     (sW := O.ι ≫ s.sX) hg2s hpb2 CV Γ' rfl hx₂
   rw [hN] at hI₂
   have hu := hI₁.unique hI₂
-  rw [Helpers_thm_bqp_klt_compactification.residueFieldDegree_of_isOpenImmersion' O.ι,
-    Helpers_thm_bqp_klt_compactification.residueFieldDegree_of_isOpenImmersion'
+  rw [MMP.KltCompactificationExistence.residueFieldDegree_of_isOpenImmersion' O.ι,
+    MMP.KltCompactificationExistence.residueFieldDegree_of_isOpenImmersion'
       (ι.hom ≫ O'.ι)] at hu
   simp only [Nat.cast_one, one_mul] at hu
   linarith

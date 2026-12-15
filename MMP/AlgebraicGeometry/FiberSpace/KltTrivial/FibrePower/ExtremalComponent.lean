@@ -165,7 +165,7 @@ private theorem ord_functionFieldMap_epsilon_eq_one {k : Type u} [Field k] {W T 
   have hΓt : g Γ.genericPoint = P.genericPoint :=
     MMP.IsWeaklySemistableWithReducedFibres.map_genericPoint_eq_of_mem_primesOver hΓ
   obtain ⟨U, hU, ψ, hψ⟩ := hcart (g Γ.genericPoint)
-  have h1 := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' g hpb hψ Γ hU
+  have h1 := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' g hpb hψ Γ hU
   have hcoeff : DivisorWithCoeffs.coeff
       (∑ Q ∈ (hh.finite_primesOver P).toFinset, Finsupp.single Q (1 : ℤ) : Divisor W) Γ = 1 := by
     show (∑ Q ∈ (hh.finite_primesOver P).toFinset, Finsupp.single Q (1 : ℤ)) Γ = _
@@ -178,7 +178,7 @@ private theorem ord_functionFieldMap_epsilon_eq_one {k : Type u} [Field k] {W T 
       P.genericPoint = 1 := by
     have := hψ P ⟨P.genericPoint,
       MMP.IsWeaklySemistableWithReducedFibres.genericPoint_mem_support_aux P, hΓt ▸ hU⟩
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
       at this
     rw [← this]
     show (Finsupp.single P (1 : ℤ)) P = 1
@@ -556,7 +556,7 @@ public theorem IsSemistableRootModel.exists_mem_primesOver_widePullback_base
         (functionFieldMap h
           (Classical.epsilon fun u : T.functionField => T.ord u P.genericPoint = 1)) Q Γ hcover
         (hΓπ i) hQ1 ?_
-      rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply
+      rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply
         (WidePullback.π (fun _ : Fin s => h) i) h,
         LocCoeffAux.functionFieldMap_congr (WidePullback.π_arrow (fun _ : Fin s => h) i)]
       exact hΓ1

@@ -242,7 +242,7 @@ private theorem exists_properCurve_isContractedBy_not_isContractedBy
   haveI : CompactSpace W := QuasiCompact.compactSpace_of_compactSpace (p ≫ sX)
   haveI : JacobsonSpace W := LocallyOfFiniteType.jacobsonSpace (p ≫ sX)
   haveI : IsProper (p ≫ sX) := inferInstance
-  obtain ⟨n, hn⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim
+  obtain ⟨n, hn⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim
     (p ≫ sX)
   have hnX : topologicalKrullDim X = n :=
     (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (p ≫ sX) hpb).trans hn
@@ -489,7 +489,7 @@ private theorem exists_transformPrimeDivisor_eq_some
         C hCp hCq hCE
     · exact (hEexc G (Finsupp.mem_support_iff.2 hEG)).map_genericPoint_ne F hqG
   · obtain ⟨P, hPG, -, -⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hX p hW hpb G hex
     obtain ⟨h₀, hinv, hh₀⟩ := hpq.exists_isInverse_compHom
     have hhP := transformPrimeDivisor_eq_some_of_isInverse' hpb.functionFieldMap_bijective hinv hPG
@@ -1015,7 +1015,7 @@ public theorem IsAmpleModel.isSemiampleModel {X Y U : Scheme.{0}}
     conv_lhs => rw [← Finsupp.sum_single E]
     rw [Finsupp.sum, map_sum]
     refine Finset.sum_eq_zero fun P hP => ?_
-    have hnone := Helpers_lem_bqp_exceptional_contracted.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
+    have hnone := MMP.ExceptionalTransform.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
       sY hYn q (hEexc P hP)
     exact Mori.RationalMap.transformDivisor_single_of_eq_none hnone (E P)
   have hqH' := transformDivisor_of_isRCartierPullback hYn hWq hqb hqH
@@ -1058,7 +1058,7 @@ public theorem IsAmpleModel.isSemiampleModel {X Y U : Scheme.{0}}
   have hamp := h.isRelativelyAmple
   obtain ⟨ma, ra, La, hma, hra, hLa, hHa⟩ := hamp
   have hid : IsRCartierPullback (𝟙 Y) H H :=
-    Helpers_thm_bqp_klt_compactification.isRCartierPullback_id' (fun j => (hLa j).1) hHa
+    MMP.KltCompactificationExistence.isRCartierPullback_id' (fun j => (hLa j).1) hHa
   have hsemi : RDivisor.IsSemiampleOver πY (Mori.RationalMap.transformDivisor f D) :=
     ⟨Y, inferInstance, inferInstance, inferInstance, πY, 𝟙 Y, H, H,
       h.isGrothendieckProjective.isProper, inferInstance, Category.id_comp _,

@@ -60,7 +60,7 @@ The pull-backs are `ℝ`-divisors on `W` given with `MMP.Flips.IsRCartierPullbac
 transform `MMP.Mori.RationalMap.transformDivisor` along it viewed as a rational map. Nefness and
 numerical triviality over a base are `MMP.Flips.IsRelativelyNef` and
 `MMP.Flips.IsNumericallyTrivialOver` for the structure morphism to the base. The auxiliary lemmas
-of each proof live in the namespace `Proof_<tag>` of its card.
+of each proof live in an auxiliary namespace of its own.
 
 ## References
 

@@ -441,7 +441,7 @@ private theorem effective_ramification (β' : U ⟶ T)
     IsFractionRing.to_map_ne_zero_of_mem_nonZeroDivisors (mem_nonZeroDivisors_of_ne_zero hh0)
   have hord := ordForm_pullbackRationalPluriForms_eq sT β' E hσA h0A hσB h0B h hrel hh hω
   have hnn : 0 ≤ U.ord (algebraMap E.localRing U.functionField h) E.genericPoint :=
-    Helpers_lem_iit_fixed_part_resolution.ord_algebraMap_stalk_nonneg E
+    MMP.FixedPartResolution.ord_algebraMap_stalk_nonneg E
       (y := E.genericPoint) (by
         rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact subset_closure rfl) h
   change (0 : ℤ) ≤ (divisorOfForm (pullbackRationalPluriForms sT β' ω)).coeff E - D'.coeff E
@@ -660,7 +660,7 @@ private theorem isPullback_of_restrictOpen {Y U : Scheme.{u}} [IsIntegral Y]
     {D'' : Divisor U} (hD'' : Divisor.IsPullback β' (D.restrictOpen T) hB'' D'')
     (hB : ∀ Z : irreducibleComponents U, (β' ≫ T.ι) (componentGenericPoint U Z) ∉ D.supp) :
     D.IsPullback (β' ≫ T.ι) hB D'' := by
-  haveI : IsDominant T.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty T
+  haveI : IsDominant T.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty T
   intro O φ hφ E hE
   obtain ⟨Z0⟩ : Nonempty (irreducibleComponents Y) := ⟨MMP.Mori.pointComponent
     ((β' ≫ T.ι) E.genericPoint)⟩
@@ -674,7 +674,7 @@ private theorem isPullback_of_restrictOpen {Y U : Scheme.{u}} [IsIntegral Y]
   obtain ⟨φT, hφT⟩ := MMP.Positivity.exists_units_of_ne_zero hgT0
   have hlocT : Divisor.IsLocalEquation (D.restrictOpen T) (T.ι ⁻¹ᵁ O) φT := by
     intro Γ hΓ
-    have hΓ' := Helpers_lem_bcv_model_dlt_lc.primeDivisorMap_support_inter_nonempty T Γ hΓ
+    have hΓ' := MMP.DltLogCanonical.primeDivisorMap_support_inter_nonempty T Γ hΓ
     rw [DivisorWithCoeffs.coeff_restrictOpen, hφ _ hΓ', hφT Γ,
       MMP.Threefold.Mori.Helpers.ord_eq_scheme_ord]
     have hc : MMP.Mori.PrimeDivisor.component (OpenWeilRestriction.primeDivisorMap T.ι Γ) = Z0 :=
@@ -833,20 +833,20 @@ private theorem divisor_data [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
       pullbackRationalPluriForms (T.ι ≫ sY) β' (pullbackRationalPluriForms sY T.ι ω) =
         pullbackRationalPluriForms sY (β' ≫ T.ι) ω ∧
       0 ≤ divisorOfForm (pullbackRationalPluriForms sY (β' ≫ T.ι) ω) - D'' := by
-  haveI hdomT : IsDominant T.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty T
+  haveI hdomT : IsDominant T.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty T
   haveI : Mori.IsVariety k (T.ι ≫ sY) := isVariety_ι hY T
   haveI : LocallyOfFiniteType (T.ι ≫ sY) := ((Mori.isVariety_iff k _).mp inferInstance).2.2.1
   haveI : LocallyOfFiniteType (β' ≫ T.ι ≫ sY) := inferInstanceAs (LocallyOfFiniteType ((β' ≫ T.ι) ≫ sY))
   have hsT : IsSmoothScheme (T.ι ≫ sY) := isSmoothScheme_of_le_smoothLocus T hT
   have hlT : topologicalKrullDim T = l :=
-    (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq (sX := sY) ⟨hY, ‹_›⟩ T).trans hl
+    (MMP.DltLogCanonical.topologicalKrullDim_opens_eq (sX := sY) ⟨hY, ‹_›⟩ T).trans hl
   have hbijT : Function.Bijective (functionFieldMap T.ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective T
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective T
   have hdY : letI := functionFieldAlgebra sY
       (Algebra.trdeg k Y.functionField).toNat = l :=
     toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sY) hl
   have hωT0 : pullbackRationalPluriForms sY T.ι ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero T.ι hbijT hdY hω
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero T.ι hbijT hdY hω
   have hcomp := MMP.Flips.IsSubLcOverGenericPoint.pullbackRationalPluriForms_comp' (sX := sY) T.ι β'
     hl hlT hUl ω
   have hnvT : pullbackRationalPluriForms (T.ι ≫ sY) β' (pullbackRationalPluriForms sY T.ι ω) ≠ 0 := by
@@ -857,7 +857,7 @@ private theorem divisor_data [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
     (Flips.map_componentGenericPoint_notMem_supp_of_isDominant β' _)
   have hres : divisorOfForm (pullbackRationalPluriForms sY T.ι ω) =
       (divisorOfForm ω).restrictOpen T :=
-    Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι T hl ω
+    MMP.DltLogCanonical.divisorOfForm_pullback_ι T hl ω
   refine ⟨D'', ?_, fun hB => hD'', hcomp, ?_⟩
   · intro hB
     exact isPullback_of_restrictOpen T β' (divisorOfForm ω)
@@ -1000,7 +1000,7 @@ private theorem divisor_clause [IsIntegral X'] [IsLocallyNoetherian X'] [IsNorma
   obtain ⟨hsmooth, hproper, hsurj, hN, hI⟩ := snd_props_of_isContraction hp T hpT β'
   obtain ⟨h1, h2, h3⟩ := restrict_props hp T hpT
   haveI := h1; haveI := h2; haveI := h3
-  haveI hdomT : IsDominant T.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty T
+  haveI hdomT : IsDominant T.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty T
   haveI : Mori.IsVariety k (T.ι ≫ sY) := isVariety_ι hp.isVariety_target T
   haveI : Nonempty (p ⁻¹ᵁ T) := by
     obtain ⟨u⟩ : Nonempty U := inferInstance
@@ -1010,7 +1010,7 @@ private theorem divisor_clause [IsIntegral X'] [IsLocallyNoetherian X'] [IsNorma
   haveI : CompactSpace (p ⁻¹ᵁ T) := compactSpace_opens _
   haveI hvV : Mori.IsVariety k ((p ⁻¹ᵁ T).ι ≫ sX') := isVariety_ι hp.isVariety_source _
   haveI hdomV : IsDominant (p ⁻¹ᵁ T).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (p ⁻¹ᵁ T)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty (p ⁻¹ᵁ T)
   obtain ⟨D'', hD''Y, hD''T, hcomp, hpos⟩ := divisor_data hp.isVariety_target T hT β' hsU hl hUl
     ω hω hnv
   refine ⟨D'', hD''Y, hpos, ?_⟩
@@ -1042,15 +1042,15 @@ private theorem divisor_clause [IsIntegral X'] [IsLocallyNoetherian X'] [IsNorma
     ((TopCat.homeoOfIso (Scheme.forgetToTop.mapIso (asIso e.hom))).isHomeomorph.topologicalKrullDim_eq
       _).trans hWn
   have hVn : topologicalKrullDim (p ⁻¹ᵁ T) = n :=
-    (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq (sX := sX')
+    (MMP.DltLogCanonical.topologicalKrullDim_opens_eq (sX := sX')
       ⟨hp.isVariety_source, ‹_›⟩ (p ⁻¹ᵁ T)).trans hn
   have hTl : topologicalKrullDim T = l :=
-    (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq (sX := sY)
+    (MMP.DltLogCanonical.topologicalKrullDim_opens_eq (sX := sY)
       ⟨hp.isVariety_target, ‹_›⟩ T).trans hl
   have hbijV : Function.Bijective (functionFieldMap (p ⁻¹ᵁ T).ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective _
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective _
   have hbijT : Function.Bijective (functionFieldMap T.ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective T
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective T
   have hdX : letI := functionFieldAlgebra sX'
       (Algebra.trdeg k X'.functionField).toNat = n :=
     toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX') hn
@@ -1058,9 +1058,9 @@ private theorem divisor_clause [IsIntegral X'] [IsLocallyNoetherian X'] [IsNorma
       (Algebra.trdeg k Y.functionField).toNat = l :=
     toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sY) hl
   have hΩ0 : pullbackRationalPluriForms sX' (p ⁻¹ᵁ T).ι τ ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero (p ⁻¹ᵁ T).ι hbijV hdX hτ
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero (p ⁻¹ᵁ T).ι hbijV hdX hτ
   have hωT0 : pullbackRationalPluriForms sY T.ι ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero T.ι hbijT hdY hω
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero T.ι hbijT hdY hω
   have hnvT : pullbackRationalPluriForms (T.ι ≫ sY) β' (pullbackRationalPluriForms sY T.ι ω)
       ≠ 0 := by rw [hcomp]; exact hnv
   have hsT : IsSmoothScheme (T.ι ≫ sY) := isSmoothScheme_of_le_smoothLocus T hT
@@ -1108,8 +1108,8 @@ private theorem divisor_clause [IsIntegral X'] [IsLocallyNoetherian X'] [IsNorma
     rw [← hcompV]; exact hcan
   have hres : divisorOfForm (pullbackRationalPluriForms sX' (p ⁻¹ᵁ T).ι τ) =
       (divisorOfForm τ).restrictOpen (p ⁻¹ᵁ T) :=
-    Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι (p ⁻¹ᵁ T) hn τ
-  have hK1 := Helpers_lem_bcv_model_dlt_lc.isPullback_ι_restrictOpen (p ⁻¹ᵁ T) hKc
+    MMP.DltLogCanonical.divisorOfForm_pullback_ι (p ⁻¹ᵁ T) hn τ
+  have hK1 := MMP.DltLogCanonical.isPullback_ι_restrictOpen (p ⁻¹ᵁ T) hKc
   have hP₀K := Divisor.IsPullback.comp hKc hK1 (Divisor.IsPullback.of_eq
     (hB₂ := MMP.Threefold.Bridges.map_componentGenericPoint_notMem_supp _ _) hres hP₀K')
     (MMP.Threefold.Bridges.map_componentGenericPoint_notMem_supp _ _)
@@ -1333,7 +1333,7 @@ public theorem IsContraction.exists_isSmoothScheme_pullback_isRCartierPullback {
     MMP.Flips.IsSubLcOverGenericPoint.topologicalKrullDim_eq_of_finite_functionField'
       (sW := sY) α hα
   have hUl : topologicalKrullDim U' = l :=
-    (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq (sX := sY') ⟨hY', ‹_›⟩ U').trans
+    (MMP.DltLogCanonical.topologicalKrullDim_opens_eq (sX := sY') ⟨hY', ‹_›⟩ U').trans
       (hdimY'.trans hl)
   obtain ⟨d, hd⟩ := AlgebraicGeometry.exists_topologicalKrullDim_eq_natCast (μ ≫ sX)
   have hbij := hμ.functionFieldMap_bijective

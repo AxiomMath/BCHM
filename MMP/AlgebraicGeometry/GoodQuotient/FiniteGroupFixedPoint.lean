@@ -226,7 +226,7 @@ end ChartNoSNC
 
 section KerMonoid
 
-open Helpers_lem_tzn1_or_face_splitting
+open MMP.ToricFaceGroupSplitting
 
 variable {P : Type*} [AddCommMonoid P] {N : Type*} [AddCommGroup N]
 
@@ -877,7 +877,7 @@ private theorem mem_basicOpen_of_evalAt_ne_zero {k : Type u} [Field k]
     exact closedPoint_mem_basicOpen _ h
   exact h1
 
-open SliceAux Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open SliceAux MMP.DiagonalizableActionFromAut in
 open scoped MonObj Pointwise in
 set_option maxHeartbeats 2000000 in
 /-- **Étale quotient maps (Luna).** An equivariant morphism of affine finite-type `H`-schemes
@@ -1317,8 +1317,8 @@ private theorem fq_comap_eq_of_support_iff {W Y₁ Y₂ : Scheme.{u}} (A : Y₁.
     (B : Y₂.IdealSheafData) (a : W ⟶ Y₁) (b : W ⟶ Y₂) [Smooth a] [Smooth b]
     (hA : IsReduced A.subscheme) (hB : IsReduced B.subscheme)
     (h : ∀ x : W, a x ∈ A.support ↔ b x ∈ B.support) : A.comap a = B.comap b := by
-  have ra := Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hA a
-  have rb := Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hB b
+  have ra := MMP.DerivativeIdealChartGenerators.radical_comap_eq hA a
+  have rb := MMP.DerivativeIdealChartGenerators.radical_comap_eq hB b
   rw [← ra, ← rb, ← Scheme.IdealSheafData.vanishingIdeal_support,
     ← Scheme.IdealSheafData.vanishingIdeal_support (I := B.comap b)]
   congr 1
@@ -1337,7 +1337,7 @@ private theorem fq_isReduced_boundary (k : Type u) [Field k] (Q : Type u) [AddCo
   unfold monoidToricBoundary
   exact Scheme.IdealSheafData.isReduced_subscheme_vanishingIdeal _
 
-open SliceAux Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open SliceAux MMP.DiagonalizableActionFromAut in
 open scoped MonObj Pointwise in
 /-- Stable ideal sheaves are preserved by the automorphisms `σ_h`. -/
 private theorem fq_comap_sig_eq {k : Type u} [Field k] {N : Type u} [AddCommGroup N]
@@ -1353,7 +1353,7 @@ private theorem fq_comap_sig_eq {k : Type u} [Field k] {N : Type u} [AddCommGrou
   rw [h1, Scheme.IdealSheafData.comap_comp, hD, ← Scheme.IdealSheafData.comap_comp, h2,
     Scheme.IdealSheafData.comap_id]
 
-open SliceAux Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open SliceAux MMP.DiagonalizableActionFromAut in
 open scoped MonObj Pointwise in
 /-- Points of an affine `H`-scheme with the same image in the good quotient are in the same
 orbit. -/
@@ -1422,7 +1422,7 @@ private theorem fq_exists_sig_eq_of_eq {k : Type u} [Field k] [IsAlgClosed k] [C
   show rho X g a ∈ P ↔ rho X g⁻¹⁻¹ a ∈ P
   rw [inv_inv]
 
-open SliceAux Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open SliceAux MMP.DiagonalizableActionFromAut in
 open scoped MonObj Pointwise in
 /-- A stable closed subset of an affine `H`-scheme is the full preimage of its image in the good
 quotient. -/

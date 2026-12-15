@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 public import MMP.RingTheory.Etale.AdjoinRoot
 
 /-!
-Helpers of card `lem_tsr_ak_kummer_local_root_cover`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_kummer_local_root_cover` is a card.
+Étale covers on which a unit acquires an `n`-th root, used to extract roots of units étale locally
+(`CoveringTrick/EtaleLocalRootOfUnit.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_kummer_local_root_cover
+namespace MMP.EtaleLocalRootOfUnit
 
 universe u
 
@@ -255,4 +255,4 @@ theorem exists_etale_pow_eq_appTop_fin {k : Type u} [Field k] (n : ℕ) :
         simp only [CommRingCat.hom_comp, RingHom.coe_comp, Function.comp_apply]
         rw [← map_pow, hw' i]
 
-end Helpers_lem_tsr_ak_kummer_local_root_cover
+end MMP.EtaleLocalRootOfUnit

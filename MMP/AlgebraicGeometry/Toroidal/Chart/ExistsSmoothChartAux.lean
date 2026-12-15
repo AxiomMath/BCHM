@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!
-Helpers of card `lem_tsr_smooth_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_smooth_chart` is a card.
+Smooth loci under étale pullback, used to build toroidal charts with smooth cones
+(`MMP/AlgebraicGeometry/Toroidal/Chart/ExistsSmoothChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_smooth_chart
+namespace MMP.ExistsSmoothToroidalChart
 
 universe u
 
@@ -84,4 +84,4 @@ theorem mem_smoothLocus_of_etale_pullback {k : Type u} [Field k] {Xs A V W : Sch
 
 end Chart
 
-end Helpers_lem_tsr_smooth_chart
+end MMP.ExistsSmoothToroidalChart

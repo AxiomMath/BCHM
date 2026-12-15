@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas
 
 /-!
-Helpers of card `lem_bsl_determine_neighbourhood`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_determine_neighbourhood` is a card.
+Injectivity of integral divisors into ℝ-divisors, used to show divisor data fix a neighbourhood.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/DivisorDataNeighbourhood.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_determine_neighbourhood
+namespace MMP.DivisorDataNeighbourhood
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -50,4 +50,4 @@ section Different
 
 end Different
 
-end Helpers_lem_bsl_determine_neighbourhood
+end MMP.DivisorDataNeighbourhood

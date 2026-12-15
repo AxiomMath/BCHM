@@ -183,7 +183,7 @@ public theorem IsDivisoriallyLogTerminal.isPurelyLogTerminal_of_roundDown_eq_sin
     hcen.symm.trans himg
   have hspec := genericPoint_eq_of_center_inter_eq E T _ hEU
     (by rw [← hx₀]; exact x₀.2) heq
-  have h2 := Helpers_lem_bsl_snc_terminal.two_le_codimension_center hwith.2.1 hE
+  have h2 := MMP.SncTerminalCriterion.two_le_codimension_center hwith.2.1 hE
   rw [ProperDivisorOver.center_eq_toDivisorOver_center,
     MMP.Positivity.DivisorOver.codimension_center, hspec, T.coheight_genericPoint] at h2
   exact absurd h2 (by norm_num)

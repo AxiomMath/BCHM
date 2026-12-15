@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 
 /-!
-Helpers of card `lem_wpos_finite_generating_subspace`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_wpos_finite_generating_subspace` is a card.
+Epimorphism criteria from local lifts and local combinations of sections, used for a
+finite-dimensional generating space of sections (`FiniteGeneratingSubspace.lean`, same folder).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_wpos_finite_generating_subspace
+namespace MMP.FiniteGeneratingSubspace
 
 universe u
 
@@ -74,4 +74,4 @@ theorem epi_freeHomEquiv_symm_of_local_combination {X : Scheme.{u}} {B : X.Modul
     (SheafOfModules.sectionsMap_freeHomEquiv_symm_freeSection t i)).symm
 
 
-end Helpers_lem_wpos_finite_generating_subspace
+end MMP.FiniteGeneratingSubspace

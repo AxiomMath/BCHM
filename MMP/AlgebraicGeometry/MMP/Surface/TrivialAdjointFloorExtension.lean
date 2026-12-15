@@ -4628,7 +4628,7 @@ preserves the reduced-floor structure sheaves, hence the number of connected com
 floor, and it ends with a Mori fibre space. Over a point the relative Picard number is one, so
 any two floor curves meet; hence the endpoint lies over a curve, and its floor is exactly two
 disjoint sections. Their crepant residue identification
-(`lem_mmp_surface_rank_one_floor_residue_link`), transported to the strict transforms on `S`,
+(proved in `MoriFibreSpaceOverCurve.lean`), transported to the strict transforms on `S`,
 is a crepant birational map between floor curves of the two components that matches the residues
 of `ω`, so admissibility forces `c_P = c_Q`. -/
 private theorem const_eq_of_not_reflTransGen
@@ -5688,7 +5688,7 @@ private theorem eq_of_forall_generatesOn_isPoincareResidue {S V C : Scheme.{0}} 
 /-- **The residue link of two sections.** In the endpoint of the floor-lowering program, let
 `g : V ⟶ T` be a Mori fibre space over a curve whose horizontal floor is two sections `P₁, P₂`,
 images of floor curves `C_{P₁'}`, `C_{P₂'}` of `S`. The crepant identification of the two
-sections over `T` (`lem_mmp_surface_rank_one_floor_residue_link`), transported to the floor
+sections over `T` (proved in `MoriFibreSpaceOverCurve.lean`), transported to the floor
 curves of `S`, is a crepant birational map `(C_{P₁'}, B_{C_{P₁'}}) ⇢ (C_{P₂'}, B_{C_{P₂'}})`
 matching the residues of every form `ω` with `div ω = -mB`. -/
 private theorem exists_residue_link_of_two_sections
@@ -6028,7 +6028,7 @@ private theorem exists_image_eq_of_image_floor {S V : Scheme.{0}} {B : QDivisor 
 the floor-lowering program over a point. Its endpoint is a Mori fibre space over a curve whose
 floor is two disjoint sections, the images of floor curves `C_{P₁}`, `C_{P₂}` of `S` such that
 every floor curve of `S` is joined to one of them by a chain of meeting floor curves. The crepant
-residue identification of the two sections (`lem_mmp_surface_rank_one_floor_residue_link`) is a
+residue identification of the two sections (from `MoriFibreSpaceOverCurve.lean`) is a
 crepant birational map `σ : (C_{P₁}, B_{C_{P₁}}) ⇢ (C_{P₂}, B_{C_{P₂}})` that matches the residues
 of every form `ω` with `div ω = -mB`, in every sufficiently divisible even degree. -/
 private theorem exists_residue_link_of_not_reflTransGen

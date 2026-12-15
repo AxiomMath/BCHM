@@ -46,7 +46,7 @@ private theorem genericPoint_notMem_supp {X : Scheme.{u}} [IsIntegral X] (D : Mo
     genericPoint X ∉ (D.supp : Set X) := by
   intro hx
   obtain ⟨E, -, hE⟩ := Mori.DivisorWithCoeffs.mem_supp_iff.mp hx
-  apply Helpers_lem_tsr_tor_snc_product.support_ne_univ E
+  apply MMP.SncPairProduct.support_ne_univ E
   have hcl : IsClosed (E.support : Set X) := by
     rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact isClosed_closure
   have := hcl.closure_subset_iff.mpr (Set.singleton_subset_iff.mpr hE)

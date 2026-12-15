@@ -110,12 +110,12 @@ private theorem coeff_qPullback_eq_of_mem_primesOver {k : Type u} [Field k]
   have hQt : g Q.genericPoint = P.genericPoint :=
     MMP.IsWeaklySemistableWithReducedFibres.map_genericPoint_eq_of_mem_primesOver hQ
   obtain ⟨U, hU, ψ, hψ⟩ := hc K (g Q.genericPoint)
-  have h1 := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' g hpb hψ Q hU
+  have h1 := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' g hpb hψ Q hU
   have hψP : T.ord (rationalFunctionsEquivFunctionField T (ψ : RationalFunctions T))
       P.genericPoint = K.coeff P := by
     have := hψ P ⟨P.genericPoint,
       MMP.IsWeaklySemistableWithReducedFibres.genericPoint_mem_support_aux P, hQt ▸ hU⟩
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
       at this
     exact this.symm
   have hne : rationalFunctionsEquivFunctionField T (ψ : RationalFunctions T) ≠ 0 :=

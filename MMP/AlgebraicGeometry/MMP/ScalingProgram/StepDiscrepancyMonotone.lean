@@ -227,7 +227,7 @@ private theorem exists_forms_of_isCommonResolution_aux {U W : Scheme.{u}} {sY : 
   have hKω : divisorOfForm ω = K := Finsupp.ext hω
   rw [← hKω] at hK
   obtain ⟨hKWc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω0 hK p hWp hpq.isBirationalMorphism_fst
   have hKWq : (divisorOfForm (pullbackRationalPluriForms sX' p ω)).IsCanonicalDivisor
       (q ≫ sY) n := by rw [hss]; exact hKWc
@@ -392,7 +392,7 @@ private theorem comap_functionFieldMap_eq_aux {X' Y' W : Scheme.{u}} [IsIntegral
     (v : Valuation W.functionField ℤᵐ⁰) :
     v.comap (functionFieldMap q) = (v.comap (functionFieldMap p)).comap θ := by
   ext y
-  have hy := Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q h hinv
+  have hy := MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q h hinv
     hcomp θ hθ y
   change v (functionFieldMap q y) = v (functionFieldMap p (θ y))
   rw [hy]
@@ -482,12 +482,12 @@ private theorem exists_commonResolution_of_isMMPStep_aux
   haveI : CompactSpace W := QuasiCompact.compactSpace_of_compactSpace (p ≫ sX)
   haveI : IsDominant p := hpb.isDominant
   have hbase : p ≫ π = q ≫ (fY ≫ πZ) :=
-    Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver φ p q h' hinv hq hbc.isOver
+    MMP.NonPositiveSections.comp_eq_comp_of_isOver φ p q h' hinv hq hbc.isOver
   have hqproj : IsGrothendieckProjective q :=
     IsProjective.of_comp_eq_comp p π q (fY ≫ πZ) hp hbc.isGrothendieckProjective hbase
   have hqb : IsBirationalMorphism q := .of_isInverse_of_compHom_eq hinv hbc.isBirational hq
   exact ⟨W, p, q, ⟨hWn, hp, hpb, hqproj, hqb, hqs, h', hinv, hq⟩,
-    Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver φ p q h' hinv hq hmod⟩
+    MMP.NonPositiveSections.comp_eq_comp_of_isOver φ p q h' hinv hq hmod⟩
 
 section Resolution
 

@@ -107,19 +107,19 @@ private theorem exists_isInverse_compHom_symm {Y₁ Y₂ W : Scheme.{u}}
   haveI : IsIso (CommRingCat.ofHom (functionFieldMap p)) :=
     (ConcreteCategory.isIso_iff_bijective _).mpr hp
   haveI : IsIso (CommRingCat.ofHom θ) := (ConcreteCategory.isIso_iff_bijective _).mpr hθb
-  have key := Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+  have key := MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
     χ p q h hinv hcomp
   have ht : Spec.map (CommRingCat.ofHom θ) ≫ Y₂.fromSpecStalk (genericPoint Y₂) =
       χ.fromFunctionField := by
     rw [← cancel_epi (Spec.map (CommRingCat.ofHom (functionFieldMap p))), key, ← Category.assoc,
       ← Spec.map_comp, ← CommRingCat.ofHom_comp, hθ']
     exact functionFieldMap_fromSpecStalk q
-  have h1 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+  have h1 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
     hψ θ ht
-  have h2 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+  have h2 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
     hq' (functionFieldMap q)
     ((functionFieldMap_fromSpecStalk q).trans
-      (Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom' q).symm)
+      (MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom' q).symm)
   apply Scheme.RationalMap.eq_of_fromFunctionField_eq
   rw [MMP.Flips.RationalMap.fromFunctionField_compHom]
   rw [← cancel_epi (Spec.map (CommRingCat.ofHom θ)), h1]
@@ -540,9 +540,9 @@ public theorem disjoint_image_supp_of_isIso_inducedMap
     ⟨by rw [← Limits.terminal.comp_from T₂.idealSheaf.subschemeι]; infer_instance⟩
   have hgf : g = f ≫ e.hom := by
     have h1 := congrArg Scheme.RationalMap.fromFunctionField hfg
-    rw [Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom',
-      Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at h1
-    haveI := Helpers_lem_voc_sections_non_positive.isDominant_fromSpecStalk_genericPoint'
+    rw [MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom',
+      MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at h1
+    haveI := MMP.NonPositiveSections.isDominant_fromSpecStalk_genericPoint'
       R.idealSheaf.subscheme
     exact (ext_of_isDominant (R.idealSheaf.subscheme.fromSpecStalk
       (genericPoint R.idealSheaf.subscheme)) h1).symm

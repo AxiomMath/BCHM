@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_base_chart_exists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_chart_exists` is a card.
+Morphisms to the spectrum of a monoid algebra given by sections and the toric boundary monomial,
+used for the existence of base charts (`BaseChartExists.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_chart_exists
+namespace MMP.BaseChartExistence
 
 universe u
 
@@ -95,7 +95,7 @@ noncomputable def toricMonomial (k : Type u) [Field k] (r : ℕ) :
 theorem toricMonomial_eq_prod_X {k : Type u} [Field k] (r : ℕ) :
     (toricMonomial k r : MvPolynomial (ULift.{u} (Fin r)) k) =
       ∏ i : ULift.{u} (Fin r), MvPolynomial.X i := by
-  have := Helpers_lem_tsr_res2_chart_boundary_ideal.prod_single_aux' (k := k)
+  have := MMP.SmoothChartBoundaryIdeal.prod_single_aux' (k := k)
     (Finset.univ : Finset (ULift.{u} (Fin r)))
     (fun i : ULift.{u} (Fin r) => (Finsupp.single i 1 : ULift.{u} (Fin r) →₀ ℕ))
   exact this.symm
@@ -111,9 +111,9 @@ theorem mem_zeroLocus_iff_of_mem {B : Scheme.{u}} (V : B.Opens) (f : Γ(B, V))
   simp only [Set.mem_singleton_iff, forall_eq]
   rw [Scheme.mem_basicOpen B f x.1 x.2,
     Scheme.mem_basicOpen V.toScheme (U := (⊤ : V.toScheme.Opens)) _ x trivial,
-    Helpers_lem_tsr_snc_chart_exists.germ_topIso_inv V x f]
+    MMP.SncChartExistence.germ_topIso_inv V x f]
   refine not_congr ⟨fun h => h.map ((V.stalkIso x).inv.hom), fun h => ?_⟩
   have := h.map ((V.stalkIso x).hom.hom)
   rwa [← CommRingCat.comp_apply, Iso.inv_hom_id, CommRingCat.id_apply] at this
 
-end Helpers_lem_tzn1_base_chart_exists
+end MMP.BaseChartExistence

@@ -56,7 +56,7 @@ namespace MMP.Mori.RDivisor
 
 section Aux
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive Helpers_lem_voc_fg_non_positive Helpers_lem_voc_section_algebra_non_positive
+open MMP.Mori MMP.NonPositiveSections MMP.NonPositiveFiniteType MMP.NonPositiveSectionAlgebra
 
 /-- The identification of function fields through a birational map is bijective. -/
 private theorem bijective_of_isBirational {X X' : Scheme.{u}} [IsIntegral X] [IsIntegral X']
@@ -581,20 +581,20 @@ public theorem IsBigOver.of_isBirational_of_mem_divisorialSubmodule {k : Type u}
       have hc := germ_compat π π' t h1 V hx hx' r
       refine ⟨(X.presheaf.germ (π ⁻¹ᵁ V) _ hx).hom (π.app V r), ?_, ?_⟩
       · funext Z
-        exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+        exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
           _ _ hx Z.1 Z.2
       · rw [← hc, hτ]
         funext Z
-        exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+        exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
           _ _ hx' Z.1 Z.2
     · have hx : genericPoint X ∉ π ⁻¹ᵁ V := hy
       have hx' : genericPoint X' ∉ π' ⁻¹ᵁ V := by
         change π' (genericPoint X') ∉ V
         rw [← hpt]
         exact hy
-      haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+      haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
         (X := X) (π ⁻¹ᵁ V) hx
-      haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+      haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
         (X := X') (π' ⁻¹ᵁ V) hx'
       exact ⟨0, Subsingleton.elim _ _, Subsingleton.elim _ _⟩
   · intro V c hc

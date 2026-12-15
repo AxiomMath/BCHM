@@ -178,7 +178,7 @@ private theorem exists_forms_of_isCommonResolution {U W : Scheme.{0}} {sY : Y' �
   have hKω : divisorOfForm ω = K := Finsupp.ext hω
   rw [← hKω] at hK
   obtain ⟨hKWc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω0 hK p hWp hpq.isBirationalMorphism_fst
   have hKWq : (divisorOfForm (pullbackRationalPluriForms sX' p ω)).IsCanonicalDivisor
       (q ≫ sY) n := by rwa [hss]
@@ -217,7 +217,7 @@ private theorem transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor' {W Y
     Mori.RationalMap.transformPrimeDivisor (X := W) q.toRationalMap Q = none := by
   rcases hq : Mori.RationalMap.transformPrimeDivisor (X := W) q.toRationalMap Q with _ | F
   · rfl
-  · exact (Helpers_lem_voc_sections_non_positive.false_of_isExceptionalPrimeDivisor sY
+  · exact (MMP.NonPositiveSections.false_of_isExceptionalPrimeDivisor sY
       ((MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff q Q F).1 hq) h).elim
 
 /-- Every representative `g` of an inverse of a birational morphism `p` satisfies
@@ -407,7 +407,7 @@ private theorem exists_properDivisorOver_comap_valuation (hXv : IsNormalVariety 
     MMP.Positivity.exists_isIso_stalkMap_forall_transformDivisor_apply.{0, 0} hXv hWp hpb P
   have hGnex : ¬ IsExceptionalPrimeDivisor sX p G := by
     intro h
-    have := (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+    have := (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
       hXv hWp hpb G).mp h
     rw [hGη, P.coheight_genericPoint] at this
     exact absurd this (by norm_num)

@@ -13,13 +13,13 @@ public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 
 /-!
-Helpers of card `lem_bcv_add_divisor_avoiding_centres`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_add_divisor_avoiding_centres` is a card.
+Multiplicities, the submodule of Cartier combinations and centres in closed sets, used to show
+that adding a divisor avoiding the non-klt centres keeps lc (`AddDivisorAvoidingCentresLc.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_add_divisor_avoiding_centres
+namespace MMP.AvoidingCentresLc
 
 universe u
 
@@ -201,4 +201,4 @@ theorem exists_pos_forall_add_mul_le_one {E : Type*} [TopologicalSpace E] {g : E
 
 end MultiplicityVanishing
 
-end Helpers_lem_bcv_add_divisor_avoiding_centres
+end MMP.AvoidingCentresLc

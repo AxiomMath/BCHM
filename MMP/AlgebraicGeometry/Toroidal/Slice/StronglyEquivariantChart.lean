@@ -80,7 +80,7 @@ namespace MMP
 
 namespace SliceAux
 
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+open MMP.DiagonalizableActionFromAut
 open scoped MonObj Pointwise
 
 section Action

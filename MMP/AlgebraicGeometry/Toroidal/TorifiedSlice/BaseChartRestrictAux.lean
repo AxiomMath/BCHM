@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.DropUnitBase
 public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_torified_toroidal_base_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_torified_toroidal_base_chart` is a card.
+Global sections of spectra and units of monoid algebras, used to restrict a base chart to the
+complement of some coordinate hyperplanes (`BaseChartRestrict.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_torified_toroidal_base_chart
+namespace MMP.BaseChartRestrict
 
 universe u
 
@@ -47,7 +47,7 @@ theorem isUnit_appTop_mapDomain_single {k : Type u} [Field k] {G : Type u}
       (AddMonoidAlgebra.single n 1) = AddMonoidAlgebra.of' k G (w : G) := by
     simp [AddMonoidAlgebra.of', hw]
   rw [this]
-  exact Helpers_lem_tzn1_qt_drop_units.isUnit_of'_addUnit w
+  exact MMP.DropUnitBaseCoordinates.isUnit_of'_addUnit w
 
 
-end Helpers_lem_tzn1_qt_slice_torified_toroidal_base_chart
+end MMP.BaseChartRestrict

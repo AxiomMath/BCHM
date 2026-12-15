@@ -86,7 +86,7 @@ public theorem IsBaseChart.comap_comap_monoidToricBoundary_eq_of_support_eq
   have h1 : ((Scheme.IdealSheafData.vanishingIdeal T).comap prG).comap ι =
       Scheme.IdealSheafData.vanishingIdeal T' := by
     rw [← Scheme.IdealSheafData.comap_comp]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth
       (ι ≫ prG) T T' rfl
   have h2 : (Scheme.IdealSheafData.vanishingIdeal T').support = T' :=
     TopologicalSpace.Closeds.ext (Scheme.IdealSheafData.coe_support_vanishingIdeal T')

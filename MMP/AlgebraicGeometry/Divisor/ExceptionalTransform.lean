@@ -14,13 +14,13 @@ public import MMP.AlgebraicGeometry.Resolution.Surface.NegativeDefinite.SurfaceM
 public import MMP.AlgebraicGeometry.Singularities.SncDiscrepancy
 
 /-!
-Helpers of card `lem_bqp_exceptional_contracted`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_exceptional_contracted` is a card.
+Exceptional prime divisors (coheight at least two) and birational transforms of divisors, used in
+`MinimalModel/WeakLcModelContractsPositiveDiscrepancy.lean` and elsewhere.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_exceptional_contracted
+namespace MMP.ExceptionalTransform
 
 universe u
 
@@ -258,4 +258,4 @@ theorem transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor' {k : Type u}
 
 end Aux
 
-end Helpers_lem_bqp_exceptional_contracted
+end MMP.ExceptionalTransform

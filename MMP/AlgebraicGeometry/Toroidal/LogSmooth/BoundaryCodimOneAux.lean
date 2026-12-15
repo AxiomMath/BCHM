@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_smooth_boundary_codim_one`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_smooth_boundary_codim_one` is a card.
+Coheight under étale maps and local noetherianity of affine-space pullbacks, used to show that the
+boundary of a log smooth scheme is a divisor (`BoundaryCodimOne.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_smooth_boundary_codim_one
+namespace MMP.LogSmoothBoundaryCodimOne
 
 universe u
 
@@ -65,4 +65,4 @@ lemma isLocallyNoetherian_affineSpace_pullback {V A B : Scheme.{u}} (u : V ⟶ A
 
 
 
-end Helpers_lem_tzn1_log_smooth_boundary_codim_one
+end MMP.LogSmoothBoundaryCodimOne

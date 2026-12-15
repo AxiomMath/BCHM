@@ -101,7 +101,7 @@ private theorem supp_eq_flipsExceptionalSet {X Z : Scheme.{0}} {sX : X ⟶ Spec 
     ((Divisor.toRDivisor F).supp : Set Z) = Flips.exceptionalSet f := by
   haveI : IsNormal X := hX.2
   haveI : IsIntegral Z := hZ.1.toIsIntegral
-  rw [Helpers_lem_bcv_add_divisor_avoiding_centres_same.supp_toRDivisor]
+  rw [MMP.NonKltCentresCartierPerturbation.supp_toRDivisor]
   ext y
   constructor
   · intro hy
@@ -499,7 +499,7 @@ public theorem exists_smooth_model_isRelativelyAmple_le_boundary
   subst hσK
   have hK' : (divisorOfForm (σ.toPluriForms sX)).IsCanonicalDivisor sX n := hklt.2.1
   obtain ⟨hKZc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hσω0 hK' f hZn hbir
   obtain ⟨ΔY, hΔY⟩ := exists_isCrepantBoundaryWith_aux (sX := sX) f hn hσ0 hCC
   obtain ⟨pK, hpK⟩ := (existsUnique_isRCartierPullback f hCC).exists
@@ -590,7 +590,7 @@ public theorem exists_smooth_model_isRelativelyAmple_le_boundary
   rw [QDivisor.toRDivisor_toQDivisor] at hamp₀
   have hcartZ : ∀ D' : Divisor Z, D'.IsCartier := MMP.Fourfold.isCartier_of_isSmoothScheme hZsm
   have hCCZ : ∀ D' : RDivisor Z, IsCartierCombination D' :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartZ
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartZ
   haveI : IsProper (f ≫ π) := hZproj.isProper
   obtain ⟨δ, hδ0, hδ⟩ := exists_pos_isRelativelyAmple_add_sum_smul ℂ (f ≫ sX) sU hZn hUn
     (f ≫ π) (by rw [Category.assoc, hπ]) hamp₀ (fun _ : Unit => FR) (fun _ => hCCZ FR)

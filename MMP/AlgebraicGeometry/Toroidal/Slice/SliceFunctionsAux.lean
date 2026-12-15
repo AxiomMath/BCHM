@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_exists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_exists` is a card.
+Characters, monomials on the torus and finiteness properties, used to construct slice functions at a
+point with finite stabilizer (`SliceFunctions.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_exists
+namespace MMP.SliceFunctionExistence
 
 universe u
 
@@ -166,4 +166,4 @@ noncomputable def charKernel {k : Type u} [Field k] {M : Type u} [AddCommGroup M
     rw [neg_add_cancel, charValue_zero, hφ, mul_one] at this
     exact this.symm
 
-end Helpers_lem_tzn1_qt_slice_exists
+end MMP.SliceFunctionExistence

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_lg_equivariant_embedding_scalar`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_lg_equivariant_embedding_scalar` is a card.
+Scaling of homogeneous polynomials by a unit, used to show that scalar matrices act
+trivially on projective space (`ScalarMatrixAction.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_lg_equivariant_embedding_scalar
+namespace MMP.ScalarMatrixActionTrivial
 
 open CategoryTheory AlgebraicGeometry
 attribute [local instance] MvPolynomial.gradedAlgebra
@@ -123,4 +123,4 @@ lemma awayι_comp_map_eq_of_units {R : Type*} [CommRing R] {ι : Type*} (c : Rˣ
   conv_rhs => rw [← h2, Category.assoc, Proj.awayι_comp_map ψ hψ hi t ht, ← Category.assoc,
     ← Spec.map_comp, ← CommRingCat.ofHom_comp, hring]
 
-end Helpers_lem_tzn1_lg_equivariant_embedding_scalar
+end MMP.ScalarMatrixActionTrivial

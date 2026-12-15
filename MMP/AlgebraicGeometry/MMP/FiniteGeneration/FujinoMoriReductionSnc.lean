@@ -133,7 +133,7 @@ private theorem fmr_rEF_algebraMap {X : Scheme.{0}} [IsIntegral X]
   apply (rationalFunctionsEquivFunctionField X).symm.injective
   rw [RingEquiv.symm_apply_apply]
   funext Z
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) ⊤ s (by simp) Z trivial
   exact this.symm
 

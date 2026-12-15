@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Resolution.MonomialIdealSNC
 public import MMP.AlgebraicGeometry.Resolution.OrderUpperSemicontinuous
 
 /-!
-Helpers of card `lem_tsr_ak_snc_criterion`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_snc_criterion` is a card.
+Elements of a domain as a unit times powers of primes, and stalks of ideal sheaves, used for
+an étale-local criterion for snc divisors (`EtaleLocalCriterion.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_snc_criterion
+namespace MMP.SncEtaleLocalCriterion
 
 universe u
 
@@ -228,4 +228,4 @@ theorem stalkIdeal_eq_stalk {X : Scheme.{u}} (I : X.IdealSheafData) (x : X) :
 
 
 
-end Helpers_lem_tsr_ak_snc_criterion
+end MMP.SncEtaleLocalCriterion

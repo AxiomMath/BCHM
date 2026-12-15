@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 
 /-!
-Helpers of card `lem_bfm_pseff_intermediate`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_pseff_intermediate` is a card.
+Projectivity of a factor of a projective morphism and relative ampleness of twists, used for
+pseudo-effectivity over an intermediate base (`PseffIntermediateBase.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_pseff_intermediate
+namespace MMP.PseffIntermediateBase
 
 open CategoryTheory AlgebraicGeometry Filter
 
@@ -85,4 +85,4 @@ theorem isRelativelyAmple_add_zsmul_of_cartier {Z Y S : Scheme.{0}} [IsNoetheria
 
 end Helpers
 
-end Helpers_lem_bfm_pseff_intermediate
+end MMP.PseffIntermediateBase

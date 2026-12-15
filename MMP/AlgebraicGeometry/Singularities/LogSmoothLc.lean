@@ -55,7 +55,7 @@ public theorem IsLogSmooth.isLogCanonical [PerfectField k] {Δ : RDivisor X}
       simpa [Finsupp.smul_single] using this
   refine (MMP.Flips.isLogCanonical_iff_logDiscrepancy sX n K Δ).2
     ⟨⟨h.isLogPair.isNormalVariety, hΔ⟩, hK,
-      Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart _, ?_⟩
+      MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart _, ?_⟩
   intro F _ b hb
   by_contra hneg
   have := h.isLogDiscrepancy_eq_zero_of_nonpos hΔ hb (not_le.1 hneg).le

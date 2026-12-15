@@ -290,14 +290,14 @@ private theorem eqor_core {k : Type u} [Field k] [CharZero k]
       haveI := hiso
       refine ⟨hiso, ?_, ?_, ?_⟩
       · rw [← Category.assoc, hcomm, Category.assoc, hf₀]
-      · rw [Helpers_lem_tzn1_al_centre_descends_torus_reduction.comap_rad_of_isIso,
-          Helpers_lem_tzn1_al_centre_descends_torus_reduction.rad_rad,
-          Helpers_lem_tzn1_qt_model_torific_reduction.comap_inf_of_isIso,
+      · rw [MMP.ToroidalCentreReassociation.comap_rad_of_isIso,
+          MMP.ToroidalCentreReassociation.rad_rad,
+          MMP.TorifiedDirectSumReduction.comap_inf_of_isIso,
           ← Scheme.IdealSheafData.comap_comp,
-          Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+          MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
           Set.image_singleton, happ, hcomm, Scheme.IdealSheafData.comap_comp,
           Scheme.IdealSheafData.radical_inf, Scheme.IdealSheafData.radical_inf, ← hD₀,
-          Helpers_lem_tzn1_al_centre_descends_torus_reduction.rad_comap_rad]
+          MMP.ToroidalCentreReassociation.rad_comap_rad]
       · intro I a hA
         obtain ⟨hA₀, hadm₂⟩ := hA
         obtain ⟨hS₀, E₀⟩ := hstep₀ I a hA₀

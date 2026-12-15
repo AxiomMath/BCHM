@@ -457,14 +457,14 @@ public theorem CobordantSequence.IsLabelling.reducedPullback_comm_of_sliceChart
   have hDY : IsReduced DY.subscheme := (EvIso.seq_base_isLogSmoothOver σY).isReduced
   have hDP : IsReduced DP.subscheme := (EvIso.seq_base_isLogSmoothOver σP).isReduced
   haveI : Smooth (snd G (Over.mk (fP ≫ sB'))).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
   obtain ⟨m₁', Z₁', fZ₁', DZ₁', actZ₁', t₁', S₁', l₁', h₁', rB1⟩ :=
     EvIso.exists_rp_cast ρP hρPf
-      (by rw [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+      (by rw [MMP.DerivativeIdealChartGenerators.radical_comap_eq
         hDY ρP, hρPD]) σY lY
   obtain ⟨m₂', Z₂', fZ₂', DZ₂', actZ₂', t₂', S₂', l₂', h₂', rB2⟩ :=
     EvIso.exists_rp_cast (snd G (Over.mk (fP ≫ sB'))).left rfl
-      (Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+      (MMP.DerivativeIdealChartGenerators.radical_comap_eq
         hDP _) σP lP
   obtain ⟨m₃, Z₃, fZ₃, DZ₃, act₃, t₃, S₃, l₃, h₃, Hq1⟩ := exists_rp_of_test hq hl₁
   obtain ⟨m₄, Z₄, fZ₄, DZ₄, act₄, t₄, S₄, l₄, h₄, Hq2⟩ := exists_rp_of_test hq hl₂

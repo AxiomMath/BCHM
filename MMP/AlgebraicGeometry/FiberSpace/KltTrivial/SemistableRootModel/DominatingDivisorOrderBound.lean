@@ -330,8 +330,8 @@ private theorem form_identity {k : Type u} [Field k] [CharZero k]
     have e1 : algebraMap X.functionField V.functionField x =
         functionFieldMap ν (functionFieldMap νX x) := by
       change functionFieldMap p x = _
-      rw [Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hp.symm,
-        Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+      rw [MMP.EtaleHenselization.functionFieldMap_congr hp.symm,
+        MMP.EtaleHenselization.functionFieldMap_comp_apply]
     rw [e1, ← hq]
     rfl
   refine ⟨?_, by rw [hτ]; exact toPluriForms_ne_zero'' _ n3,
@@ -559,8 +559,8 @@ private theorem order_bound_core {k : Type u} [Field k] [CharZero k]
         Z.ord (functionFieldMap g (functionFieldMap νX φ)) E.genericPoint := by
     have h1 : algebraMap V.functionField W.functionField (ψ ^ b) =
         functionFieldMap q (functionFieldMap g (functionFieldMap νX φ)) := by
-      rw [hψ, Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hp.symm,
-        Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply, hq]
+      rw [hψ, MMP.EtaleHenselization.functionFieldMap_congr hp.symm,
+        MMP.EtaleHenselization.functionFieldMap_comp_apply, hq]
     have hψ'0 : algebraMap V.functionField W.functionField ψ ≠ 0 :=
       (_root_.map_ne_zero _).mpr hψ0
     rw [← ord_pow'' _ hψ'0, ← map_pow, h1]
@@ -602,7 +602,7 @@ private theorem rootFunction_facts {k : Type u} [Field k] {X : Scheme.{u}} [IsIn
   refine ⟨((Units.isUnit (rootFunction b φ ρ)).map
     (rationalFunctionsEquivFunctionField V)).ne_zero, ?_⟩
   exact (rootFunction_pow_eq sX b φ ρ).trans
-    (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ρ _ _).symm
+    (MMP.EtaleHenselization.functionFieldMap_comp_apply ρ _ _).symm
 
 /-- **Orders along divisors dominating the base.** Let `(T, ω_T, α, Σ_T, V, h, ρ, ν)` be a
 semistable root model of a klt-trivial fibration `f : (X, B) → Y` with normalized data

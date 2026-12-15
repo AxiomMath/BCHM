@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_normalization_components`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_normalization_components` is a card.
+Specialisations among generic points, used to match components with those of the normalization.
+Used in `MMP/AlgebraicGeometry/Normalization/IrreducibleComponents.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_normalization_components
+namespace MMP.CartierDivisorAvoidingPoints
 
 universe u
 
@@ -28,4 +28,4 @@ theorem eq_of_specializes_of_mem_genericPoints {α : Type*} [TopologicalSpace α
   exact (h.antisymm (specializes_iff_mem_closure.2 (by simpa using h2 (subset_closure rfl)))).eq
 
 
-end Helpers_lem_tzn1_qt_normalization_components
+end MMP.CartierDivisorAvoidingPoints

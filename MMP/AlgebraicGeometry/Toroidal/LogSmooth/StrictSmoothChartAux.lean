@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_strict_smooth_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_strict_smooth_chart` is a card.
+Étale maps to affine-space pullbacks and radicals of pulled-back ideal sheaves, used to build
+toroidal charts along a smooth morphism (`StrictSmoothChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_strict_smooth_chart
+namespace MMP.StrictSmoothChart
 
 universe u
 
@@ -115,11 +115,11 @@ theorem radical_comap_eq_of_comap_eq {X Y Z : Scheme.{u}} (I : Y.IdealSheafData)
       (⟨h.base ⁻¹' (I.support : Set Y), I.support.isClosed.preimage h.continuous⟩ :
         TopologicalSpace.Closeds X) := by
     rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := I)]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h _ _ rfl
   have h2 : (Scheme.IdealSheafData.vanishingIdeal Tb).comap k = Scheme.IdealSheafData.vanishingIdeal
       (⟨k.base ⁻¹' (Tb : Set Z), Tb.isClosed.preimage k.continuous⟩ :
         TopologicalSpace.Closeds X) :=
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth k Tb _ rfl
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth k Tb _ rfl
   rw [h1, h2]
   congr 1
   refine TopologicalSpace.Closeds.ext ?_
@@ -132,4 +132,4 @@ theorem radical_comap_eq_of_comap_eq {X Y Z : Scheme.{u}} (I : Y.IdealSheafData)
   exact h3
 
 
-end Helpers_lem_tzn1_strict_smooth_chart
+end MMP.StrictSmoothChart

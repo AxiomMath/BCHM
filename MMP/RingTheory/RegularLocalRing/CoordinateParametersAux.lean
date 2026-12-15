@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.SNC
 
 /-!
-Helpers of card `lem_tsr_blow_coordinate_parameters`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_blow_coordinate_parameters` is a card.
+Polynomial maps killing some variables and the Krull dimension of polynomial rings, used to show
+that coordinate functions form part of a regular system of parameters (`CoordinateParameters.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_blow_coordinate_parameters
+namespace MMP.RegularCoordinateParameters
 
 open MvPolynomial IsLocalRing
 open Classical
@@ -107,4 +107,4 @@ variable {k : Type*} [Field k] {ι : Type*} [Finite ι] (J : Set ι)
 end Dimension
 
 
-end Helpers_lem_tsr_blow_coordinate_parameters
+end MMP.RegularCoordinateParameters

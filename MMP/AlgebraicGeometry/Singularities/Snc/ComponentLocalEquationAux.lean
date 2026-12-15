@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_tor_snc_local_equation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_tor_snc_local_equation` is a card.
+Ideals under localisation and restriction maps of sections, used for local equations of
+components of an snc pair (`ComponentLocalEquation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_tor_snc_local_equation
+namespace MMP.SncComponentLocalEquation
 
 universe u
 
@@ -64,4 +64,4 @@ theorem map_homOfLE_comp_apply' {Y : Scheme.{u}} {U V W : Y.Opens} (h1 : V ≤ W
   rfl
 
 
-end Helpers_lem_tsr_tor_snc_local_equation
+end MMP.SncComponentLocalEquation

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bsl_iso_near_union`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_iso_near_union` is a card.
+Restrictions of rational maps and gluing of local open immersions, for isomorphisms near a union.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/IsIsoNearUnion.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_iso_near_union
+namespace MMP.IsIsoNearUnion
 
 universe u v
 
@@ -117,4 +117,4 @@ lemma isOpenImmersion_of_injective_of_local {O Y : Scheme.{u}} (F : O ⟶ Y) {ι
 
 end Helpers
 
-end Helpers_lem_bsl_iso_near_union
+end MMP.IsIsoNearUnion

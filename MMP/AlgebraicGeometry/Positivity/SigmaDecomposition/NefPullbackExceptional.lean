@@ -103,7 +103,7 @@ public theorem isSigmaNegativePart_add_of_isRCartierPullback {W Y : Scheme.{0}}
   have hcart : ∀ D : Divisor W, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ (q ≫ sY)).1
   have hCC : ∀ D : RDivisor W, MMP.Flips.IsCartierCombination D := fun D =>
-    (Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart) D
+    (MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart) D
   obtain ⟨H, hH⟩ := exists_isRelativelyAmpleCartier_aux hY
   have hHamp : MMP.Flips.IsRelativelyAmple sY (Divisor.toRDivisor H) :=
     ⟨1, fun _ => 1, fun _ => H, le_rfl, fun _ => one_pos, fun _ => hH, by simp⟩

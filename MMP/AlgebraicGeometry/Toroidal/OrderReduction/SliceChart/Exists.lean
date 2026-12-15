@@ -57,7 +57,7 @@ namespace MMP
 
 section SliceExistsAux
 
-open Helpers_lem_tzn1_cb_simple_stabilizers
+open MMP.CobordantSequenceSimpleAction
 
 /-- The torus `𝔾ₘⁿ` as a group object whose underlying monoid object is the one of
 `Nat.rec`. -/
@@ -237,7 +237,7 @@ private theorem chart_stage {k : Type u} [Field k] [CharZero k] {B X X' P₁ : S
   have hpbβ : ∀ β, IsPullback (G' ◁ ε' β).left
       (snd G' (Over.mk ((ε β ≫ ι ≫ σ ≫ fX) ≫ sB))).left
       (snd G' (Over.mk ((ι ≫ σ ≫ fX) ≫ sB))).left (ε β) := fun β =>
-    Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux G' (ε' β)
+    MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux G' (ε' β)
   have hΦet : ∀ β, Etale (Φ β).left := fun β => by
     haveI : Etale (G' ◁ ε' β).left :=
       MorphismProperty.of_isPullback (P := @Etale) (hpbβ β).flip (hεet β)
@@ -272,7 +272,7 @@ private theorem chart_stage {k : Type u} [Field k] [CharZero k] {B X X' P₁ : S
       (σ ≫ fX) DX' (ε β ≫ ι ≫ σ ≫ fX) (DP₁.comap (ε β)) G'
       (GmO k) (Φ β) (hΦet β) (hΦeq β) (hΦD β) (hΦf β) (ρβ β)
     refine ⟨σβ, ?_⟩
-    have hpb := Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux G'
+    have hpb := MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux G'
       (ρβ β).ρ
     haveI : Surjective (G' ◁ (ρβ β).ρ).left :=
       MorphismProperty.of_isPullback (P := @Surjective) hpb.flip (hρβ β)

@@ -27,8 +27,8 @@ boundary of the extension of `x` to `Y` (`exists_eq_d_of_add_eq_d`).
 
 The relation `IsMVConn` is stated for any open `I` containing `F`, and for chains with
 coefficients in any module `M`, so that it serves both the Mayer–Vietoris step of Bredon's
-induction for `lem_ext_c19_borel_moore_independent` and the second clause of
-`thm_ext_c19_poincare_alexander_duality`.
+induction proving that Borel–Moore homology is independent of the embedding, and the second
+clause of Poincaré–Alexander duality.
 ## Main definitions
 
 * `MMP.borelMooreHomology.IsMVConn`: `c` is a connecting chain of `w`.

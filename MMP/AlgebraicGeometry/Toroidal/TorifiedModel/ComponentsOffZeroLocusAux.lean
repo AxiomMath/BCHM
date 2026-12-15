@@ -6,18 +6,18 @@ public import MMP.AlgebraicGeometry.Toric.BoundaryValuationsAux
 public import MMP.AlgebraicGeometry.Toric.SplitFreeCoordinateAux
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_components`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_components` is a card.
+Additivity of the order of a monomial, used for the components off the zero locus of the localized
+boundary monomial (`ComponentsOffZeroLocus.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_components
+namespace MMP.TorifiedComponentsOffZeroLocus
 
 universe u
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace
-open Helpers_lem_tzn1_qt_toric_valuations Helpers_lem_tzn1_qt_monoid_split
+open MMP.ToricBoundaryValuations MMP.SplitFreeCoordinate
 
 
 
@@ -53,4 +53,4 @@ lemma lift_of_aux' {P P' : Type*} [AddCommMonoid P] [AddCommMonoid P'] [IsCancel
 
 
 
-end Helpers_lem_tzn1_qt_model_torific_components
+end MMP.TorifiedComponentsOffZeroLocus

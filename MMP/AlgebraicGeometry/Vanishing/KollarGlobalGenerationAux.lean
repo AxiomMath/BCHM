@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
 public import MMP.AlgebraicGeometry.Positivity.RationalAmpleCombination
 
 /-!
-Helpers of card `prop_wpos_kollar_global_generation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `prop_wpos_kollar_global_generation` is a card.
+Invertible sheaves and their tensor powers are line bundles, used to prove global generation of
+twisted higher direct images of snc adjoint sheaves (`KollarGlobalGeneration.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_prop_wpos_kollar_global_generation
+namespace MMP.KollarGlobalGeneration
 
 open CategoryTheory AlgebraicGeometry MonoidalCategory
 open MMP.Intersection.Scheme.Modules (tensorPow tensorZPow)
@@ -56,4 +56,4 @@ theorem isInvertible_tensorPow_aux {X : Scheme.{0}} (L : X.Modules)
 
 end KollarGlobalGenerationHelpers
 
-end Helpers_prop_wpos_kollar_global_generation
+end MMP.KollarGlobalGeneration

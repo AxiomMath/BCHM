@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_normalized_blowup_action`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_normalized_blowup_action` is a card.
+Pullbacks and smoothness over a base, used to lift group actions to normalized blow-ups.
+Used in `MMP/AlgebraicGeometry/Normalization/BlowupActionLift.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_normalized_blowup_action
+namespace MMP.NormalizationAffineSections
 
 universe u
 
@@ -80,4 +80,4 @@ theorem isPullback_whiskerLeft_left_aux {S : Scheme.{u}} (G : Over S) {Q X : Ove
 
 end OverBase
 
-end Helpers_lem_tzn1_qt_normalized_blowup_action
+end MMP.NormalizationAffineSections

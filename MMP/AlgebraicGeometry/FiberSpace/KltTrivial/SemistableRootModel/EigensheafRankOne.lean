@@ -287,8 +287,8 @@ public theorem IsSemistableRootModel.mem_stalk_fibrePowerEigensheaf_one_iff
     refine ⟨a, ?_⟩
     rw [hu_eq, ← ha]
     have e : functionFieldMap ν (functionFieldMap fT a) = functionFieldMap h a := by
-      rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-        Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hM.ν_comp_fT]
+      rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+        MMP.EtaleHenselization.functionFieldMap_congr hM.ν_comp_fT]
     exact congrArg (· * rationalFunctionsEquivFunctionField V
       (rootFunction b φ ρ : RationalFunctions V)) e
   · rintro ⟨a, rfl⟩
@@ -316,7 +316,7 @@ public theorem IsSemistableRootModel.mem_stalk_fibrePowerEigensheaf_one_iff
       refine ⟨U, hUne, fun Q hQ => ?_⟩
       have := hU Q hQ
       rw [DivisorWithCoeffs.coeff_add, MMP.Mori.coeff_principalDivisor,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
         hu] at this
       exact this
 

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_minkowski_weyl_polyhedra`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_minkowski_weyl_polyhedra` is a card.
+Sums of linear forms under homogenization, used to prove the Minkowski–Weyl theorem for rational
+polyhedra (`MinkowskiWeylPolyhedron.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_minkowski_weyl_polyhedra
+namespace MMP.MinkowskiWeylPolyhedron
 
 open scoped Pointwise
 
@@ -35,4 +35,4 @@ lemma form_sum_smul {n : ℕ} {J : Type*} (T : Finset J) (μ : J → ℝ)
   refine Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun k _ => by ring
 
 
-end Helpers_lem_tzn1_or_minkowski_weyl_polyhedra
+end MMP.MinkowskiWeylPolyhedron

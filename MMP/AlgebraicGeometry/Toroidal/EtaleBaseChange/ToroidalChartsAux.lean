@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
 
 /-!
-Helpers of card `lem_tzn1_or_etale_base`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_etale_base` is a card.
+Pullback squares and étale lifts of restricted charts, used to build the toroidal charts of an étale
+base change (`MMP/AlgebraicGeometry/Toroidal/EtaleBaseChange/ToroidalCharts.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_etale_base
+namespace MMP.EtaleBaseChangeCharts
 
 universe u
 
@@ -135,4 +135,4 @@ theorem exists_lift_aux {P X Y Z U₁ : Scheme.{u}} {fst : P ⟶ X} {snd : P ⟶
     (hab : a ≫ f = b ≫ g) : ∃ φ : U₁ ⟶ P, φ ≫ fst = a ∧ φ ≫ snd = b :=
   ⟨h.lift a b hab, h.lift_fst a b hab, h.lift_snd a b hab⟩
 
-end Helpers_lem_tzn1_or_etale_base
+end MMP.EtaleBaseChangeCharts

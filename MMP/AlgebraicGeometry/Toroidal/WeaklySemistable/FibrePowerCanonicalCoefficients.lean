@@ -163,7 +163,7 @@ private theorem coeff_fibrePowerPullback_toQDivisor_eq_ord
   rw [hP'.pullback_eq hF, ← DivisorWithCoeffs.coeff_apply, Divisor.coeff_toQDivisor]
   congr 1
   obtain ⟨U, hU, ψ, hψ⟩ := hDc (q Q₀.genericPoint)
-  rw [Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' q
+  rw [MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' q
     (Divisor.isPullback_pullback (f := q) hDc hB) hψ Q₀ hU]
   have hη' : Mori.PrimeDivisor.genericPoint (OpenWeilRestriction.primeDivisorMap V₀.ι Q₀) =
       V₀.ι Q₀.genericPoint := hη
@@ -181,7 +181,7 @@ private theorem coeff_fibrePowerPullback_toQDivisor_eq_ord
         rw [specializes_iff_mem_closure, ← AlgebraicGeometry.PrimeDivisor.support_eq_closure]
         exact hE
       have h1 := hψ E ⟨_, hE, hU⟩
-      rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+      rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
         DivisorWithCoeffs.coeff_restrictOpen] at h1
       have hgp : Mori.PrimeDivisor.genericPoint (OpenWeilRestriction.primeDivisorMap S.ι E) =
           S.ι E.genericPoint := OpenWeilRestriction.genericPoint_primeDivisorMap S.ι E
@@ -205,9 +205,9 @@ private theorem coeff_fibrePowerPullback_toQDivisor_eq_ord
     (map_ne_zero_iff _ (functionFieldMap q).injective).mpr ha_S
   have e1 : functionFieldMap q (functionFieldMap S.ι a) =
       functionFieldMap V₀.ι (functionFieldMap π a) := by
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply q S.ι a,
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply q S.ι a,
       functionFieldMap_congr hπι,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply V₀.ι π a]
+      MMP.EtaleHenselization.functionFieldMap_comp_apply V₀.ι π a]
   have e2 : Scheme.ord (functionFieldMap q (algebraMap
       (S.toScheme.presheaf.stalk (q Q₀.genericPoint))
       S.toScheme.functionField u)) Q₀.genericPoint = 0 := by
@@ -243,7 +243,7 @@ private theorem coeff_pullback_eq_ord_of_specializes {k : Type u} [Field k] {T V
   have hpb := Divisor.isPullback_pullback hωT
     (map_componentGenericPoint_notMem_supp_of_isDominant h (divisorOfForm (ωT.toPluriForms sT)))
   obtain ⟨U, hU, ψ, hψ⟩ := hωT t
-  rw [Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' h hpb hψ Q
+  rw [MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' h hpb hψ Q
     (hQt.mem_open U.isOpen hU)]
   have hψK0 : rationalFunctionsEquivFunctionField T (ψ : RationalFunctions T) ≠ 0 :=
     (ψ.isUnit.map (rationalFunctionsEquivFunctionField T)).ne_zero
@@ -262,7 +262,7 @@ private theorem coeff_pullback_eq_ord_of_specializes {k : Type u} [Field k] {T V
       have h1 := hψ E ⟨_, hE, hU⟩
       rw [coeff_divisorOfForm,
         RelFormAux.ordForm_eq_ord_of_stalk_generator E hspec ωT hωT0 β hβ g hg,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
         at h1
       have h2 := Scheme.ord_mul (x := E.genericPoint) hw0 hg0
       rw [div_mul_cancel₀ _ hg0] at h2

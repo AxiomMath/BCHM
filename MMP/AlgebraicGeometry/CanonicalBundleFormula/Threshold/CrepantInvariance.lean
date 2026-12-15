@@ -58,7 +58,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Flips
 
-open MMP.Mori Helpers_lem_bcv_model_dlt_lc
+open MMP.Mori MMP.DltLogCanonical
 open scoped WithZero
 
 /-- A valuation is determined by its restriction along a surjective ring homomorphism. -/
@@ -188,7 +188,7 @@ private theorem isSubLcOver_comp_iff {k : Type u} [Field k] [PerfectField k]
   haveI : IsDominant p := hp.isDominant
   have hn := hK.topologicalKrullDim_eq
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := s₁) hn
-  have hK₂ := (Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+  have hK₂ := (MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
     hX₁ hΩ hK p hX₂ hp).1
   have hn₂ := hK₂.topologicalKrullDim_eq
   haveI : CompactSpace (f₁ ⁻¹ᵁ U) := compactSpace_opens' _

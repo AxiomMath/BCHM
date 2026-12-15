@@ -176,7 +176,7 @@ public theorem CobordantSequence.IsReducedPullback.isToroidalCentre_comap_of_isT
     have hX'' := isLogSmoothOver_of_cobordantSequence S''
     have hc := (hK.comap_of_isNormalizedBaseChange (isLogSmoothOver_of_cobordantSequence S)
       hβ hbcX).comap_of_smooth ψ
-    rwa [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    rwa [MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hX''.isReduced ψ, hψD, hψf, ← Scheme.IdealSheafData.comap_comp, hψh] at hc
 
 end MMP

@@ -468,7 +468,7 @@ private theorem isLogDiscrepancy_forward {k : Type u} [Field k] [CharZero k]
       (Algebra.trdeg k W''.functionField).toNat = n) :=
     toNat_trdeg_functionField_of_topologicalKrullDim_eq hn''
   have hΩ' : pullbackRationalPluriForms (h ≫ sW) p (pullbackRationalPluriForms sW h Ω) ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero p hbij hd'' hΩ''
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero p hbij hd'' hΩ''
   have hC1 := pullbackRationalPluriForms_comp_of_dim_eq (sX := sW) h p hn hn'' hbij Ω
   have hKeq : divisorOfForm (pullbackRationalPluriForms (h ≫ sW) p
       (pullbackRationalPluriForms sW h Ω)) =
@@ -686,7 +686,7 @@ private theorem valuation_eq_comap' {k : Type u} [Field k] {X : Scheme.{u}}
     LocallyOfFiniteType.isLocallyNoetherian ((D.f ∣_ U) ≫ U.ι ≫ sX)
   have : IsDominant (D.f ∣_ U) := hf.isDominant
   haveI : Nonempty (D.f ⁻¹ᵁ U) := ⟨E'.genericPoint⟩
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -814,9 +814,9 @@ public theorem exists_isLogDiscrepancy_natCast_mul_iff {k : Type u} [Field k] [C
       MMP.Positivity.DivisorOver.functionFieldMap_congr (morphismRestrict_ι ν V),
       ← MMP.Positivity.DivisorOver.functionFieldMap_functionFieldMap_apply]
   have hbijV : Function.Bijective (functionFieldMap V.ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective V
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective V
   have hbijV' : Function.Bijective (functionFieldMap (ν ⁻¹ᵁ V).ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective (ν ⁻¹ᵁ V)
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective (ν ⁻¹ᵁ V)
   have hfinV : letI := functionFieldMapAlgebra (ν ∣_ V)
       Module.Finite (V : Scheme.{u}).functionField (ν ⁻¹ᵁ V : Scheme.{u}).functionField :=
     moduleFinite_of_square (functionFieldMap ν) (functionFieldMap (ν ∣_ V))
@@ -828,7 +828,7 @@ public theorem exists_isLogDiscrepancy_natCast_mul_iff {k : Type u} [Field k] [C
       letI := functionFieldAlgebra (V.ι ≫ sX)
       rw [trdeg_functionField_eq_of_bijective sX V.ι hbijV]
       exact toNat_trdeg_functionField_of_topologicalKrullDim_eq hn
-    exact Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero V.ι hbijV hd hΩ
+    exact MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero V.ι hbijV hd hΩ
   -- the restriction of `E'` to `ν⁻¹(V)`
   have hU : ((E'.center : Set X') ∩ (ν ⁻¹ᵁ V)).Nonempty := by
     refine ⟨E'.f E'.E.genericPoint, ?_, hE'V⟩

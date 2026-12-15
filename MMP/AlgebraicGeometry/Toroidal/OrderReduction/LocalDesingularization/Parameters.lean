@@ -574,7 +574,7 @@ private theorem stalk_comap_eq_map_appLE {X W : Scheme.{u}} (φ : X ⟶ W) (I : 
     IdealSheafData.stalk (I.comap φ) x =
       (I.ideal V).map ((X.presheaf.germ ⊤ x trivial).hom.comp
         (φ.appLE V.1 ⊤ (fun y _ => hV' y)).hom) := by
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux,
+  rw [MMP.MonomialBranches.stalk_comap_aux,
     IdealSheafData.stalk_eq_map_germ _ (φ x) V (hV' x), Ideal.map_map]
   congr 1
   ext t
@@ -712,7 +712,7 @@ private theorem exists_descent {X W : Scheme.{u}} [IsAffine X] (φ : X ⟶ W) [E
       (Scheme.mem_basicOpen X u y trivial).1 hy
     obtain ⟨c, hc⟩ := hyu.exists_left_inv
     refine eq_of_map_stalkMap_eq φ y _ _ ?_
-    rw [← Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux I φ y, hI, stalk_ofIdealTop_span,
+    rw [← MMP.MonomialBranches.stalk_comap_aux I φ y, hI, stalk_ofIdealTop_span,
       Ideal.map_span]
     have hrel : ∀ i, (φ.stalkMap y).hom (W.presheaf.germ V.1 (φ.base y) (hV y) (s i)) =
         X.presheaf.germ ⊤ y trivial (g i) := fun i =>

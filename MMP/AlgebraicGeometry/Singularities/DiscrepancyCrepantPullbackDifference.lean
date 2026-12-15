@@ -68,7 +68,7 @@ theorem IsMultiplicityAlong.neg {k : Type u} [Field k] {X : Scheme.{u}}
   · simp [hG, neg_smul]
   · simp [hμ]
 
-open Helpers_lem_bcv_add_divisor_avoiding_centres_same in
+open MMP.NonKltCentresCartierPerturbation in
 /-- **Discrepancies are invariant under crepant pull-back**, with the boundary on `Y` written as
 a difference: if `G` is an `ℝ`-Cartier pull-back `f^*(K_X + D)` of `K_X + D = div_X(ω) + D`,
 then `a` is the discrepancy `a(ord_E, D)` over `X` if and only if it is the discrepancy

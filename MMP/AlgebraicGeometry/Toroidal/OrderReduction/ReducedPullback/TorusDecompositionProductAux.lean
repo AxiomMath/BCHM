@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_full_pullback_torus_split`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_full_pullback_torus_split` is a card.
+Projections of tensor products, multiplications and braidings in a cartesian monoidal category, used
+to show that torus decompositions are stable under product with a torus.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_full_pullback_torus_split
+namespace MMP.TorusDecompositionProduct
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MonObj
 
@@ -104,4 +104,4 @@ theorem case_two_eq {C : Type*} [Category C]
       Category.assoc, MonObj.one_mul]
     simp [leftUnitor_hom]
 
-end Helpers_lem_tzn1_al_full_pullback_torus_split
+end MMP.TorusDecompositionProduct

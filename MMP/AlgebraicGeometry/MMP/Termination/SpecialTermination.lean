@@ -1003,7 +1003,7 @@ private theorem isNonKltCentre_of_le {sX : X ⟶ Spec (.of ℂ)} [IsIntegral X]
   obtain ⟨hΘ, F, n', K', b, hF, hb, hb0⟩ := hZ
   obtain ⟨a, ha, rfl⟩ := hb
   obtain ⟨b', a', ha', rfl⟩ :=
-    Helpers_lem_bcv_lc_combination_non_klt_centres.exists_isLogDiscrepancy_of_canonical
+    MMP.SegmentNonKltCentres.exists_isLogDiscrepancy_of_canonical
       hΘ'.isNormalVariety ha.1 (hQ.isCartierCombination _) F
   have := MMP.Flips.IsDiscrepancy.le_of_le ha' ha hle
   exact ⟨hΘ', F, n', K', 1 + a', hF, ⟨a', ha', rfl⟩, by linarith⟩

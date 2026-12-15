@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_unit_ratio`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_unit_ratio` is a card.
+Ring automorphisms and principal ideals of discrete valuation rings, used to study automorphisms of
+a noetherian normal domain fixing minimal primes (`AutomorphismFixingMinimalPrimes.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_unit_ratio
+namespace MMP.AutomorphismFixingMinimalPrimes
 
 
 /-- A local endomorphism of a discrete valuation ring maps every element into the principal
@@ -45,4 +45,4 @@ theorem mem_iff_of_map_eq {R : Type*} [CommRing R] (ρ : R ≃+* R) {𝔮 : Idea
   simp
 
 
-end Helpers_lem_tzn1_qt_unit_ratio
+end MMP.AutomorphismFixingMinimalPrimes

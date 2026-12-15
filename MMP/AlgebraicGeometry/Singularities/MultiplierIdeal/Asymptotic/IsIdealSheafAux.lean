@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.EffectiveIdeal
 public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Locality
 
 /-!
-Helpers of card `lem_ami_asymptotic_computed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_ami_asymptotic_computed` is a card.
+Auxiliary lemmas on sections of ideal sheaves, used to show that the asymptotic multiplier
+ideal is an ideal sheaf (`IsIdealSheaf.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_ami_asymptotic_computed
+namespace MMP.AsymptoticMultiplierIdealSheaf
 
 universe u
 
@@ -97,4 +97,4 @@ theorem mem_ideal_of_locally {X : Scheme.{u}} [IsIntegral X] (I : X.IdealSheafDa
   rw [e2] at this
   exact this
 
-end Helpers_lem_ami_asymptotic_computed
+end MMP.AsymptoticMultiplierIdealSheaf

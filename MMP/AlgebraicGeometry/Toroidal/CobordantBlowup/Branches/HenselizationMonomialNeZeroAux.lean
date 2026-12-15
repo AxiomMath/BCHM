@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_monomial_nonzerodivisor`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_monomial_nonzerodivisor` is a card.
+Base chart maps and injectivity of germs, used to show that monomials are nonzero in the
+henselization of a toroidal chart.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_monomial_nonzerodivisor
+namespace MMP.HenselizationMonomialNeZero
 
 universe u v₁ v₂
 
@@ -97,4 +97,4 @@ theorem germ_appTop_injective_aux {R : Type u} [CommRing R] [IsDomain R] {Y : Sc
 
 end MonomialAux
 
-end Helpers_lem_tzn1_cb_monomial_nonzerodivisor
+end MMP.HenselizationMonomialNeZero

@@ -541,7 +541,7 @@ private theorem chart_ring_part {X' Y Z : Scheme.{u}} [IsIntegral X'] (π : X' �
     haveI : IsDomain Γ(X', π ⁻¹ᵁ V.1) := IsIntegral.component_integral _
     letI := V.2.isLocalization_basicOpen (g μ)
     obtain ⟨Φ0, hΦ0⟩ :=
-      Helpers_lem_tzn1_qt_torific_quotient_charts_blowup_charts.exists_chartRingEquiv
+      MMP.BlowupAffineOpenCharts.exists_chartRingEquiv
         J V ⟨g μ, hmem⟩
     rw [hg] at hCH
     have hCgen : ∀ y ∈ J.ideal V,

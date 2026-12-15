@@ -63,7 +63,7 @@ public theorem IsBigOver.sub_of_coeff_le_asymptoticOrder {X : Scheme.{0}}
   have hcart : ∀ D : Divisor X, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
   have hCC : ∀ G : RDivisor X, MMP.Flips.IsCartierCombination G := fun G =>
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart G
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart G
   have hP : IsGrothendieckProjective sX := hD.1
   obtain ⟨-, -, H, -, -, hHamp, -⟩ :=
     MMP.Flips.exists_isRelativelyAmpleCartier_divisorialSheaf_iso_pullback_twistOne sX hP

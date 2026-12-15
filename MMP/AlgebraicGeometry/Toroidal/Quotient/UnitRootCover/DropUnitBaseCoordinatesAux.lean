@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units` is a card.
+Units of the submonoid spanned by units of a monoid, used to remove base coordinates that are units
+of the chart monoid (`DropUnitBaseCoordinates.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units
+namespace MMP.DropUnitBaseCoordinates
 
 universe u
 
@@ -54,4 +54,4 @@ lemma isUnit_of'_addUnit {k : Type u} [CommRing k] {P : Type u} [AddCommMonoid P
 
 
 
-end Helpers_lem_tzn1_qt_drop_units
+end MMP.DropUnitBaseCoordinates

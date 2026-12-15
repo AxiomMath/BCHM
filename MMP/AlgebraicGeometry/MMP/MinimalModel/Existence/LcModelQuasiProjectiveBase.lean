@@ -75,7 +75,7 @@ open MMP.Mori MMP.Flips
 
 section Aux
 
-open Helpers_lem_bqp_affine_birational_model
+open MMP.LogTerminalModelAffineBase
 
 /-- An isomorphism is projective. -/
 private theorem isProjective_of_isIso_aux {Y Z : Scheme.{0}} (e : Y ⟶ Z) [IsIso e] :
@@ -218,14 +218,14 @@ private theorem isRCartierPullback_morphismRestrict
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   haveI : CompactSpace (f ⁻¹ᵁ W) :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
-  haveI : IsDominant W.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty W
-  haveI : IsDominant (f ⁻¹ᵁ W).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant W.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty W
+  haveI : IsDominant (f ⁻¹ᵁ W).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsDominant (f ∣_ W) := IsDominant.morphismRestrict f W
   have hDc :=
-    Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback_target h
-  have hGc := Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback h
-  have h1 := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen W hDc
-  have h2 := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen (f ⁻¹ᵁ W) hGc
+    MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback_target h
+  have hGc := MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback h
+  have h1 := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen W hDc
+  have h2 := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen (f ⁻¹ᵁ W) hGc
   have h3 : IsRCartierPullback ((f ⁻¹ᵁ W).ι ≫ f) D (G.restrictOpen (f ⁻¹ᵁ W)) :=
     (IsRCartierPullback.comp_iff h).2 h2
   rw [← morphismRestrict_ι] at h3
@@ -237,7 +237,7 @@ private theorem rLinearlyEquivalent_restrictOpen {Y : Scheme.{0}} [IsIntegral Y]
     [CompactSpace W] {D D' : RDivisor Y}
     (h : RDivisor.RLinearlyEquivalent D D') :
     RDivisor.RLinearlyEquivalent (D.restrictOpen W) (D'.restrictOpen W) := by
-  haveI : IsDominant W.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty W
+  haveI : IsDominant W.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty W
   obtain ⟨k, r, φ, hφ⟩ := h
   refine ⟨k, r, fun i => Units.map (rationalFunctionsEquiv' W.ι).toMonoidHom (φ i), ?_⟩
   refine DivisorWithCoeffs.ext' fun P => ?_
@@ -326,7 +326,7 @@ public theorem exists_isLogTerminalModel_isBirationalContraction_of_isBigOver {n
   have hKcan : K.IsCanonicalDivisor (j ≫ sXbar) n := by rw [hjs]; exact hklt.2.1
   obtain ⟨Kbar, hKbar, hKc⟩ := exists_isCanonicalDivisor_coeff_primeDivisorMap' hXbNv j hKcan
   have hkltbar : IsKawamataLogTerminal sXbar n Kbar (DivisorWithCoeffs.closure j Δ) :=
-    Helpers_thm_bqp_klt_compactification.isKawamataLogTerminal_of_isCanonicalDivisor hXbNv
+    MMP.KltCompactificationExistence.isKawamataLogTerminal_of_isCanonicalDivisor hXbNv
       hkltbar0.2.1 hKbar hkltbar0
   haveI : IsSeparated sU := hU.toIsVariety.toIsSeparated
   haveI : QuasiCompact sU := hU.toIsVariety.toQuasiCompact

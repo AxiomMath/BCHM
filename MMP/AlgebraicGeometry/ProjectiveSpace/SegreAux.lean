@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 
 /-!
-Helpers of card `lem_tzn1_lg_equivariant_embedding_segre`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_lg_equivariant_embedding_segre` is a card.
+Morphisms to `Proj` from maps on global sections and the charts and coordinates of the Segre
+morphism of a finite product of projective spaces (`Segre.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_lg_equivariant_embedding_segre
+namespace MMP.SegreMorphismConstruction
 
 universe u
 
@@ -830,4 +830,4 @@ theorem segreBasicOpen_le (I I' : S → ι) :
 
 end Segre
 
-end Helpers_lem_tzn1_lg_equivariant_embedding_segre
+end MMP.SegreMorphismConstruction

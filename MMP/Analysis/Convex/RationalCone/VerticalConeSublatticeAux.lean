@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_ak_upstairs_chart_vertical_pair`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_upstairs_chart_vertical_pair` is a card.
+Retractions onto sublattices and dual bases, used to show verticality of a cone in a sublattice cut
+out by dual coordinates (`VerticalConeSublattice.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_upstairs_chart_vertical_pair
+namespace MMP.VerticalConeSublattice
 
 open TensorProduct
 
@@ -115,4 +115,4 @@ theorem dual_smul_basis {k r : ℕ} (hr : r ≤ k) (u : Module.Basis (Fin k) ℤ
   · subst h; simp
   · simp [h, Module.Basis.coord_apply, Finsupp.single_apply, Ne.symm h]
 
-end Helpers_lem_tsr_ak_upstairs_chart_vertical_pair
+end MMP.VerticalConeSublattice

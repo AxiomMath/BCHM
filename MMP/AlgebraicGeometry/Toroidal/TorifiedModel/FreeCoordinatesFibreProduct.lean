@@ -515,7 +515,7 @@ private theorem mul_prod_pow_mem_homogeneousSections {ι : Type*} {a : M}
 
 end action
 
-open Helpers_lem_tzn1_qt_boundary_components in
+open MMP.ToricBoundaryComponents in
 /-- The monoid `ι →₀ ℕ` is a toric monoid. -/
 private lemma isToricAddMonoid_finsupp_nat (ι : Type*) [Finite ι] :
     IsToricAddMonoid (ι →₀ ℕ) := by
@@ -550,7 +550,7 @@ private lemma isToricAddMonoid_finsupp_nat (ι : Type*) [Finite ι] :
   ext i
   simp [Int.toNat_of_nonneg (hnn i)]
 
-open Helpers_lem_tzn1_qt_boundary_components in
+open MMP.ToricBoundaryComponents in
 /-- A product of two toric monoids is a toric monoid. -/
 private lemma isToricAddMonoid_prod (Q N : Type*) [AddCommMonoid Q] [AddCommMonoid N]
     [IsToricAddMonoid Q] [IsToricAddMonoid N] : IsToricAddMonoid (Q × N) := by

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 
 /-!
-Helpers of card `lem_bnv_nonvanishing_from_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_nonvanishing_from_model` is a card.
+`ℝ`-Cartier pull-backs and pull-backs of units along birational maps, used to transfer effectivity
+along a non-positive birational contraction.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_nonvanishing_from_model
+namespace MMP.NonvanishingFromModel
 
 universe u
 
@@ -65,4 +65,4 @@ variable {k : Type u} [Field k] {X Y : Scheme.{u}} {sX : X ⟶ Spec (.of k)} [Is
 
 end Push
 
-end Helpers_lem_bnv_nonvanishing_from_model
+end MMP.NonvanishingFromModel

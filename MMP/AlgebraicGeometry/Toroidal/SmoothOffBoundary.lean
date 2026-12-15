@@ -142,7 +142,7 @@ private theorem toricMorphism_comp_structure {k : Type u} [Field k] {N N' : Type
         (supportedSubalgebra k (toricMonoid ℝ
           (LinearMap.id : Module.Dual ℤ N →ₗ[ℤ] Module.Dual ℤ N) σ)))) := by
   unfold toricMorphism
-  exact Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _ _
+  exact MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _ _
 
 attribute [local instance] ToroidalChart.addCommGroup ToroidalChart.free ToroidalChart.finite
 
@@ -196,7 +196,7 @@ private theorem mem_smoothLocus_of_toroidalChart {k : Type u} [Field k] {X B : S
       (c.σ : Set (ℝ ⊗[ℤ] c.N)))))) with hsX
   have hιcomp : ι ≫ sXσ = Spec.map (CommRingCat.ofHom
       (algebraMap k (AddMonoidAlgebra k (Module.Dual ℤ c.N)))) :=
-    Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _
+    MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _
       (supportedSubalgebra k (toricMonoid ℝ
       (LinearMap.id : Module.Dual ℤ c.N →ₗ[ℤ] Module.Dual ℤ c.N)
       (c.σ : Set (ℝ ⊗[ℤ] c.N)))).val
@@ -206,7 +206,7 @@ private theorem mem_smoothLocus_of_toroidalChart {k : Type u} [Field k] {X B : S
   have hs_sm : s ∈ smoothLocus (ι ≫ sXσ) := mem_smoothLocus_iff.2 ⟨⊤, trivial, inferInstance⟩
   have ht : (c.c ≫ pullback.fst _ _).base c.w ∈ smoothLocus sXσ := by
     rw [← hs]
-    exact Helpers_lem_tsr_smooth_chart.smoothLocus_base_of_mem_comp sXσ ι s hs_sm
+    exact MMP.ExistsSmoothToroidalChart.smoothLocus_base_of_mem_comp sXσ ι s hs_sm
   haveI := c.etale_c
   haveI := c.etale_p
   haveI := c.isSNCChart.etale
@@ -223,7 +223,7 @@ private theorem mem_smoothLocus_of_toroidalChart {k : Type u} [Field k] {X B : S
       simp only [Category.assoc]
       rw [pullback.condition_assoc]
     rw [e]; exact h3
-  have h5 := Helpers_lem_tsr_smooth_chart.smoothLocus_base_of_mem_comp (f ≫ sB)
+  have h5 := MMP.ExistsSmoothToroidalChart.smoothLocus_base_of_mem_comp (f ≫ sB)
     (c.p ≫ pullback.fst f c.q) c.w h4
   rwa [c.fst_apply] at h5
 

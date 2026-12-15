@@ -45,7 +45,7 @@ namespace MMP
 
 section ModelBranchesAux
 
-open Helpers_lem_tzn1_cb_branches_monomial
+open MMP.MonomialBranches
 
 private theorem ι_mem_boundary_ideal_of_forall_mb {k Q : Type u} [Field k] [AddCommMonoid Q]
     [AddMonoid.FG Q] (r : AddMonoidAlgebra k Q)
@@ -254,7 +254,7 @@ private theorem map_stalk_comap_monoidToricBoundary_mb {k Q : Type u} [Field k] 
         (ρ.appTop.hom.comp (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k Q))).inv.hom)))
       (Ideal.comap (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k Q))).inv.hom
         ((monoidToricBoundary k Q).ideal ⟨⊤, isAffineOpen_top _⟩)) := by
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_top_aux]
+  rw [MMP.MonomialBranches.stalk_comap_top_aux]
   set ι : AddMonoidAlgebra k Q →+* Γ(Spec (CommRingCat.of (AddMonoidAlgebra k Q)), ⊤) :=
     (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k Q))).inv.hom
   set Ib : Ideal (AddMonoidAlgebra k Q) :=
@@ -355,7 +355,7 @@ public theorem IsBaseChart.branches_toroidalModel_le_map_faceIdeal {k : Type u} 
       (map_stalk_comap_monoidToricBoundary_mb prQ x R).symm]
     exact h𝔭
   obtain ⟨G, hG, hGne, hGeq⟩ :=
-    Helpers_lem_tzn1_cb_branches_monomial.exists_face_of_mem_minimalPrimes_aux
+    MMP.MonomialBranches.exists_face_of_mem_minimalPrimes_aux
       ((algebraMap _ R).comp σ0) Ib hI1 (fun r hr => ι_mem_boundary_ideal_of_forall_mb r hr) hprime 𝔭
       hmin
   have hle : Ideal.span (AddMonoidAlgebra.of' k Q '' (G : Set Q)ᶜ) ≤ faceIdeal k Q (prQ x) := by

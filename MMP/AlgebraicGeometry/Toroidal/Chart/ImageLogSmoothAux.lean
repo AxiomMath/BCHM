@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_chart_image_log_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_chart_image_log_smooth` is a card.
+Reducedness under flat surjective maps, used to show that the image of a toroidal chart is log
+smooth (`MMP/AlgebraicGeometry/Toroidal/Chart/ImageLogSmooth.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_chart_image_log_smooth
+namespace MMP.ChartImageLogSmooth
 
 universe u
 
@@ -40,4 +40,4 @@ theorem isReduced_of_flat_of_surjective {X Y : Scheme.{u}} (p : X ⟶ Y) [Flat p
   exact isReduced_of_isReduced_stalk (X := Y)
 
 
-end Helpers_lem_tzn1_log_derivations_chart_image_log_smooth
+end MMP.ChartImageLogSmooth

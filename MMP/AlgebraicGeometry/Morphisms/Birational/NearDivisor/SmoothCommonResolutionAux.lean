@@ -15,13 +15,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Birational.InverseCompHom
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
-Helpers of card `lem_bsl_resolution_smooth_transform`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_resolution_smooth_transform` is a card.
+Generic points, function field maps and lifts of morphisms, used for smooth common resolutions.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/SmoothCommonResolution.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_resolution_smooth_transform
+namespace MMP.SmoothCommonResolution
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -36,7 +36,7 @@ theorem genericPoint_mem_preimage {A X : Scheme.{0}} [IsIntegral A] [IsIntegral 
     genericPoint A ∈ a ⁻¹ᵁ U := by
   change a _ ∈ U
   rw [map_genericPoint_of_isDominant]
-  exact Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense hU
+  exact MMP.NonPositiveSections.genericPoint_mem_of_dense hU
 
 
 /-- Two morphisms from an open `U ∋ η_W` of an integral scheme to a separated scheme agree if
@@ -64,7 +64,7 @@ theorem preimage_ι_comp_eq_of_specMap_fromFunctionField_eq {W X Y : Scheme.{0}}
     (g : X.PartialMap Y) (hg : g.toRationalMap = χ) :
     (a ⁻¹ᵁ g.domain).ι ≫ b = (a ∣_ g.domain) ≫ g.hom := by
   have hx : genericPoint X ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hA : genericPoint W ∈ a ⁻¹ᵁ g.domain := genericPoint_mem_preimage a g.dense_domain
   refine hom_eq_of_fromSpecStalkOfMem_eq _ hA ?_
   have c1 : Spec.map (CommRingCat.ofHom (functionFieldMap a)) ≫
@@ -74,7 +74,7 @@ theorem preimage_ι_comp_eq_of_specMap_fromFunctionField_eq {W X Y : Scheme.{0}}
       Category.assoc, morphismRestrict_ι, ← Category.assoc, Scheme.Opens.fromSpecStalkOfMem_ι]
     exact functionFieldMap_fromSpecStalk a
   rw [← Category.assoc, Scheme.Opens.fromSpecStalkOfMem_ι, ← Category.assoc, ← c1,
-    Category.assoc, ← Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' g hx,
+    Category.assoc, ← MMP.NonPositiveSections.partialMap_fromFunctionField_eq' g hx,
     ← Scheme.RationalMap.fromFunctionField_toRationalMap, hg]
   exact H.symm
 
@@ -115,12 +115,12 @@ theorem fromFunctionField_comp_toPartialMap {A B C : Scheme.{0}} [IsIntegral A]
     ((Scheme.Hom.toPartialMap a).comp g).fromFunctionField =
       Spec.map (CommRingCat.ofHom (functionFieldMap a)) ≫ g.fromFunctionField := by
   have hB : genericPoint B ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hD : genericPoint A ∈ ((Scheme.Hom.toPartialMap a).comp g).domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense
+    MMP.NonPositiveSections.genericPoint_mem_of_dense
       ((Scheme.Hom.toPartialMap a).comp g).dense_domain
-  rw [Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' _ hD,
-    Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' g hB]
+  rw [MMP.NonPositiveSections.partialMap_fromFunctionField_eq' _ hD,
+    MMP.NonPositiveSections.partialMap_fromFunctionField_eq' g hB]
   have key : ((Scheme.Hom.toPartialMap a).comp g).domain.fromSpecStalkOfMem (genericPoint A) hD ≫
       ((Scheme.Hom.toPartialMap a).domain.ι.isoImage
         ((Scheme.Hom.toPartialMap a).hom ⁻¹ᵁ g.domain)).inv ≫
@@ -164,4 +164,4 @@ theorem exists_lift_of_range_subset {S T X : Scheme.{0}} [IsIntegral S] [IsInteg
     TopologicalSpace.Closeds.coe_closure]
   exact closure_mono hh
 
-end Helpers_lem_bsl_resolution_smooth_transform
+end MMP.SmoothCommonResolution

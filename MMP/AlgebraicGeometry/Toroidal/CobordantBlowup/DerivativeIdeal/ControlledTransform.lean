@@ -415,7 +415,7 @@ private lemma exists_E (hW : IsLogSmoothOver sB DB f DW) {K : W.IdealSheafData} 
     intro l V U hU hUV g
     rw [(hval l V).2 U hU hUV g]
     congr 1
-    exact (Helpers_lem_tzn1_etale_derivations.appLE_resMap ((σ ⁻¹ᵁ W₀).ι ≫ σ) hUV
+    exact (MMP.EtaleDerivationIdeal.appLE_resMap ((σ ⁻¹ᵁ W₀).ι ≫ σ) hUV
       (le_image_preimage hU) _).symm
   refine ⟨E, fun l => ⟨?_, hlog l⟩, fun l V => ⟨(hval l V).1, hact l V⟩⟩
   intro x
@@ -618,7 +618,7 @@ private lemma core_step (hW : IsLogSmoothOver sB DB f DW) {K : W.IdealSheafData}
       congr 1
       refine Finset.sum_congr rfl fun i _ => ?_
       congr 1
-      exact (Helpers_lem_tzn1_etale_derivations.appLE_resMap (W'₀.ι ≫ σ) hV₂U
+      exact (MMP.EtaleDerivationIdeal.appLE_resMap (W'₀.ι ≫ σ) hV₂U
         (le_image_preimage ((hU₀N i).trans (hN i))) _).symm
     have hsum : ∑ i, W'₀.toScheme.presheaf.map (homOfLE hV₂V₁).op (h i) *
           (W'₀.ι ≫ σ).appLE U₀.1 V₂.1 hV₂U (act (dr i) U₀.1 ((hU₀N i).trans (hN i)) y₀) =

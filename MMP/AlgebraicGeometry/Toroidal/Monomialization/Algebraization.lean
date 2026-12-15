@@ -130,7 +130,7 @@ private theorem exists_open_comap_eq_span {X : Scheme.{u}} [IsLocallyNoetherian 
     have hmem : X.presheaf.germ U x hxU (g i) ∈ IdealSheafData.stalk K x := by
       rw [hgen]; exact Ideal.subset_span ⟨i, rfl⟩
     obtain ⟨V, hxV, hVU, -, hg⟩ :=
-      Helpers_lem_tzn1_mk_gluing.exists_affine_mem_ideal_of_germ_mem_stalk K x U hxU (g i) hmem
+      MMP.HomogenizedIdealGluing.exists_affine_mem_ideal_of_germ_mem_stalk K x U hxU (g i) hmem
         ⊤ trivial
     exact ⟨V, hxV, hVU, hg⟩
   choose V hxV hVU hgV using h1
@@ -146,7 +146,7 @@ private theorem exists_open_comap_eq_span {X : Scheme.{u}} [IsLocallyNoetherian 
     intro i
     have := Ideal.mem_map_of_mem (X.presheaf.map (homOfLE (hV0Vi i)).op).hom (hgV i)
     have e : X.presheaf.map (homOfLE (hV0Vi i)).op (X.presheaf.map (homOfLE (hVU i)).op (g i)) =
-        gV i := Helpers_lem_tzn1_mk_gluing.res_res _ _ _
+        gV i := MMP.HomogenizedIdealGluing.res_res _ _ _
     have h2 : (K.ideal (V i)).map (X.presheaf.map (homOfLE (hV0Vi i)).op).hom =
         K.ideal ⟨V0, hV0⟩ := K.map_ideal (U := ⟨V0, hV0⟩) (V := V i) (hV0Vi i)
     rw [h2] at this

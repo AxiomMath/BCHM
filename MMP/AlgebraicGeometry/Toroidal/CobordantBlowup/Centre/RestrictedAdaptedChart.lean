@@ -147,7 +147,7 @@ public theorem IsToroidalCentre.exists_adapted_subscheme_of_isSubmanifoldOverBas
     rw [← Scheme.IdealSheafData.comap_comp, ← Scheme.IdealSheafData.comap_comp, h1]
   rw [hKH, (weightedSectionIdeal_comap_eq_of_weightedSectionIdeal_eq IH.subschemeι hK.pos hK.pos
     hadapt).1 e,
-    Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image']
+    MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image']
   refine congrArg (fun I => weightedSectionIdeal (Scheme.IdealSheafData.ofIdealTop I) d e) ?_
   have hvan : ∀ i : Fin l, IH.subschemeι.appTop
       (c.ψ.appTop (AffineSpace.coord (pullback uV θA) ⟨Fin.castLE (hl.trans hn) i⟩)) = 0 := by
@@ -158,9 +158,9 @@ public theorem IsToroidalCentre.exists_adapted_subscheme_of_isSubmanifoldOverBas
         I.subschemeι.appTop
           (c.ψ.appTop (AffineSpace.coord (pullback uV θA) ⟨Fin.castLE (hl.trans hn) i⟩)) = 0 := by
       rintro I rfl
-      exact Helpers_lem_tzn1_submanifold_chart.appTop_subschemeι_ofIdealTop_eq_zero _ ⟨i, rfl⟩
+      exact MMP.SubmanifoldToroidalChart.appTop_subschemeι_ofIdealTop_eq_zero _ ⟨i, rfl⟩
     exact key IH hideal
-  exact Helpers_lem_tzn1_cb_restricted_adapted_chart.span_image_restrict_eq IH.subschemeι hl hn c.ψ
+  exact MMP.RestrictedAdaptedChart.span_image_restrict_eq IH.subschemeι hl hn c.ψ
     ψH (pullback.snd uV θA) (fun j => χ (q j)) hK.pos hvan h2 h3
 
 end MMP

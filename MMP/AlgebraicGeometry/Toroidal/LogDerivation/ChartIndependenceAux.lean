@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_chart_independence`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_chart_independence` is a card.
+Linear independence of coordinate and monomial derivations, used to prove their independence in a
+toroidal chart (`MMP/AlgebraicGeometry/Toroidal/LogDerivation/ChartIndependence.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_chart_independence
+namespace MMP.ChartDerivationIndependence
 
 universe u
 
@@ -97,4 +97,4 @@ theorem indep_d_restrict {X S : Scheme.{u}} (g : X ⟶ S)
       X.presheaf.map (homOfLE (le_top : U₁ ≤ ⊤)).op (D.d (X := op ⊤) x) :=
   D.d_map (X := op ⊤) (Y := op U₁) (homOfLE (le_top : U₁ ≤ ⊤)).op x
 
-end Helpers_lem_tzn1_log_derivations_chart_independence
+end MMP.ChartDerivationIndependence

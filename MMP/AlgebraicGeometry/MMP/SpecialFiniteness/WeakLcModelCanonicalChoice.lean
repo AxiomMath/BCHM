@@ -155,7 +155,7 @@ public theorem IsWeakLogCanonicalModel.of_isCanonicalDivisor {k : Type u} [Field
       simp [← toRDivisor_eq_mapCoeffs]⟩
   have hKΔc : IsCartierCombination (Divisor.toRDivisor K + Δ) := hlc.2.2.1
   have hK'Δc : IsCartierCombination (Divisor.toRDivisor K' + Δ) := by
-    rw [hD']; exact Helpers_lem_bsl_snc_terminal.isCartierCombination_add hKΔc hPc
+    rw [hD']; exact MMP.SncTerminalCriterion.isCartierCombination_add hKΔc hPc
   have hlc' : IsLogCanonical sX n K' Δ := by
     refine ⟨hlc.1, hK', hK'Δc, fun F hF a ha => ?_⟩
     have h0 := ((isLogCanonical_iff_logDiscrepancy sX n K Δ).1 hlc).2.2.2 F hF (1 + a)

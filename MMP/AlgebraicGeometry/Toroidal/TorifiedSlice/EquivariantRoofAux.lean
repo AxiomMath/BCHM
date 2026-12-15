@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Toroidal.TorifiedSlice.CompareTorifiedModelA
 public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_torified_toroidal_roof`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_torified_toroidal_roof` is a card.
+The schemes and maps of the equivariant roof and their smoothness and finiteness, used to build the
+equivariant roof from the torified slice to the torified model (`EquivariantRoof.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_torified_toroidal_roof
+namespace MMP.TorifiedEquivariantRoof
 
 universe u
 
@@ -27,8 +27,8 @@ projection). -/
 lemma roof_smooth_smul {S : Scheme.{u}} (H X : Over S) [GrpObj H] [Smooth H.hom]
     [ModObj H X] : Smooth (ModObj.smul (M := H) (X := X)).left := by
   haveI : Smooth (snd H X).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux H X
-  haveI := Helpers_lem_tzn1_qt_normalized_blowup_action.isIso_lift_fst_smul_aux H X
+    MMP.NormalizationAffineSections.smooth_snd_left_aux H X
+  haveI := MMP.NormalizationAffineSections.isIso_lift_fst_smul_aux H X
   have h : (ModObj.smul (M := H) (X := X)) =
       CartesianMonoidalCategory.lift (fst H X) (ModObj.smul (M := H) (X := X)) ≫ snd H X := by
     simp
@@ -88,4 +88,4 @@ noncomputable abbrev rPrQ (k : Type u) [Field k] {B : Scheme.{u}} (sB : B ⟶ Sp
   (𝔸(ULift.{u} (Fin m); pullback (rA k sB V u) (rC k θ)) ↘ pullback (rA k sB V u) (rC k θ)) ≫
     pullback.snd (rA k sB V u) (rC k θ)
 
-end Helpers_lem_tzn1_qt_slice_torified_toroidal_roof
+end MMP.TorifiedEquivariantRoof

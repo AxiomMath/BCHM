@@ -58,8 +58,8 @@ universe u
 
 namespace MMP.BCHM.ExistenceOfLogTerminalModels
 
-open MMP.Mori MMP.Flips MMP.Fourfold Helpers_lem_voc_sections_non_positive
-  Helpers_lem_voc_section_algebra_non_positive
+open MMP.Mori MMP.Flips MMP.Fourfold MMP.NonPositiveSections
+  MMP.NonPositiveSectionAlgebra
 
 /-- Over an open containing the generic point, the restriction from `K(X)` to `𝒦_X(O)` is
 bijective. -/

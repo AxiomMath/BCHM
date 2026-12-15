@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bfd_closure_cardinality`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfd_closure_cardinality` is a card.
+Ring maps into `ℂ` from fields of bounded cardinality, used to embed algebraic extensions of a
+complex function field into `ℂ` (`MMP/AlgebraicGeometry/FunctionField/EmbeddingIntoComplex.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfd_closure_cardinality
+namespace MMP.FunctionFieldComplexEmbedding
 
 universe u
 
@@ -83,4 +83,4 @@ theorem exists_ringHom_complex_of_card_le {F : Type} [Field F] {K' : Type u} [Fi
     exact e.isAlgebraic
   exact Algebra.IsAlgebraic.tower_top (K := K') ι.fieldRange
 
-end Helpers_lem_bfd_closure_cardinality
+end MMP.FunctionFieldComplexEmbedding

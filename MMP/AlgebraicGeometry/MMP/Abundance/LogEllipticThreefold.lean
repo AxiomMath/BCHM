@@ -135,7 +135,7 @@ private theorem nonempty_divisorialSheaf_nsmul_iso_pullback_tensorPowModule {X Y
           tensorPowModuleAddIso Y L (n : ℤ) 1 ≪≫
           tensorPowModuleCongr Y L (by push_cast; ring))⟩
 
-/-- `ν ≤ 1` gives a free pencil (`lem_fa15_nu_one_free_pencil`). -/
+/-- `ν ≤ 1` gives a free pencil (as in `NumericalDimensionOnePencil.lean`). -/
 private theorem isEventuallyFreePencil_of_numericalDimension_le_one
     {k : Type} [Field k] [IsAlgClosed k] [CharZero k] {X : Scheme.{0}}
     {sX : X ⟶ Spec (.of k)} [IsLocallyNoetherian X] [IsNormal X] [IsIntegral X]

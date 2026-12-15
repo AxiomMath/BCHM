@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex` is a card.
+Zero loci of spectra and the map on constants, used for the chart homomorphism of the Rees model
+(`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/BaseChange/ReesChartVertex.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex
+namespace MMP.ReesChartVertex
 
 universe u
 
@@ -45,4 +45,4 @@ lemma mapRingHom_C_aux {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (
     AddMonoidAlgebra.mapRingHom ℤ f (C a : R[T;T⁻¹]) = C (f a) :=
   AddMonoidAlgebra.mapRingHom_single f 0 a
 
-end Helpers_lem_tzn1_cb_blowup_base_change_rees_model_chart_vertex
+end MMP.ReesChartVertex

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Submanifold.CoordinateSubschemeLiftAux
 
 /-!
-Helpers of card `lem_tzn1_base_change_derivations_chart_equality`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_derivations_chart_equality` is a card.
+Generators and linear forms on a base change chart, used to compare its derivative ideals
+(`MMP/AlgebraicGeometry/Toroidal/BaseChange/DerivativeIdealChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_derivations_chart_equality
+namespace MMP.BaseChangeChartDerivativeIdeal
 
 universe u
 
@@ -175,4 +175,4 @@ theorem exists_linearEquiv_forms {P Q R Q'' : Type*} [AddCommMonoid P] [AddCommM
   rw [hbar]
 
 
-end Helpers_lem_tzn1_base_change_derivations_chart_equality
+end MMP.BaseChangeChartDerivativeIdeal

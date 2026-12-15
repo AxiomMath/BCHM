@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_integral_closure_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_integral_closure_smooth` is a card.
+A base change equivalence and integrality in ranges, used to show that integral closure commutes
+with smooth base change (`IntegralClosureSmoothBaseChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_integral_closure_smooth
+namespace MMP.IntegralClosureSmoothBaseChange
 
 open TensorProduct
 
@@ -69,4 +69,4 @@ theorem cbEquiv_algebraMap {R R' L : Type*} [CommRing R]
   | tmul p r => show cbEquiv P _ = _; rw [cbEquiv_apply]; simp [Algebra.smul_def]
   | add x y hx hy => rw [map_add, map_add, hx, hy]
 
-end Helpers_lem_tzn1_cb_integral_closure_smooth
+end MMP.IntegralClosureSmoothBaseChange

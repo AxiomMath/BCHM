@@ -388,7 +388,7 @@ private theorem isRelativelyNef_restrictOpen {k : Type u} [Field k] {X B T : Sch
   haveI : IsDominant U.ι := MMP.Positivity.DivisorOver.isDominant_of_isOpenImmersion U.ι
   obtain ⟨m, r, L, hL, hDL, hnef⟩ := hD
   have hLU : ∀ j, Divisor.IsCartier ((L j).restrictOpen U) := fun j =>
-    Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hL j) U
+    MMP.DltLogCanonical.isCartier_restrictOpen (hL j) U
   refine ⟨m, r, fun j => (L j).restrictOpen U, hLU, ?_, fun C hC x hx => ?_⟩
   · refine DivisorWithCoeffs.ext' fun P => ?_
     rw [DivisorWithCoeffs.coeff_restrictOpen, hDL, MMP.Flips.coeff_sum_smul_toRDivisor,
@@ -431,15 +431,15 @@ private theorem exists_lift_properDivisorOver {k : Type u} [Field k] {Xbar : Sch
     [IsLocallyNoetherian Xbar] [IsNormal Xbar]
     (X : Xbar.Opens) [Nonempty X] (E : ProperDivisorOver k (X.ι ≫ sXbar)) :
     haveI : IsIntegral Xbar := ‹AlgebraicGeometry.IsVariety k sXbar›.toIsIntegral
-    haveI : IsDominant X.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty X
+    haveI : IsDominant X.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty X
     ∃ Ebar : ProperDivisorOver k sXbar,
       Ebar.f Ebar.E.genericPoint = X.ι (E.f E.E.genericPoint) ∧
       Ebar.valuation = E.valuation.comap (functionFieldMap X.ι) := by
   haveI : IsIntegral Xbar := ‹AlgebraicGeometry.IsVariety k sXbar›.toIsIntegral
-  haveI : IsDominant X.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty X
-  have hbij := Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective X
+  haveI : IsDominant X.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty X
+  have hbij := MMP.DltLogCanonical.functionFieldMap_ι_bijective X
   have hdiv : IsDivisorOfFunctionField k sXbar (E.valuation.comap (functionFieldMap X.ι)) := by
-    have h0 := (Helpers_lem_bcv_model_dlt_lc.hasNonemptyCenter_valuation E).1
+    have h0 := (MMP.DltLogCanonical.hasNonemptyCenter_valuation E).1
     obtain ⟨Y, sY, hY, F, hF⟩ := h0
     refine ⟨Y, sY, hY, F, ?_⟩
     haveI : IsIntegral Y := hY.1.toIsIntegral
@@ -503,7 +503,7 @@ private theorem valuation_eq_comap {k : Type u} [Field k] {X : Scheme.{u}} {sX :
   have := hY.isNormal
   have := hY.isLocallyNoetherian
   have : IsDominant (D.f ∣_ U) := hf.isDominant
-  have := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  have := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -517,12 +517,12 @@ private theorem valuation_eq_comap {k : Type u} [Field k] {X : Scheme.{u}} {sX :
 private theorem isCartierCombination_restrictOpen {Y : Scheme.{u}} [IsIntegral Y]
     [IsLocallyNoetherian Y] [IsNormal Y] {D : RDivisor Y} (h : IsCartierCombination D)
     (V : Y.Opens) [Nonempty V] : IsCartierCombination (D.restrictOpen V) := by
-  haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   obtain ⟨m, r, L, hL, hsum⟩ := h
   have hsum' : D = ∑ j, r j • Divisor.toRDivisor (L j) := by
     simpa only [toRDivisor_eq_mapCoeffs] using hsum
   refine ⟨m, r, fun j => (L j).restrictOpen V,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hL j) V, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hL j) V, ?_⟩
   simp only [toRDivisor_eq_mapCoeffs]
   refine DivisorWithCoeffs.ext' fun P => ?_
   have key : D.coeff (OpenWeilRestriction.primeDivisorMap V.ι P) =
@@ -541,7 +541,7 @@ private theorem isLogCanonical_restrictOpen {k : Type u} [Field k] [PerfectField
     [CompactSpace Xbar] [LocallyOfFiniteType sXbar] {n : ℕ} {K : Divisor Xbar} {Δ : RDivisor Xbar}
     (h : IsLogCanonical sXbar n K Δ) (X : Xbar.Opens) [Nonempty X] [CompactSpace X] :
     IsLogCanonical (X.ι ≫ sXbar) n (K.restrictOpen X) (Δ.restrictOpen X) := by
-  haveI : IsDominant X.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty X
+  haveI : IsDominant X.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty X
   obtain ⟨hlv, hK, hKΔ, hdisc⟩ := h
   have hXnv := hlv.isNormalVariety
   haveI : AlgebraicGeometry.IsVariety k sXbar := hXnv.1
@@ -565,7 +565,7 @@ private theorem isLogCanonical_restrictOpen {k : Type u} [Field k] [PerfectField
       rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact subset_closure rfl, rfl⟩,
       hEbarX⟩
   obtain ⟨hY, hf, hp, E'', hE''⟩ := ProperDivisorOver.exists_restrictOpen Ebar X hU
-  have hbij := Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective X
+  have hbij := MMP.DltLogCanonical.functionFieldMap_ι_bijective X
   have hvR := valuation_eq_comap Ebar.toDivisorOver X hY hf E'' hE''
   have hRE : (ProperDivisorOver.mk ⟨_, Ebar.f ∣_ X, hY, hf, E''⟩ hp).valuation = E'.valuation := by
     ext g
@@ -578,7 +578,7 @@ private theorem isLogCanonical_restrictOpen {k : Type u} [Field k] [PerfectField
   have hLD := (ProperDivisorOver.isLogDiscrepancy_restrict_iff hXnv hK hKΔ Ebar X hU hY hf E'' hE''
     (1 + a)).mp ⟨a, ha', rfl⟩
   obtain ⟨a', ha'', hb⟩ := hLD
-  have := hdisc _ (Helpers_lem_bcv_model_dlt_lc.hasNonemptyCenter_valuation Ebar) a' ha''
+  have := hdisc _ (MMP.DltLogCanonical.hasNonemptyCenter_valuation Ebar) a' ha''
   linarith
 
 /-- Quasi-projectivity restricts to nonempty open subschemes. -/
@@ -600,11 +600,11 @@ private theorem isQFactorial_restrictOpen {k : Type u} [Field k] {Y : Scheme.{u}
     {sY : Y ⟶ Spec (.of k)} [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y] [CompactSpace Y]
     [LocallyOfFiniteType sY] (h : Fourfold.IsQFactorial sY) (V : Y.Opens) [Nonempty V]
     [CompactSpace V] : Fourfold.IsQFactorial (V.ι ≫ sY) := by
-  haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   refine ⟨h.1.restrictOpen V, fun D => ?_⟩
   obtain ⟨m, hm, hmD⟩ := h.2 (Finsupp.mapDomain (OpenWeilRestriction.primeDivisorMap V.ι) D)
   refine ⟨m, hm, ?_⟩
-  have := Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen hmD V
+  have := MMP.DltLogCanonical.isCartier_restrictOpen hmD V
   convert this using 1
   refine Finsupp.ext fun W => ?_
   have hD : DivisorWithCoeffs.restrictOpen V
@@ -709,7 +709,7 @@ private theorem isDivisoriallyLogTerminal_restrictOpen {k : Type u} [Field k] [P
     [IsNormal Y] [CompactSpace Y] [LocallyOfFiniteType sY] {Γ : RDivisor Y}
     (h : IsDivisoriallyLogTerminal sY Γ) (V : Y.Opens) [Nonempty V] [CompactSpace V] :
     IsDivisoriallyLogTerminal (V.ι ≫ sY) (Γ.restrictOpen V) := by
-  haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   have hLP := h.toIsLogPair
   obtain ⟨hXnv, hEff, n₀, K₀, hK₀, hKΓ⟩ := id hLP
   obtain ⟨Z, hZls, hZpos⟩ := h.exists_closeds
@@ -783,7 +783,7 @@ private theorem isDivisoriallyLogTerminal_restrictOpen {k : Type u} [Field k] [P
         rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact subset_closure rfl, rfl⟩,
         by rw [hEbarpt]; exact (E'.f E'.E.genericPoint).2⟩
     obtain ⟨hY, hf, hp, E'', hE''⟩ := ProperDivisorOver.exists_restrictOpen Ebar V hU
-    have hbij := Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective V
+    have hbij := MMP.DltLogCanonical.functionFieldMap_ι_bijective V
     have hvR := valuation_eq_comap Ebar.toDivisorOver V hY hf E'' hE''
     have hRE : (ProperDivisorOver.mk ⟨_, Ebar.f ∣_ V, hY, hf, E''⟩ hp).valuation =
         E'.valuation := by
@@ -800,7 +800,7 @@ private theorem isDivisoriallyLogTerminal_restrictOpen {k : Type u} [Field k] [P
         (Divisor.toRDivisor (K₀.restrictOpen V) + Γ.restrictOpen V) :=
       hres ▸ isCartierCombination_restrictOpen hKΓ V
     obtain ⟨a₀, ha₀⟩ :=
-      Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+      MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
         (hXnv.restrictOpen V) hK₀V hKΓV E'
     obtain rfl : n = n₀ := by
       have h1 := ha.1.topologicalKrullDim_eq
@@ -1027,7 +1027,7 @@ private theorem isMorphismInCodimOne_restrict {Xbar Ybar Ubar : Scheme.{u}}
     rw [hgd]
     exact hm
   have := hc ((πbar ⁻¹ᵁ U).ι x) hx'
-  rwa [Helpers_lem_bqp_exceptional_contracted.coheight_openι] at this
+  rwa [MMP.ExceptionalTransform.coheight_openι] at this
 
 /-- At the generic point, the restriction of a rational map is the rational map. -/
 private theorem fromFunctionField_restrict {Xbar Ybar : Scheme.{u}} [IsIntegral Xbar]
@@ -1035,20 +1035,20 @@ private theorem fromFunctionField_restrict {Xbar Ybar : Scheme.{u}} [IsIntegral 
     (X : Xbar.Opens) [Nonempty X] (V : Ybar.Opens)
     (h : X.toScheme.PartialMap V.toScheme) (hdom : h.domain = X.ι ⁻¹ᵁ g.domain)
     (hcomm : X.ι.resLE g.domain h.domain hdom.le ≫ g.hom = h.hom ≫ V.ι) :
-    haveI : IsDominant X.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty X
+    haveI : IsDominant X.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty X
     haveI : IsIntegral X.toScheme := isIntegral_of_isOpenImmersion X.ι
     h.toRationalMap.fromFunctionField ≫ V.ι =
       Spec.map (CommRingCat.ofHom (functionFieldMap X.ι)) ≫ g.toRationalMap.fromFunctionField := by
-  haveI : IsDominant X.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty X
+  haveI : IsDominant X.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty X
   haveI : IsIntegral X.toScheme := isIntegral_of_isOpenImmersion X.ι
   have hηb : genericPoint Xbar ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hη : genericPoint X.toScheme ∈ h.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense h.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense h.dense_domain
   rw [Scheme.RationalMap.fromFunctionField_toRationalMap,
     Scheme.RationalMap.fromFunctionField_toRationalMap,
-    Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' h hη,
-    Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' g hηb,
+    MMP.NonPositiveSections.partialMap_fromFunctionField_eq' h hη,
+    MMP.NonPositiveSections.partialMap_fromFunctionField_eq' g hηb,
     Category.assoc, ← hcomm]
   have key : h.domain.fromSpecStalkOfMem (genericPoint X.toScheme) hη ≫
       X.ι.resLE g.domain h.domain hdom.le =
@@ -1075,9 +1075,9 @@ private theorem fromFunctionField_restrict_comp {Xbar Wbar Ybar : Scheme.{u}} [I
     haveI : IsDominant (p ∣_ X) := IsDominant.morphismRestrict p X
     Spec.map (CommRingCat.ofHom (functionFieldMap (p ∣_ X))) ≫ h.toRationalMap.fromFunctionField =
       (p ⁻¹ᵁ X).toScheme.fromSpecStalk (genericPoint _) ≫ q' := by
-  haveI : IsDominant X.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty X
+  haveI : IsDominant X.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty X
   haveI : IsDominant (p ⁻¹ᵁ X).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (p ⁻¹ᵁ X)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty (p ⁻¹ᵁ X)
   haveI : IsIntegral X.toScheme := isIntegral_of_isOpenImmersion X.ι
   haveI : IsIntegral (p ⁻¹ᵁ X).toScheme := isIntegral_of_isOpenImmersion (p ⁻¹ᵁ X).ι
   haveI : IsDominant (p ∣_ X) := IsDominant.morphismRestrict p X
@@ -1190,14 +1190,14 @@ private theorem isExceptionalPrimeDivisor_restrict_iff {k : Type u} [Field k]
     (G : MMP.Mori.PrimeDivisor A.toScheme) :
     IsExceptionalPrimeDivisor sYbar q (OpenWeilRestriction.primeDivisorMap A.ι G) ↔
       IsExceptionalPrimeDivisor (V.ι ≫ sYbar) q' G := by
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hY hWq
-    hqb, Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hVn
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hY hWq
+    hqb, MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hVn
     hW'q' hq'b]
   have hpt : q (OpenWeilRestriction.primeDivisorMap A.ι G).genericPoint =
       V.ι (q' G.genericPoint) := by
     rw [OpenWeilRestriction.genericPoint_primeDivisorMap]
     exact (congrArg (fun f => f G.genericPoint) hq').symm
-  rw [hpt, Helpers_lem_bqp_exceptional_contracted.coheight_openι]
+  rw [hpt, MMP.ExceptionalTransform.coheight_openι]
 
 /-- Exceptionality of a prime divisor for the restricted rational map. -/
 private theorem isExceptional_restrict_iff {Xbar Ybar : Scheme.{u}} [IsIntegral Xbar]
@@ -1229,7 +1229,7 @@ private theorem isExceptional_restrict_iff {Xbar Ybar : Scheme.{u}} [IsIntegral 
       exact this.trans (OpenWeilRestriction.genericPoint_primeDivisorMap X.ι P).symm
     rw [← h2]
     exact h1
-  rw [key, Helpers_lem_bqp_exceptional_contracted.coheight_openι]
+  rw [key, MMP.ExceptionalTransform.coheight_openι]
 
 /-- Pull-backs of `ℝ`-Cartier divisors restrict to open subschemes. -/
 private theorem isRCartierPullback_restrict' {A B : Scheme.{u}} [IsIntegral A]
@@ -1239,13 +1239,13 @@ private theorem isRCartierPullback_restrict' {A B : Scheme.{u}} [IsIntegral A]
     [Nonempty b] [CompactSpace b] (f' : a.toScheme ⟶ b.toScheme) [IsDominant f']
     (hff : f' ≫ b.ι = a.ι ≫ f) :
     IsRCartierPullback f' (Θ.restrictOpen b) (G.restrictOpen a) := by
-  haveI : IsDominant a.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty a
-  haveI : IsDominant b.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty b
+  haveI : IsDominant a.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty a
+  haveI : IsDominant b.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty b
   haveI : IsIntegral a.toScheme := isIntegral_of_isOpenImmersion a.ι
   haveI : IsIntegral b.toScheme := isIntegral_of_isOpenImmersion b.ι
-  obtain ⟨hΘ, hG⟩ := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hf
-  have hB := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen b hΘ
-  have hA := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen a hG
+  obtain ⟨hΘ, hG⟩ := MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hf
+  have hB := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen b hΘ
+  have hA := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen a hG
   refine (IsRCartierPullback.comp_iff hB).mp ?_
   rw [hff]
   exact (IsRCartierPullback.comp_iff hf).mpr hA
@@ -1291,7 +1291,7 @@ private theorem isCommonResolution_restrict {k : Type u} [Field k]
     rw [e1, Category.assoc, hres.comp_eq_comp, ← Category.assoc, ← morphismRestrict_ι p X,
       Category.assoc]
   · obtain ⟨hb, hinv, hcomp⟩ := hres.exists_isInverse_compHom
-    have BI := Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    have BI := MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       φbar p q hb hinv hcomp
     rw [← hg] at BI
     have GF := fromFunctionField_restrict_comp g p q BI X V h hdom hcomm (e.hom ≫ (q ∣_ V)) hq'
@@ -1402,10 +1402,10 @@ private theorem isNegative_restrict {k : Type u} [Field k] {Xbar Ybar Ubar : Sch
     (p ⁻¹ᵁ (πbar ⁻¹ᵁ U)).toScheme, p ∣_ (πbar ⁻¹ᵁ U), q', hres', inferInstance, inferInstance,
     pD.restrictOpen (p ⁻¹ᵁ (πbar ⁻¹ᵁ U)), qD'.restrictOpen (p ⁻¹ᵁ (πbar ⁻¹ᵁ U)), hpD', hqD'', ?_,
     ?_, ?_⟩
-  · rw [← Helpers_lem_bqp_exceptional_contracted.restrictOpen_sub']
+  · rw [← MMP.ExceptionalTransform.restrictOpen_sub']
     exact DivisorWithCoeffs.restrictOpen_nonneg _ h0
   · intro G hG
-    rw [← Helpers_lem_bqp_exceptional_contracted.restrictOpen_sub',
+    rw [← MMP.ExceptionalTransform.restrictOpen_sub',
       DivisorWithCoeffs.coeff_restrictOpen] at hG
     exact (isExceptionalPrimeDivisor_restrict_iff hYnv (ψbar ⁻¹ᵁ U) hVn hWq
       hres.isBirationalMorphism_snd (p ⁻¹ᵁ (πbar ⁻¹ᵁ U)) q' hq' hW'q' hq'b G).mp (hexc _ hG)
@@ -1436,7 +1436,7 @@ private theorem isNegative_restrict {k : Type u} [Field k] {Xbar Ybar Ubar : Sch
     have hex := (isExceptional_restrict_iff g (πbar ⁻¹ᵁ U) (ψbar ⁻¹ᵁ U) h hdom hcomm P hPh).mp
       hexcP
     have := hlast _ _ hGPb (hg ▸ hex)
-    rw [← Helpers_lem_bqp_exceptional_contracted.restrictOpen_sub',
+    rw [← MMP.ExceptionalTransform.restrictOpen_sub',
       DivisorWithCoeffs.coeff_restrictOpen]
     exact this
 

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_formal_grading`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_formal_grading` is a card.
+Homogeneous ideals and decompositions under a monomial grading, used to build the formal grading of
+the completed graded local model (`MMP/AlgebraicGeometry/Toroidal/FormalCompletion/Grading.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_formal_grading
+namespace MMP.FormalGradingCompletion
 
 universe u
 
@@ -247,4 +247,4 @@ theorem decomposition_of_monomial_grading {ι : Type*}
 
 end Aux
 
-end Helpers_lem_tzn1_or_formal_grading
+end MMP.FormalGradingCompletion

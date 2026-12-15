@@ -67,7 +67,7 @@ public theorem IsBigOver.exists_pos_isBigOver_add_sum_smul {X : Scheme.{0}}
   obtain ⟨δ, hδ, hpert⟩ := MMP.Flips.exists_pos_isRelativelyAmple_add_sum_smul ℂ sX
     (𝟙 (Spec (.of ℂ))) ⟨hX, inferInstance⟩ ⟨hU, inferInstance⟩ sX
     (Category.comp_id _) hA B
-    (fun i => Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart _)
+    (fun i => MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart _)
   refine ⟨δ, hδ, fun t ht => ?_⟩
   refine isBigOver_of_rLinearlyEquivalent_ample_add_nonneg sX hD.1 (hpert t ht) hE ?_
   obtain ⟨k, q, φ, hq⟩ := hQ

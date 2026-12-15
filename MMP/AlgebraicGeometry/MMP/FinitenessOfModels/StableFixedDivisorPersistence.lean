@@ -96,7 +96,7 @@ private theorem valuationOver_snd_eq_comap_ef2 {W X Y : Scheme.{0}} [IsIntegral 
   refine Valuation.ext fun t => ?_
   rw [Mori.PrimeDivisor.valuationOver_apply, Valuation.comap_apply,
     Mori.PrimeDivisor.valuationOver_apply,
-    Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q h hinv hcomp θ
+    MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q h hinv hcomp θ
       hθ t]
 
 /-- The push-forward of divisors commutes with the change of coefficients `ℤ → ℝ`. -/

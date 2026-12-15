@@ -43,7 +43,7 @@ universe u
 
 namespace MMP.BCHM.RationalMap
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.NonPositiveSections
 
 section Aux
 

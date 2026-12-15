@@ -530,7 +530,7 @@ private theorem hasFreePolytope_of_isKawamataLogTerminal {Y T : Scheme.{0}}
     HasFreePolytope ψ K Γ₀ := by
   classical
   have hreal : IsRealKltPair sY Γ₀ :=
-    Helpers_thm_bqp_klt_compactification.isRealKltPair_of_isKawamataLogTerminal' hklt
+    MMP.KltCompactificationExistence.isRealKltPair_of_isKawamataLogTerminal' hklt
   have hΓ0 : 0 ≤ Γ₀ := by
     rw [← DivisorWithCoeffs.isEffective_iff_nonneg]
     exact fun P => (hklt.1.isBoundary P).1
@@ -689,7 +689,7 @@ private theorem isBirationalMorphism_of_isLogTerminalModel {Tb Sb Y : Scheme.{0}
     rw [← hcomm]
     exact MMP.Fourfold.Oai4C1.CommonModel.isBirationalMorphism_comp hcr.isBirationalMorphism_fst hπbb
   haveI : LocallyOfFiniteType ψ := inferInstance
-  exact (Helpers_thm_bqp_klt_compactification.isBirationalMorphism_of_comp_birational q ψ hy).2
+  exact (MMP.KltCompactificationExistence.isBirationalMorphism_of_comp_birational q ψ hy).2
 
 /-- The push-forward of divisors commutes with the change of coefficients `ℤ → ℝ`. -/
 private theorem transformDivisor_toRDivisor' {X' Y' : Scheme.{0}} (φ : X'.RationalMap Y')
@@ -899,7 +899,7 @@ private theorem exists_compactificationData' {d : ℕ} (hC : ExistenceOfLogTermi
   obtain ⟨Kb, hKb, hKbc⟩ := exists_isCanonicalDivisor_coeff_primeDivisorMap' hXQ.1 j hK'
   exact ⟨Ub, sUb, ι, hι, Xb, h1, h2, h3, h4, sXb, h5, πb, j, hj, Kb, hUn, hUp, hιs, hXp, hXQ, hπp,
     hbir, hπs, hjπ, hrange, hjs,
-    Helpers_thm_bqp_klt_compactification.isKawamataLogTerminal_of_isCanonicalDivisor hXQ.1
+    MMP.KltCompactificationExistence.isKawamataLogTerminal_of_isCanonicalDivisor hXQ.1
       hKb₀.2.1 hKb hKb₀, hKbc⟩
 
 /-- The morphism `f` has a `ℚ`-factorial klt compactification `πb : Xb ⟶ Ub` whose canonical
@@ -2157,7 +2157,7 @@ private theorem exists_restrictedModel {d : ℕ}
   intro i
   obtain ⟨hm, Mb, hMc, hMfree, hMeq⟩ := hM i
   refine ⟨hm, Mb.restrictOpen (ψb ⁻¹ᵁ U),
-    Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen hMc _,
+    MMP.DltLogCanonical.isCartier_restrictOpen hMc _,
     isRelativelyFreeDivisor_restrictOpen' (π := ψb) (j := ι) (ψb ⁻¹ᵁ U) hfYι hMc hMfree, ?_⟩
   have hKrel := hRel (R := ℤ) Kb K hKc
   rw [hKrel]

@@ -107,7 +107,7 @@ public theorem exists_mem_homogeneousSections_zero_basicOpen_le {k : Type u} [Fi
   haveI : Finite (𝟙_ (Over (Spec (.of k))) ⟶
       (Spec (.of (AddMonoidAlgebra k N))).asOver (Spec (.of k))) :=
     Finite.of_injective _
-      (Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms.ptAlg_bijective
+      (MMP.DiagonalizableActionFromAut.ptAlg_bijective
         (k := k) (N := N)).1
   haveI := Fintype.ofFinite (𝟙_ (Over (Spec (.of k))) ⟶
       (Spec (.of (AddMonoidAlgebra k N))).asOver (Spec (.of k)))

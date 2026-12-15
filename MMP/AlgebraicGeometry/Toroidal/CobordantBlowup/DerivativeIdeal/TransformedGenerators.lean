@@ -54,7 +54,7 @@ namespace MMP
 
 namespace CbGenAux
 
-open Helpers_lem_tzn1_mk_derivative_ideal_coherent Helpers_lem_tzn1_etale_derivations
+open MMP.DerivativeIdealCoherence MMP.EtaleDerivationIdeal
 
 section Transport
 

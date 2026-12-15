@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_etale_derivations`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_etale_derivations` is a card.
+Unique extension of derivations along étale ring maps and affine opens, used for étale morphisms.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/DerivationExtension.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_etale_derivations
+namespace MMP.EtaleDerivationIdeal
 
 universe u
 
@@ -383,4 +383,4 @@ end Final
 
 end Scheme
 
-end Helpers_lem_tzn1_etale_derivations
+end MMP.EtaleDerivationIdeal

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_center_base_change`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_center_base_change` is a card.
+Spans of images and supports of ideals, used for centres of cobordant blow-ups under base change
+(`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/BaseChange/Centre.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_center_base_change
+namespace MMP.CobordantCentreBaseChange
 
 universe u
 
@@ -80,4 +80,4 @@ lemma not_isUnit_of_mem_support {X : Scheme.{u}} (G : Set Γ(X, ⊤)) (x : X)
   exact this (by rw [Scheme.basicOpen_of_isUnit X hu]; trivial)
 
 
-end Helpers_lem_tzn1_cb_center_base_change
+end MMP.CobordantCentreBaseChange

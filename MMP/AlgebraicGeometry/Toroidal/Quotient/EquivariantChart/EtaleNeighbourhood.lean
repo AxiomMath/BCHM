@@ -245,7 +245,7 @@ variable {k : Type u} [Field k] [IsAlgClosed k] [CharZero k] {N : Type u} [AddCo
 
 section Copies
 
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open MMP.DiagonalizableActionFromAut in
 private lemma bijective_evalAlg' {k : Type u} [Field k] {N : Type u} [AddCommGroup N] [Finite N]
     [HasEnoughRootsOfUnity k (AddMonoid.exponent N)] :
     Function.Bijective (Pi.algHom k (fun _ : Pts k N => k) (fun s => ptAlg s)) := by
@@ -269,7 +269,7 @@ private lemma bijective_evalAlg' {k : Type u} [Field k] {N : Type u} [AddCommGro
   rw [this]
   exact h1.comp h0
 
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open MMP.DiagonalizableActionFromAut in
 private lemma finite_pts' {k : Type u} [Field k] {N : Type u} [AddCommGroup N] [Finite N]
     [HasEnoughRootsOfUnity k (AddMonoid.exponent N)] : Finite (Pts k N) := by
   classical
@@ -278,7 +278,7 @@ private lemma finite_pts' {k : Type u} [Field k] {N : Type u} [AddCommGroup N] [
       (bijective_evalAlg' (k := k) (N := N)).2
   exact (Pi.linearIndependent_single_one (Pts k N) k).finite
 
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms in
+open MMP.DiagonalizableActionFromAut in
 private lemma isColimit_points' {k : Type u} [Field k] {N : Type u} [AddCommGroup N] [Finite N]
     [HasEnoughRootsOfUnity k (AddMonoid.exponent N)] :
     Nonempty (IsColimit (Cofan.mk (f := fun _ : Pts k N => (𝟙_ (Over (Spec (.of k)))).left)
@@ -313,7 +313,7 @@ end Copies
 private lemma finite_Pk : Finite (Pk k N) := by
   haveI : NeZero (AddMonoid.exponent N) := ⟨AddMonoid.exponent_ne_zero_of_finite⟩
   haveI : HasEnoughRootsOfUnity k (AddMonoid.exponent N) :=
-    Helpers_lem_tzn1_qt_kernel_characters.hasEnoughRoots _
+    MMP.FiniteKernelCharacters.hasEnoughRoots _
   exact finite_pts' (k := k) (N := N)
 
 /-- Morphisms out of `H` are determined by their values on the `k`-points. -/
@@ -321,11 +321,11 @@ private lemma hom_ext_pts {T : Over (Spec (.of k))} (a b : Hk k N ⟶ T)
     (h : ∀ s : Pk k N, s ≫ a = s ≫ b) : a = b := by
   haveI : NeZero (AddMonoid.exponent N) := ⟨AddMonoid.exponent_ne_zero_of_finite⟩
   haveI : HasEnoughRootsOfUnity k (AddMonoid.exponent N) :=
-    Helpers_lem_tzn1_qt_kernel_characters.hasEnoughRoots _
+    MMP.FiniteKernelCharacters.hasEnoughRoots _
   haveI := finite_pts' (k := k) (N := N)
   obtain ⟨hG⟩ := isColimit_points' (k := k) (N := N)
   obtain ⟨hc⟩ :=
-    Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms.isColimit_tensor_points
+    MMP.DiagonalizableActionFromAut.isColimit_tensor_points
       (Hk k N) hG (𝟙_ (Over (Spec (.of k))))
   have key : (ρ_ (Hk k N)).hom ≫ a = (ρ_ (Hk k N)).hom ≫ b := by
     refine Cofan.IsColimit.hom_ext hc _ _ fun s => ?_

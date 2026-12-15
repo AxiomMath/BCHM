@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_centred_chart_residue_derivation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_centred_chart_residue_derivation` is a card.
+Derivations vanish along formally unramified maps, used for derivations of a stalk.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/StalkDerivationUnramified.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_centred_chart_residue_derivation
+namespace MMP.IdealSheafFlatDescent
 
 universe u
 
@@ -27,4 +27,4 @@ theorem derivation_eq_zero_of_formallyUnramified
   rw [← Derivation.liftKaehlerDifferential_comp_D D b]
   simp [Subsingleton.elim (KaehlerDifferential.D A B b) 0]
 
-end Helpers_lem_tzn1_centred_chart_residue_derivation
+end MMP.IdealSheafFlatDescent

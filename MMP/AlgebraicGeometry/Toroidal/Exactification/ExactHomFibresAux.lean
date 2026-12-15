@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.SharpChart.FaceGroupSplittingAux
 
 /-!
-Helpers of card `lem_tzn1_or_exact_fibres`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_exact_fibres` is a card.
+Dickson-type finiteness and torsion representatives for integer lattices, used to describe the
+fibres of an exact homomorphism over the saturated base lattice (`ExactHomFibres.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_exact_fibres
+namespace MMP.ExactHomFibres
 
 open Algebra
 
@@ -172,8 +172,8 @@ theorem psi_sub {Q ι : Type*} [AddCommMonoid Q] (θ : (ι →₀ ℕ) →+ Q) (
     psi θ (ncast ι a - ncast ι b) = GrothendieckAddGroup.lift
       ((GrothendieckAddGroup.of (M := Q)).comp θ)
         (GrothendieckAddGroup.of a - GrothendieckAddGroup.of b) := by
-  rw [map_sub, map_sub, psi_ncast, psi_ncast, Helpers_lem_tzn1_or_face_splitting.lift_of',
-    Helpers_lem_tzn1_or_face_splitting.lift_of']
+  rw [map_sub, map_sub, psi_ncast, psi_ncast, MMP.ToricFaceGroupSplitting.lift_of',
+    MMP.ToricFaceGroupSplitting.lift_of']
   rfl
 
 theorem range_lift_eq_range_psi {Q ι : Type*} [AddCommMonoid Q] (θ : (ι →₀ ℕ) →+ Q) :
@@ -182,7 +182,7 @@ theorem range_lift_eq_range_psi {Q ι : Type*} [AddCommMonoid Q] (θ : (ι →�
   ext x
   constructor
   · rintro ⟨d, rfl⟩
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub d
+    obtain ⟨a, b, rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub d
     exact ⟨_, psi_sub θ a b⟩
   · rintro ⟨y, rfl⟩
     obtain ⟨a, b, rfl⟩ := exists_ncast_sub y
@@ -202,4 +202,4 @@ theorem psi_injective {Q ι : Type*} [AddCommMonoid Q] [IsCancelAdd Q] (θ : (ι
   have h2 := GrothendieckAddGroup.of_injective this
   rw [h2, sub_self]
 
-end Helpers_lem_tzn1_or_exact_fibres
+end MMP.ExactHomFibres

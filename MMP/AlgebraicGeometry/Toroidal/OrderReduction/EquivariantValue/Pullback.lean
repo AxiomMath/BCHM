@@ -295,7 +295,7 @@ public theorem CobordantSequence.exists_equivariantValue_comap_eq_some_of_isTest
   have hE := EvIso.EqPay.trans SA (EvIso.EqPay.trans SA hφA hψ₁) hsym
   have hDY : IsReduced DY.subscheme := (EvIso.seq_base_isLogSmoothOver S₁).isReduced
   obtain ⟨φf, hφf, -⟩ := EqvVal.uniq_cover (g := ρP.ρ.left) ρP.comp_eq
-    (by rw [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    (by rw [MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hDY ρP.ρ.left, ρP.comap_eq]) HA (EvIso.labelOK_of_isLabelling hl₁) rB1
     (rpLabelOK hτY (EvIso.labelOK_of_isLabelling hτ)).1 hE
   exact ⟨φf, hφf⟩

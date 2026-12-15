@@ -300,7 +300,7 @@ public theorem IsWeakLogCanonicalModel.pos_of_isLogDiscrepancy_transformDivisor
     IsDivisorOfFunctionField.hasNonemptyCenter (haveI := hXproj; inferInstance) hdiv
   obtain ⟨-, D, hD⟩ := hcen
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_lc_combination_non_klt_centres.exists_isLogDiscrepancy_of_canonical hXn hK
+    MMP.SegmentNonKltCentres.exists_isLogDiscrepancy_of_canonical hXn hK
       hKΔ D
   have ha' : IsLogDiscrepancy sX n K Δ ν' a := hD ▸ ha
   have hb' : IsLogDiscrepancy sY m K' (Mori.RationalMap.transformDivisor φ Δ) (ν'.comap θ) b := by

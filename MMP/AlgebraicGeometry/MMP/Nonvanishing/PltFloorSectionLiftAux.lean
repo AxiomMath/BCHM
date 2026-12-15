@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Divisor.Canonical.Compatible
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforwardSections
 
 /-!
-Helpers of card `lem_bnv_pseudo`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_pseudo` is a card.
+A divisor with local equations on an open is Cartier there, to lift sections from the round-down.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltFloorSectionLift.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_pseudo
+namespace MMP.PltFloorSectionLift
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -48,4 +48,4 @@ theorem isCartier_restrictOpen_of_forall_isLocalEquation {Y : Scheme.{0}} [IsInt
     MMP.Positivity.ord_functionFieldMap_of_isIso O.ι E _
       (OpenWeilRestriction.genericPoint_primeDivisorMap _ _).symm]
 
-end Helpers_lem_bnv_pseudo
+end MMP.PltFloorSectionLift

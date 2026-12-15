@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_graded_equivariant`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_graded_equivariant` is a card.
+Global sections of whiskered actions and restriction to generating sets, used to show that morphisms
+preserving generator degrees are equivariant (`GradedEquivariant.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_graded_equivariant
+namespace MMP.GradedMorphismEquivariance
 
 universe u
 
@@ -55,4 +55,4 @@ lemma appTop_apply_structure {B : Scheme.{u}} {P X : Over B} (ψ : P ⟶ X)
   rfl
 
 
-end Helpers_lem_tzn1_qt_drop_units_graded_equivariant
+end MMP.GradedMorphismEquivariance

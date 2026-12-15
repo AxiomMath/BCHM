@@ -382,7 +382,7 @@ public theorem exists_relativeClosedConeOfCurves_eq_add_hull_of_mem_weakLogCanon
   have hZ : ∀ Z : Set X, IsNonKltCentre sX (QDivisor.toRDivisor A + Bx) Z →
       ¬ Z ⊆ (RDivisor.augmentedBaseLocusOver π (QDivisor.toRDivisor A) : Set X) := by
     rintro Z ⟨-, F, n', K', b, hZF, -, -⟩ hsub
-    have h1 := (Helpers_lem_bcv_add_divisor_avoiding_centres.center_subset_iff_mem
+    have h1 := (MMP.AvoidingCentresLc.center_subset_iff_mem
       (Z := (∅ : Set X)) isClosed_empty F).1 (by
         rw [hZF]
         intro z hz

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_ak_unit_twist_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_unit_twist_smooth` is a card.
+Formal smoothness through Kähler differentials and local coordinates on affine space, used to show
+that twisting coordinates by units keeps smoothness (`UnitTwistSmooth.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_unit_twist_smooth
+namespace MMP.UnitTwistSmooth
 
 universe u
 
@@ -417,4 +417,4 @@ theorem exists_local_data {S Z : Scheme.{u}} {n : Type u} [Fintype n] [Decidable
 
 end Geometric
 
-end Helpers_lem_tsr_ak_unit_twist_smooth
+end MMP.UnitTwistSmooth

@@ -274,7 +274,7 @@ private theorem lg_main (hZ : IsProjectiveMorphism sZ) (ρ' : G →* Aut (Over.m
           _ = Proj.map φγ hφγ ≫ Proj.map T hT := Proj.map_comp T φγ hT hφγ
       rw [← Category.assoc, hmain, Category.assoc, Category.assoc, ← hscalar, hcalc]
   · have hZe : IsEmpty Z := ⟨fun z => hne (by
-      obtain ⟨i, _⟩ := Helpers_lem_tzn1_lg_equivariant_embedding_segre_permutation.exists_mem_basicOpen_X
+      obtain ⟨i, _⟩ := MMP.SegreFactorPermutation.exists_mem_basicOpen_X
         (k := k) (j.base z)
       exact ⟨i⟩)⟩
     have hI := isInitialOfIsEmpty (X := Z)

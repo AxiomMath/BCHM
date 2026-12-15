@@ -104,7 +104,7 @@ private theorem theta_comp_algebraMap {k : Type u} [Field k] {X Z : Scheme.{u}}
   have h1 : ψ.fromFunctionField ≫ sZ = X.fromSpecStalk (genericPoint X) ≫ sX := by
     have := congrArg Scheme.RationalMap.fromFunctionField hover
     rwa [Flips.RationalMap.fromFunctionField_compHom,
-      Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at this
+      MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at this
   have h2 : Spec.map (CommRingCat.ofHom θ) ≫
       Spec.map (CommRingCat.ofHom (algebraMap k Z.functionField)) =
       Spec.map (CommRingCat.ofHom (algebraMap k X.functionField)) := by

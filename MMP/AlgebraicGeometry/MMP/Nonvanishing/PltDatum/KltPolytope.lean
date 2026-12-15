@@ -1481,7 +1481,7 @@ public theorem exists_isRationalPolytope_isKawamataLogTerminal_isRelativelyNef
       rw [← this]; exact hx₀mem
     · obtain ⟨hxα, hkltx, hnefx⟩ := hall x hx
       refine ⟨hsupNorm x hxα, pencil Λ C L x, hdiffx x, fun K_T hK_T => ⟨?_, ?_⟩⟩
-      · exact Helpers_thm_bqp_klt_compactification.isKawamataLogTerminal_of_isCanonicalDivisor
+      · exact MMP.KltCompactificationExistence.isKawamataLogTerminal_of_isCanonicalDivisor
           hTn hK₀ hK_T hkltx
       · obtain ⟨φ, hφ⟩ := MMP.Spreading.CanonExist.linearlyEquivalent_topFormDivisor hTn hdimT
           hρ hK_T

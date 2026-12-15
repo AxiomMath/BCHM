@@ -141,7 +141,7 @@ private theorem isSubLcOver_of_le {k : Type} [Field k] [PerfectField k]
   obtain ⟨a', ha', rfl⟩ := hb
   obtain ⟨hKV, -, -, E', -, -, -, -, hv, -, -⟩ := id ha'
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hXV hKV hKD E'
   rw [hv] at ha
   have h1 := hall E hE F hF (1 + a) ⟨a, ha, rfl⟩
@@ -244,7 +244,7 @@ private theorem isCartierCombination_restrictOpen_aux {X : Scheme.{0}} [IsIntegr
     IsCartierCombination (DivisorWithCoeffs.restrictOpen W D) := by
   obtain ⟨m, r, L, hL, hsum⟩ := hD
   refine ⟨m, r, fun j => (L j).restrictOpen W,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hL j) W, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hL j) W, ?_⟩
   have hsum' : D = ∑ j, r j • Divisor.toRDivisor (L j) := hsum
   show DivisorWithCoeffs.restrictOpen W D =
     ∑ j, r j • Divisor.toRDivisor ((L j).restrictOpen W)
@@ -302,15 +302,15 @@ private theorem mem_threshold_core
   obtain ⟨x, hx⟩ := (inferInstance : Surjective h).surj P.genericPoint
   haveI hne : Nonempty (h ⁻¹ᵁ U) := ⟨⟨x, by show h x ∈ U; rw [hx]; exact hηU⟩⟩
   haveI hUne : Nonempty U := ⟨⟨P.genericPoint, hηU⟩⟩
-  haveI hUdom : IsDominant U.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
-  haveI hWdom : IsDominant (h ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI hUdom : IsDominant U.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
+  haveI hWdom : IsDominant (h ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI hWc : CompactSpace (h ⁻¹ᵁ U) :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   haveI hUc : CompactSpace U :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   have hCc : Divisor.IsCartier (Finsupp.single P 1 : Divisor T) :=
     MMP.Threefold.Mori.isCartier_single_of_isSmoothScheme hh.isSNCPair.isSmoothScheme P
-  have hcartU := Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen hCc U
+  have hcartU := MMP.DltLogCanonical.isCartier_restrictOpen hCc U
   obtain ⟨hBg, hΔ⟩ := hh.exists_isPullback_single_sum_primesOver P
   set Δ : Divisor V := ∑ Q ∈ (hh.finite_primesOver P).toFinset, Finsupp.single Q 1 with hΔdef
   have hΔc := hΔ.isCartier hCc
@@ -328,8 +328,8 @@ private theorem mem_threshold_core
           (DivisorWithCoeffs.restrictOpen U (Finsupp.single P 1 : Divisor T)) :=
     fun Z => map_componentGenericPoint_notMem_supp_of_isDominant (h ∣_ U) _ Z
   obtain ⟨P', hpb⟩ := hcartU.exists_isPullback hP
-  have hU1 := Helpers_lem_bqp_exceptional_contracted.isPullback_restrictOpen U hCc
-  have hV1 := Helpers_lem_bqp_exceptional_contracted.isPullback_restrictOpen (h ⁻¹ᵁ U) hΔc
+  have hU1 := MMP.ExceptionalTransform.isPullback_restrictOpen U hCc
+  have hV1 := MMP.ExceptionalTransform.isPullback_restrictOpen (h ⁻¹ᵁ U) hΔc
   haveI : IsDominant ((h ∣_ U) ≫ U.ι) := by
     rw [morphismRestrict_ι]; infer_instance
   haveI : IsDominant ((h ⁻¹ᵁ U).ι ≫ h) := inferInstance
@@ -339,7 +339,7 @@ private theorem mem_threshold_core
   have hc2 := Divisor.IsPullback.comp hCc hΔ hV1
     (fun W => map_componentGenericPoint_notMem_supp_of_isDominant
       ((h ⁻¹ᵁ U).ι ≫ h) _ W)
-  have hc1' := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom (morphismRestrict_ι h U)
+  have hc1' := MMP.DltLogCanonical.isPullback_of_eq_hom (morphismRestrict_ι h U)
     (hB' := fun W => map_componentGenericPoint_notMem_supp_of_isDominant
       ((h ⁻¹ᵁ U).ι ≫ h) _ W) hc1
   have heq : P' = Δ.restrictOpen (h ⁻¹ᵁ U) := Divisor.IsPullback.eq hCc hc1' hc2
@@ -372,7 +372,7 @@ private theorem mem_threshold_core
   have hqW := isCartierCombination_restrictOpen_aux hqR (h ⁻¹ᵁ U)
   have hΔR : IsCartierCombination (Divisor.toRDivisor (Δ.restrictOpen (h ⁻¹ᵁ U))) :=
     ⟨1, fun _ => 1, fun _ => Δ.restrictOpen (h ⁻¹ᵁ U),
-      fun _ => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen hΔc _, by
+      fun _ => MMP.DltLogCanonical.isCartier_restrictOpen hΔc _, by
         simp [toRDivisor_eq_mapCoeffs]⟩
   have hres : DivisorWithCoeffs.restrictOpen (h ⁻¹ᵁ U)
       (Divisor.toRDivisor (divisorOfForm ΩV) + QDivisor.toRDivisor B) =

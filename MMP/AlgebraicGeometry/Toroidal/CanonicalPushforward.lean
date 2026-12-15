@@ -114,7 +114,7 @@ public theorem IsToroidal.exists_isCanonicalDivisor_divisorialSubmodule_iff
     rw [hKeq]
     exact hws.isCartier_divisorOfForm hK.topologicalKrullDim_eq ω
   obtain ⟨hK', htr⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hV hω0 (hKeq ▸ hK) μ hV' hμ
   refine ⟨_, hK', fun U φ => ?_⟩
   obtain ⟨L', hL'⟩ := MMP.Threefold.Bridges.exists_isPullback_of_isDominant μ hKc

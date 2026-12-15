@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
-Helpers of card `lem_tsr_res2_br_chartwise`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_br_chartwise` is a card.
+Isomorphisms of pull-backs and identities on group algebras, used to show that the resolution
+of a toroidal morphism is chartwise toric (`ChartwiseToric.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_br_chartwise
+namespace MMP.ResolutionChartwiseToric
 
 universe u
 
@@ -76,4 +76,4 @@ theorem comp_fst_structure {k : Type u} [Field k] {W Xs A V : Scheme.{u}}
     c ≫ pullback.fst ξ z ≫ sσ = c ≫ pullback.snd ξ z ≫ sV := by
   rw [← hξ, ← hz, ← Category.assoc (pullback.fst ξ z), pullback.condition, Category.assoc]
 
-end Helpers_lem_tsr_res2_br_chartwise
+end MMP.ResolutionChartwiseToric

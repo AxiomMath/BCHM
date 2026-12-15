@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_submanifold_simple`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_submanifold_simple` is a card.
+Stalks and base chart maps, used to show that stable submanifolds carry simple actions
+(`MMP/AlgebraicGeometry/Toroidal/Action/StableSubmanifoldSimple.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_submanifold_simple
+namespace MMP.StableSubmanifoldSimple
 
 universe u
 
@@ -113,4 +113,4 @@ theorem locallyOfFiniteType_affineSpaceToBase_sm {k : Type u} [Field k] (r : ℕ
 
 end SubmanifoldSimpleHelpers
 
-end Helpers_lem_tzn1_qt_submanifold_simple
+end MMP.StableSubmanifoldSimple

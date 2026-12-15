@@ -53,7 +53,7 @@ namespace MMP
 
 section Helpers
 
-open Helpers_lem_tzn1_qt_proj_projective_degree_one_local
+open MMP.VeroneseDegreeOneLocal
 
 variable (R : Situation.{u})
 

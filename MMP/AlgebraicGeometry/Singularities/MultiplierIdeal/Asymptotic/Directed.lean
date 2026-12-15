@@ -146,7 +146,7 @@ private theorem coeff_eq_zero_of_notMem_supp {X Y : Scheme.{u}} [IsIntegral X]
     rw [PrimeDivisor.ord_one]
     by_contra hne
     exact hxU (DivisorWithCoeffs.mem_supp_iff.mpr ⟨P, hne, hxP⟩)
-  have := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ h hφ E hE
+  have := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ h hφ E hE
   simpa using this
 
 /-- On a smooth variety every `ℝ`-divisor is the Weil `ℝ`-divisor of an `ℝ`-Cartier divisor. -/

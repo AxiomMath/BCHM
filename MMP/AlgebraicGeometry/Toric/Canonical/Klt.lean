@@ -101,7 +101,7 @@ private theorem rationalFunctionsEquiv_toRationalFunctionsPresheaf' {X : Scheme.
       X.germToFunctionField ⊤ s := by
   refine ((Mori.rationalFunctionsEquivFunctionField X).symm_apply_eq.1 ?_).symm
   funext Z
-  exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) (⊤ : X.Opens) s trivial Z trivial
 
 /-- The extension of function fields along a dominant morphism sends the germ of a global section
@@ -428,7 +428,7 @@ private theorem toric_X_data (hσ : PointedCone.IsRationalPolyhedral σ)
       simp
   · intro Γ
     rw [Mori.coeff_principalDivisor,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
       hψdef, rationalFunctionsEquivFunctionField_unitOfNeZero']
 
 end ToricSide
@@ -850,7 +850,7 @@ private theorem exists_toricRes (hσ : PointedCone.IsRationalPolyhedral σ)
       rw [h2, Submodule.span_zero_singleton, finrank_bot] at hfin1
       exact absurd hfin1 (by norm_num)
     · have := hordχ m
-      rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'
+      rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'
         D (χY m)] at this
       have e : Mori.rationalFunctionsEquivFunctionField
           (Stacks.AlgebraicGeometry.Normalization.normalizationScheme (blowUp ℐ) hI)
@@ -875,7 +875,7 @@ private theorem exists_toricRes (hσ : PointedCone.IsRationalPolyhedral σ)
     obtain ⟨a, b₀, hb₀, hab, hrel⟩ := hχY m
     have := PointedCone.IsRationalPolyhedral.ord_character_normalizedBlowUp_eq_zero p hσ hσs A hAσ
       hA ℐ hℐ hI m a b₀ hb₀ hab (χY m) hrel D ⟨x, hx1, hx2⟩
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'
       D (χY m)] at this
     have e : Mori.rationalFunctionsEquivFunctionField
         (Stacks.AlgebraicGeometry.Normalization.normalizationScheme (blowUp ℐ) hI)

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.Basic
 public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
-Helpers of card `lem_tsr_kawamata_cover_local_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_kawamata_cover_local_model` is a card.
+Zero loci of global sections and finite dimensionality of root algebras, used for the local model
+of the Kawamata cover (`CoveringTrick/KawamataLocalModel.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_kawamata_cover_local_model
+namespace MMP.KawamataLocalModel
 
 universe u
 
@@ -62,4 +62,4 @@ lemma finiteDimensional_of_pow_eq {K L : Type*} [Field K] [Field L] [Algebra K L
 
 end Aux
 
-end Helpers_lem_tsr_kawamata_cover_local_model
+end MMP.KawamataLocalModel

@@ -552,9 +552,9 @@ private theorem hb_center_eq_genericPoint_of_comp {k : Type u} [Field k] {X Y T 
     ha₀ ((map_eq_zero_iff _ (functionFieldMap α).injective).mp h0)
   have h2 : functionFieldMap g (functionFieldMap f a₀) =
       functionFieldMap h (functionFieldMap α a₀) :=
-    (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply g f a₀).symm.trans
+    (MMP.EtaleHenselization.functionFieldMap_comp_apply g f a₀).symm.trans
       ((RingHom.congr_fun (hb_functionFieldMap_congr hgf) a₀).trans
-        (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply h α a₀))
+        (MMP.EtaleHenselization.functionFieldMap_comp_apply h α a₀))
   have h3 : E'.valuation (functionFieldMap g (functionFieldMap f a₀)) = 1 := by
     rw [h2]; exact divisorOver_valuation_functionFieldMap_eq_one E' h hD hα0
   rw [hvg] at h3
@@ -674,14 +674,14 @@ private theorem hb_finite_functionField_of_residue {X Y Xt T V : Scheme.{u}}
       (functionFieldMap ρ).comp (functionFieldMap (π ≫ f)) := by
     ext y
     simp only [RingHom.comp_apply]
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply h α,
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply h α,
       ← hb_functionFieldMap_congr hρh,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ρ (π ≫ f)]
+      MMP.EtaleHenselization.functionFieldMap_comp_apply ρ (π ≫ f)]
   have key := hb_finite_of_closure (functionFieldMap π) (functionFieldMap ρ) (functionFieldMap h)
     (functionFieldMap α) (functionFieldMap (π ≫ f)) hπ hα hcomm hcl
   have heq : (functionFieldMap ρ).comp (functionFieldMap π) = functionFieldMap (ρ ≫ π) := by
     ext y
-    exact (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ρ π y).symm
+    exact (MMP.EtaleHenselization.functionFieldMap_comp_apply ρ π y).symm
   rw [heq] at key
   exact key
 

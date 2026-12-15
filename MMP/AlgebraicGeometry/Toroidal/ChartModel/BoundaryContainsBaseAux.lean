@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_model_boundary_contains_base`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_model_boundary_contains_base` is a card.
+Closures of generic points, used to show that the boundary of the chart model contains the base
+boundary (`MMP/AlgebraicGeometry/Toroidal/ChartModel/BoundaryContainsBase.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_model_boundary_contains_base
+namespace MMP.ChartModelBoundaryContainsBase
 
 universe u
 
@@ -37,4 +37,4 @@ lemma closure_single_eq_top (r : ℕ) :
       (f := fun i : ULift.{u} (Fin r) => (Finsupp.single i 1 : ULift.{u} (Fin r) →₀ ℕ)) a)) b
 
 
-end Helpers_lem_tzn1_model_boundary_contains_base
+end MMP.ChartModelBoundaryContainsBase

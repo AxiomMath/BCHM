@@ -301,7 +301,7 @@ private theorem isDominant_and_isIntegral_and_isBiregular_pullback {k : Type u} 
   obtain ⟨b, ⟨y₁, hy₁⟩, x₀, hx₀, hx₀eq⟩ := hVdense.inter_open_nonempty (Set.range π)
     hπopen.isOpen_range (Set.range_nonempty π)
   have hbir : Mori.IsBiregular (pullback.snd β₀ π) (π ⁻¹ᵁ V) :=
-    Helpers_lem_tsr_etale_divisor_lift.isBiregular_preimage_of_isPullback
+    MMP.EtaleHenselization.isBiregular_preimage_of_isPullback
       (IsPullback.of_hasPullback β₀ π).flip hβ.isBiregular
   haveI : IrreducibleSpace (pullback β₀ π : Scheme.{u}) :=
     irreducibleSpace_pullback β₀ π V hbir x₀ y₁ (hx₀eq.trans hy₁.symm) ⟨x₀, hx₀, rfl⟩
@@ -420,7 +420,7 @@ public theorem IsBaseModification.pullback_snd_of_etale {k : Type u} [Field k]
     rw [himg]
     exact (π ⁻¹ᵁ V).isOpen
   refine ⟨hB₁, hB₀₁, rfl, hprojsnd,
-    Helpers_lem_tsr_etale_divisor_lift.isBirationalMorphism_pullback_snd β₀
+    MMP.EtaleHenselization.isBirationalMorphism_pullback_snd β₀
       hβ.isBirationalMorphism π, ?_, hopen, ?_⟩
   · intro z hz
     have hz' : pullback.snd β₀ π z ∈ ((Mori.preimageDivisor π DB.supp).supp : Set B₁) := hz

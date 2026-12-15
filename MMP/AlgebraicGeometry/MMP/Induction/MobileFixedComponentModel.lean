@@ -181,7 +181,7 @@ private theorem isExceptionalPrimeDivisor_iff_isExceptional_aux {k : Type} [Fiel
     (hY : IsNormalVariety k (f ≫ sX)) (hf : IsBirationalMorphism f) (E : Mori.PrimeDivisor Y) :
     IsExceptionalPrimeDivisor sX f E ↔
       RationalMap.IsExceptional (X := Y) f.toRationalMap E := by
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY
     hf E]
   exact (DivisorOver.isExceptional_iff_two_le_coheight hX
     (⟨Y, f, hY, hf, E⟩ : DivisorOver k sX)).symm
@@ -251,7 +251,7 @@ public theorem IsKawamataLogTerminal.exists_model_isRelativelyNef_or_le_stableBa
   have hΦ0 : 0 ≤ Φ := Finsupp.le_def.2 fun P => (hklt.1.isBoundary P).1
   have hcartZ : ∀ D' : Divisor Z, D'.IsCartier := MMP.Fourfold.isCartier_of_isSmoothScheme hZs
   have hCCZ : ∀ D' : RDivisor Z, IsCartierCombination D' :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartZ
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartZ
   obtain ⟨r, M, c, F, hM, hc, hF0, hFbase, hmem⟩ :=
     RDivisor.exists_mobile_add_fixed_mem_realLinearSystemOver πZ hDZ
   obtain ⟨Γ, hΓ01, hΓiff⟩ := exists_reduced_divisor_of_finset
@@ -282,7 +282,7 @@ public theorem IsKawamataLogTerminal.exists_model_isRelativelyNef_or_le_stableBa
   haveI : IsProper (g ≫ πZ) := hYproj.isProper
   have hcartY : ∀ D' : Divisor Y, D'.IsCartier := MMP.Fourfold.isCartier_of_isSmoothScheme hYsm
   have hCCY : ∀ D' : RDivisor Y, IsCartierCombination D' :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartY
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartY
   have hQF : MMP.Fourfold.IsQFactorial sZ := ⟨hZn, fun G => ⟨1, one_pos, hcartZ _⟩⟩
   have hAmpleZ : HasAmpleInvertibleSheaf Z :=
     (hasAmpleInvertibleSheaf_iff Z).2
@@ -376,7 +376,7 @@ public theorem IsKawamataLogTerminal.exists_model_isRelativelyNef_or_le_stableBa
   subst hσK
   have hK' : (divisorOfForm (σ.toPluriForms sZ)).IsCanonicalDivisor sZ n := hklt.2.1
   obtain ⟨hKZc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hZn hσω0 hK' g hYn hbir
   have hCC : IsCartierCombination (Divisor.toRDivisor (formDivisor sZ σ) + Φ) := hklt.2.2.1
   obtain ⟨ΔY, hΔY⟩ := exists_isCrepantBoundaryWith_aux (sX := sZ) g hn hσ0 hCC

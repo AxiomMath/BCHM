@@ -104,7 +104,7 @@ public theorem IsBirationalContractionOver.transformDivisor_single_ne_zero
   haveI : CompactSpace W := QuasiCompact.compactSpace_of_compactSpace (p ≫ sX)
   haveI : IsDominant p := hpb.isDominant
   have hbase : p ≫ π = q ≫ πY :=
-    Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver φ p q h hinv hq hφ.isOver
+    MMP.NonPositiveSections.comp_eq_comp_of_isOver φ p q h hinv hq hφ.isOver
   have hqproj : IsGrothendieckProjective q :=
     IsProjective.of_comp_eq_comp p π q πY hp hφ.isGrothendieckProjective hbase
   have hqb : Mori.IsBirationalMorphism q :=

@@ -114,7 +114,7 @@ private theorem or_logOrder_lt [CharZero k] {Y Y' : Scheme.{u}} {fY : Y ⟶ B}
   refine lt_of_le_of_lt ?_ (hlt (σ y'))
   refine le_iInf₂ fun i hi => iInf₂_le i ?_
   rw [hσ.logDerivativeIdeal_comap_of_monomial hY hK hmon (cleanPart sB fY DY J) i,
-    Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux, hi, Ideal.map_top]
+    MMP.MonomialBranches.stalk_comap_aux, hi, Ideal.map_top]
 
 /-- If `S` is `𝔞`-admissible, the transform `ℐ_S` of `𝔞` along `S` is balanced and the clean part
 of `ℐ_S` has log order `< a` everywhere, then `S` followed by a cobordant blow-up of the weighted

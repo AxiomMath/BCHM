@@ -118,14 +118,14 @@ private theorem stalkPull_germ_pullback {W T : Scheme.{u}} (f : W ⟶ T) (ĝ : W
 private theorem componentGenericPoint_fix {W : Scheme.{u}} [IsIntegral W] (ĝ : W ⟶ W)
     [IsDominant ĝ] (Z : irreducibleComponents W) :
     ĝ (componentGenericPoint W Z) = componentGenericPoint W Z := by
-  rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq]
+  rw [MMP.NonPositiveSections.componentGenericPoint_eq]
   exact map_genericPoint_of_isDominant ĝ
 
 private theorem subsingleton_irreducibleComponents {W : Scheme.{u}} [IsIntegral W]
     (Z Z' : irreducibleComponents W) : Z = Z' := by
   have h1 := isGenericPoint_componentGenericPoint W Z
   have h2 := isGenericPoint_componentGenericPoint W Z'
-  rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq] at h1 h2
+  rw [MMP.NonPositiveSections.componentGenericPoint_eq] at h1 h2
   exact Subtype.ext (h1.def.symm.trans h2.def)
 
 section Geometry

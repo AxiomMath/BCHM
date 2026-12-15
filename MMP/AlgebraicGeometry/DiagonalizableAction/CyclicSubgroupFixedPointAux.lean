@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_torified_toroidal_cyclic_fixed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_torified_toroidal_cyclic_fixed` is a card.
+Finiteness of additive characters and enough roots of unity, used to show that a point fixed by an
+element is fixed by its cyclic subgroup (`CyclicSubgroupFixedPoint.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_torified_toroidal_cyclic_fixed
+namespace MMP.CyclicSubgroupFixedPoint
 
 universe u
 
@@ -66,4 +66,4 @@ theorem hasEnoughRootsOfUnity_of_addInjective {k : Type*} [Field k] {M : Type*}
       exact Multiplicative.toAdd.injective this)
 
 
-end Helpers_lem_tzn1_qt_slice_torified_toroidal_cyclic_fixed
+end MMP.CyclicSubgroupFixedPoint

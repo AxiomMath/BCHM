@@ -75,7 +75,7 @@ public theorem IsLogSmooth.isKawamataLogTerminal [PerfectField k] {Δ : RDivisor
     exact this.2
   have hbd : MMP.Flips.IsBoundary Δ := fun P => ⟨hΔ.isLogPair.isEffective P, (hlt P).le⟩
   refine ⟨⟨hΔ.isLogPair.isNormalVariety, hbd⟩, hK,
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart _, ?_⟩
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart _, ?_⟩
   intro F _ b hb
   by_contra hneg
   obtain ⟨a, ha, rfl⟩ := hb

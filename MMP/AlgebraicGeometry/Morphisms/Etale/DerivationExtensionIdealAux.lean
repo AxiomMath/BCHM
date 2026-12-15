@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.IdealSheafComap
 
 /-!
-Helpers of card `lem_tzn1_etale_derivations_ideal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_etale_derivations_ideal` is a card.
+Derivations extended along étale morphisms map pulled-back ideals into themselves.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/DerivationExtensionIdeal.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_etale_derivations_ideal
+namespace MMP.EtaleDivisorLift
 
 universe u
 
@@ -59,4 +59,4 @@ theorem d_mem_ideal_comap_of_le {U M S : Scheme.{u}} (φ : U ⟶ M) (f : M ⟶ S
     rw [hmul]
     exact Ideal.add_mem _ (Ideal.mul_mem_left _ c hx) (Ideal.mul_mem_right _ _ hxm)
 
-end Helpers_lem_tzn1_etale_derivations_ideal
+end MMP.EtaleDivisorLift

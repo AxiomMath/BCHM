@@ -136,8 +136,8 @@ private theorem isPullback_comapDomain_of_le {Y Y' : Scheme.{u}} [IsIntegral Y]
       (Finsupp.comapDomain (OpenWeilRestriction.primeDivisorMap (Y'.homOfLE h)) D₁
         (OpenWeilRestriction.primeDivisorMap_injective (Y'.homOfLE h)).injOn : Divisor U₂) := by
   haveI hjd : IsDominant (Y'.homOfLE h) := isDominant_of_isOpenImmersion_bl _
-  haveI : IsDominant U₁.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U₁
-  haveI : IsDominant U₂.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U₂
+  haveI : IsDominant U₁.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U₁
+  haveI : IsDominant U₂.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U₂
   haveI : IsDominant (U₁.ι ≫ α) := inferInstance
   haveI : IsDominant (U₂.ι ≫ α) := inferInstance
   set j := Y'.homOfLE h with hj
@@ -187,8 +187,8 @@ private theorem ordForm_pullback_homOfLE {k : Type u} [Field k] [CharZero k]
       MMP.Mori.PrimeDivisor.ordForm (OpenWeilRestriction.primeDivisorMap (Y'.homOfLE h) E)
         (pullbackRationalPluriForms sY (U₁.ι ≫ α) ω) := by
   haveI hjd : IsDominant (Y'.homOfLE h) := isDominant_of_isOpenImmersion_bl _
-  haveI : IsDominant U₁.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U₁
-  haveI : IsDominant U₂.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U₂
+  haveI : IsDominant U₁.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U₁
+  haveI : IsDominant U₂.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U₂
   haveI : IsDominant (U₁.ι ≫ α) := inferInstance
   haveI : IsDominant (U₂.ι ≫ α) := inferInstance
   set j := Y'.homOfLE h with hj
@@ -363,7 +363,7 @@ public theorem IsKltTrivialFibration.exists_isClosed_discriminant_nonpos {k : Ty
   haveI := hY'v.toQuasiCompact
   haveI : CompactSpace Y' := QuasiCompact.compactSpace_of_compactSpace sY'
   have hηT : α P'.genericPoint ∈ T₀ := by simpa using hP'
-  obtain ⟨l, hl⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sY
+  obtain ⟨l, hl⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sY
   obtain ⟨b⟩ := MMP.Fourfold.exists_basis_topForms (sX := sY) hl
   let ω : RationalPluriForms sY l 1 := ZTensorPower.basis b 1 ()
   have hω : ω ≠ 0 := (ZTensorPower.basis b 1).ne_zero ()
@@ -372,8 +372,8 @@ public theorem IsKltTrivialFibration.exists_isClosed_discriminant_nonpos {k : Ty
     IsSubLcOverGenericPoint.topologicalKrullDim_eq_of_finite_functionField' (sW := sY) α hα
   have hUl : ∀ U : Y'.Opens, Nonempty U → topologicalKrullDim U = l := fun U hU => by
     haveI := hU
-    haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
-    exact (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq (sX := sY') hY'n U).trans
+    haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
+    exact (MMP.DltLogCanonical.topologicalKrullDim_opens_eq (sX := sY') hY'n U).trans
       (hdimY'.trans hl)
   let O : Y'.Opens := α ⁻¹ᵁ T₀ ⊓ Mori.smoothLocus sY'
   have hηO : P'.genericPoint ∈ O := by
@@ -398,8 +398,8 @@ public theorem IsKltTrivialFibration.exists_isClosed_discriminant_nonpos {k : Ty
     exists_open_smooth_primeDivisor hY'n P' O hηO G₁ hG₁cl hηG
   haveI : Nonempty U := ⟨⟨_, hηU⟩⟩
   haveI : CompactSpace U := compactSpace_opens_bl U
-  haveI hUd : IsDominant U.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
-  haveI hOd : IsDominant O.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O
+  haveI hUd : IsDominant U.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
+  haveI hOd : IsDominant O.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O
   have hUU' : U ≤ α ⁻¹ᵁ T₀ ⊓ Mori.smoothLocus sY' := hUO
   set j := Y'.homOfLE hUO with hj
   haveI : IsDominant j := isDominant_of_isOpenImmersion_bl j

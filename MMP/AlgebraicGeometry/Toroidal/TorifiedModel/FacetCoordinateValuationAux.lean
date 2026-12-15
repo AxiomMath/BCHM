@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_free_valuation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_free_valuation` is a card.
+Lemmas on monomials and the order valuation of a monoid algebra, used to show that a facet
+coordinate has valuation zero along the other facets (`FacetCoordinateValuation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_free_valuation
+namespace MMP.FacetCoordinateValuation
 
 universe u
 
@@ -39,4 +39,4 @@ noncomputable abbrev ordM (k : Type u) [Field k] (Q : Type u) [AddCommMonoid Q]
 
 
 
-end Helpers_lem_tzn1_qt_model_torific_free_valuation
+end MMP.FacetCoordinateValuation

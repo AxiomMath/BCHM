@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_composite`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_composite` is a card.
+Normalizations of compositions and isomorphisms, used to show that base changes compose
+(`MMP/AlgebraicGeometry/Toroidal/BaseChange/Composite.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_composite
+namespace MMP.BaseChangeComposition
 
 universe u
 
@@ -132,4 +132,4 @@ theorem isIso_of_isPullback_comp {C : Type*} [Category C] [HasPullbacks C]
   have he : e.hom ≫ pullback.snd y₀ c = y := h.isoIsPullback_hom_snd _ _ h'
   rw [← he]; infer_instance
 
-end Helpers_lem_tzn1_base_change_composite
+end MMP.BaseChangeComposition

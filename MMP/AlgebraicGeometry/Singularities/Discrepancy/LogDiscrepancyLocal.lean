@@ -49,7 +49,7 @@ universe u
 
 namespace MMP.Flips.ProperDivisorOver
 
-open MMP.Mori MMP.Flips Helpers_lem_bcv_model_dlt_lc
+open MMP.Mori MMP.Flips MMP.DltLogCanonical
 
 /-- A discrepancy computed on a model `(Y, f, E)` over `X` is a discrepancy of the restriction
 `(f⁻¹ U, f ∣_ U, E')` over `U`, for the restricted canonical divisor and boundary. -/

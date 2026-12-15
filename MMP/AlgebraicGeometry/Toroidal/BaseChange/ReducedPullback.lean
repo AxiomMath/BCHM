@@ -157,7 +157,7 @@ private theorem exists_aux_rp {k : Type u} [Field k] [IsAlgClosed k] [CharZero k
         (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) n).X
           (Over.mk (fX'' ≫ sB''))).left := fun e =>
       weightedSectionIdeal_stable_aux _
-        (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k n) _ comap_K'' hK''.pos e
+        (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k n) _ comap_K'' hK''.pos e
     obtain ⟨Y'', gY, fY, DY, hbcY⟩ := exists_isNormalizedBaseChange_aux hX' hβ
     obtain ⟨instG, hres, hσ⟩ := hCB
     obtain ⟨σ'', hσ''g, hσ''f, hk, inst'', hequiv, hσ'', hDY⟩ :=
@@ -166,11 +166,11 @@ private theorem exists_aux_rp {k : Type u} [Field k] [IsAlgClosed k] [CharZero k
     subst hDY
     have hY''s := hbcY.isLogSmoothOver hX' hβ
     obtain ⟨act''', hres''', hσ''act, hs''act, hlog'''⟩ :=
-      exists_lifted_aux (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k n).X
-        (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k n) hσ'' hactX'' comap_wsI''
+      exists_lifted_aux (MMP.CobordantSequenceSimpleAction.torusMon k n).X
+        (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k n) hσ'' hactX'' comap_wsI''
     have hequivY := IsCobordantBlowup.smul_comp_eq_of_comp_eq
-      (G := (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k n).X)
-      (G' := (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k n).X) (𝟙 _) act act'' γ
+      (G := (MMP.CobordantSequenceSimpleAction.torusMon k n).X)
+      (G' := (MMP.CobordantSequenceSimpleAction.torusMon k n).X) (𝟙 _) act act'' γ
       (by rw [id_tensorHom]; exact hγ) hσ act' smul_comp_σ smul_s hσ'' act''' hσ''act hs''act
       (Over.homMk gY hk) (by show gY ≫ σ = σ'' ≫ γ.left; rw [hγl]; exact hσ''g.symm) rfl
     rw [id_whiskerRight, id_tensorHom] at hequivY

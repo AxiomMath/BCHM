@@ -63,7 +63,7 @@ public theorem IsNonKltCentre.of_smul_add_smul
   have hKt : IsCartierCombination
       (Divisor.toRDivisor K + ((1 - t) • Θ₁ + t • Θ₂)) :=
     MMP.Flips.IsCartierCombination.toRDivisor_add_segment hKD₁ hKD₂ t
-  have hb' := Helpers_lem_bcv_non_klt_centres_strata.isLogDiscrepancy_of_canonical_aux hK hKt hb
+  have hb' := MMP.NonKltCentresStrata.isLogDiscrepancy_of_canonical_aux hK hKt hb
   obtain ⟨b₁, hb₁⟩ := exists_isLogDiscrepancy_of_isCanonicalDivisor hX hK hKD₁ F
   obtain ⟨b₂, hb₂⟩ := exists_isLogDiscrepancy_of_isCanonicalDivisor hX hK hKD₂ F
   have hseg := IsLogDiscrepancy.one_sub_smul_add_smul hb₁ hb₂ t
@@ -71,7 +71,7 @@ public theorem IsNonKltCentre.of_smul_add_smul
     obtain ⟨a, ha, rfl⟩ := hb'
     obtain ⟨a', ha', h'⟩ := hseg
     rw [h', ha.eq ha']
-  have hc := Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' F
+  have hc := MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' F
   have h1 := hpos₁ _ hc b₁ hb₁
   have h2 := hpos₂ _ hc b₂ hb₂
   have hb₂0 : b₂ ≤ 0 := by

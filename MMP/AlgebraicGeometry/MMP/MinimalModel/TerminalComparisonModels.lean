@@ -1175,7 +1175,8 @@ section Induction
 
 variable {S : Scheme.{0}} (sS : S ⟶ Spec (.of ℂ))
 
-/-- **Two models of the same boundary are equivalent** (`lem_fourfold_two_weak_models_crepant`). -/
+/-- **Two models of the same boundary are equivalent**
+(`IsNefWeakModel.eq_of_isRCartierPullback_and_isNefModelEquivalent`). -/
 private theorem modelRel_of_eq {Y : Scheme.{0}} [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
     {sY : Y ⟶ Spec (.of ℂ)} {πY : Y ⟶ S} {KY : Divisor Y} {C : ℕ → RDivisor Y}
     {Z : ℕ → Scheme.{0}} [∀ i, IsIntegral (Z i)] [∀ i, IsLocallyNoetherian (Z i)]

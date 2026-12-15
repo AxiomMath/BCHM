@@ -262,7 +262,7 @@ private theorem exists_comap_functionFieldMap_eq {Y : Scheme.{u}} [IsIntegral Y]
     ∃ F : Valuation (V : Scheme.{u}).functionField ℤᵐ⁰,
       F.comap (functionFieldMap V.ι) = v := by
   let eV := RingEquiv.ofBijective (functionFieldMap V.ι)
-    (Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective V)
+    (MMP.DltLogCanonical.functionFieldMap_ι_bijective V)
   refine ⟨v.comap (eV.symm : _ →+* _), ?_⟩
   ext x
   exact congrArg v (eV.symm_apply_apply x)
@@ -308,9 +308,9 @@ private theorem isSubLcOver_comp_core {k : Type u} [Field k] [CharZero k]
     exact isCartierCombination_of_isPullback_q hKB hpull
   haveI hneW : Nonempty (ν ⁻¹ᵁ (f₁ ⁻¹ᵁ U)) := inferInstanceAs (Nonempty ((ν ≫ f₁) ⁻¹ᵁ U))
   haveI hdV : IsDominant (f₁ ⁻¹ᵁ U).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI hdW : IsDominant (ν ⁻¹ᵁ (f₁ ⁻¹ᵁ U)).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsDominant ((ν ∣_ (f₁ ⁻¹ᵁ U)) ≫ (f₁ ⁻¹ᵁ U).ι) := by
     rw [morphismRestrict_ι]; infer_instance
   haveI hdφ : IsDominant (ν ∣_ (f₁ ⁻¹ᵁ U)) :=
@@ -326,7 +326,7 @@ private theorem isSubLcOver_comp_core {k : Type u} [Field k] [CharZero k]
     hW1.1.toLocallyOfFiniteType
   have hKV : divisorOfForm (pullbackRationalPluriForms sX₁ (f₁ ⁻¹ᵁ U).ι Ω) =
       DivisorWithCoeffs.restrictOpen (f₁ ⁻¹ᵁ U) (divisorOfForm Ω) :=
-    Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι _ hn Ω
+    MMP.DltLogCanonical.divisorOfForm_pullback_ι _ hn Ω
   have hKW := divisorOfForm_restrict_pullback' hX₁ ν hX₂ (f₁ ⁻¹ᵁ U) hn hn₂ Ω
   have eQ1 : Divisor.toQDivisor (divisorOfForm (pullbackRationalPluriForms sX₁
       (f₁ ⁻¹ᵁ U).ι Ω)) + DivisorWithCoeffs.restrictOpen (f₁ ⁻¹ᵁ U) B₁ =
@@ -381,10 +381,10 @@ private theorem isSubLcOver_comp_core {k : Type u} [Field k] [CharZero k]
   refine ⟨hX₂, hK₂, ?_, ?_⟩
   · haveI : CompactSpace ((ν ≫ f₁) ⁻¹ᵁ U) := compactSpace_opens' _
     haveI : IsDominant ((ν ≫ f₁) ⁻¹ᵁ U).ι :=
-      Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
-    have h1 := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen
+      MMP.DltLogCanonical.isDominant_ι_of_nonempty _
+    have h1 := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen
       ((ν ≫ f₁) ⁻¹ᵁ U) hcc₂
-    have h2 := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+    have h2 := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
       h1).2
     rw [restrictOpen_toRDivisor_add'] at h2
     have h3 := isCartierCombination_add_aux h2 (isCartierCombination_smul_aux hNc s)
@@ -455,11 +455,11 @@ private theorem isSubLcOver_comp_core' {k : Type u} [Field k] [CharZero k]
   subst hg
   haveI : Nonempty (ν ⁻¹ᵁ (f₁ ⁻¹ᵁ U)) := inferInstanceAs (Nonempty ((ν ≫ f₁) ⁻¹ᵁ U))
   haveI : IsDominant (ν ∣_ (f₁ ⁻¹ᵁ U)) := by
-    haveI : IsDominant (f₁ ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    haveI : IsDominant (f₁ ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
     haveI : IsDominant ((ν ∣_ (f₁ ⁻¹ᵁ U)) ≫ (f₁ ⁻¹ᵁ U).ι) := by
       rw [morphismRestrict_ι]
       haveI : IsDominant (ν ⁻¹ᵁ (f₁ ⁻¹ᵁ U)).ι :=
-        Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+        MMP.DltLogCanonical.isDominant_ι_of_nonempty _
       infer_instance
     exact IsDominant.of_comp_of_isOpenImmersion (ν ∣_ (f₁ ⁻¹ᵁ U)) (f₁ ⁻¹ᵁ U).ι
   haveI : CompactSpace (ν ⁻¹ᵁ (f₁ ⁻¹ᵁ U)) := IsSubLcOverGenericPoint.compactSpace_opens' _

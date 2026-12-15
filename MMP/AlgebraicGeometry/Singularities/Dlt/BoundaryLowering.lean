@@ -71,7 +71,7 @@ private theorem isLogSmooth_of_le {Θ Θ' : RDivisor X} (h : IsLogSmooth sX Θ) 
     exact hP (le_antisymm (h1 ▸ h3) h2)
   obtain ⟨⟨hX, -, n, K, hK, hKc⟩, hsm, hsnc⟩ := h
   refine ⟨⟨hX, fun P => (h0 P : (0 : ℝ) ≤ Θ' P), n, K, hK, ?_⟩, hsm, ?_⟩
-  · exact Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier
+  · exact MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier
       (MMP.Fourfold.isCartier_of_isSmoothScheme hsm) _
   · refine IsSNCDivisor.of_support_subset hsnc (fun E => ?_) fun E hE => ?_
     · unfold MMP.Intersection.reducedDivisor
@@ -105,7 +105,7 @@ public theorem IsDivisoriallyLogTerminal.of_le {k : Type u} [Field k] [PerfectFi
     (MMP.Threefold.Mori.linearlyEquivalent_of_isCanonicalDivisor sX hX hK₀
       hK'c).isCartierCombination_toRDivisor_add hc₀
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK'c hc E
   have hle' := IsDiscrepancy.le_of_le ha ha' hle
   have hpos := hZpos n' K' E hE (1 + a) ⟨a, ha, rfl⟩

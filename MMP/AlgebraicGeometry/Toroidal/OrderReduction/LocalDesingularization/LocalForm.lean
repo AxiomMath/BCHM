@@ -220,7 +220,7 @@ private lemma coords_radical_and_locally_irreducible {U S₀ : Scheme.{u}} [IsNo
   have hI : I = Scheme.IdealSheafData.ofIdealTop (Ideal.span (Set.range
       fun i : Fin n ↦ ψ.appTop (AffineSpace.coord _ ⟨Fin.castLE hn i⟩))) := by
     rw [hI0, coordSet_eq hn ψ]
-  obtain ⟨ψH, -, -, hE⟩ := Helpers_lem_tzn1_submanifold_chart.exists_etale_restrict hn ψ I hI
+  obtain ⟨ψH, -, -, hE⟩ := MMP.SubmanifoldToroidalChart.exists_etale_restrict hn ψ I hI
   haveI := hE
   haveI : IsNormal 𝔸(ULift.{u} (Fin (m - n)); S₀) :=
     isNormal_of_smooth (𝔸(ULift.{u} (Fin (m - n)); S₀) ↘ S₀)
@@ -380,7 +380,7 @@ private theorem core {W U S₀ : Scheme.{u}} [IsNormal S₀] [IsLocallyNoetheria
     exact (hS' y).symm
   have hcomap : (Scheme.IdealSheafData.vanishingIdeal ⟨Z, hζ.isClosed⟩).comap (U'.ι ≫ φ) =
       Scheme.IdealSheafData.vanishingIdeal T' :=
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth _ _ _ rfl
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth _ _ _ rfl
   refine ⟨?_, ?_, ?_⟩
   · intro i hi
     have hx : (⟨x₀, hx₀U'⟩ : U'.toScheme) ∈ (Scheme.IdealSheafData.ofIdealTop (Ideal.span

@@ -121,7 +121,7 @@ private theorem MMP.Mori.ProperCurve.topologicalKrullDim_closure_point {k : Type
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes` -/
+/-! ### Finitely many non-echoes below log discrepancy two -/
 
 section
 
@@ -1581,7 +1581,7 @@ end MMP.IndexdStrict.Card_echoes
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes_generic` -/
+/-! ### Valuations centred on a general curve are echoes -/
 
 section
 
@@ -1709,7 +1709,7 @@ end MMP.IndexdStrict.Card_echoes_generic
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes_curve` -/
+/-! ### Finitely many valuations centred on a curve -/
 
 section
 
@@ -1823,7 +1823,7 @@ end MMP.IndexdStrict.Card_echoes_curve
 
 end
 
-/-! ### Port of `lem_mmp_indexd_echoes_points` -/
+/-! ### Finitely many valuations centred on a closed point -/
 
 section
 
@@ -1880,7 +1880,7 @@ end MMP.IndexdStrict.Card_echoes_points
 
 end
 
-/-! ### Port of `lem_mmp_indexd_point_support_finite` -/
+/-! ### Finitely many weighted point valuations -/
 
 section
 
@@ -1912,7 +1912,7 @@ end MMP.IndexdStrict.Card_point_support_finite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_curve_support_finite` -/
+/-! ### Finitely many weighted valuations at a curve -/
 
 section
 
@@ -1949,7 +1949,7 @@ end MMP.IndexdStrict.Card_curve_support_finite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_brackets_cofinite` -/
+/-! ### The brackets of the difficulty have finite support -/
 
 section
 
@@ -2569,7 +2569,7 @@ end MMP.IndexdStrict.Card_brackets_cofinite
 
 end
 
-/-! ### Port of `lem_mmp_indexd_coefficient_move_echo_unchanged` -/
+/-! ### A coefficient move leaves the weights at almost all curves unchanged -/
 
 section
 
@@ -3302,7 +3302,7 @@ end MMP.IndexdStrict.Card_coefficient_move_echo_unchanged
 
 end
 
-/-! ### Port of `lem_mmp_indexd_coefficient_move_difference` -/
+/-! ### The difference of difficulties under a coefficient move -/
 
 section
 

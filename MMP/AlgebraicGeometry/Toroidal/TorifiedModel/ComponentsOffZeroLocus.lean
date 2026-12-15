@@ -50,7 +50,7 @@ namespace MMP.IsToricAddMonoid
 
 universe u
 
-open Helpers_lem_tzn1_qt_toric_valuations Helpers_lem_tzn1_qt_monoid_split
+open MMP.ToricBoundaryValuations MMP.SplitFreeCoordinate
 
 /-- The order of a monomial in the localization at a prime is additive. -/
 private lemma ord_of'_add {k : Type u} [Field k] {P' : Type u} [AddCommMonoid P']

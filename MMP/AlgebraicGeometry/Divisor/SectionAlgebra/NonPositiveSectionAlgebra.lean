@@ -50,7 +50,7 @@ universe u
 
 namespace MMP.BCHM.RationalMap
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.NonPositiveSections
 
 /-- A dominant morphism of integral schemes maps the germ at the generic point of a section over
 `O` to the germ at the generic point of its pull-back. -/

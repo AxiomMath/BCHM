@@ -158,8 +158,8 @@ private theorem bijective_lift_subtype (S : AddSubmonoid (Algebra.GrothendieckAd
     fun m => lift_of_apply S.subtype m
   constructor
   · intro x y hxy
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub x
-    obtain ⟨a', b', rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub y
+    obtain ⟨a, b, rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub x
+    obtain ⟨a', b', rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub y
     rw [map_sub, map_sub, hlift, hlift, hlift, hlift] at hxy
     have h1 : (a + b' : S) = a' + b := Subtype.ext (by
       have := sub_eq_sub_iff_add_eq_add.1 hxy
@@ -168,7 +168,7 @@ private theorem bijective_lift_subtype (S : AddSubmonoid (Algebra.GrothendieckAd
     rw [map_add, map_add] at h2
     exact sub_eq_sub_iff_add_eq_add.2 h2
   · intro x
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub x
+    obtain ⟨a, b, rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub x
     exact ⟨Algebra.GrothendieckAddGroup.of (⟨_, hS a⟩ : S) -
       Algebra.GrothendieckAddGroup.of (⟨_, hS b⟩ : S), by rw [map_sub, hlift, hlift]⟩
 
@@ -481,7 +481,7 @@ private theorem mem_support_boundary_iff {T M Y : Scheme.{u}} [IsAffine M] (b : 
         ((Scheme.IdealSheafData.ofIdealTop (Ideal.span (Set.range s))).comap b)).radical).support ↔
       b x ∈ M.zeroLocus {g₀ * s μ} := by
   rw [Scheme.IdealSheafData.support_radical,
-    Helpers_lem_tzn1_qt_slice_torified_compare.mem_support_inf_iff_aux,
+    MMP.CompareTorifiedSliceModel.mem_support_inf_iff_aux,
     mem_support_comap_iff, mem_support_comap_iff, mem_support_comap_iff, hJ,
     mem_support_ofIdealTop_iff b s μ Uo hU x hx, mem_zeroLocus_mul_iff]
 

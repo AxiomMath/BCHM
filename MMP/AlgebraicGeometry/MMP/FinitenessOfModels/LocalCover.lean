@@ -437,10 +437,10 @@ private theorem not_isNonKltCentre_of_klt {Y : Scheme.{0}} {sY : Y ⟶ Spec (.of
     {n : ℕ} {K : Divisor Y} {Θ : RDivisor Y} (hklt : IsKawamataLogTerminal sY n K Θ)
     (Z : Set Y) : ¬ IsNonKltCentre sY Θ Z := by
   rintro ⟨-, F, n', K', b, -, hb, hb0⟩
-  have hb' := Helpers_lem_bcv_general_ample_lc_centres.isLogDiscrepancy_of_canonical_aux
+  have hb' := MMP.GeneralAmpleNonKltCentres.isLogDiscrepancy_of_canonical_aux
     hklt.2.1 hklt.2.2.1 hb
   exact absurd (hklt.2.2.2 F.valuation
-    (Helpers_lem_bcv_general_ample_lc_centres.hasNonemptyCenter_valuation_aux' F) b hb')
+    (MMP.GeneralAmpleNonKltCentres.hasNonemptyCenter_valuation_aux' F) b hb')
     (not_lt.2 hb0)
 
 /-- A log canonical pair all of whose non-klt centres are non-klt centres of a klt pair is klt. -/

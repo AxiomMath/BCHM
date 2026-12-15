@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_torified_toroidal_weighted_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_torified_toroidal_weighted_model` is a card.
+A weighting of a monoid by a finite family of characters, used to define the weighted action of a
+diagonalizable group on a toroidal model (`WeightedModelAction.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_torified_toroidal_weighted_model
+namespace MMP.WeightedModelAction
 
 universe u
 
@@ -164,4 +164,4 @@ theorem exists_delta_weighted {Q N ι : Type*} [AddCommMonoid Q] [AddCommMonoid 
 end alg
 
 
-end Helpers_lem_tzn1_qt_slice_torified_toroidal_weighted_model
+end MMP.WeightedModelAction

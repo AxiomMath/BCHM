@@ -51,7 +51,7 @@ namespace MMP
 
 section BranchComponentsAux
 
-open Helpers_lem_tzn1_cb_branches_monomial
+open MMP.MonomialBranches
 
 private theorem exists_face_eq_of_mem_minimalPrimes_bc {k Q : Type*} [Field k] [AddCommMonoid Q]
     [AddMonoid.FG Q] (Ib : Ideal (AddMonoidAlgebra k Q))
@@ -538,7 +538,7 @@ private theorem map_stalk_comap_monoidToricBoundary_bc {k Q : Type u} [Field k] 
         (ρ.appTop.hom.comp (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k Q))).inv.hom)))
       (Ideal.comap (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k Q))).inv.hom
         ((monoidToricBoundary k Q).ideal ⟨⊤, isAffineOpen_top _⟩)) := by
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_top_aux]
+  rw [MMP.MonomialBranches.stalk_comap_top_aux]
   set ι : AddMonoidAlgebra k Q →+* Γ(Spec (CommRingCat.of (AddMonoidAlgebra k Q)), ⊤) :=
     (Scheme.ΓSpecIso (.of (AddMonoidAlgebra k Q))).inv.hom
   set Ib : Ideal (AddMonoidAlgebra k Q) :=

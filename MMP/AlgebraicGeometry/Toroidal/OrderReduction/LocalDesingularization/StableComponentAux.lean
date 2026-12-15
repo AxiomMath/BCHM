@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_al_local_desingularization_stable_component`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_local_desingularization_stable_component` is a card.
+Connected fibres and pulled-back vanishing ideals under a group action, used to show that open and
+closed parts of a zero set have group-stable reduced ideals (`StableComponent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_local_desingularization_stable_component
+namespace MMP.GroupStableReducedIdeal
 
 universe u
 
@@ -164,11 +164,11 @@ theorem comap_vanishingIdeal_aux {S : Scheme.{u}} (G X : Over S) [GrpObj G]
       (snd G X).left ⁻¹' (Z : Set X.left) := Set.Subset.antisymm hbwd hfwd
   let T' : TopologicalSpace.Closeds (G ⊗ X).left :=
     ⟨(snd G X).left ⁻¹' (Z : Set X.left), Z.isClosed.preimage (snd G X).left.continuous⟩
-  rw [Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth
+  rw [MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth
       (ModObj.smul (M := G) (X := X)).left Z T' hEq.symm,
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth
       (snd G X).left Z T' rfl]
 
 end Aux
 
-end Helpers_lem_tzn1_al_local_desingularization_stable_component
+end MMP.GroupStableReducedIdeal

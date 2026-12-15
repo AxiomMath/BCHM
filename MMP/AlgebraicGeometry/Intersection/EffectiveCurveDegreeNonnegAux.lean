@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Divisor.CartierMovingLemma
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafIso
 
 /-!
-Helpers of card `lem_nud_curve_degree_effective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_nud_curve_degree_effective` is a card.
+Euler characteristics of coherent modules in dimension zero are non-negative, used to show that
+effective divisors have non-negative degree on curves outside their support.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_nud_curve_degree_effective
+namespace MMP.EffectiveCurveDegreeNonneg
 
 universe u
 
@@ -52,4 +52,4 @@ theorem eulerCharacteristic_nonneg_of_dim_le_zero {k : Type u} [Field k] {D : Sc
   rw [finsum_eq_single _ 0 (fun n hn => by simp [hz n hn])]
   simp
 
-end Helpers_lem_nud_curve_degree_effective
+end MMP.EffectiveCurveDegreeNonneg

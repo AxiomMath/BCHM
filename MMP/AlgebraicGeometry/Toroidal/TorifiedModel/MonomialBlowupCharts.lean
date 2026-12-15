@@ -308,13 +308,13 @@ private theorem closure_chartMonoid (μ : ι) :
     AddSubgroup.closure (chartMonoid p μ : Set (Algebra.GrothendieckAddGroup P)) = ⊤ := by
   rw [eq_top_iff]
   intro x _
-  obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub x
+  obtain ⟨a, b, rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub x
   exact sub_mem (AddSubgroup.subset_closure (of_mem_chartMonoid p μ a))
     (AddSubgroup.subset_closure (of_mem_chartMonoid p μ b))
 
 private theorem fg_chartMonoid (μ : ι) : (chartMonoid p μ).FG := by
   obtain ⟨F, hFS, hF⟩ := exists_finset_forall_exists_add (Set.range p)
-  haveI : AddMonoid.FG P := Helpers_lem_tzn1_or_face_splitting.addFG_of_isAddFG
+  haveI : AddMonoid.FG P := MMP.ToricFaceGroupSplitting.addFG_of_isAddFG
   obtain ⟨A, hA, hAfin⟩ := AddMonoid.fg_iff.1 (inferInstance : AddMonoid.FG P)
   set S : Set (Algebra.GrothendieckAddGroup P) := (Algebra.GrothendieckAddGroup.of '' A) ∪
     ((fun f => Algebra.GrothendieckAddGroup.of f - Algebra.GrothendieckAddGroup.of (p μ)) '' F)

@@ -387,8 +387,8 @@ private theorem sp_surj (x : (saturatedPushout θ ϑ).pt) :
   obtain ⟨g, hg⟩ := QuotientAddGroup.mk_surjective (spVal θ ϑ x)
   obtain ⟨y, rfl⟩ := QuotientAddGroup.mk_surjective g
   obtain ⟨y₁, y₂⟩ := y
-  obtain ⟨a₁, a₂, rfl⟩ := Helpers_lem_tzn1_base_change_chart_integral_closure.gg_exists y₁
-  obtain ⟨c₁, c₂, rfl⟩ := Helpers_lem_tzn1_base_change_chart_integral_closure.gg_exists y₂
+  obtain ⟨a₁, a₂, rfl⟩ := MMP.PushoutAlgebraNormalization.gg_exists y₁
+  obtain ⟨c₁, c₂, rfl⟩ := MMP.PushoutAlgebraNormalization.gg_exists y₂
   refine ⟨a₁, a₂, c₁, c₂, spVal_injective θ ϑ ?_⟩
   rw [spVal_add, spVal_add, spVal_add, spVal_inl, spVal_inr, spVal_inl, spVal_inr, ← hg]
   have h1 : ∀ (a : R) (c : Q), spπ θ ϑ (a, 0) + spπ θ ϑ (0, c) = spπ θ ϑ (a, c) := fun a c => by
@@ -416,12 +416,12 @@ private theorem sp_eq [IsCancelAdd Q] [IsCancelAdd R] (b b' : R) (q q' : Q)
     exact hz
   rw [QuotientAddGroup.eq_zero_iff] at hz'
   obtain ⟨c, hc⟩ := hz'
-  obtain ⟨a₁, a₂, rfl⟩ := Helpers_lem_tzn1_base_change_chart_integral_closure.gg_exists c
+  obtain ⟨a₁, a₂, rfl⟩ := MMP.PushoutAlgebraNormalization.gg_exists c
   have hc1 := congrArg Prod.fst hc
   have hc2 := congrArg Prod.snd hc
   simp only [AddMonoidHom.prod_apply, AddMonoidHom.neg_apply, map_sub, Prod.smul_fst,
     Prod.smul_snd, Prod.fst_add, Prod.snd_add, Prod.fst_neg, Prod.snd_neg,
-    Helpers_lem_tzn1_base_change_chart_integral_closure.lift_of_apply',
+    MMP.PushoutAlgebraNormalization.lift_of_apply',
     AddMonoidHom.comp_apply] at hc1 hc2
   have key : ∀ {G : Type _} [AddCommGroup G] (A B C D : G), A - B = -C + D → C + A = D + B := by
     intro G _ A B C D h
@@ -481,9 +481,9 @@ private theorem sp_injective_gp
     apply GrothendieckAddGroup.lift.symm.injective
     ext a
     simp only [GrothendieckAddGroup.lift_symm_apply, AddMonoidHom.comp_apply]
-    rw [Helpers_lem_tzn1_base_change_chart_integral_closure.lift_of_apply']
+    rw [MMP.PushoutAlgebraNormalization.lift_of_apply']
     simp only [AddMonoidHom.comp_apply]
-    rw [Helpers_lem_tzn1_base_change_chart_integral_closure.lift_of_apply']
+    rw [MMP.PushoutAlgebraNormalization.lift_of_apply']
     show spπ θ ϑ (a, 0) = _
     simp [spπ, F]
     rfl
@@ -526,12 +526,12 @@ private theorem gg_finsupp_torsionFree {J : Type*}
   have hν : ∀ a, ν (Algebra.GrothendieckAddGroup.of a) =
       Finsupp.mapRange (Nat.castAddMonoidHom ℤ) (by simp) a := by
     intro a
-    exact Helpers_lem_tzn1_base_change_chart_integral_closure.lift_of_apply' _ a
+    exact MMP.PushoutAlgebraNormalization.lift_of_apply' _ a
   have h1 : ν z = 0 := by
     have := congrArg ν hz
     rw [map_nsmul, map_zero] at this
     exact (smul_eq_zero_iff_right hn).1 this
-  obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_base_change_chart_integral_closure.gg_exists z
+  obtain ⟨a, b, rfl⟩ := MMP.PushoutAlgebraNormalization.gg_exists z
   rw [map_sub, hν, hν, sub_eq_zero] at h1
   have : a = b := Finsupp.mapRange_injective _ (by simp) Nat.cast_injective h1
   rw [this, sub_self]
@@ -805,7 +805,7 @@ private theorem derivation_d_appTop_eq_zero {X S T : Scheme.{u}} [IsAffine S] (�
   obtain ⟨d, hd⟩ : ∃ d : Γ(X, ⊤) →+ Γ(X, ⊤), ∀ y, d y = D.d (X := Opposite.op ⊤) y :=
     ⟨D.d, fun _ => rfl⟩
   have hle : (⊤ : X.Opens) ≤ (π ≫ s) ⁻¹ᵁ V.1 := fun y _ => hV (Set.mem_univ (π y))
-  have key := Helpers_lem_tzn1_etale_derivations.eq_of_etale (s.appLE V ⊤ hV).hom π.appTop.hom
+  have key := MMP.EtaleDerivationIdeal.eq_of_etale (s.appLE V ⊤ hV).hom π.appTop.hom
     (HasRingHomProperty.appLE @Etale s inferInstance V ⟨⊤, isAffineOpen_top S⟩ hV)
     (d.comp π.appTop.hom.toAddMonoidHom) 0
     (fun a b => by
@@ -971,12 +971,12 @@ private theorem ce_abs {k : Type u} [Field k] {Q'' : Type u} [AddCommMonoid Q'']
     (h : ∀ u : U'', φ'' u ∈ C ↔ ∃ x : Q'', AddMonoidAlgebra.of' k Q'' x ∈ (F u).asIdeal) :
     DW''.comap φ'' = (monoidToricBoundary k Q'').comap F := by
   subst hDW
-  rw [Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth φ'' C
+  rw [MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth φ'' C
     ⟨φ''.base ⁻¹' C, C.isClosed.preimage φ''.continuous⟩ rfl]
   have hb : monoidToricBoundary k Q'' = Scheme.IdealSheafData.vanishingIdeal
       ⟨closure (Set.range (Spec.map (CommRingCat.ofHom (AddMonoidAlgebra.mapDomainRingHom k
         (Algebra.GrothendieckAddGroup.of (M := Q''))))).base)ᶜ, isClosed_closure⟩ := rfl
-  rw [hb, Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth F _
+  rw [hb, MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth F _
     ⟨F.base ⁻¹' (closure (Set.range (Spec.map (CommRingCat.ofHom
         (AddMonoidAlgebra.mapDomainRingHom k
           (Algebra.GrothendieckAddGroup.of (M := Q''))))).base)ᶜ),
@@ -1029,7 +1029,7 @@ private theorem comp_mem_supp_iff {k : Type u} [Field k] {B : Scheme.{u}}
   have hx : V.ι (ξ x) ∈ V := (ξ x).2
   rw [hc.mem_supp_iff hx]
   refine exists_congr fun j => ?_
-  have h1 := (Helpers_lem_tzn1_base_chart_exists.mem_zeroLocus_iff_of_mem V (u j) (ξ x))
+  have h1 := (MMP.BaseChartExistence.mem_zeroLocus_iff_of_mem V (u j) (ξ x))
   rw [Scheme.mem_zeroLocus_iff, Scheme.mem_zeroLocus_iff] at h1
   simp only [Set.mem_singleton_iff, forall_eq] at h1
   have h2 := Scheme.preimage_basicOpen ξ (V.topIso.inv (u j))
@@ -1046,7 +1046,7 @@ private theorem comp_not_mem_basicOpen_iff {k : Type u} [Field k] {B : Scheme.{u
     V.ι (ξ x) ∉ B.basicOpen (u j) ↔
       (MvPolynomial.X ⟨j⟩ : MvPolynomial (ULift.{u} (Fin r)) k) ∈
         ((ξ ≫ uMap' k sB V u) x).asIdeal := by
-  have h1 := (Helpers_lem_tzn1_base_chart_exists.mem_zeroLocus_iff_of_mem V (u j) (ξ x))
+  have h1 := (MMP.BaseChartExistence.mem_zeroLocus_iff_of_mem V (u j) (ξ x))
   rw [Scheme.mem_zeroLocus_iff, Scheme.mem_zeroLocus_iff] at h1
   simp only [Set.mem_singleton_iff, forall_eq] at h1
   have h2 := Scheme.preimage_basicOpen ξ (V.topIso.inv (u j))

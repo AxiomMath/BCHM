@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_submanifold_derivations`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_submanifold_derivations` is a card.
+Restriction maps of the structure sheaf and derivations preserving an ideal, used for logarithmic
+derivations along a closed subscheme (`LogDerivations.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_submanifold_derivations
+namespace MMP.SubschemeLogDerivations
 
 universe u
 
@@ -121,4 +121,4 @@ end Closed
 
 end Helpers
 
-end Helpers_lem_tzn1_submanifold_derivations
+end MMP.SubschemeLogDerivations

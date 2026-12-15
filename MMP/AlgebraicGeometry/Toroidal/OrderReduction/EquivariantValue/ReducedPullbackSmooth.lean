@@ -100,9 +100,9 @@ private theorem smooth_torus_hom {k : Type u} [Field k] (e : ℕ) : Smooth (TorK
   | succ e ih =>
     haveI := ih
     haveI : Smooth ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom :=
-      Helpers_lem_tzn1_al_centre_descends_euler.smooth_spec_laurent k
+      MMP.TorusFactorEulerDerivation.smooth_spec_laurent k
     haveI : Smooth (snd (TorK k e).X ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have h : ((TorK k e).X ⊗ (Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom =
         (snd (TorK k e).X ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left ≫
           ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom := (Over.w (snd _ _)).symm
@@ -320,9 +320,9 @@ private theorem exists_value_of_twisted
     -- the reduced pullbacks of `τ_Y` along `ρ` and of `τ_ρ` along `pr`
     haveI : IsReduced ρ.DS.subscheme := ρ.isLogSmoothOver.isReduced
     haveI : Smooth (snd (TorK k mY).X (Over.mk (ρ.fS ≫ sB))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     haveI : Smooth (snd (TorK k m).X (Over.mk (ρ.fS ≫ sB))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have hDρ : (DZ.comap ρ.ρ.left).radical =
         ρ.DS.comap (snd (TorK k mY).X (Over.mk (ρ.fS ≫ sB))).left := by
       rw [ρ.comap_eq]; exact radical_comap_of_smooth _ _
@@ -1497,8 +1497,8 @@ private theorem appTop_smul_s {k : Type u} [Field k] {Tn Tj V' : Over (Spec (.of
 /-- The torus `𝔾ₘⁿ` as a group object whose underlying monoid object is the one of `Nat.rec`. -/
 @[instance_reducible]
 private noncomputable def torusGrp (k : Type u) [Field k] (n : ℕ) : GrpObj (TorK k n).X := by
-  let g := (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k n).choose
-  have hg := (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k n).choose_spec
+  let g := (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k n).choose
+  have hg := (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k n).choose_spec
   exact GrpObj.mk (X := (TorK k n).X) g.inv
     (by have := g.left_inv; rwa [hg] at this) (by have := g.right_inv; rwa [hg] at this)
 
@@ -1514,9 +1514,9 @@ private theorem stable_comap {k : Type u} [Field k] {n : ℕ} {Vo : Over (Spec (
     (K.comap (u ≫ aT₀.smul.left) = ⊤ ↔ K.comap (u ≫ (snd (TorK k n).X Vo).left) = ⊤) := by
   haveI : Smooth (TorK k n).X.hom := smooth_torus_hom n
   haveI : Smooth aT₀.smul.left :=
-    @Helpers_lem_tzn1_qt_slice_torified_toroidal_roof.roof_smooth_smul _ _ _ (torusGrp k n) _ aT₀
+    @MMP.TorifiedEquivariantRoof.roof_smooth_smul _ _ _ (torusGrp k n) _ aT₀
   haveI : Smooth (snd (TorK k n).X Vo).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
   have h : ∀ e : ℤ, weightedSectionIdeal (K.comap aT₀.smul.left) d e =
       weightedSectionIdeal (K.comap (snd (TorK k n).X Vo).left) d e := by
     intro e

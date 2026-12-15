@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Divisor.PrimeDivisorCodimension
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 
 /-!
-Helpers of card `lem_bsl_bad_contradiction`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_bad_contradiction` is a card.
+Finite coefficient sets, Cartier combinations and discrepancies, used to exclude a bad sequence.
+Used in `MMP/AlgebraicGeometry/MMP/SpecialFiniteness/BadSequenceContradiction.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_bad_contradiction
+namespace MMP.BadSequenceContradiction
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -43,7 +43,7 @@ theorem isCartierCombination_sub' {X : Scheme.{0}} [IsLocallyNoetherian X] [IsNo
     {D D' : RDivisor X} (h : IsCartierCombination D) (h' : IsCartierCombination D') :
     IsCartierCombination (D - D') := by
   rw [sub_eq_add_neg]
-  exact Helpers_lem_bsl_snc_terminal.isCartierCombination_add h (isCartierCombination_neg' h')
+  exact MMP.SncTerminalCriterion.isCartierCombination_add h (isCartierCombination_neg' h')
 
 /-- With a presentation of `div(ω) + D` by Cartier divisors, every divisor over `X` has a
 discrepancy computed with these choices. -/
@@ -147,4 +147,4 @@ section Main
 
 end Main
 
-end Helpers_lem_bsl_bad_contradiction
+end MMP.BadSequenceContradiction

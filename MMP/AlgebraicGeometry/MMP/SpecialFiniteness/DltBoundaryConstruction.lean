@@ -657,7 +657,7 @@ public theorem exists_isDivisoriallyLogTerminal_isWeilNumericallyEquivalentOver
     by_cases hPT : P = T
     · rw [hPT]; exact hTΔ
     · exact hΔn_𝒱 P (Finset.mem_erase.mpr ⟨hPT, hP⟩)
-  obtain ⟨n₀, hn₀⟩ := Helpers_lem_bcv_linear_ample.exists_nat_topologicalKrullDim_eq sX
+  obtain ⟨n₀, hn₀⟩ := MMP.BigBoundaryToAmpleLinear.exists_nat_topologicalKrullDim_eq sX
   have hred : MMP.Intersection.IsReducedEffective (MMP.Intersection.reducedDivisor Δn) :=
     fun P => by
       unfold MMP.Intersection.reducedDivisor

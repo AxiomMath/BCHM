@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_chart_integral_closure`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_chart_integral_closure` is a card.
+Torsion characters, saturations and inclusions of monoid algebras, used to compute the normalization
+of the pushout algebra (`PushoutNormalization.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_chart_integral_closure
+namespace MMP.PushoutAlgebraNormalization
 
 universe u
 
@@ -355,4 +355,4 @@ end Bridge
 
 end Aux
 
-end Helpers_lem_tzn1_base_change_chart_integral_closure
+end MMP.PushoutAlgebraNormalization

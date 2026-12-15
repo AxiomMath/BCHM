@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.Basic
 public import MMP.AlgebraicGeometry.Singularities.Basic
 
 /-!
-Helpers of card `lem_bfd_field_extension_prime_image`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfd_field_extension_prime_image` is a card.
+Specializations of points with equal image, used to compare prime divisors under an algebraic
+extension of the base field.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfd_field_extension_prime_image
+namespace MMP.BaseFieldExtensionPrimeImage
 
 universe u
 
@@ -63,4 +63,4 @@ theorem eq_of_specializes_of_apply_eq {X Y : Scheme.{u}} (f : X ⟶ Y) [IsIntegr
     exact this.ne (congrArg PrimeSpectrum.asIdeal hmap).symm
   rw [← ha', ← hb', heq]
 
-end Helpers_lem_bfd_field_extension_prime_image
+end MMP.BaseFieldExtensionPrimeImage

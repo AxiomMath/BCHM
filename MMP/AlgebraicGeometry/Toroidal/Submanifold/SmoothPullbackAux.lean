@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_submanifold_smooth_pullback`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_submanifold_smooth_pullback` is a card.
+Stalk maps along commuting squares and étale pullbacks of affine spaces, used for the smooth
+pullback of a `B`-submanifold (`SmoothPullback.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_submanifold_smooth_pullback
+namespace MMP.SubmanifoldSmoothPullback
 
 universe u
 
@@ -194,4 +194,4 @@ theorem germ_and_evaluation_of_square {X Y W T S S' : Scheme.{u}} (g : Y ⟶ W) 
     rw [ha]
     exact (evaluation_appTop_eq_zero_iff q z _).2 ((evaluation_appTop_eq_zero_iff ψ _ _).2 hc.2)
 
-end Helpers_lem_tzn1_al_submanifold_smooth_pullback
+end MMP.SubmanifoldSmoothPullback

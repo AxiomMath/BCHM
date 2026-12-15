@@ -367,7 +367,7 @@ private theorem toricMorphism_comp_structure {R : Type*} {N N' : Type*} {M M' : 
       Spec.map (CommRingCat.ofHom
         (algebraMap k (supportedSubalgebra k (toricMonoid A p σ)))) := by
   unfold toricMorphism
-  exact Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _ _
+  exact MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _ _
 
 /-- Through a morphism `c` to a fibre product `X_σ ×_A V`, the two structure morphisms to
 `Spec k` agree. -/

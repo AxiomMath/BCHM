@@ -34,11 +34,11 @@ private theorem Scheme.PartialMap.fromFunctionField_comp {X Y Z : Scheme.{u}} [I
     (hφ : φ ≫ Y.fromSpecStalk (genericPoint Y) = f.fromFunctionField) :
     (f.comp g).fromFunctionField = φ ≫ g.fromFunctionField := by
   have hA : genericPoint X ∈ f.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense f.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense f.dense_domain
   have hB : genericPoint Y ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hD : genericPoint X ∈ f.domain.ι ''ᵁ f.hom ⁻¹ᵁ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense (f.comp g).dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense (f.comp g).dense_domain
   change (f.domain.ι ''ᵁ f.hom ⁻¹ᵁ g.domain).fromSpecStalkOfMem (genericPoint X) hD ≫
     (f.domain.ι.isoImage _).inv ≫ f.hom ∣_ g.domain ≫ g.hom =
       φ ≫ g.domain.fromSpecStalkOfMem (genericPoint Y) hB ≫ g.hom

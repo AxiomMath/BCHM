@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.MMP.MinimalModel.BigBoundaryToAmpleLinearAux
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bsl_contract`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_contract` is a card.
+Cartier combinations and numerically trivial divisors, used to show neutral models are log terminal.
+Used in `MMP/AlgebraicGeometry/MMP/SpecialFiniteness/NeutralModelLogTerminal.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_contract
+namespace MMP.NeutralModelLogTerminal
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -164,4 +164,4 @@ section Core
 
 end Core
 
-end Helpers_lem_bsl_contract
+end MMP.NeutralModelLogTerminal

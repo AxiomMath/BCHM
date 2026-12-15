@@ -282,11 +282,11 @@ private theorem isDiscrepancy_primeDivisor_of_model (hV : IsNormalVariety k sV) 
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sV)
     hK.topologicalKrullDim_eq
   have hω' : pullbackRationalPluriForms sV g ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero g
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero g
       hg.functionFieldMap_bijective hd hω
   have hKD' : IsCartierCombination (Divisor.toRDivisor
       (divisorOfForm (pullbackRationalPluriForms sV g ω)) + D') :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hDY).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hDY).2
   have h1 := isDiscrepancy_divisorialValuation hY (pullbackRationalPluriForms sV g ω) hω' hKY
     hKD' E''
   let E : ProperDivisorOver k (g ≫ sV) :=
@@ -330,7 +330,7 @@ private theorem isDominant_morphismRestrict {X U : Scheme.{u}} [IrreducibleSpace
     (π : X ⟶ U) [IsDominant π] (V : U.Opens) [Nonempty (π ⁻¹ᵁ V)] :
     IsDominant (π ∣_ V) := by
   haveI : IsDominant (π ⁻¹ᵁ V).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (π ⁻¹ᵁ V)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty (π ⁻¹ᵁ V)
   have hc : (π ∣_ V) ≫ V.ι = (π ⁻¹ᵁ V).ι ≫ π := morphismRestrict_ι π V
   haveI : IsDominant ((π ⁻¹ᵁ V).ι ≫ π) := inferInstance
   rw [← hc] at this
@@ -370,7 +370,7 @@ private theorem divisorOfForm_pullback_restrict (hX : IsNormalVariety k sX) {n :
     [LocallyOfFiniteType (μ ≫ sX)] [CompactSpace X'] (V : X.Opens) [Nonempty V] [CompactSpace V]
     [Nonempty (μ ⁻¹ᵁ V)] [CompactSpace (μ ⁻¹ᵁ V)] :
     haveI : IsDominant μ := hμ.isDominant
-    haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+    haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
     haveI : IsDominant (μ ∣_ V) := isDominant_morphismRestrict μ V
     haveI : LocallyOfFiniteType (μ ∣_ V ≫ V.ι ≫ sX) :=
       locallyOfFiniteType_morphismRestrict_comp μ V
@@ -378,24 +378,24 @@ private theorem divisorOfForm_pullback_restrict (hX : IsNormalVariety k sX) {n :
       (pullbackRationalPluriForms sX V.ι Ω)) =
         (divisorOfForm (pullbackRationalPluriForms sX μ Ω)).restrictOpen (μ ⁻¹ᵁ V) := by
   haveI : IsDominant μ := hμ.isDominant
-  haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   haveI : IsDominant (μ ∣_ V) := isDominant_morphismRestrict μ V
-  haveI : IsDominant (μ ⁻¹ᵁ V).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (μ ⁻¹ᵁ V).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : LocallyOfFiniteType (μ ∣_ V ≫ V.ι ≫ sX) := locallyOfFiniteType_morphismRestrict_comp μ V
   haveI : LocallyOfFiniteType (V.ι ≫ sX) := inferInstance
   have hn' := topologicalKrullDim_eq_of_birational hX hn μ hμ hX'
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX) hn
   have hbijμ := hμ.functionFieldMap_bijective
-  have hbijV := Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective V
-  have hbijV' := Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective (μ ⁻¹ᵁ V)
+  have hbijV := MMP.DltLogCanonical.functionFieldMap_ι_bijective V
+  have hbijV' := MMP.DltLogCanonical.functionFieldMap_ι_bijective (μ ⁻¹ᵁ V)
   have hbijr := (MMP.Mori.isBirationalMorphism_morphismRestrict hμ V).functionFieldMap_bijective
-  rw [← Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι (sX := μ ≫ sX) (μ ⁻¹ᵁ V) hn'
+  rw [← MMP.DltLogCanonical.divisorOfForm_pullback_ι (sX := μ ≫ sX) (μ ⁻¹ᵁ V) hn'
     (pullbackRationalPluriForms sX μ Ω)]
   ext E
   rw [coeff_divisorOfForm, coeff_divisorOfForm]
-  rw [Helpers_lem_bcv_model_dlt_lc.ordForm_pullback_pullback V.ι (μ ∣_ V)
+  rw [MMP.DltLogCanonical.ordForm_pullback_pullback V.ι (μ ∣_ V)
     ((μ ⁻¹ᵁ V).ι ≫ μ) (morphismRestrict_ι μ V) hbijV hbijr hd E Ω,
-    Helpers_lem_bcv_model_dlt_lc.ordForm_pullback_pullback μ (μ ⁻¹ᵁ V).ι ((μ ⁻¹ᵁ V).ι ≫ μ) rfl
+    MMP.DltLogCanonical.ordForm_pullback_pullback μ (μ ⁻¹ᵁ V).ι ((μ ⁻¹ᵁ V).ι ≫ μ) rfl
     hbijμ hbijV' hd E Ω]
 
 /-- The pull-back of an `ℝ`-Cartier divisor along `p` restricts to the pull-back along the
@@ -407,17 +407,17 @@ private theorem isRCartierPullback_morphismRestrict {W Z : Scheme.{u}} [IsIntegr
     {G : RDivisor W} (hG : MMP.Flips.IsRCartierPullback p D G) :
     MMP.Flips.IsRCartierPullback (p ∣_ S) (DivisorWithCoeffs.restrictOpen S D)
       (DivisorWithCoeffs.restrictOpen (p ⁻¹ᵁ S) G) := by
-  haveI : IsDominant S.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty S
+  haveI : IsDominant S.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty S
   haveI : IsDominant (p ⁻¹ᵁ S).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (p ⁻¹ᵁ S)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty (p ⁻¹ᵁ S)
   haveI : IsDominant (p ∣_ S) := isDominant_morphismRestrict p S
   obtain ⟨hDcc, hGcc⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hG
-  have hres := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen S hDcc
+    MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hG
+  have hres := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen S hDcc
   have hresW :=
-    Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen (p ⁻¹ᵁ S) hGcc
+    MMP.ExceptionalTransform.isRCartierPullback_restrictOpen (p ⁻¹ᵁ S) hGcc
   obtain ⟨Gp, hGp, -⟩ := MMP.Flips.existsUnique_isRCartierPullback (p ∣_ S)
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hres).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hres).2
   have h1 : MMP.Flips.IsRCartierPullback ((p ∣_ S) ≫ S.ι) D Gp :=
     (MMP.Flips.IsRCartierPullback.comp_iff hres).mpr hGp
   have h2 : MMP.Flips.IsRCartierPullback ((p ⁻¹ᵁ S).ι ≫ p) D
@@ -459,7 +459,7 @@ private theorem exists_isRCartierPullback_restrict (hX : IsNormalVariety k sX) {
     (V : X.Opens) [Nonempty V] [CompactSpace V] [Nonempty (μ ⁻¹ᵁ V)] [CompactSpace (μ ⁻¹ᵁ V)]
     {P' : Divisor V} (hP' : P'.IsCartier) (t : ℝ) :
     haveI : IsDominant μ := hμ.isDominant
-    haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+    haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
     haveI : IsDominant (μ ∣_ V) := isDominant_morphismRestrict μ V
     haveI : LocallyOfFiniteType (μ ∣_ V ≫ V.ι ≫ sX) :=
       locallyOfFiniteType_morphismRestrict_comp μ V
@@ -473,7 +473,7 @@ private theorem exists_isRCartierPullback_restrict (hX : IsNormalVariety k sX) {
           (pullbackRationalPluriForms sX V.ι Ω))) +
           (B'.restrictOpen (μ ⁻¹ᵁ V) + t • Divisor.toRDivisor Q)) := by
   haveI : IsDominant μ := hμ.isDominant
-  haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   haveI : IsDominant (μ ∣_ V) := isDominant_morphismRestrict μ V
   obtain ⟨Q, hQ⟩ := MMP.Threefold.Bridges.exists_isPullback_of_isDominant (μ ∣_ V) hP'
   refine ⟨Q, _, hQ, ?_⟩
@@ -481,7 +481,7 @@ private theorem exists_isRCartierPullback_restrict (hX : IsNormalVariety k sX) {
   have h2 := isRCartierPullback_toRDivisor_of_isPullback hP' hQ
   have h3 := h1.add_smul h2 t
   rw [restrictOpen_toRDivisor_add, restrictOpen_toRDivisor_add,
-    Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι V hn Ω,
+    MMP.DltLogCanonical.divisorOfForm_pullback_ι V hn Ω,
     divisorOfForm_pullback_restrict hX hn Ω μ hμ hX' V, add_assoc, add_assoc] at *
   exact h3
 
@@ -590,9 +590,9 @@ private theorem coeff_eq_of_isPullback (f : X ⟶ Y) [IsDominant f] (μ : X' ⟶
   have hP₀M' := Divisor.IsPullback.comp hPc₀ hP₀' hP₀M
     (map_componentGenericPoint_notMem_supp_of_isDominant _ _)
   have e1 := Divisor.IsPullback.eq hPc hQM'
-    (Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom c1.symm hT₁)
+    (MMP.DltLogCanonical.isPullback_of_eq_hom c1.symm hT₁)
   have e2 := Divisor.IsPullback.eq hPc₀ hP₀M'
-    (Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom c2.symm hT₂)
+    (MMP.DltLogCanonical.isPullback_of_eq_hom c2.symm hT₂)
   have hmem : E''.genericPoint ∈ Set.range (X'.homOfLE hm₁) := by
     refine ⟨⟨(μ ⁻¹ᵁ (f ⁻¹ᵁ U)).ι E''.genericPoint, hxM⟩, ?_⟩
     refine (μ ⁻¹ᵁ (f ⁻¹ᵁ U)).ι.isOpenEmbedding.injective ?_
@@ -697,7 +697,7 @@ private theorem valuation_eq_comap_restrict (D : DivisorOver k sX) (U : X.Opens)
   have := hY.isNormal
   have := hY.isLocallyNoetherian
   have : IsDominant (D.f ∣_ U) := hf.isDominant
-  have := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  have := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -719,7 +719,7 @@ private theorem coeff_le_one_of_isSubLcOver (hX : IsNormalVariety k sX) {n : ℕ
     (hsub : IsSubLcOver sX f U n (divisorOfForm Ω) D_V)
     (E'' : Mori.PrimeDivisor (μ ⁻¹ᵁ (f ⁻¹ᵁ U))) :
     haveI : IsDominant μ := hμ.isDominant
-    haveI : IsDominant (f ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    haveI : IsDominant (f ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
     haveI : IsDominant (μ ∣_ (f ⁻¹ᵁ U)) := isDominant_morphismRestrict μ (f ⁻¹ᵁ U)
     haveI : LocallyOfFiniteType (μ ∣_ (f ⁻¹ᵁ U) ≫ (f ⁻¹ᵁ U).ι ≫ sX) :=
       locallyOfFiniteType_morphismRestrict_comp μ (f ⁻¹ᵁ U)
@@ -729,7 +729,7 @@ private theorem coeff_le_one_of_isSubLcOver (hX : IsNormalVariety k sX) {n : ℕ
           (μ ∣_ (f ⁻¹ᵁ U)) (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω))) + D') →
       D'.coeff E'' ≤ 1 := by
   haveI : IsDominant μ := hμ.isDominant
-  haveI : IsDominant (f ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (f ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsDominant (μ ∣_ (f ⁻¹ᵁ U)) := isDominant_morphismRestrict μ (f ⁻¹ᵁ U)
   haveI : LocallyOfFiniteType (μ ∣_ (f ⁻¹ᵁ U) ≫ (f ⁻¹ᵁ U).ι ≫ sX) :=
     locallyOfFiniteType_morphismRestrict_comp μ (f ⁻¹ᵁ U)
@@ -740,11 +740,11 @@ private theorem coeff_le_one_of_isSubLcOver (hX : IsNormalVariety k sX) {n : ℕ
   have hn := hK.topologicalKrullDim_eq
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX) hn
   have hωV : pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero _
-      (Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective _) hd hΩ
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero _
+      (MMP.DltLogCanonical.functionFieldMap_ι_bijective _) hd hΩ
   have hKV_eq : divisorOfForm (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω) =
       (divisorOfForm Ω).restrictOpen (f ⁻¹ᵁ U) :=
-    Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι _ hn Ω
+    MMP.DltLogCanonical.divisorOfForm_pullback_ι _ hn Ω
   have hKV : (divisorOfForm (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω)).IsCanonicalDivisor
       ((f ⁻¹ᵁ U).ι ≫ sX) n := by
     rw [hKV_eq]
@@ -803,7 +803,7 @@ private theorem isSubLcOver_of_forall_nonneg (hX : IsNormalVariety k sX) {n : �
     [Nonempty (μ ⁻¹ᵁ (f ⁻¹ᵁ U))] {D_V : RDivisor (f ⁻¹ᵁ U)}
     {D' : RDivisor (μ ⁻¹ᵁ (f ⁻¹ᵁ U))} :
     haveI : IsDominant μ := hμ.isDominant
-    haveI : IsDominant (f ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    haveI : IsDominant (f ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
     haveI : IsDominant (μ ∣_ (f ⁻¹ᵁ U)) := isDominant_morphismRestrict μ (f ⁻¹ᵁ U)
     haveI : LocallyOfFiniteType (μ ∣_ (f ⁻¹ᵁ U) ≫ (f ⁻¹ᵁ U).ι ≫ sX) :=
       locallyOfFiniteType_morphismRestrict_comp μ (f ⁻¹ᵁ U)
@@ -817,7 +817,7 @@ private theorem isSubLcOver_of_forall_nonneg (hX : IsNormalVariety k sX) {n : �
             (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω))) D' ν.valuation b → 0 ≤ b) →
       IsSubLcOver sX f U n (divisorOfForm Ω) D_V := by
   haveI : IsDominant μ := hμ.isDominant
-  haveI : IsDominant (f ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (f ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsDominant (μ ∣_ (f ⁻¹ᵁ U)) := isDominant_morphismRestrict μ (f ⁻¹ᵁ U)
   haveI : LocallyOfFiniteType (μ ∣_ (f ⁻¹ᵁ U) ≫ (f ⁻¹ᵁ U).ι ≫ sX) :=
     locallyOfFiniteType_morphismRestrict_comp μ (f ⁻¹ᵁ U)
@@ -826,18 +826,18 @@ private theorem isSubLcOver_of_forall_nonneg (hX : IsNormalVariety k sX) {n : �
   have hn := hK.topologicalKrullDim_eq
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX) hn
   have hωV : pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero _
-      (Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective _) hd hΩ
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero _
+      (MMP.DltLogCanonical.functionFieldMap_ι_bijective _) hd hΩ
   have hKV_eq : divisorOfForm (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω) =
       (divisorOfForm Ω).restrictOpen (f ⁻¹ᵁ U) :=
-    Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι _ hn Ω
+    MMP.DltLogCanonical.divisorOfForm_pullback_ι _ hn Ω
   have hKV : (divisorOfForm (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω)).IsCanonicalDivisor
       ((f ⁻¹ᵁ U).ι ≫ sX) n := by
     rw [hKV_eq]
     exact hK.restrictOpen hX _
   have hKDV : IsCartierCombination (Divisor.toRDivisor
       (divisorOfForm (pullbackRationalPluriForms sX (f ⁻¹ᵁ U).ι Ω)) + D_V) :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hpb).1
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hpb).1
   have hY : IsNormalVariety k ((μ ∣_ (f ⁻¹ᵁ U)) ≫ (f ⁻¹ᵁ U).ι ≫ sX) := by
     rw [← Category.assoc, morphismRestrict_ι, Category.assoc]
     exact hX'.restrictOpen _

@@ -150,7 +150,7 @@ private theorem exists_smooth_homOfVector_of_isRegularSystemOfParameters' {k : T
     funext s
     rw [Function.comp_apply, Module.Basis.baseChange_apply,
       MMP.Flips.ResolutionInputs.basisOfBijective_apply]
-  have := Helpers_lem_tsr_snc_chart_exists.linearIndependent_tmul_D_of_bijective
+  have := MMP.SncChartExistence.linearIndependent_tmul_D_of_bijective
     (R₀ := R₀) hk (fun s => t (j s)) hli
   simp only [hg]
   exact this
@@ -181,7 +181,7 @@ private theorem exists_smooth_homOfVector_open' {k : Type u} [Field k] [PerfectF
   have hrsop := isRegularSystemOfParameters_map_ringEquiv' e ht
   refine exists_smooth_homOfVector_of_isRegularSystemOfParameters' (W.ι ≫ sB) x' hx' hrsop
     (fun a => W.topIso.inv.hom (s a)) j hj fun a => ?_
-  rw [Helpers_lem_tsr_snc_chart_exists.germ_topIso_inv, hs]
+  rw [MMP.SncChartExistence.germ_topIso_inv, hs]
   rfl
 
 /-- The morphism `X ⟶ Spec k[σ]` given by sections `v` is, up to the canonical isomorphism of
@@ -270,7 +270,7 @@ private theorem coe_support_monoidToricBoundary {k : Type u} [Field k] (r : ℕ)
 private theorem toricMonomial_eq_prod_X {k : Type u} [Field k] (r : ℕ) :
     (toricMonomial k r : MvPolynomial (ULift.{u} (Fin r)) k) =
       ∏ i : ULift.{u} (Fin r), MvPolynomial.X i := by
-  have := Helpers_lem_tsr_res2_chart_boundary_ideal.prod_single_aux' (k := k)
+  have := MMP.SmoothChartBoundaryIdeal.prod_single_aux' (k := k)
     (Finset.univ : Finset (ULift.{u} (Fin r)))
     (fun i : ULift.{u} (Fin r) => (Finsupp.single i 1 : ULift.{u} (Fin r) →₀ ℕ))
   exact this.symm
@@ -324,12 +324,12 @@ private theorem comap_monoidToricBoundary_eq_suppIdeal {k : Type u} [Field k] {B
         ((Scheme.ΓSpecIso (.of k)).inv ≫ f.appTop).hom v) :
           CommRingCat.of (AddMonoidAlgebra k (ULift.{u} (Fin r) →₀ ℕ)) ⟶ Γ(X, ⊤))) =
       D.suppIdeal.comap ι := by
-  have h1 := Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth ι D.supp
+  have h1 := MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth ι D.supp
     (⟨ι.base ⁻¹' (D.supp : Set B), D.supp.isClosed.preimage ι.continuous⟩ :
       TopologicalSpace.Closeds X) rfl
   rw [Mori.DivisorWithCoeffs.suppIdeal, h1]
   unfold monoidToricBoundary
-  refine Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth _ _ _ ?_
+  refine MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth _ _ _ ?_
   have := preimage_support_monoidToricBoundary f v
   unfold monoidToricBoundary at this
   rw [Scheme.IdealSheafData.coe_support_vanishingIdeal] at this
@@ -344,7 +344,7 @@ private theorem mem_zeroLocus_iff_of_mem {B : Scheme.{u}} (V : B.Opens) (f : Γ(
   simp only [Set.mem_singleton_iff, forall_eq]
   rw [Scheme.mem_basicOpen B f x.1 x.2,
     Scheme.mem_basicOpen V.toScheme (U := (⊤ : V.toScheme.Opens)) _ x trivial,
-    Helpers_lem_tsr_snc_chart_exists.germ_topIso_inv V x f]
+    MMP.SncChartExistence.germ_topIso_inv V x f]
   refine not_congr ⟨fun h => h.map ((V.stalkIso x).inv.hom), fun h => ?_⟩
   have := h.map ((V.stalkIso x).hom.hom)
   rwa [← CommRingCat.comp_apply, Iso.inv_hom_id, CommRingCat.id_apply] at this
@@ -435,7 +435,7 @@ public theorem exists_isBaseChart {k : Type u} [Field k] [PerfectField k] {B : S
     obtain ⟨x', hx', hxy⟩ := y.2.1
     have : x' = ⟨y.1, hVW y.2⟩ := Subtype.ext hxy
     exact this ▸ hx'
-  have hsm' := Helpers_lem_tsr_snc_chart_exists.smooth_homOfVector_restrict sB W V hVW U₂ hV
+  have hsm' := MMP.SncChartExistence.smooth_homOfVector_restrict sB W V hVW U₂ hV
     (σ := ULift.{u} (Fin r)) (fun a => s (eqv a.down)) hsm
   have hVU : ∀ E, V ≤ U E := fun E => hVW.trans (hWU E)
   let fV : {E : Mori.PrimeDivisor B // E ∈ D.support ∧ b ∈ E.support} → Γ(B, V) :=
@@ -455,7 +455,7 @@ public theorem exists_isBaseChart {k : Type u} [Field k] [PerfectField k] {B : S
   let u : Fin r → Γ(B, V) := fun a => fV (eqv a)
   have hz : ∀ a, V.ι.base ⁻¹' ((eqv a).1.idealSheaf.support : Set B) =
       V.toScheme.zeroLocus {V.topIso.inv.hom (u a)} := fun a =>
-    Helpers_lem_tsr_snc_chart_exists.preimage_support_eq_zeroLocus (eqv a).1.idealSheaf V _
+    MMP.SncChartExistence.preimage_support_eq_zeroLocus (eqv a).1.idealSheaf V _
       (hfV (eqv a))
   have hvec : (fun i : ULift.{u} (Fin r) => V.topIso.inv.hom (u i.down)) =
       fun a => V.topIso.inv.hom ((B.presheaf.map (homOfLE hVW).op).hom (s (eqv a.down))) :=
@@ -477,7 +477,7 @@ public theorem exists_isBaseChart {k : Type u} [Field k] [PerfectField k] {B : S
     have hsuppD : (D.supp : Set B) = ⋃ E ∈ D.support, (E.idealSheaf.support : Set B) := by
       rw [Mori.DivisorWithCoeffs.supp, TopologicalSpace.Closeds.coe_finset_sup]
       simp [Finset.sup_set_eq_biUnion]
-    rw [hprod, Helpers_lem_tsr_snc_chart_exists.zeroLocus_prod_eq_iUnion, hsuppD,
+    rw [hprod, MMP.SncChartExistence.zeroLocus_prod_eq_iUnion, hsuppD,
       Set.preimage_iUnion₂]
     ext y
     simp only [Set.mem_iUnion]

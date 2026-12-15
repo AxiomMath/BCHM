@@ -20,8 +20,8 @@ Proof: Poincaré duality on `M` and on the open submanifold `U = M - X` with `μ
 (`bijective_dualityMap_of_bijective_capProduct`), with the proper deformations of
 neighbourhoods of `X`, which fix `X` (`HasProperNeighbourhoodDeformations`).
 
-Tagged: `thm_ext_c19_alexander_duality_general`, `thm_ext_c19_poincare_alexander_duality`,
-`lem_c19_topological_dual_class_well_defined`.
+This proves Alexander duality for a general closed subset, Poincaré–Alexander duality, and
+the well-definedness of the topological dual class.
 -/
 
 @[expose] public noncomputable section

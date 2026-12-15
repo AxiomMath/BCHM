@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_monomial_ideal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_monomial_ideal` is a card.
+Closure of monomials under pullback of sections, used to show that the torific ideal of a graded
+chart model is monomial (`MonomialTorificIdeal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_monomial_ideal
+namespace MMP.MonomialTorificIdeal
 
 universe u
 
@@ -230,4 +230,4 @@ theorem mem_closure_fst_mul_mono {Y : Scheme.{u}} [IsAffine Y] {k : Type u} [Fie
   | add x y _ _ hx hy => exact add_mem hx hy
   | neg x _ hx => exact neg_mem hx
 
-end Helpers_lem_tzn1_qt_model_torific_monomial_ideal
+end MMP.MonomialTorificIdeal

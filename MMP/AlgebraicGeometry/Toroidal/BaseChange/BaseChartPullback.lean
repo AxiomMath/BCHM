@@ -76,7 +76,7 @@ private theorem uMap'_restrict {k : Type u} [Field k] {B : Scheme.{u}} (sB : B �
   congr 1
   · rw [htop]; rfl
   · funext i
-    exact (Helpers_lem_tsr_snc_chart_exists.appTop_homOfLE_topIso_inv V V' h (u i.down)).symm
+    exact (MMP.SncChartExistence.appTop_homOfLE_topIso_inv V V' h (u i.down)).symm
 
 /-- A base chart restricts to a base chart on any smaller open neighbourhood of the point. -/
 private theorem IsBaseChart.restrict {k : Type u} [Field k] {B : Scheme.{u}}
@@ -115,7 +115,7 @@ private theorem IsBaseChart.preimage_supp_eq_iUnion {k : Type u} [Field k] {B : 
   have hprod : ∏ i : ULift.{u} (Fin r), V.topIso.inv.hom (u i.down) =
         ∏ a : Fin r, V.topIso.inv.hom (u a) :=
       Fintype.prod_equiv Equiv.ulift _ _ fun i => rfl
-  rw [hprod, Helpers_lem_tsr_snc_chart_exists.zeroLocus_prod_eq_iUnion]
+  rw [hprod, MMP.SncChartExistence.zeroLocus_prod_eq_iUnion]
 
 /-- On the chart, a point lies in `Supp D` iff one of the coordinates `u_i` vanishes there. -/
 private theorem IsBaseChart.mem_supp_iff {k : Type u} [Field k] {B : Scheme.{u}}
@@ -161,7 +161,7 @@ private theorem radical_ofIdealTop_span {Y : Scheme.{u}} [IsAffine Y] (a : Γ(Y,
     (ha : (Ideal.span {a}).IsRadical) :
     (Scheme.IdealSheafData.ofIdealTop (Ideal.span {a})).radical =
       Scheme.IdealSheafData.ofIdealTop (Ideal.span {a}) := by
-  refine Helpers_lem_tsr_res2_chart_boundary_ideal.ext_of_isAffine_top ?_
+  refine MMP.SmoothChartBoundaryIdeal.ext_of_isAffine_top ?_
   rw [Scheme.IdealSheafData.radical_ideal, ofIdealTop_ideal_top]
   exact ha.radical
 
@@ -184,12 +184,12 @@ private theorem IsBaseChart.isRadical_span {k : Type u} [Field k] {B : Scheme.{u
     rwa [Ideal.map_span, Set.image_singleton] at this
   have hI := radical_ofIdealTop_span a hap.isRadical
   set I := Scheme.IdealSheafData.ofIdealTop (Ideal.span {a}) with hIdef
-  have h1 := Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth
+  have h1 := MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth
     (uMap' k sB V u) I.support
     ⟨(uMap' k sB V u).base ⁻¹' (I.support : Set _),
       I.support.isClosed.preimage (uMap' k sB V u).continuous⟩ rfl
   rw [Scheme.IdealSheafData.vanishingIdeal_support, hI, hIdef,
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_ofIdealTop_span] at h1
+    MMP.SmoothChartBoundaryIdeal.comap_ofIdealTop_span] at h1
   have h2 := congrArg (fun J : V.toScheme.IdealSheafData => J.ideal ⟨⊤, isAffineOpen_top _⟩) h1
   simp only at h2
   rw [ofIdealTop_ideal_top, Scheme.IdealSheafData.vanishingIdeal_ideal] at h2

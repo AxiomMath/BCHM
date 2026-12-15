@@ -507,7 +507,7 @@ public theorem IsFiniteGenerationDatum.exists_fixedDivisorOver_subset_stableFixe
   have hΓ0 : 0 ≤ Γ δ := by
     rw [hΓδ]; exact transformDivisor_nonneg μ hΔ0
   have hΓklt : MMP.Fourfold.IsRealKltPair sY (Γ δ) := by
-    rw [hΓδ]; exact Helpers_thm_bqp_klt_compactification.isRealKltPair_of_isKawamataLogTerminal' hklt
+    rw [hΓδ]; exact MMP.KltCompactificationExistence.isRealKltPair_of_isKawamataLogTerminal' hklt
   have hAbig : A.IsRelativelyBig π :=
     MMP.ChainRelativeBigCoreUniformFreeness.isRelativelyBig_of_hasRelativelyAmpleMultiple sX sZ π
       hF.comp_eq (MMP.IndexTailFromSequence.hasRelativelyAmpleMultiple_of_isRelativelyAmple hX

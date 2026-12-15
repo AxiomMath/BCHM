@@ -38,7 +38,7 @@ universe u
 
 namespace MMP.BCHM.RationalMap
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive Helpers_lem_voc_section_algebra_non_positive
+open MMP.Mori MMP.NonPositiveSections MMP.NonPositiveSectionAlgebra
 
 /-- On a common model `W` of `φ : X ⤏ Y`, whose projections induce isomorphisms of function
 fields, there is a field isomorphism `k(Y) ≃ k(X)` compatible with `φ`. -/

@@ -267,7 +267,7 @@ private theorem isExact_iff_monoid {ι Q : Type*} [AddCommMonoid Q] [IsCancelAdd
     rw [← hab, map_add]
     abel
   · intro h q ⟨z, hz⟩
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_base_change_chart_integral_closure.gg_exists z
+    obtain ⟨a, b, rfl⟩ := MMP.PushoutAlgebraNormalization.gg_exists z
     rw [map_sub, gg_lift_of, gg_lift_of] at hz
     refine h q a b (GrothendieckAddGroup.of_injective ?_)
     rw [map_add]
@@ -587,7 +587,7 @@ private theorem zeta_pow_eq_one {ι Q : Type*} [AddCommMonoid Q] (θ : (ι →�
         rw [this, map_nsmul, map_nsmul]
       rw [this, ofAdd_nsmul, map_pow]
   obtain ⟨n, hn, z, hz⟩ := (mem_satLattice_iff θ p).1 p.2
-  obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_base_change_chart_integral_closure.gg_exists z
+  obtain ⟨a, b, rfl⟩ := MMP.PushoutAlgebraNormalization.gg_exists z
   refine ⟨n, hn, ?_⟩
   have hz' : GrothendieckAddGroup.of (θ a) - GrothendieckAddGroup.of (θ b) =
       n • (p : GrothendieckAddGroup Q) := by
@@ -818,7 +818,7 @@ public theorem SharpChartOverBase.IsExact.exists_chart_of_isNormalizedBaseChange
   subst hw₀
   haveI := c.etale_φ
   obtain ⟨O, hxO, hO⟩ :=
-    Helpers_lem_tzn1_al_submanifold_base_change_codim.exists_open_fibre_eq c.φ c.x
+    MMP.SubmanifoldBaseChange.exists_open_fibre_eq c.φ c.x
   let c' := AlgebraizationChartAux.restrictChart c O hxO
   have hc' : c'.IsExact := hc
   have hx' : ∀ y : c'.U, c'.φ.base y = g₀.base w₀ ↔ y = c'.x := by

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Toroidal.Exactification.BoundaryComponentLab
 public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
 
 /-!
-Helpers of card `lem_tzn1_or_flatten_divisibility`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_flatten_divisibility` is a card.
+Divisibility of monomials in local rings and stalks of principal ideal sheaves, used to show that an
+invertible monomial ideal orders the exponents of a base chart.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_flatten_divisibility
+namespace MMP.InvertibleMonomialDivisibility
 
 universe u
 
@@ -197,4 +197,4 @@ theorem stalk_principal_aux {Y : Scheme.{u}} (I : Y.IdealSheafData)
 
 end DivisibilityAux
 
-end Helpers_lem_tzn1_or_flatten_divisibility
+end MMP.InvertibleMonomialDivisibility

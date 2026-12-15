@@ -11,7 +11,7 @@ public import StacksFrontier.RingTheory.Derivation.Regularity
 /-!
 # The locus `X°` of regular and double-crossing points
 
-FA Remark 2.6 (`def_fa2_discrepancy_nonnormal`) uses, for `X` satisfying (2.6.1), "the open set
+FA Remark 2.6 (`IsNonnormalDiscrepancyWith`) uses, for `X` satisfying (2.6.1), "the open set
 `X° ⊆ X` of points that are regular or of the form in (2.6.1)", whose complement has codimension
 `≥ 2`. This file defines that locus for all points of `X` and proves the parts of the claim that
 need no theory beyond the source.

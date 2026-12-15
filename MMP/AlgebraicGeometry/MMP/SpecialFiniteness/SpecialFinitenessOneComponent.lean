@@ -358,7 +358,7 @@ private theorem exists_isTerminalDatum_canonical {k : Type} [Field k] [IsAlgClos
     hsub (Finset.mem_union_left _ (Finsupp.mem_support_iff.mpr hP))
   have hFRc : ∀ P, FR.coeff P = ((F.coeff P : ℚ) : ℝ) := fun P => QDivisor.coeff_toRDivisor F P
   have hT'nexc : ¬ Flips.IsExceptionalPrimeDivisor sX f T' := by
-    rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hXnv
+    rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hXnv
       hY hf T', hTS, T.coheight_genericPoint]
     decide
   have htR : 0 < (t : ℝ) := by exact_mod_cast ht

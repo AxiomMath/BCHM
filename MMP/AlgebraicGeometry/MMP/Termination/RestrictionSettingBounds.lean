@@ -372,11 +372,11 @@ private theorem isEffective_sub_of_isRelativelyNef_tb {X V W U : Scheme.{0}}
   have hV' : IsNormalVariety ℂ (s ≫ sW) := by rw [hs]; exact hV
   have hMnef : IsRelativelyNef ℂ (s ≫ sW) g qD :=
     MMP.Fourfold.isRelativelyNef_of_isRCartierPullback πX πW g s hcomm hM hqD
-  have hqcc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hqcc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hqD).2
-  have hgcc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hgcc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hgD).2
-  have hBcc := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_sub' hgcc hqcc
+  have hBcc := MMP.ExceptionalTransform.isCartierCombination_sub' hgcc hqcc
   refine isEffective_of_isNumericallyEquivalentOver_pullback ℂ sX (s ≫ sW) hX hV' g hs.symm hgb
     hD hgD hqcc hMnef hBcc hBG ?_
   rw [show qD + (gD - qD) = gD by abel]
@@ -717,7 +717,7 @@ public theorem le_liftDivisor_and_liftDivisor_le
   have hc1 : MMP.Flips.IsCartierCombination
       (Divisor.toRDivisor (formDivisor sY σ') + Finsupp.single T 1 +
         Mori.RationalMap.transformDivisor φ (Δ - Finsupp.single S 1 - A)) := by
-    have := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_sub' hc' hAY
+    have := MMP.ExceptionalTransform.isCartierCombination_sub' hc' hAY
     convert this using 1
     abel
   have hc1T : (Divisor.toRDivisor (formDivisor sY σ') + Finsupp.single T 1 +
@@ -758,7 +758,7 @@ public theorem le_liftDivisor_and_liftDivisor_le
       0 ≤ (qA - pA).coeff G := by
     intro G hG
     obtain ⟨P, -, -, htr⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hYv q hWq hCR.isBirationalMorphism_snd G hG
     have h1 := htr (qA - pA)
     rw [map_sub, hpush1, hpush2, sub_self] at h1
@@ -777,9 +777,9 @@ public theorem le_liftDivisor_and_liftDivisor_le
     rw [Flips.IsRCartierPullback.coeff_of_transformPrimeDivisor_inverse_eq_some hYv hWq
       hCR.isBirationalMorphism_snd hqA hAR.transformPrimeDivisor_inverse_snd]
     exact hAYT
-  have hpAc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hpAc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hpA).2
-  have hqAc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hqAc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hqA).2
   obtain ⟨GpA, hGpA, -⟩ := RDivisor.existsUnique_isRestriction R.idealSheaf.subschemeι R hjR pA
     hpAc hpAR

@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Birational.Transform
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bsl_b_to_c_base_locus_transfer`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_b_to_c_base_locus_transfer` is a card.
+Non-negativity of transformed divisors, used to compare stable base loci on a model with an
+exceptional excess (`MMP/AlgebraicGeometry/MMP/Induction/StableBaseLocusExceptionalExcess.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_b_to_c_base_locus_transfer
+namespace MMP.StableBaseLocusExceptionalExcess
 
 universe u
 
@@ -45,4 +45,4 @@ theorem transformDivisor_nonneg'' {k : Type u} [Field k] {W Y : Scheme.{u}}
   rw [htr]
   exact (Finsupp.le_def.1 hE) E'
 
-end Helpers_lem_bsl_b_to_c_base_locus_transfer
+end MMP.StableBaseLocusExceptionalExcess

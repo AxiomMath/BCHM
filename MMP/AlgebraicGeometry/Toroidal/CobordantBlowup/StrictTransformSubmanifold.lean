@@ -174,14 +174,14 @@ private theorem exists_data_of_chart {k : Type u} [Field k] {B X : Scheme.{u}}
           c.ψ.appTop.hom (AffineSpace.coord _ ⟨Fin.castLE hl i⟩)))).ideal ⟨V, hV⟩ := by
       rw [Scheme.IdealSheafData.ofIdealTop_ideal]
       exact Ideal.mem_map_of_mem _ (Ideal.subset_span ⟨i, rfl⟩)
-    have h1 := Helpers_lem_tzn1_al_local_desingularization_parameters.germ_mem_maximalIdeal_of_mem_support
+    have h1 := MMP.ClosedSubschemeRelativeParameters.germ_mem_maximalIdeal_of_mem_support
       _ ⟨V, hV⟩ z hzV hzs _ hmem
     have h2 : c.U.presheaf.germ V z hzV ((c.U.presheaf.map (homOfLE le_top).op).hom
         (c.ψ.appTop.hom (AffineSpace.coord _ ⟨Fin.castLE hl i⟩))) =
         c.U.presheaf.germ ⊤ z trivial (c.ψ.appTop.hom (AffineSpace.coord _ ⟨Fin.castLE hl i⟩)) :=
       TopCat.Presheaf.germ_res_apply c.U.presheaf (homOfLE le_top) z hzV _
     rw [h2] at h1
-    exact (Helpers_lem_tzn1_al_local_desingularization_parameters.evaluation_eq_zero_iff_germ_mem
+    exact (MMP.ClosedSubschemeRelativeParameters.evaluation_eq_zero_iff_germ_mem
       c.ψ z _).2 h1
   obtain ⟨Ww, hw, t, hgen, hrel⟩ := c.exists_isRelativeParameters_of_comap_eq I z hz hl hz0 hI
   obtain ⟨U, hU, hx0U, hUW⟩ := exists_isAffineOpen_mem_and_subset (x := x0) (U := Ww) hw

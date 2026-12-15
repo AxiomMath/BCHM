@@ -331,7 +331,7 @@ public theorem ExistenceOfLogTerminalModels.exists_pos_forall_isInRelativeDiviso
   haveI : IsSeparated q := IsSeparated.of_comp q (Y ↘ ⊤_ Scheme)
   obtain ⟨hh, hinv, hcomp⟩ := hres.exists_isInverse_compHom
   have hpq : p ≫ f = q ≫ fY :=
-    Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver μ p q hh hinv hcomp hbc.isOver
+    MMP.NonPositiveSections.comp_eq_comp_of_isOver μ p q hh hinv hcomp hbc.isOver
   have hpos : ∀ (G' : Mori.PrimeDivisor W) (G : Mori.PrimeDivisor S),
       Mori.RationalMap.transformPrimeDivisor p.toRationalMap G' = some G →
       Mori.RationalMap.transformPrimeDivisor μ G = none → 0 < (pD - qD).coeff G' :=

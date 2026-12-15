@@ -235,7 +235,7 @@ private lemma isPullback_slice (Yo : Over (Spec (.of k))) {U : Scheme.{u}}
     IsPullback I.subschemeι (I.subschemeι ≫ φ ≫ sndP Yo) φ (sec Yo) := by
   have hvan : I.subschemeι.appTop (φ.appTop (tP Yo - 1)) = 0 := by
     subst hI
-    exact Helpers_lem_tzn1_submanifold_chart.appTop_subschemeι_ofIdealTop_eq_zero
+    exact MMP.SubmanifoldToroidalChart.appTop_subschemeι_ofIdealTop_eq_zero
       {φ.appTop (tP Yo - 1)} rfl
   have hcomm : I.subschemeι ≫ φ = (I.subschemeι ≫ φ ≫ sndP Yo) ≫ sec Yo := by
     have h := slice_eq Yo (I.subschemeι ≫ φ) (by
@@ -245,7 +245,7 @@ private lemma isPullback_slice (Yo : Over (Spec (.of k))) {U : Scheme.{u}}
       I.subschemeι.ker ≤ a.ker := by
     intro T a b hab
     rw [Scheme.IdealSheafData.ker_subschemeι, hI]
-    refine Helpers_lem_tzn1_submanifold_chart.ofIdealTop_span_le_ker a _ ?_
+    refine MMP.SubmanifoldToroidalChart.ofIdealTop_span_le_ker a _ ?_
     intro g hg
     rw [Set.mem_singleton_iff] at hg
     subst hg
@@ -295,7 +295,7 @@ private lemma smooth_reindex_gen {m n : Type u} [Finite n] (i : m → n)
   let T : Scheme.{u} := Spec (.of (ULift.{u} ℤ))
   let f : S ⟶ T := specULiftZIsTerminal.from S
   haveI : Smooth (AffineSpace.reindex i T) :=
-    Helpers_lem_tzn1_or_sharp_chart_base_chart.aux_smooth_reindex i hi T
+    MMP.BaseChartRestriction.aux_smooth_reindex i hi T
   have hL : IsPullback (AffineSpace.reindex i S ≫ (𝔸(m; S) ↘ S)) (AffineSpace.map n f) f
       (AffineSpace.reindex i T ≫ (𝔸(m; T) ↘ T)) := by
     rw [AffineSpace.reindex_over, AffineSpace.reindex_over]
@@ -348,7 +348,7 @@ private lemma etale_slice_psi {S X : Scheme.{u}} {m m₁ : ℕ} (hm : m₁ + 1 =
     fun jj => AffineSpace.homOfVector_appTop_coord _ _ _
   have hvan : I.subschemeι.appTop (ψ.appTop (AffineSpace.coord S ⟨c₀⟩)) = 0 := by
     rw [hI]
-    exact Helpers_lem_tzn1_submanifold_chart.appTop_subschemeι_ofIdealTop_eq_zero
+    exact MMP.SubmanifoldToroidalChart.appTop_subschemeι_ofIdealTop_eq_zero
       {ψ.appTop (AffineSpace.coord S ⟨c₀⟩)} rfl
   have hcomm : I.subschemeι ≫ ψ = ψ₁ ≫ j := by
     refine AffineSpace.hom_ext ?_ ?_
@@ -366,7 +366,7 @@ private lemma etale_slice_psi {S X : Scheme.{u}} {m m₁ : ℕ} (hm : m₁ + 1 =
       a ≫ ψ = b ≫ j → I.subschemeι.ker ≤ a.ker := by
     intro T a b hab
     rw [Scheme.IdealSheafData.ker_subschemeι, hI]
-    refine Helpers_lem_tzn1_submanifold_chart.ofIdealTop_span_le_ker a _ ?_
+    refine MMP.SubmanifoldToroidalChart.ofIdealTop_span_le_ker a _ ?_
     intro g hg
     rw [Set.mem_singleton_iff] at hg
     subst hg
@@ -433,7 +433,7 @@ private lemma comap_Kfam {Y' S A : Scheme.{u}} (ρ : S ⟶ A) {κ : Type*} (χ :
       ((fun i : ULift.{u} (Fin m₁) ↦ h.appTop (AffineSpace.coord S i) ^ d) ''
           {i | i.down.val < n} ∪
         Set.range fun j ↦ (h ≫ (𝔸(ULift.{u} (Fin m₁); S) ↘ S) ≫ ρ).appTop (χ j))) := by
-  rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image']
+  rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image']
   congr 2
   rw [Set.image_union, Set.image_image, ← Set.range_comp]
   simp only [map_pow]
@@ -526,9 +526,9 @@ private lemma boundary_slice {Y P U U₁ Z : Scheme.{u}} (DY : Y.IdealSheafData)
     subst hφ₁ hκ
     simpa [Scheme.Hom.comp_base] using this
   subst e
-  rw [Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth φ₁ T
+  rw [MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth φ₁ T
     ⟨φ₁.base ⁻¹' (T : Set Y), T.isClosed.preimage φ₁.continuous⟩ rfl,
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth κ₁ Tb
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth κ₁ Tb
     ⟨φ₁.base ⁻¹' (T : Set Y), T.isClosed.preimage φ₁.continuous⟩ hset]
 
 /-- A point of `U` over a point where `g` vanishes lies on `V(φ^* g)`. -/
@@ -537,7 +537,7 @@ private lemma exists_mem_slice {Y P U : Scheme.{u}} (pr : P ⟶ Y) (φ : U ⟶ P
     {x : P} (hx : x ∉ P.basicOpen g) {u : U} (hu : φ.base u = x) :
     ∃ w : I.subscheme, (I.subschemeι ≫ φ ≫ pr).base w = pr.base x := by
   have hu' : u ∈ I.support := by
-    rw [hI, Helpers_lem_tzn1_cb_center_base_change.mem_support_ofIdealTop_span_iff]
+    rw [hI, MMP.CobordantCentreBaseChange.mem_support_ofIdealTop_span_iff]
     intro g' hg'
     rw [Set.mem_singleton_iff] at hg'
     subst hg'

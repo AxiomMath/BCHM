@@ -6,12 +6,12 @@ import MMP.AlgebraicGeometry.MMP.Threefold.Flip.FloorProgramInputs
 import MMP.AlgebraicGeometry.MMP.Flip.KltFlipFromFloorProgram
 
 /-!
-# thm fourfold projective klt flip 3
+# Existence of klt flips on projective threefolds
 
-Chain fold of: `thm_fourfold_projective_klt_flip_3`.
+Proves `exists_isFlip_of_isKltPair`.
 -/
 
-/-! ### `thm_fourfold_projective_klt_flip_3` -/
+/-! ### `exists_isFlip_of_isKltPair` -/
 
 open CategoryTheory AlgebraicGeometry MMP.Mori MMP.Fourfold
 

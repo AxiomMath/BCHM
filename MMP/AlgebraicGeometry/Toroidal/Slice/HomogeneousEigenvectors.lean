@@ -52,7 +52,7 @@ namespace MMP
 section Aux
 
 open Limits Opposite
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+open MMP.DiagonalizableActionFromAut
 
 /-- Sections over an open `U` of a scheme `K` covered by open immersions `f i : X ⟶ K` are
 determined by their restrictions along the `f i`. -/

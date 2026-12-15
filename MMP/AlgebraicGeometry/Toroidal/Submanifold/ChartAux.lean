@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_submanifold_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_submanifold_chart` is a card.
+Vanishing of sections on closed subschemes and restriction of étale charts, used for toroidal charts
+of a `B`-submanifold (`Chart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_submanifold_chart
+namespace MMP.SubmanifoldToroidalChart
 
 universe u
 
@@ -182,11 +182,11 @@ theorem radical_comap_eq_of_comap_eq {X Y Z : Scheme.{u}} (I : Y.IdealSheafData)
       (⟨h.base ⁻¹' (I.support : Set Y), I.support.isClosed.preimage h.continuous⟩ :
         TopologicalSpace.Closeds X) := by
     rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := I)]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h _ _ rfl
   have h2 : (Scheme.IdealSheafData.vanishingIdeal Tb).comap k = Scheme.IdealSheafData.vanishingIdeal
       (⟨k.base ⁻¹' (Tb : Set Z), Tb.isClosed.preimage k.continuous⟩ :
         TopologicalSpace.Closeds X) :=
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth k Tb _ rfl
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth k Tb _ rfl
   rw [h1, h2]
   congr 1
   refine TopologicalSpace.Closeds.ext ?_
@@ -283,4 +283,4 @@ theorem exists_chart_subscheme_aux {W U S Z B : Scheme.{u}} (H DW : W.IdealSheaf
     rw [← Scheme.IdealSheafData.comap_comp]
     exact hfin
 
-end Helpers_lem_tzn1_submanifold_chart
+end MMP.SubmanifoldToroidalChart

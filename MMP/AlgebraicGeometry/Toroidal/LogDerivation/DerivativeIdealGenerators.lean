@@ -53,7 +53,7 @@ namespace MMP
 
 namespace DerivGenAux
 
-open DerivCompAux AffSecAux AffLocAux Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open DerivCompAux AffSecAux AffLocAux MMP.DerivativeIdealCoherence
 
 variable {B W : Scheme.{u}} {f : W ⟶ B} {DW : W.IdealSheafData}
 

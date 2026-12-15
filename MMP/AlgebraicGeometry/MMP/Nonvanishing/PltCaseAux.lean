@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Divisor.PrimeDivisorCodimension
 public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 
 /-!
-Helpers of card `prop_bnv_plt_case`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `prop_bnv_plt_case` is a card.
+Rational parallelotopes, powers of principal divisors and complex varieties, for the plt case.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltCase.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_prop_bnv_plt_case
+namespace MMP.PltCaseNonvanishing
 
 open CategoryTheory AlgebraicGeometry
 attribute [local instance] AlgebraicGeometry.PrimeDivisor.integral
@@ -203,4 +203,4 @@ theorem isNormalVariety_specComplex' :
   ⟨isVariety_specComplex', inferInstance⟩
 
 
-end Helpers_prop_bnv_plt_case
+end MMP.PltCaseNonvanishing

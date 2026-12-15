@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 
 /-!
-Helpers of card `lem_bpr_generic_fibre_cartier`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_generic_fibre_cartier` is a card.
+Irreducibility of the source of a dominant morphism, used to restrict Cartier divisors to the
+generic fibre (`MMP/AlgebraicGeometry/GenericFibre/Cartier.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_generic_fibre_cartier
+namespace MMP.GenericFibreCartierRestriction
 
 universe u
 
@@ -31,4 +31,4 @@ theorem irreducibleSpace_of_isDominant {A B : Scheme.{u}} (f : A ⟶ B) [IsDomin
   rwa [f.denseRange.closure_range] at this
 
 
-end Helpers_lem_bpr_generic_fibre_cartier
+end MMP.GenericFibreCartierRestriction

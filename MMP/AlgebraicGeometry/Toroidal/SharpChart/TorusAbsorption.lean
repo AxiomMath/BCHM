@@ -341,7 +341,7 @@ end Twist
 
 section Lam
 
-open Helpers_lem_tzn1_or_unit_absorption
+open MMP.UnitRootAbsorption
 
 variable {ι G H : Type*} [AddCommGroup G] [AddCommGroup H]
 

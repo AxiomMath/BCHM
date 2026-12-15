@@ -6,18 +6,18 @@ public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAu
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionAlgebraAux
 
 /-!
-Helpers of card `lem_voc_fg_non_positive`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_voc_fg_non_positive` is a card.
+Bijective restriction maps and finite type under isomorphic algebras, used for finite generation
+under a non-positive birational contraction (`SectionAlgebra/NonPositiveFiniteType.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_voc_fg_non_positive
+namespace MMP.NonPositiveFiniteType
 
 universe u
 
 open CategoryTheory AlgebraicGeometry Opposite
-open MMP.Mori Helpers_lem_voc_sections_non_positive Helpers_lem_voc_section_algebra_non_positive
+open MMP.Mori MMP.NonPositiveSections MMP.NonPositiveSectionAlgebra
 
 
 
@@ -105,4 +105,4 @@ theorem bijective_restrict_comp {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
         (rationalFunctionsEquivFunctionField X).symm.toRingHom)).comp t) :=
   (bijective_restrict O h).comp ht
 
-end Helpers_lem_voc_fg_non_positive
+end MMP.NonPositiveFiniteType

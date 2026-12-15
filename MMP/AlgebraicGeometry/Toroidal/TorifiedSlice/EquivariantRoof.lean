@@ -97,8 +97,8 @@ projection). -/
 private lemma roof_smooth_smul {S : Scheme.{u}} (H X : Over S) [GrpObj H] [Smooth H.hom]
     [ModObj H X] : Smooth (ModObj.smul (M := H) (X := X)).left := by
   haveI : Smooth (snd H X).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux H X
-  haveI := Helpers_lem_tzn1_qt_normalized_blowup_action.isIso_lift_fst_smul_aux H X
+    MMP.NormalizationAffineSections.smooth_snd_left_aux H X
+  haveI := MMP.NormalizationAffineSections.isIso_lift_fst_smul_aux H X
   have h : (ModObj.smul (M := H) (X := X)) =
       CartesianMonoidalCategory.lift (fst H X) (ModObj.smul (M := H) (X := X)) ≫ snd H X := by
     simp
@@ -199,11 +199,11 @@ private lemma roof_comap_boundary_smul {k : Type u} [Field k] [CharZero k] {N : 
       (E.comap b.left ⊓ I.comap b.left).radical.comap
         (snd ((Spec (.of (AddMonoidAlgebra k N))).asOver (Spec (.of k))) X').left := by
   haveI : Smooth ((Spec (.of (AddMonoidAlgebra k N))).asOver (Spec (.of k))).hom :=
-    Helpers_lem_tzn1_qt_slice_torified_compare.smooth_finite_diagonalizable_aux
+    MMP.CompareTorifiedSliceModel.smooth_finite_diagonalizable_aux
   haveI : Smooth (ModObj.smul (M := (Spec (.of (AddMonoidAlgebra k N))).asOver (Spec (.of k)))
     (X := X')).left := roof_smooth_smul _ _
   haveI : Smooth (snd ((Spec (.of (AddMonoidAlgebra k N))).asOver (Spec (.of k))) X').left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
   refine comap_radical_eq_of_support_aux _ _ _ _ fun x => ?_
   rw [mem_support_inf_iff_aux, mem_support_inf_iff_aux]
   exact or_congr (support_comap_smul_iff_aux _ b E hE x) (support_comap_smul_iff_aux _ b I hI x)
@@ -497,7 +497,7 @@ public theorem IsSimpleActionAt.exists_equivariant_roof_normalizedBlowUp {k : Ty
   intro bI X' D'
   obtain ⟨-, hX'lft, hX'qc, -⟩ := hXnorm hXM
   haveI : Smooth G.hom :=
-    Helpers_lem_tzn1_qt_slice_torified_compare.smooth_finite_diagonalizable_aux
+    MMP.CompareTorifiedSliceModel.smooth_finite_diagonalizable_aux
   haveI hVsm : Smooth a := hV.smooth
   haveI hMnormal : IsNormal X.left :=
     isNormal_affineSpace_pullback_of_smooth (k := k) a θ (ULift.{u} (Fin m))

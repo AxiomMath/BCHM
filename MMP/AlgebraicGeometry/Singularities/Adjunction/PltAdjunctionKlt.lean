@@ -237,7 +237,7 @@ private theorem genericPoint_mem_exceptionalSet' {k : Type u} [Field k] {X Y : S
   haveI := hY.2
   haveI := hY.1.toIsIntegral
   haveI := hX.1.toIsIntegral
-  have h2 := (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+  have h2 := (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
     hX hY hf E).mp h
   by_contra hmem
   have hV : f E.genericPoint ∈ biregularLocus f := by
@@ -993,7 +993,7 @@ private theorem exists_exceptional_primeDivisor_through {k : Type u} [Field k]
   have h2 := two_le_closedsCodimension_compl_biregularLocus sX f hf
   have h3 := (MMP.Flips.le_closedsCodimension_iff_le_coheight.mp h2) (f G.genericPoint)
     (mem_exceptionalSet.mp hGE)
-  exact (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+  exact (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
     hX hY hf G).mpr h3
 
 /-- A closed immersion onto a prime divisor raises the coheight by at least one. -/
@@ -1250,7 +1250,7 @@ theorem coeff_birationalInverseTransform_eq_of_not_isExceptionalPrimeDivisor {k 
     (MMP.Flips.birationalInverseTransform g hg Θ).coeff R = Ψ.coeff R := by
   obtain ⟨P1, hP1, hbt⟩ := exists_birationalInverseTransform_apply_eq hS hn g hT hg hR
   obtain ⟨P2, hP2, -, htr⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+    MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
       hS g hT hg R hR
   have : P1 = P2 := AlgebraicGeometry.PrimeDivisor.genericPoint_injective (hP1.symm.trans hP2)
   subst this
@@ -1506,7 +1506,7 @@ public theorem IsPurelyLogTerminal.isKawamataLogTerminal_of_isFormIndependentDif
   rw [add_comm Θ, add_comm Ψ] at hpull
   have hQnexc : ¬ MMP.Flips.IsExceptionalPrimeDivisor sX f Q := by
     intro h
-    have h2 := (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+    have h2 := (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
       hX hY hfb Q).mp h
     rw [hfQ, P.coheight_genericPoint] at h2
     exact absurd h2 (by decide)
@@ -1514,7 +1514,7 @@ public theorem IsPurelyLogTerminal.isKawamataLogTerminal_of_isFormIndependentDif
       MMP.Flips.IsExceptionalPrimeDivisor (j ≫ sX) g R →
       ∃ E ∈ s.erase Q, ι R.genericPoint ∈ E.support := by
     intro R hR
-    have hco := (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+    have hco := (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
       hSv hTg hbirg R).mp hR
     have hy : ι R.genericPoint ∈ (exceptionalSet f : Set Y) :=
       mem_exceptionalSet_of_two_le_coheight f j ι g hg P hP R.genericPoint hco

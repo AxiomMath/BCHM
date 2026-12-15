@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.Arithmetic
 public import MMP.AlgebraicGeometry.MMP.BasepointFree.NonvanishingHighMultiplicity
 
 /-!
-Helpers of card `lem_bfd_high_multiplicity_divisor`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfd_high_multiplicity_divisor` is a card.
+Local equations, multiplicities and dimensions of quotients by powers of the maximal ideal, used for
+a divisor of high multiplicity at a point (`Divisor/HighMultiplicityAtPoint.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfd_high_multiplicity_divisor
+namespace MMP.HighMultiplicityAtPoint
 
 universe u
 
@@ -494,4 +494,4 @@ theorem exists_le_multiplicityAt_of_finrank_lt (sX : X ⟶ Spec (.of k))
 
 end Sections
 
-end Helpers_lem_bfd_high_multiplicity_divisor
+end MMP.HighMultiplicityAtPoint

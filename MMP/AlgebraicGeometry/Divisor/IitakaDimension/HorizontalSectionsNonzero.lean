@@ -118,7 +118,7 @@ public theorem IsIitakaFibration.horizontalSections_ne_bot {k : Type u} [Field k
   have hRc : ∀ Q' : MMP.Mori.PrimeDivisor X', (R₀ + PP).coeff Q' =
       X'.ord (functionFieldMap μ s) Q'.genericPoint + PP.coeff Q' := by
     intro Q'
-    have h1 := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ hR₀
+    have h1 := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ hR₀
       (Divisor.isLocalEquation_principalDivisor τ ⊤) Q' trivial
     rw [DivisorWithCoeffs.coeff_add, h1]
   have hPPq : ∀ Q' : MMP.Mori.PrimeDivisor X', (PP.coeff Q' : ℚ) = m₀ * M.coeff Q' := by

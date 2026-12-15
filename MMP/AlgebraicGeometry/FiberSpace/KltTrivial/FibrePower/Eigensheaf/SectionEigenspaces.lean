@@ -257,7 +257,7 @@ private theorem ffEquiv_algebraMap {X : Scheme.{u}} [IsIntegral X] (s : Γ(X, �
   rw [show (rationalFunctionsEquivFunctionField X).symm (ffEquiv X _) = _ from
     RingEquiv.symm_apply_apply _ _]
   funext Z
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) ⊤ s (by simp) Z trivial
   exact this.symm
 
@@ -302,8 +302,8 @@ private theorem ffAlgHom_apply {κ : Type u} [Field κ] {X Y : Scheme.{u}} [IsIn
 /-- The pull-back of rational functions along the identity is the identity. -/
 private theorem functionFieldMap_id_apply {X : Scheme.{u}} [IsIntegral X] (x : X.functionField) :
     functionFieldMap (𝟙 X) x = x := by
-  have h1 := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply (𝟙 X) (𝟙 X) x
-  rw [Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr (Category.comp_id (𝟙 X))] at h1
+  have h1 := MMP.EtaleHenselization.functionFieldMap_comp_apply (𝟙 X) (𝟙 X) x
+  rw [MMP.EtaleHenselization.functionFieldMap_congr (Category.comp_id (𝟙 X))] at h1
   exact (functionFieldMap (𝟙 X)).injective h1.symm
 
 /-- The projection `p_i` intertwines the automorphism of the fibre power with `e i`. -/
@@ -320,9 +320,9 @@ private theorem functionFieldMap_widePullbackAut_π {κ : Type u} [Field κ] {Z 
         (Y := fun _ : Fin s => Z) (fun _ => g) e he).hom ≫ WidePullback.π (fun _ : Fin s => g) i =
       WidePullback.π (fun _ : Fin s => g) i ≫ (e i).hom := by
     simp [MMP.Flips.widePullbackAut]
-  rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-    ← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
-  exact Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr h u
+  rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+    ← MMP.EtaleHenselization.functionFieldMap_comp_apply]
+  exact MMP.EtaleHenselization.functionFieldMap_congr h u
 
 /-- Let `κ` be a field, `Z` a proper integral normal locally noetherian `κ`-scheme, `N` a Cartier
 divisor on `Z` and `Z^s` the `s`-fold fibre power of `Z` over `κ`, with projections `pᵢ`, assumed
@@ -429,7 +429,7 @@ public theorem mem_eigen_divisorialSubmodule_sum_pullback_iff_mem_span_prod
     refine LinearMap.ext fun x => ?_
     apply hι
     rw [hact, LinearMap.id_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr (a := (σ 1).hom) (b := 𝟙 Z)
+      MMP.EtaleHenselization.functionFieldMap_congr (a := (σ 1).hom) (b := 𝟙 Z)
         (by rw [hσ₁]; rfl)]
     exact functionFieldMap_id_apply _
   let aut : (Fin s → G) → (widePullback (Spec (.of κ)) (fun _ : Fin s => Z) (fun _ => g) ≅

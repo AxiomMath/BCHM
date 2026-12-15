@@ -652,7 +652,7 @@ public theorem SharpChartOverBase.IsExact.exists_finset_forall_closure_eq_sum {k
     refine (cls_eq_iff _ _ _).2 ⟨1, one_ne_zero, ?_⟩
     rw [one_smul, map_add, add_sub_cancel_left]
     exact ⟨Algebra.GrothendieckAddGroup.of p,
-      Helpers_lem_tzn1_or_face_splitting.lift_of' _ p⟩
+      MMP.ToricFaceGroupSplitting.lift_of' _ p⟩
   have hcover : ∃ s : Finset c.Q, (∀ q ∈ s, cls q = γ) ∧
       ∀ q, cls q = γ → ∃ q' ∈ s, ∃ p, q = q' + c.θ p := by
     by_cases hγ : ∃ q₀, cls q₀ = γ

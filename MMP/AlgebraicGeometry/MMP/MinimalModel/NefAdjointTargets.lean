@@ -38,7 +38,7 @@ with `K_X + B ≡_Z M ≥ 0`, every prime divisor contracted by `φ` is a compon
 Log resolutions come from `MMP.Mori.exists_isLogResolution`; the comparison on a common model is
 `MMP.Fourfold.nonneg_sub_of_nonneg_transformDivisor_sub`, and the numerical-triviality transport
 is `MMP.Fourfold.isNumericallyTrivialOver_transformDivisor_and_isRCartierPullback`. The auxiliary
-lemmas of each proof live in the namespace `Proof_<tag>` of its card.
+lemmas of each proof live in a namespace of their own.
 
 ## References
 

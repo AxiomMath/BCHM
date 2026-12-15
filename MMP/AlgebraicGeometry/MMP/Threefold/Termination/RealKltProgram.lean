@@ -194,7 +194,7 @@ universe u
 
 section
 
-/-! ### Port of `lem_fourfold_radial_nef_interval` -/
+/-! ### `exists_pos_forall_isRelativelyNef_of_isRelativelyNef` -/
 
 section
 
@@ -676,7 +676,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### Port of `lem_fourfold_radial_weak_model_interval` -/
+/-! ### `exists_pos_forall_isNefWeakModel_of_isNefWeakModel` -/
 
 section
 
@@ -6107,7 +6107,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### Port of `thm_fourfold_terminal_comparison_models_finite` -/
+/-! ### `finite_isNefModelEquivalent_of_tendsto_isRealTerminalPair` -/
 
 section
 
@@ -7193,7 +7193,8 @@ section Induction
 
 variable {S : Scheme.{0}} (sS : S ⟶ Spec (.of ℂ))
 
-/-- **Two models of the same boundary are equivalent** (`lem_fourfold_two_weak_models_crepant`). -/
+/-- **Two models of the same boundary are equivalent**
+(`IsNefWeakModel.eq_of_isRCartierPullback_and_isNefModelEquivalent`). -/
 private theorem modelRel_of_eq {Y : Scheme.{0}} [IsIntegral Y] [IsLocallyNoetherian Y] [IsNormal Y]
     {sY : Y ⟶ Spec (.of ℂ)} {πY : Y ⟶ S} {KY : Divisor Y} {C : ℕ → RDivisor Y}
     {Z : ℕ → Scheme.{0}} [∀ i, IsIntegral (Z i)] [∀ i, IsLocallyNoetherian (Z i)]
@@ -7876,7 +7877,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### Port of `thm_fourfold_real_klt_crepant_terminal_model` -/
+/-! ### `IsRealKltPair.exists_isRealTerminalPair_crepant` -/
 
 section
 
@@ -9558,7 +9559,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### Port of `thm_fourfold_convergent_klt_weak_models_finite` -/
+/-! ### `exists_finset_isNefModelEquivalent_of_tendsto` -/
 
 section
 

@@ -490,8 +490,8 @@ private lemma exists_tubular_aux
         exact ⟨0, rfl⟩
     have hc := congrArg (fun I : X.IdealSheafData => (I.comap fT).comap O.ι) hX0
     simp only at hc
-    rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image', hr,
+    rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image', hr,
       Set.image_singleton, Set.image_singleton, ← hψ] at hc
     rw [hφG, Scheme.IdealSheafData.comap_comp H O.ι (fT ≫ φ'),
       Scheme.IdealSheafData.comap_comp H fT φ']
@@ -514,7 +514,7 @@ private lemma exists_tubular_aux
         have : i = 0 := Subsingleton.elim _ _
         subst this
         rfl
-    obtain ⟨ψGH, hGH1, hGH3, hGH4⟩ := Helpers_lem_tzn1_submanifold_chart.exists_etale_restrict
+    obtain ⟨ψGH, hGH1, hGH3, hGH4⟩ := MMP.SubmanifoldToroidalChart.exists_etale_restrict
       hn1 ψG (H.comap φG) hH1
     have hGH1' : ψGH ≫ (𝔸(ULift.{u} (Fin m); S) ↘ S) =
         (H.comap φG).subschemeι ≫ ψG ≫ (𝔸(ULift.{u} (Fin (m + 1)); S) ↘ S) := hGH1
@@ -548,7 +548,7 @@ private lemma exists_tubular_aux
       (Ideal.span {ψG.appTop (AffineSpace.coord S (⟨0⟩ : ULift.{u} (Fin (m + 1))))}) →
       I.subschemeι.appTop (ψG.appTop (AffineSpace.coord S (⟨0⟩ : ULift.{u} (Fin (m + 1))))) = 0 := by
     rintro I rfl
-    exact Helpers_lem_tzn1_submanifold_chart.appTop_subschemeι_ofIdealTop_eq_zero _
+    exact MMP.SubmanifoldToroidalChart.appTop_subschemeι_ofIdealTop_eq_zero _
       (Set.mem_singleton _)
   have hgt : ((H.comap φG).subschemeι ≫ O.ι ≫ fT).appTop t = 0 := by
     rw [appTop_comp', appTop_comp', ← hψ]
@@ -561,7 +561,7 @@ private lemma exists_tubular_aux
           (AffineSpace.coord S' (⟨Fin.castLE hm' i⟩ : ULift.{u} (Fin (m'' + 1)))))) →
         I ≤ ((H.comap φG).subschemeι ≫ O.ι ≫ fT).ker := by
       rintro I rfl
-      refine Helpers_lem_tzn1_submanifold_chart.ofIdealTop_span_le_ker _ _ ?_
+      refine MMP.SubmanifoldToroidalChart.ofIdealTop_span_le_ker _ _ ?_
       rintro _ ⟨i, rfl⟩
       have : i = 0 := Subsingleton.elim _ _
       subst this

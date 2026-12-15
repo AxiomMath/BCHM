@@ -56,7 +56,7 @@ private theorem mem_range_sections_iff_aux {X : Scheme.{u}} [IsIntegral X]
     g ∈ Set.range (fun φ : M.divisorialSubmodule ⊤ =>
         rationalFunctionsEquivFunctionField X (Divisor.sectionToRationalFunctions φ)) ↔
       ∀ E : Mori.PrimeDivisor X, g = 0 ∨ -M.coeff E ≤ X.ord g E.genericPoint := by
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' M ⊤ g
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' M ⊤ g
   have hid : ∀ x, (rationalFunctionsPresheaf X).map (homOfLE le_top : (⊤ : X.Opens) ⟶ ⊤).op x
       = x := fun x => by
     have : (homOfLE le_top : (⊤ : X.Opens) ⟶ ⊤) = 𝟙 _ := rfl

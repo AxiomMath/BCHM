@@ -507,7 +507,7 @@ private theorem dvd_derivation_pullback_monomial {k : Type u} [Field k] {Q : Typ
   let T : Closeds X := ⟨π.base ⁻¹' (S0 : Set _), S0.isClosed.preimage π.continuous⟩
   have hJ : (monoidToricBoundary k Q).comap π = Scheme.IdealSheafData.vanishingIdeal T := by
     rw [hbd]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth π S0 T rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth π S0 T rfl
   rw [hJ] at hδ hdense
   have hT : Dense (T : Set X)ᶜ := by
     rwa [Scheme.IdealSheafData.coe_support_vanishingIdeal] at hdense

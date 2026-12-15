@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_toric_charts`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_toric_charts` is a card.
+Chart monoids and sections of monoid algebras, used to describe the charts of the normalized blow-up
+of a monomial ideal (`MonomialBlowupCharts.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_toric_charts
+namespace MMP.MonomialIdealBlowupCharts
 
 universe u
 
@@ -325,4 +325,4 @@ theorem ofIdealTop_span_ne_bot [Nonempty ι] (hd : IsDomain (AddMonoidAlgebra k 
 
 end Charts
 
-end Helpers_lem_tzn1_qt_model_torific_toric_charts
+end MMP.MonomialIdealBlowupCharts

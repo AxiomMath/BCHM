@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms
 
 /-!
-Helpers of card `lem_tsr_kawamata_cover_pullback_divisors`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_kawamata_cover_pullback_divisors` is a card.
+Supports and stalks of ideal sheaves spanned by one section, used for pull-backs of boundary
+components to the Kawamata local model (`CoveringTrick/KawamataPullbackDivisors.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_kawamata_cover_pullback_divisors
+namespace MMP.KawamataPullbackDivisors
 
 universe u
 
@@ -73,4 +73,4 @@ theorem notMem_support_ofIdealTop_span {V : Scheme.{u}} [IsAffine V] (z0 : Γ(V,
 
 end Auxiliary
 
-end Helpers_lem_tsr_kawamata_cover_pullback_divisors
+end MMP.KawamataPullbackDivisors

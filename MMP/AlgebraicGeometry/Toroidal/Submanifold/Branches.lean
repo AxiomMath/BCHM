@@ -79,7 +79,7 @@ private theorem exists_hom_of_isHenselization {T : Type*} [CommRing T] [IsLocalR
   refine ⟨g.toRingHom, ?_, ?_⟩
   · ext r
     exact g.commutes r
-  · exact (Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff g).1 hg
+  · exact (MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff g).1 hg
 
 /-- Two local homomorphisms out of a henselization that agree on the base agree. -/
 private theorem hom_ext_of_isHenselization {T : Type*} [CommRing T] [IsLocalRing T]
@@ -94,9 +94,9 @@ private theorem hom_ext_of_isHenselization {T : Type*} [CommRing T] [IsLocalRing
   let G : Rh →ₐ[R] T := { g with commutes' := fun r => RingHom.congr_fun hg r }
   let G' : Rh →ₐ[R] T := { g' with commutes' := fun r => RingHom.congr_fun hg' r }
   have h1 := HenselianLocalRing.indEtaleAlgHom_unique hind hres G
-    ((Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff G).2 ‹IsLocalHom g›)
+    ((MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff G).2 ‹IsLocalHom g›)
   have h2 := HenselianLocalRing.indEtaleAlgHom_unique hind hres G'
-    ((Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff G').2 ‹IsLocalHom g'›)
+    ((MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff G').2 ‹IsLocalHom g'›)
   ext x
   exact congrArg (fun φ : Rh →ₐ[R] T => φ x) (h1.trans h2.symm)
 
@@ -110,7 +110,7 @@ private theorem minimalPrimes_map_of_bijective {A B : Type*} [CommRing A] [CommR
   constructor
   · intro hq
     let e : A ≃+* B := RingEquiv.ofBijective g hg
-    have h1 := Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux
+    have h1 := MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux
       (e.symm : B →+* A) e.symm.bijective _ hq
     have h2 : Ideal.map (e.symm : B →+* A) (Ideal.map g I) = I := by
       rw [Ideal.map_map]
@@ -124,7 +124,7 @@ private theorem minimalPrimes_map_of_bijective {A B : Type*} [CommRing A] [CommR
       ext b; exact e.apply_symm_apply b
     rw [this, Ideal.map_id]
   · rintro ⟨p, hp, rfl⟩
-    exact Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux g hg I hp
+    exact MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux g hg I hp
 
 /-- Branches are carried along an étale morphism by the induced map of henselizations. -/
 private theorem branches_comap_eq_image_of_etale {k : Type u} [Field k] [IsAlgClosed k]
@@ -152,7 +152,7 @@ private theorem branches_comap_eq_image_of_etale {k : Type u} [Field k] [IsAlgCl
     bijective_henselizationMap_of_etale sY sX φ hφ hy Hx Hy e he
   refine ⟨hbij, ?_⟩
   show (Ideal.map (algebraMap _ Hy) (IdealSheafData.stalk (D.comap φ) y)).minimalPrimes = _
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux, Ideal.map_map, ← he,
+  rw [MMP.MonomialBranches.stalk_comap_aux, Ideal.map_map, ← he,
     ← Ideal.map_map, minimalPrimes_map_of_bijective e hbij]
 
 /-- The morphism `u : V ⟶ 𝔸^r` of a base chart. -/
@@ -198,18 +198,18 @@ private theorem locallyOfFiniteType_prBA {k : Type u} [Field k] {B : Scheme.{u}}
     {u : Fin r → Γ(B, V)} (hV : IsBaseChart sB DB b V u) (Q : Type u) [AddCommMonoid Q]
     [IsToricAddMonoid Q] (θ : (ULift.{u} (Fin r) →₀ ℕ) →+ Q) (m : ℕ) :
     LocallyOfFiniteType (prBA sB V u θ m ≫ sB) := by
-  haveI hsm : Smooth (Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_aux sB V u) :=
+  haveI hsm : Smooth (MMP.MonomialBranches.baseChartMap_aux sB V u) :=
     hV.smooth
-  have hcomp : Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_aux sB V u ≫
-      Helpers_lem_tzn1_cb_branches_monomial.affineSpaceToBase_aux r =
-      V.ι ≫ sB := Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_comp_aux sB V u
+  have hcomp : MMP.MonomialBranches.baseChartMap_aux sB V u ≫
+      MMP.MonomialBranches.affineSpaceToBase_aux r =
+      V.ι ≫ sB := MMP.MonomialBranches.baseChartMap_comp_aux sB V u
   haveI : LocallyOfFiniteType (V.ι ≫ sB) := by
     rw [← hcomp]
     haveI h1 : LocallyOfFinitePresentation
-      (Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_aux sB V u) := inferInstance
+      (MMP.MonomialBranches.baseChartMap_aux sB V u) := inferInstance
     haveI h1' : LocallyOfFiniteType
-      (Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_aux sB V u) := inferInstance
-    haveI h2 := Helpers_lem_tzn1_cb_branches_monomial.locallyOfFiniteType_affineSpaceToBase_aux.{u}
+      (MMP.MonomialBranches.baseChartMap_aux sB V u) := inferInstance
+    haveI h2 := MMP.MonomialBranches.locallyOfFiniteType_affineSpaceToBase_aux.{u}
       (k := k) r
     exact locallyOfFiniteType_comp _ _
   haveI : AddMonoid.FG Q := inferInstance
@@ -598,7 +598,7 @@ public theorem IsLogSmoothOver.branches_radical_comap_subschemeι_eq_image_map {
     haveI : IsLocalHom (algebraMap (H.subscheme.presheaf.stalk y) Hy) :=
       IsLocalRing.IsHenselization.isLocalHom
         (L := IsLocalRing.ResidueField (H.subscheme.presheaf.stalk y))
-    exact Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_of_isHenselization_compat
+    exact MMP.EtalePluricanonicalOrder.isLocalHom_of_isHenselization_compat
       (R := W.presheaf.stalk (H.subschemeι y)) (H.subschemeι.stalkMap y).hom π hπ
   haveI := hl1
   haveI := hl2

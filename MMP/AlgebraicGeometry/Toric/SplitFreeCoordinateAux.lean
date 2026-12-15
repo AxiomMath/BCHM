@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toric.BoundaryValuationsAux
 
 /-!
-Helpers of card `lem_tzn1_qt_monoid_split`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_monoid_split` is a card.
+Generic elements and orders of monomials, used to split off a free coordinate of a toric monoid
+(`MMP/AlgebraicGeometry/Toric/SplitFreeCoordinate.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_monoid_split
+namespace MMP.SplitFreeCoordinate
 
 universe u
 
@@ -22,7 +22,7 @@ open AlgebraicGeometry TopologicalSpace
 
 section aux
 
-open Helpers_lem_tzn1_qt_toric_valuations in
+open MMP.ToricBoundaryValuations in
 
 
 
@@ -64,7 +64,7 @@ lemma of'_nsmul {k : Type u} [Field k] {Q : Type u} [AddCommMonoid Q] (n : ℕ) 
   | zero =>
     simp [AddMonoidAlgebra.of'_apply, AddMonoidAlgebra.one_def]
   | succ n ih =>
-    rw [succ_nsmul, Helpers_lem_tzn1_qt_toric_valuations.of'_add, ih, pow_succ]
+    rw [succ_nsmul, MMP.ToricBoundaryValuations.of'_add, ih, pow_succ]
 
 lemma ord_of'_nsmul {k : Type u} [Field k] {Q : Type u} [AddCommMonoid Q]
     [IsDomain (AddMonoidAlgebra k Q)]
@@ -76,9 +76,9 @@ lemma ord_of'_nsmul {k : Type u} [Field k] {Q : Type u} [AddCommMonoid Q]
   have hne : algebraMap (AddMonoidAlgebra k Q) (Localization.AtPrime P)
       (AddMonoidAlgebra.of' k Q a) ≠ 0 :=
     (map_ne_zero_iff _ (IsLocalization.injective (Localization.AtPrime P)
-      P.primeCompl_le_nonZeroDivisors)).2 (Helpers_lem_tzn1_qt_toric_valuations.of'_ne_zero a)
+      P.primeCompl_le_nonZeroDivisors)).2 (MMP.ToricBoundaryValuations.of'_ne_zero a)
   rw [of'_nsmul, map_pow, Ring.ord_pow (mem_nonZeroDivisors_of_ne_zero hne), nsmul_eq_mul]
 
 end aux
 
-end Helpers_lem_tzn1_qt_monoid_split
+end MMP.SplitFreeCoordinate

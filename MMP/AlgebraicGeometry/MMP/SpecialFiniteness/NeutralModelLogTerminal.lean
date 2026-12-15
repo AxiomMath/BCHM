@@ -844,7 +844,7 @@ private theorem isNegative_of_neutral
   have hWq : IsNormalVariety ℂ (q ≫ sY) := by rw [hqs]; exact hWp
   obtain ⟨h₀, hinv, hcompq⟩ := hpq.exists_isInverse_compHom
   have hbase : p ≫ π = q ≫ πY :=
-    Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver f p q h₀ hinv hcompq
+    MMP.NonPositiveSections.comp_eq_comp_of_isOver f p q h₀ hinv hcompq
       hφ.isOver
   have hsemi := isSemiampleOver_transformDivisor hU hπs hπYs hf hA hpq
   set Dx : RDivisor X := Divisor.toRDivisor K + (A + B) with hDx

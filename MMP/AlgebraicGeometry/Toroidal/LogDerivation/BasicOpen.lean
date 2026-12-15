@@ -48,7 +48,7 @@ universe u
 
 namespace MMP
 
-open AffLocAux Helpers_lem_tzn1_mk_derivative_ideal_coherent in
+open AffLocAux MMP.DerivativeIdealCoherence in
 /-- Localisation of the logarithmic derivations of an arbitrary affine open at a basic open,
 as a base change, together with the formula for the localisation map. -/
 private theorem exists_isBaseChange_logDerivations_basicOpen_of_affine_aux {k : Type u}
@@ -87,7 +87,7 @@ private theorem exists_isBaseChange_logDerivations_basicOpen_of_affine_aux {k : 
     IsBaseChange Γ(W, W.basicOpen g) r ∧ _
   let α : Γ(W, A.1) →+* Γ(W, W.basicOpen g) := rs (W.basicOpen_le g)
   have hα : α.Etale :=
-    Helpers_lem_tzn1_etale_derivations.etale_res A.2 (A.2.basicOpen g) (W.basicOpen_le g)
+    MMP.EtaleDerivationIdeal.etale_res A.2 (A.2.basicOpen g) (W.basicOpen_le g)
   haveI : IsLocalization.Away g Γ(W, W.basicOpen g) := A.2.isLocalization_basicOpen g
   have hmem : ∀ m ∈ logSpan DW f A.1, extDer α hα m ∈ logSpan DW f (W.basicOpen g) := by
     intro m hm

@@ -58,11 +58,11 @@ private theorem isSmoothScheme_comp_of_range_subset {X Y Z : Scheme.{u}} (j : X 
 private theorem isLogPair_restrictOpen {Δ : RDivisor X} (hΔ : IsLogPair sX Δ) (U : X.Opens)
     [Nonempty U] : IsLogPair (U.ι ≫ sX) (DivisorWithCoeffs.restrictOpen U Δ) := by
   have hX := hΔ.isNormalVariety
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
   obtain ⟨n, K, hK, m, r, L, hLc, hsum⟩ := hΔ.exists_isCanonicalDivisor
   refine ⟨hX.restrictOpen U, fun P => ?_, n, K.restrictOpen U, hK.restrictOpen hX U, m, r,
     fun j => (L j).restrictOpen U,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc j) U, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hLc j) U, ?_⟩
   · rw [DivisorWithCoeffs.coeff_restrictOpen]
     exact hΔ.isEffective _
   · ext P
@@ -223,9 +223,9 @@ public theorem IsPurelyLogTerminal.isDivisoriallyLogTerminal [PerfectField k] {�
   rintro W ⟨-, F, n, K, b, hFW, hb, hb0⟩ η hη
   have hnex : ¬ F.IsExceptional := fun hex =>
     (not_lt.2 hb0) (h.logDiscrepancy_pos n K F hex b hb)
-  obtain ⟨m, hm⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sX
+  obtain ⟨m, hm⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sX
   have h2 : ¬ 2 ≤ Order.coheight (F.f F.E.genericPoint) := fun h2 =>
-    hnex ((Helpers_lem_bqp_exceptional_contracted.isExceptional_iff_two_le_coheight' hm F).mpr h2)
+    hnex ((MMP.ExceptionalTransform.isExceptional_iff_two_le_coheight' hm F).mpr h2)
   have h0 : Order.coheight (F.f F.E.genericPoint) ≠ 0 :=
     MMP.Positivity.DivisorOver.coheight_map_genericPoint_ne_zero F.toDivisorOver
   have h1 : Order.coheight (F.f F.E.genericPoint) = 1 := by

@@ -613,7 +613,7 @@ private theorem cnt_sort (S : Finset J) : cnt (Finset.univ.sort (· ≤ ·)) S =
 
 private theorem rightDerived_additive' {D : Type*} [Category D] [Abelian D]
     (Φ : X.Modules ⥤ D) [Φ.Additive] (p : ℕ) : (Φ.rightDerived p).Additive := by
-  haveI := Helpers_lem_wpos_chase_vanishing.enoughInjectives_of_hasInjectiveResolutions
+  haveI := MMP.FiniteResolutionDerivedVanishing.enoughInjectives_of_hasInjectiveResolutions
     (C := X.Modules)
   letI := HasDerivedCategory.standard X.Modules
   letI := HasDerivedCategory.standard D
@@ -672,7 +672,7 @@ private theorem epi_map_of_shifted {D : Type*} [Category D] [Abelian D]
   have hw : K'.d 1 0 ≫ T.map (K.d 1 0) = 0 := by
     rw [hd 0]
     exact (hex.1 0).zero 0
-  refine Helpers_lem_wpos_chase_surjective.epi_map_of_resolution (F := T.obj (K.X 0))
+  refine MMP.ResolutionDirectImageSurjective.epi_map_of_resolution (F := T.obj (K.X 0))
     (ℓ := ℓ) Φ K' (T.map (K.d 1 0)) hzero ?_ hw ?_ hvan
   · intro i hi
     obtain ⟨p, rfl⟩ := Nat.exists_eq_succ_of_ne_zero hi.ne'
@@ -1148,7 +1148,7 @@ private theorem mumford_main (k : Type u) [Field k] {X : Scheme.{u}} [X.Over (Sp
         (tensorModules X 𝓕 (tensorPowModule X B (n - i)))) := by
     intro n hn i hi
     have h := IsCastelnuovoMumfordRegular.mono k hBg h𝓕 hn i hi
-    obtain ⟨e⟩ := Helpers_lem_wpos_regularity_increases.nonempty_tensor_tensorZPow_iso B 𝓕
+    obtain ⟨e⟩ := MMP.RegularityIncreases.nonempty_tensor_tensorZPow_iso B 𝓕
       (n - i)
     exact (((SheafOfModules.evaluation X.ringCatSheaf (Opposite.op ⊤)).rightDerived i).mapIso
       e).isZero_iff.1 h
@@ -1192,7 +1192,7 @@ public theorem IsCastelnuovoMumfordRegular.isGloballyGenerated (k : Type u) [Fie
   haveI : CompactSpace X := QuasiCompact.compactSpace_of_compactSpace (X ↘ Spec (.of k))
   by_cases hX : Nonempty X
   · have hP := MumfordGG.mumford_main k hBa hBg h𝓕
-    obtain ⟨e⟩ := Helpers_lem_wpos_regularity_increases.nonempty_tensor_tensorZPow_iso B 𝓕 m
+    obtain ⟨e⟩ := MMP.RegularityIncreases.nonempty_tensor_tensorZPow_iso B 𝓕 m
     exact MMP.Fourfold.isGloballyGenerated_of_isGeneratedByGlobalSections _
       (Stacks.SheafOfModules.Intrinsic.isGeneratedByGlobalSections_of_iso e.symm hP)
   · haveI : IsEmpty X := not_nonempty_iff.1 hX

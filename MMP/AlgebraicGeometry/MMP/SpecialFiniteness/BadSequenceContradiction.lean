@@ -304,7 +304,7 @@ private theorem isCartierCombination_sub' {X : Scheme.{0}} [IsLocallyNoetherian 
     {D D' : RDivisor X} (h : IsCartierCombination D) (h' : IsCartierCombination D') :
     IsCartierCombination (D - D') := by
   rw [sub_eq_add_neg]
-  exact Helpers_lem_bsl_snc_terminal.isCartierCombination_add h (isCartierCombination_neg' h')
+  exact MMP.SncTerminalCriterion.isCartierCombination_add h (isCartierCombination_neg' h')
 
 /-- With a presentation of `div(ω) + D` by Cartier divisors, every divisor over `X` has a
 discrepancy computed with these choices. -/
@@ -341,7 +341,7 @@ private theorem isTerminalPair_of_le {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)
   obtain ⟨hK, hC0', hF, E', ω, m, r, L, hE', hω, hwd⟩ := id ha'
   obtain ⟨hX', hn, hω0, -⟩ := hwd
   have hKΨ : IsCartierCombination (Divisor.toRDivisor K + Ψ) := by
-    have := Helpers_lem_bsl_snc_terminal.isCartierCombination_add hC0' hC
+    have := MMP.SncTerminalCriterion.isCartierCombination_add hC0' hC
     rwa [show Divisor.toRDivisor K + Ψ' + (Ψ - Ψ') = Divisor.toRDivisor K + Ψ by abel] at this
   obtain ⟨m₂, r₂, L₂, hLc₂, hsum₂⟩ := id hKΨ
   rw [← hω] at hsum₂
@@ -450,7 +450,7 @@ private theorem perIndex_core {m : ℕ} {U : Scheme.{0}} {sU : U ⟶ Spec (.of �
   have hcoeffΘ0 : (Θ0 - Finsupp.single T (1 : ℝ)).coeff T = 0 := by
     rw [coeff_sub_single_self, hΘ0T1]; norm_num
   have hcartΘ0 : IsCartierCombination (Θ0 - Finsupp.single T (1 : ℝ)) :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartAll _
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartAll _
   obtain ⟨ΘT, hΘT⟩ := (RDivisor.existsUnique_isRestriction T.idealSheaf.subschemeι T hrange _
     hcartΘ0 hcoeffΘ0).exists
   have hΘ0nn : 0 ≤ Θ0 - Finsupp.single T (1 : ℝ) := by

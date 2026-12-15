@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 public import MMP.AlgebraicGeometry.Toroidal.Quotient.UnitRootCover.BoundaryAux
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_slice_data_equivariance`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_slice_data_equivariance` is a card.
+The diagonal and product actions on a product, used to show that the base change of the torific
+blow-up to the slice is equivariant (`SliceDataEquivariance.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_slice_data_equivariance
+namespace MMP.TorificSliceEquivariance
 
 universe u
 
@@ -83,4 +83,4 @@ theorem lift_comp_actDiag {S : Scheme.{u}} {H T Y Z : Over S} [MonObj H] [MonObj
 
 end Core
 
-end Helpers_lem_tzn1_qt_torific_slice_data_equivariance
+end MMP.TorificSliceEquivariance

@@ -793,7 +793,7 @@ public theorem exists_isAmple_zeroDivisor_eq_add_isSNCDivisor
     have key := zseq_eq_empty_of_strata (X := B) hn.le
       (fun E : Mori.PrimeDivisor B => (E.support : Set B))
       (fun E => E.idealSheaf.support.isClosed) i.1 hirr
-      (Helpers_lem_tsr_tor_snc_product.support_ne_univ i.1) T' S' ?_ ?_
+      (MMP.SncPairProduct.support_ne_univ i.1) T' S' ?_ ?_
     · refine Set.eq_empty_of_forall_notMem fun x hx => ?_
       have hmem : ∀ m' ≤ n, x ∈ Zseq (i.1.support : Set B)
           (fun j => ⋃ E ∈ T' j, (E.support : Set B)) m' := by

@@ -346,7 +346,7 @@ public theorem IsBaseChart.isToroidalEndomorphismAt_toroidalModel {k : Type u} [
   have hlft : LocallyOfFiniteType (V.ι ≫ sB) := by
     have e : a ≫ Spec.map (CommRingCat.ofHom
         (algebraMap k (AddMonoidAlgebra k (ULift.{u} (Fin r) →₀ ℕ)))) = V.ι ≫ sB :=
-      Helpers_lem_tzn1_cb_monomial_nonzerodivisor.baseChartMap_comp_aux' sB V u
+      MMP.HenselizationMonomialNeZero.baseChartMap_comp_aux' sB V u
     rw [← e]
     have h2 : LocallyOfFiniteType (Spec.map (CommRingCat.ofHom
         (algebraMap k (AddMonoidAlgebra k (ULift.{u} (Fin r) →₀ ℕ))))) := by

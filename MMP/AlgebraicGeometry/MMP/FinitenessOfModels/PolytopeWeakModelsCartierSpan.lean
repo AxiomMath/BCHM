@@ -829,7 +829,7 @@ private theorem exists_qfactorial_small_model
   haveI : IsProper y := hyp.isProper
   haveI : IsDominant y := hyb.isDominant
   haveI : IsSeparated (Z ↘ ⊤_ Scheme) :=
-    Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hZn
+    MMP.KltCompactificationExistence.isSeparated_terminal_of' hZn
   have hνQ' : ∀ Q' : Mori.PrimeDivisor Y, ∃ Q : Mori.PrimeDivisor Z,
       Q.genericPoint = y Q'.genericPoint := fun Q' => hmaps Q' trivial
   have hνQ : ∀ Q' : Mori.PrimeDivisor Y, ∃ Q : Mori.PrimeDivisor Z,

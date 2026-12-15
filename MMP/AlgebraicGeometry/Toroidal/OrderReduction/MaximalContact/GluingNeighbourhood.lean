@@ -742,7 +742,7 @@ private theorem comap_eq_ofIdealTop_span_of_ideal_eq {Y U' : Scheme.{u}} (H : Y.
   have h2 : H.comap φ = Scheme.IdealSheafData.ofIdealTop
       (Ideal.span {φ'.appTop (U₁.1.topIso.inv x)}) := by
     rw [← hφ', Scheme.IdealSheafData.comap_comp, h1,
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image', Set.image_singleton]
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image', Set.image_singleton]
   rw [h2]
   have e1 : φ.appLE U₁.1 ⊤ (fun z _ => hφ z) x = φ'.appTop (U₁.1.topIso.inv x) := by
     have key : ∀ (g : U' ⟶ Y) (hg : φ' ≫ U₁.1.ι = g) (e : (⊤ : U'.Opens) ≤ g ⁻¹ᵁ U₁.1),
@@ -870,7 +870,7 @@ private theorem exists_coord_change {U S : Scheme.{u}} {m : ℕ}
       ((ψt ≫ πT) ≫ fT).c := fun l => R l.down
   have hkill : ∀ l (r : Γ(T, ⊤)), dd (D l) ⊤ ((ψt ≫ πT).appTop r) = 0 := by
     intro l r
-    have := Helpers_lem_tzn1_log_derivations_chart_uniqueness.kill_pullback (𝟙 N0.toScheme)
+    have := MMP.ChartDerivationExt.kill_pullback (𝟙 N0.toScheme)
       (ψt ≫ πT) fT ((ψt ≫ πT) ≫ fT) (by simp) (D l) ⊤ r
     exact this
   have hD : ∀ l k : ULift.{u} (Fin m), dd (D l) ⊤ (ψt.appTop (AffineSpace.coord T k)) =

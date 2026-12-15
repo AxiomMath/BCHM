@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 
 /-!
-Helpers of card `lem_tzn1_lg_equivariant_embedding_segre_permutation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_lg_equivariant_embedding_segre_permutation` is a card.
+Morphisms to projective space are determined on the standard charts, used for
+permuting the factors of the Segre morphism (`SegrePermutation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_lg_equivariant_embedding_segre_permutation
+namespace MMP.SegreFactorPermutation
 
 universe u
 
@@ -213,4 +213,4 @@ theorem chart_congr {k σ : Type u} [Field k] {X : Scheme.{u}} (g : X ⟶ ProjSp
   subst hxy hzw
   rfl
 
-end Helpers_lem_tzn1_lg_equivariant_embedding_segre_permutation
+end MMP.SegreFactorPermutation

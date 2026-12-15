@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_ak_reduced_fibres_given_cover_toric_normalization`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_reduced_fibres_given_cover_toric_normalization` is a card.
+Roots of unity, their characters and twists of group algebras, used to normalize a toroidal chart
+pulled back by a Kummer map (`ToricChartNormalization.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_reduced_fibres_given_cover_toric_normalization
+namespace MMP.KummerToricChartNormalization
 
 universe u
 
@@ -303,4 +303,4 @@ theorem exists_iso_sigma_pullback {S V : Scheme.{u}} {κ : Type u} [Finite κ]
 
 
 
-end Helpers_lem_tsr_ak_reduced_fibres_given_cover_toric_normalization
+end MMP.KummerToricChartNormalization

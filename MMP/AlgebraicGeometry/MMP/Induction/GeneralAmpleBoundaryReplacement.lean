@@ -83,7 +83,7 @@ private theorem klt_coeff_lt_one_aux {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)
   let DP : ProperDivisorOver ℂ sX :=
     ⟨DivisorOver.ofPrimeDivisor ℂ hX P, (inferInstance : IsProper (𝟙 X))⟩
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX h.2.1 h.2.2.1 DP
   have hval : DP.valuation = P.divisorialValuation :=
     Valuation.ext fun φ => by
@@ -104,7 +104,7 @@ private theorem not_isExceptionalPrimeDivisor_id {X : Scheme.{0}}
     ¬ IsExceptionalPrimeDivisor sX (𝟙 X) P := by
   have hY1 : IsNormalVariety ℂ (𝟙 X ≫ sX) := by rw [Category.id_comp]; exact hX
   have hb : IsBirationalMorphism (𝟙 X) := isBirationalMorphism_of_isIso (𝟙 X)
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY1
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY1
     hb P]
   change ¬ 2 ≤ Order.coheight P.genericPoint
   rw [P.coheight_genericPoint]

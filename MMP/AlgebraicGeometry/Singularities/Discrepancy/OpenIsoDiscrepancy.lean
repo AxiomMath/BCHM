@@ -62,7 +62,7 @@ open MMP.Mori
 
 section Restriction
 
-open Helpers_lem_bcv_model_dlt_lc
+open MMP.DltLogCanonical
 
 /-- The divisorial valuation of a prime divisor `E'` of an open subscheme `V ⊆ Y` is that of its
 closure `E` in `Y`, through the identification `k(Y) ≅ k(V)`. -/
@@ -432,8 +432,8 @@ public theorem isDiscrepancy_iff_of_restrict_eq_iso {k : Type u} [Field k] [Perf
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   haveI : CompactSpace O' :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
-  haveI : IsDominant O.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O
-  haveI : IsDominant O'.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O'
+  haveI : IsDominant O.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O
+  haveI : IsDominant O'.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O'
   haveI : IsSeparated sY := hY.1.toIsSeparated
   have hD : (D.center : Set X) = closure {D.f D.E.genericPoint} := by
     rw [center_eq_toDivisorOver_center]
@@ -459,7 +459,7 @@ public theorem isDiscrepancy_iff_of_restrict_eq_iso {k : Type u} [Field k] [Perf
     have hT := transport_isDiscrepancy hX hY ι hιk hKX hKY hKΓ hK hΔ EO a haO
     have hval : EO.valuation.comap (functionFieldMap ι.hom) = EO'.valuation := by
       refine Valuation.ext fun t => ?_
-      obtain ⟨s, rfl⟩ := (Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective O').2 t
+      obtain ⟨s, rfl⟩ := (MMP.DltLogCanonical.functionFieldMap_ι_bijective O').2 t
       have h1 : EO'.valuation (functionFieldMap O'.ι s) = E.valuation s := by
         rw [hvO']
         rfl

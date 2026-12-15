@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAu
 public import MMP.AlgebraicGeometry.Morphisms.Birational.FunctionFieldBijection
 
 /-!
-Helpers of card `lem_bnv_plt_section_adjunction_exists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_plt_section_adjunction_exists` is a card.
+Stalk maps and morphisms from spectra of stalks, used to build the adjunction boundary of a model.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltDatum/ModelAdjunctionExists.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_plt_section_adjunction_exists
+namespace MMP.PltDatumModelAdjunction
 
 universe u
 
@@ -59,4 +59,4 @@ theorem stalkMap_stalkAlgebra' {k : Type u} [Field k] {Y T : Scheme.{u}}
 
 
 
-end Helpers_lem_bnv_plt_section_adjunction_exists
+end MMP.PltDatumModelAdjunction

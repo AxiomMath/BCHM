@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.TopForms
 public import MMP.AlgebraicGeometry.Divisor.BirationalPushforward
 
 /-!
-Helpers of card `lem_bsl_morphism_near_divisor_restrictions`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_morphism_near_divisor_restrictions` is a card.
+The zero pluricanonical form, used to show that equal differents give equal restrictions.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/EqualDifferentsRestrictions.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_morphism_near_divisor_restrictions
+namespace MMP.EqualDifferentsRestrictions
 
 universe u
 
@@ -36,4 +36,4 @@ theorem toPluriForms_zero' {k : Type u} [Field k] {X : Scheme.{u}} [IsIntegral X
       (0 : Fin 1) rfl
 
 
-end Helpers_lem_bsl_morphism_near_divisor_restrictions
+end MMP.EqualDifferentsRestrictions

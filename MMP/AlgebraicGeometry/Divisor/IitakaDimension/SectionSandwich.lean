@@ -57,7 +57,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Flips
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.NonPositiveSections
 
 /-- A `ℚ`-divisor has a common denominator. -/
 private theorem exists_den {X : Scheme.{u}} (A : QDivisor X) :

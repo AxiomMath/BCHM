@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.Etale.AddMonoidAlgebra
 
 /-!
-Helpers of card `lem_tzn1_or_sharp_chart_root_cover`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_sharp_chart_root_cover` is a card.
+Elementary divisors and étale Laurent polynomial maps, used to extract roots of units in a sharp
+chart (`UnitRootCover.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_sharp_chart_root_cover
+namespace MMP.SharpChartUnitRootCover
 
 universe u
 
@@ -568,4 +568,4 @@ theorem exists_etale_pullback_affineSpace {S₀ : Scheme.{u}} {A : Type u} [Comm
     exact IsPullback.of_hasPullback f q
   exact MorphismProperty.of_isPullback hsq.flip hψs
 
-end Helpers_lem_tzn1_or_sharp_chart_root_cover
+end MMP.SharpChartUnitRootCover

@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 
 /-!
-Helpers of card `lem_bcv_dlt_klt_perturbation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_dlt_klt_perturbation` is a card.
+Coefficients of `Δ - ε ⌊Δ⌋` and Cartier combinations, used to perturb a `ℚ`-factorial dlt
+pair to a klt pair (`QFactorialKltPerturbation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_dlt_klt_perturbation
+namespace MMP.QFactorialDltKltPerturbation
 
 universe u
 
@@ -100,4 +100,4 @@ lemma exists_isMultiplicityAlong'' {G : RDivisor X} {m : ℕ} {r : Fin m → ℝ
   choose M hM using fun j => MMP.Threefold.Bridges.exists_isPullback_of_isDominant E.f (hLc j)
   exact ⟨_, hX, hF, hE, hLc, hG, M, fun j => ⟨_, hM j⟩, rfl⟩
 
-end Helpers_lem_bcv_dlt_klt_perturbation
+end MMP.QFactorialDltKltPerturbation

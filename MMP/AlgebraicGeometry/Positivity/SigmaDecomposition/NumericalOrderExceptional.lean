@@ -80,7 +80,7 @@ public theorem sigma_add_of_isRCartierPullback {X Y : Scheme.{0}}
   have hcart : ∀ D : Divisor Y, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ (π ≫ sX)).1
   have hCC : ∀ D : RDivisor Y, MMP.Flips.IsCartierCombination D := fun D =>
-    (Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart) D
+    (MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart) D
   have hord0 : E.ord (0 : RDivisor Y) = 0 := by
     have := ord_smul_add_smul E (hCC 0) (hCC 0) 1 1
     simp at this

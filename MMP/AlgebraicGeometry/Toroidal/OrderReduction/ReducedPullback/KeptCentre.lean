@@ -95,11 +95,11 @@ private theorem smooth_tor_hom {k : Type u} [Field k] (e : ℕ) :
   | succ e ih =>
     haveI := ih
     haveI : Smooth ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom :=
-      Helpers_lem_tzn1_al_centre_descends_euler.smooth_spec_laurent k
+      MMP.TorusFactorEulerDerivation.smooth_spec_laurent k
     haveI : Smooth (snd (Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X
         ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have h : ((Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X ⊗
         (Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom =
@@ -234,7 +234,7 @@ public theorem CobordantSequence.IsReducedPullback.isToroidalCentre_comap_of_smo
   exact ⟨IsToroidalCentre.of_comap_snd_torus hZ e
     (transport_core hsmX hK comap_K h hfZ (Limits.pullback.fst σW g) δ α hq hbd
       (hKK K comap_K)), hst, fun ee =>
-    stable_aux _ (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k m)
+    stable_aux _ (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k m)
       (Over.mk (fZ ≫ sB)) hst hK.pos ee⟩
 
 end MMP

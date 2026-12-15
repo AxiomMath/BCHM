@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.RegularEmbedding.ConesBlowups
 public import MMP.AlgebraicGeometry.ProjectiveSpectrum.ConeAlgebraGeneration
 
 /-!
-Helpers of card `lem_tzn1_qt_proj_projective_pieces_finite`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_proj_projective_pieces_finite` is a card.
+Finite spanning sets of graded pieces and the sheaves of graded pieces, used to show that
+pieces of a locally finitely generated graded algebra are of finite type (`PiecesFiniteType.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_proj_projective_pieces_finite
+namespace MMP.GradedPiecesFiniteType
 
 universe u
 
@@ -123,4 +123,4 @@ abbrev pieceModules (R : Situation.{u}) (e : ℕ) : R.base.Modules :=
   R.algebra.piece (e : ℤ)
 
 
-end Helpers_lem_tzn1_qt_proj_projective_pieces_finite
+end MMP.GradedPiecesFiniteType

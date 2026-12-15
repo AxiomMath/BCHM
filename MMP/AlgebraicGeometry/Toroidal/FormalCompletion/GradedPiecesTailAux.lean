@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_formal_grading_tail`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_formal_grading_tail` is a card.
+A finiteness lemma for graded pieces outside a power of an ideal, used to show that almost all
+graded pieces of the graded local model lie in a power of `𝔫` (`GradedPiecesTail.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_formal_grading_tail
+namespace MMP.GradedPiecesTail
 
 universe u
 
@@ -50,4 +50,4 @@ lemma exists_finite_set_mem_pow {Q A : Type*} [AddCommMonoid Q] [AddMonoid.FG Q]
         rw [hadd, pow_succ']
         exact Ideal.mul_mem_mul (hI g hg0) (h q' this)
 
-end Helpers_lem_tzn1_or_formal_grading_tail
+end MMP.GradedPiecesTail

@@ -47,8 +47,8 @@ namespace MMP.IsToricAddMonoid
 
 universe u
 
-open Helpers_lem_tzn1_qt_toric_valuations Helpers_lem_tzn1_qt_monoid_split
-  Helpers_lem_tzn1_qt_boundary_components
+open MMP.ToricBoundaryValuations MMP.SplitFreeCoordinate
+  MMP.ToricBoundaryComponents
 
 /-- The monoid `ι →₀ ℕ` is a toric monoid. -/
 private lemma isToricAddMonoid_finsupp_nat (ι : Type*) [Finite ι] :

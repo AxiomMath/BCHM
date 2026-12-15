@@ -239,7 +239,7 @@ end KRing
 
 section Glue
 
-open Helpers_lem_tzn1_etale_derivations
+open MMP.EtaleDerivationIdeal
 
 variable {X : Scheme.{u}}
 
@@ -341,7 +341,7 @@ end Glue
 
 section Transfer
 
-open Helpers_lem_tzn1_etale_derivations
+open MMP.EtaleDerivationIdeal
 
 private theorem ring_transfer {G C : Type*} [CommRing G] [CommRing C] (d : Derivation ℤ G G)
     (ψ : G →+* C) (E : Derivation ℤ C C) (sQ : C) (f x₀ x₁ : G) (n : ℕ)
@@ -432,7 +432,7 @@ end Transfer
 
 section Family
 
-open Helpers_lem_tzn1_etale_derivations
+open MMP.EtaleDerivationIdeal
 
 variable {X W : Scheme.{u}} (τ : X ⟶ W) (sX : Γ(X, ⊤)) (W₀ : W.Opens)
   (dd : ∀ U : W.Opens, U ≤ W₀ → Derivation ℤ Γ(W, U) Γ(W, U))
@@ -545,7 +545,7 @@ end Family
 
 section Action
 
-open Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open MMP.DerivativeIdealCoherence
 
 variable {W : Scheme.{u}}
 
@@ -630,7 +630,7 @@ end Action
 
 section Geometry
 
-open Helpers_lem_tzn1_etale_derivations Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open MMP.EtaleDerivationIdeal MMP.DerivativeIdealCoherence
 
 private theorem chart_restrict {W W' X : Scheme.{u}} (σ : W' ⟶ W) (ι : X ⟶ W') [IsOpenImmersion ι]
     (U : W.affineOpens) {A : Type u} [CommRing A] [Algebra Γ(W, U.1) A]
@@ -748,7 +748,7 @@ end Geometry
 
 section Final
 
-open Helpers_lem_tzn1_etale_derivations Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open MMP.EtaleDerivationIdeal MMP.DerivativeIdealCoherence
 
 variable {W B : Scheme.{u}} {f : W ⟶ B}
 
@@ -775,7 +775,7 @@ end Final
 
 section Log
 
-open Helpers_lem_tzn1_etale_derivations Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open MMP.EtaleDerivationIdeal MMP.DerivativeIdealCoherence
 
 private theorem ideal_comap_equiv_symm {A B C : Type*} [CommRing A] [CommRing B] [CommRing C]
     (e : A ≃+* B) (φ : B →+* A) (hφ : ∀ b, φ b = e.symm b) (σ' : C →+* A) (I : Ideal C) (s : A) :
@@ -952,10 +952,10 @@ public theorem IsCobordantBlowup.exists_isLogDerivation_transform {k : Type u} [
     rw [single_eq_C_mul_T]
     rfl
   · have hdd : ∀ {U U' : W.Opens} (hU : U ≤ W₀) (h : U' ≤ U) (g : Γ(W, U)),
-        Helpers_lem_tzn1_etale_derivations.resMap h (CbDerivExtAux.ddDer D U hU g) =
+        MMP.EtaleDerivationIdeal.resMap h (CbDerivExtAux.ddDer D U hU g) =
           CbDerivExtAux.ddDer D U' (h.trans hU)
-            (Helpers_lem_tzn1_etale_derivations.resMap h g) :=
-      fun hU h g => (Helpers_lem_tzn1_mk_derivative_ideal_coherent.act_res D hU h g).symm
+            (MMP.EtaleDerivationIdeal.resMap h g) :=
+      fun hU h g => (MMP.DerivativeIdealCoherence.act_res D hU h g).symm
     have hcov : ∀ x : (σ ⁻¹ᵁ W₀).toScheme, ((σ ⁻¹ᵁ W₀).ι ≫ σ) x ∈ W₀ := fun x => x.2
     have hnzd : ∀ P : (σ ⁻¹ᵁ W₀).toScheme.Opens,
         CbDerivExtAux.sRes ((σ ⁻¹ᵁ W₀).ι.appTop s) P ∈ nonZeroDivisors Γ((σ ⁻¹ᵁ W₀).toScheme, P) :=
@@ -1002,7 +1002,7 @@ public theorem IsCobordantBlowup.exists_isLogDerivation_transform {k : Type u} [
     · intro U hU hUV g
       refine (hδg V' U hU hUV g).trans ?_
       congr 1
-      exact Helpers_lem_tzn1_etale_derivations.appLE_resMap ((σ ⁻¹ᵁ W₀).ι ≫ σ) hUV
-        (Helpers_lem_tzn1_mk_derivative_ideal_coherent.le_image_preimage hU) _
+      exact MMP.EtaleDerivationIdeal.appLE_resMap ((σ ⁻¹ᵁ W₀).ι ≫ σ) hUV
+        (MMP.DerivativeIdealCoherence.le_image_preimage hU) _
 
 end MMP

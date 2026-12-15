@@ -126,7 +126,7 @@ private theorem exists_hom_of_isHenselization_sm {R : Type*} [CommRing R] [IsLoc
   refine ⟨g.toRingHom, ?_, ?_⟩
   · ext r
     exact g.commutes r
-  · exact (Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff g).1 hg
+  · exact (MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff g).1 hg
 
 /-- A commutative square of schemes gives a commutative square of stalks, up to the canonical
 identifications of stalks at equal points. -/

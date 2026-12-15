@@ -260,7 +260,7 @@ private theorem coeff_pullback_eq {D : QDivisor T} (hDq : D.IsQCartier)
   obtain ⟨m, hm, C, hCq, hCc⟩ := hDq.exists_pos
   obtain ⟨C', hC'q, hCp⟩ := hD' m hm C hCq hCc
   obtain ⟨U, hU, ψ, hψ⟩ := hCc (h Q.genericPoint)
-  have hcoef := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' h hCp hψ Q hU
+  have hcoef := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' h hCp hψ Q hU
   have hmq : (m : ℚ) ≠ 0 := by exact_mod_cast hm.ne'
   have hC'Q := coeff_intCast_eq hC'q Q
   have ht : rationalFunctionsEquivFunctionField T ψ ≠ 0 :=
@@ -274,7 +274,7 @@ private theorem coeff_pullback_eq {D : QDivisor T} (hDq : D.IsQCartier)
     exact (mul_eq_zero.mp hC'Q.symm).resolve_left hmq
   · have hCP := coeff_intCast_eq hCq P
     have hψP : C.coeff P = P.ord ψ := hψ P ((P.genericPoint_mem_iff U).mp (hQP ▸ hU))
-    have hordP := Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'
+    have hordP := MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'
       P ψ
     have hR := ord_functionFieldMap_eq_mul h hQP ht (epsilon_ord_eq_one' P)
     rw [formalSumPullback_apply_of_eq' h _ Q P hQP, zsmul_eq_mul]
@@ -315,7 +315,7 @@ private theorem ord_add_nsmul_coeff_pullback_nonneg [CompactSpace V] [CompactSpa
       (MMP.Flips.map_componentGenericPoint_notMem_supp_of_isDominant h _))
     (Divisor.isPullback_principalDivisor ψ hψs)
   have hordψ : ∀ P : Mori.PrimeDivisor T, (P.ord ψ : ℚ) = m * T.ord a P.genericPoint := fun P => by
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField', hψ']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField', hψ']
     have := MMP.Mori.ord_zpow P.genericPoint ha (m : ℤ)
     rw [zpow_natCast] at this
     rw [this]
@@ -336,7 +336,7 @@ private theorem ord_add_nsmul_coeff_pullback_nonneg [CompactSpace V] [CompactSpa
         linarith
       exact_mod_cast this)
     hpA Q ((Q.genericPoint_mem_iff _).mp trivial)
-  have hc := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' h
+  have hc := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' h
     (Divisor.isPullback_principalDivisor ψ hψs)
     (Divisor.isLocalEquation_principalDivisor ψ ⊤) Q trivial
   rw [DivisorWithCoeffs.coeff_add, DivisorWithCoeffs.coeff_smul, hc, hψ', map_pow] at h1

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_base_type_zero_locus`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_base_type_zero_locus` is a card.
+Integrality, Grothendieck-group relations and units at torus points, used to describe the zero loci
+of elements of base type (`MMP/AlgebraicGeometry/Toroidal/Monomialization/BaseTypeZeroLocus.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_base_type_zero_locus
+namespace MMP.BaseTypeZeroLocus
 
 universe u
 
@@ -322,4 +322,4 @@ lemma mem_finset_inf_opens {X : Type*} [TopologicalSpace X] {ι : Type*} [Decida
     rw [Finset.inf_insert]
     exact ⟨h a, ih⟩
 
-end Helpers_lem_tzn1_or_base_type_zero_locus
+end MMP.BaseTypeZeroLocus

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `thm_tzn1_or_monomialization`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_tzn1_or_monomialization` is a card.
+Existence of maximal points in quasi-sober spaces, used for the monomialization of `𝒟`-saturated
+ideals over an SNC base (`MMP/AlgebraicGeometry/Toroidal/Monomialization/SncBase.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_tzn1_or_monomialization
+namespace MMP.SncBaseMonomialization
 
 universe u
 
@@ -56,4 +56,4 @@ theorem exists_maximal_point {X : Type*} [TopologicalSpace X] [QuasiSober X]
 
 end MonomializationAux
 
-end Helpers_thm_tzn1_or_monomialization
+end MMP.SncBaseMonomialization

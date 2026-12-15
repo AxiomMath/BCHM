@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_tower_transfer`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_tower_transfer` is a card.
+Characters, genericity and equalizer loci, used to transfer good quotients along an isomorphism of
+diagonalizable groups (`MMP/AlgebraicGeometry/GoodQuotient/TransferAlongGroupIso.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_tower_transfer
+namespace MMP.GoodQuotientGroupIsoTransfer
 
 universe u
 
@@ -66,4 +66,4 @@ lemma mem_eqLocus_iff {A B : Type*} [AddCommGroup A] [AddCommGroup B] (f g : A �
     (y : A) : y ∈ f.eqLocus g ↔ f y = g y := Iff.rfl
 
 
-end Helpers_lem_tzn1_qt_tower_transfer
+end MMP.GoodQuotientGroupIsoTransfer

@@ -97,7 +97,7 @@ private theorem kRest_smul (V : X.Opens) [Nonempty V] (g : Γ(X, V)) (f : X.func
   rw [Pi.mul_apply]
   congr 1
   rw [Scheme.germToFunctionField]
-  exact (Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact (MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     V g _ Z.1 Z.2).symm
 
 end Rational

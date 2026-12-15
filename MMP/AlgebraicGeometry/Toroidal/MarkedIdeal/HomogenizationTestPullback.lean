@@ -63,10 +63,10 @@ private theorem homogenization_comap_of_logDerivativeIdeal_comap {B W B' W' : Sc
   unfold MarkedIdeal.homogenization
   simp only [h]
   congr 1
-  have := map_sum (Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom g)
+  have := map_sum (MMP.SncChartMonomialIdeal.comapHom g)
     (fun i ↦ logDerivativeIdeal f DW i 𝔞.I * logDerivativeIdeal f DW (𝔞.m - 1) 𝔞.I ^ i)
     (Finset.range 𝔞.m)
-  simp only [map_mul, map_pow, Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom_apply] at this
+  simp only [map_mul, map_pow, MMP.SncChartMonomialIdeal.comapHom_apply] at this
   exact this.symm
 
 end HomogPullbackAux

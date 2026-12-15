@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_model_fixed_point`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_model_fixed_point` is a card.
+Morphisms into the spectrum of a monoid algebra determined by monomials, used for fixed points of
+diagonalizable actions on toroidal models (`ModelFixedPoint.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_model_fixed_point
+namespace MMP.ToroidalModelFixedPoint
 
 universe u
 
@@ -102,4 +102,4 @@ lemma monomial_mul_const_iff {k : Type u} [Field k] {N : Type u} [AddCommMonoid 
     exact ⟨fun h => (AddMonoidAlgebra.single_left_inj hr).1 h, fun h => by rw [h]⟩
 
 
-end Helpers_lem_tzn1_qt_drop_units_model_fixed_point
+end MMP.ToroidalModelFixedPoint

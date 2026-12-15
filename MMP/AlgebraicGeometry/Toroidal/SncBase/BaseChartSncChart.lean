@@ -150,15 +150,15 @@ public theorem IsBaseChart.exists_isSNCChart {k : Type u} [Field k]
     rintro _ ⟨j, rfl⟩
     have hj : (⟨b, hbV'⟩ : V'.toScheme) ∈ V'.toScheme.zeroLocus
         {V'.topIso.inv.hom ((B.presheaf.map (homOfLE hle).op).hom (u j))} :=
-      (Helpers_lem_tzn1_base_chart_exists.mem_zeroLocus_iff_of_mem V' _ ⟨b, hbV'⟩).mp (hres0 j)
+      (MMP.BaseChartExistence.mem_zeroLocus_iff_of_mem V' _ ⟨b, hbV'⟩).mp (hres0 j)
     exact (Scheme.mem_zeroLocus_iff _ _ _).mp hj _ rfl
   · intro j j' h
     have h1 : ι ⟨j, hu0 j⟩ = ι ⟨j', hu0 j'⟩ := Subtype.ext (congrArg (fun E => E.1) h)
     have h2 := hιinj h1
     exact congrArg Subtype.val h2
   · intro j
-    exact Helpers_lem_tsr_snc_chart_exists.comap_ι_idealSheaf_eq_ofIdealTop (e j).1.idealSheaf V' _
+    exact MMP.SncChartExistence.comap_ι_idealSheaf_eq_ofIdealTop (e j).1.idealSheaf V' _
       (hfV j)
-  · rw [hc.preimage_supp_eq_iUnion, Helpers_lem_tsr_snc_chart_exists.zeroLocus_prod_eq_iUnion]
+  · rw [hc.preimage_supp_eq_iUnion, MMP.SncChartExistence.zeroLocus_prod_eq_iUnion]
 
 end MMP

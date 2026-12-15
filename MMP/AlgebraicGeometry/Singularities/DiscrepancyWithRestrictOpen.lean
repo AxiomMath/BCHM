@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyLocal
 public import MMP.AlgebraicGeometry.Singularities.Adjunction.EffectiveResidueAdjunction
 
 /-!
-Helpers of card `lem_bcv_model_dlt_lc`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_model_dlt_lc` is a card.
+Discrepancies, Cartier divisors and centres restricted to an open subscheme, used to show that
+divisorially log terminal pairs are log canonical (`DltLogCanonical.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_model_dlt_lc
+namespace MMP.DltLogCanonical
 
 universe u
 
@@ -316,4 +316,4 @@ theorem exists_isDiscrepancy_restrictOpen [PerfectField k] [CompactSpace X]
 end Restriction
 
 
-end Helpers_lem_bcv_model_dlt_lc
+end MMP.DltLogCanonical

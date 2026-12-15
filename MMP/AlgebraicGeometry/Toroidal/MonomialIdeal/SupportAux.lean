@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_monomial_ideal_support`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_monomial_ideal_support` is a card.
+Units of monoid algebras and torus points in basic opens, used to describe the support of a monomial
+ideal (`MMP/AlgebraicGeometry/Toroidal/MonomialIdeal/Support.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_monomial_ideal_support
+namespace MMP.MonomialIdealSupport
 
 universe u
 
@@ -65,4 +65,4 @@ lemma mem_basicOpen_of_mem_range_torus {k : Type u} [CommRing k] {Q : Type u}
   exact this
 
 
-end Helpers_lem_tzn1_monomial_ideal_support
+end MMP.MonomialIdealSupport

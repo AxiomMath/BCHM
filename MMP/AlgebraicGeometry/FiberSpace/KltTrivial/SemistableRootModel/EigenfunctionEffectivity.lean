@@ -142,9 +142,9 @@ private theorem ec_rootCoverAut_apply {k : Type u} [Field k] {X : Scheme.{u}} [I
       (functionFieldMap (rootCoverAut k X b a g).hom ψX) =
       functionFieldMap (Spec.map (CommRingCat.ofHom τ0))
         (functionFieldMap (rcMap X p).toNormalization ψX) := by
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hτ',
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr hτ',
+      MMP.EtaleHenselization.functionFieldMap_comp_apply]
   have e2 : τ0 (AdjoinRoot.root p) = algebraMap X.functionField (AdjoinRoot p)
       (algebraMap k X.functionField ((g : kˣ) : k)) * AdjoinRoot.root p := by
     rw [hτ0]
@@ -321,8 +321,8 @@ public theorem IsSemistableRootModel.map_gV_eq_mul_and_ord_add_coeff_nonneg
   have hA : ∀ g : rootsOfUnity b k, functionFieldMap (gV g).hom (functionFieldMap h a) =
       functionFieldMap h a := by
     intro g
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr (hM.gV_comp_h g)]
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr (hM.gV_comp_h g)]
   have hB' : ∀ g : rootsOfUnity b k, functionFieldMap (gV g).hom
       (rationalFunctionsEquivFunctionField V (rootFunction b φ ρ : RationalFunctions V)) =
       (V.presheaf.germ ⊤ (genericPoint V) trivial).hom
@@ -333,12 +333,12 @@ public theorem IsSemistableRootModel.map_gV_eq_mul_and_ord_add_coeff_nonneg
         functionFieldMap ρ (functionFieldMap
           (letI := functionFieldAlgebra sX
            (rootCoverAut k X b (rationalFunctionsEquivFunctionField X φ) g).hom) ψX) :=
-      (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply _ _ ψX).symm.trans
-        ((Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr (hM.gV_comp_ρ g) ψX).trans
-          (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply _ _ ψX))
+      (MMP.EtaleHenselization.functionFieldMap_comp_apply _ _ ψX).symm.trans
+        ((MMP.EtaleHenselization.functionFieldMap_congr (hM.gV_comp_ρ g) ψX).trans
+          (MMP.EtaleHenselization.functionFieldMap_comp_apply _ _ ψX))
     have e2 := ec_rootCoverAut_apply sX b (rationalFunctionsEquivFunctionField X φ) g ψX hψX1
     have e3 := ec_functionFieldMap_algebraMap sX (ρ ≫ π) (h ≫ sT) hstr ((g : kˣ) : k)
-    rw [Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ρ π] at e3
+    rw [MMP.EtaleHenselization.functionFieldMap_comp_apply ρ π] at e3
     have final : functionFieldMap (gV g).hom (functionFieldMap ρ ψX) =
         (V.presheaf.germ ⊤ (genericPoint V) trivial).hom
             ((h ≫ sT).appTop.hom ((Scheme.ΓSpecIso (.of k)).inv.hom ((g : kˣ) : k))) *
@@ -366,8 +366,8 @@ public theorem IsSemistableRootModel.map_gV_eq_mul_and_ord_add_coeff_nonneg
     have ha0' : a ≠ 0 := fun h0 => ha0 (by rw [h0, map_zero])
     have hord0 := ec_ord_functionFieldMap_eq_zero h hsQ ha0'
     have hordu : Q.ord u = Q.ord (rootFunction b φ ρ) := by
-      rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q u,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q
+      rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q u,
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q
           (rootFunction b φ ρ), hu, Scheme.ord_mul ha0 hψne, hord0, zero_add]
     obtain ⟨m, hm0, hm⟩ :=
       IsSemistableRootModel.exists_int_coeff_crepantBoundary_eq_of_isHorizontal hX hY hf hφ hsplit

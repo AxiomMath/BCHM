@@ -162,11 +162,11 @@ private theorem one_le_coeff_of_isPullback_of_mem_supp {X Y : Scheme.{u}} [IsInt
       ((isGenericPoint_componentGenericPoint Y E₀.component).specializes hyW) r]
     change (Y.presheaf.stalkSpecializes _).hom ((stalkToRationalFunctions Y hyW).hom r) = _
     rw [hr]
-    have := Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+    have := MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
       E₀.component (rationalFunctionsEquivFunctionField Y ψ)
     rw [RingEquiv.symm_apply_apply] at this
     exact this
-  have hcoeff := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' φ h hψ E hyU
+  have hcoeff := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' φ h hψ E hyU
   rw [hcoeff, ← hr', MMP.Mori.functionFieldMap_algebraMap_stalk]
   set g := algebraMap (X.presheaf.stalk E.genericPoint) X.functionField
     ((φ.stalkMap E.genericPoint).hom r) with hg
@@ -185,7 +185,7 @@ private theorem exists_section_of_forall_ord {X : Scheme.{u}} [IsIntegral X]
     (h : ∀ E : MMP.Mori.PrimeDivisor X, g = 0 ∨ -D.coeff E ≤ X.ord g E.genericPoint) :
     ∃ σ : D.divisorialSubmodule ⊤,
       rationalFunctionsEquivFunctionField X (Divisor.sectionToRationalFunctions σ) = g := by
-  have hmem := (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' D ⊤ g).2
+  have hmem := (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' D ⊤ g).2
     (fun E _ => h E)
   refine ⟨⟨_, hmem⟩, ?_⟩
   simp [Divisor.sectionToRationalFunctions]
@@ -326,7 +326,7 @@ private theorem exists_twist {k : Type u} [Field k]
       have hφ : rationalFunctionsEquivFunctionField X' φ = ψ := by simp [φ]
       refine (finite_ord_ne_zero φ).subset fun Q hQ => ?_
       simp only [Set.mem_setOf_eq] at hQ ⊢
-      rwa [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+      rwa [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
         hφ]
     have hM0 : {Q : MMP.Mori.PrimeDivisor X' | M.coeff Q ≠ 0}.Finite :=
       M.support.finite_toSet.subset fun Q hQ => Finsupp.mem_support_iff.2 hQ
@@ -395,7 +395,7 @@ private theorem exists_twist {k : Type u} [Field k]
   have hRc : ∀ Q' : MMP.Mori.PrimeDivisor X', (R₀ + (m : ℤ) • QQ).coeff Q' =
       X'.ord (functionFieldMap f τK) Q'.genericPoint + m * QQ.coeff Q' := by
     intro Q'
-    have h1 := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' f hR₀
+    have h1 := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' f hR₀
       (Divisor.isLocalEquation_principalDivisor τ ⊤) Q' trivial
     rw [DivisorWithCoeffs.coeff_add, DivisorWithCoeffs.coeff_smul, h1]
     simp [hτK]
@@ -412,7 +412,7 @@ private theorem exists_twist {k : Type u} [Field k]
     intro Q'
     have h5 : (principalDivisor u).coeff Q' = X'.ord uK Q'.genericPoint := by
       rw [coeff_principalDivisor,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
     have := Finsupp.le_def.1 h4 Q'
     have e : (PP - QQ - principalDivisor u) Q' =
         PP.coeff Q' - QQ.coeff Q' - (principalDivisor u).coeff Q' := by

@@ -72,7 +72,7 @@ open Limits MonObj
 private theorem radical_comap_of_smooth' {X Y : Scheme.{u}} (J : Y.IdealSheafData) (h : X ⟶ Y)
     [Smooth h] : J.radical.comap h = (J.comap h).radical := by
   rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := J),
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h J.support
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h J.support
       (J.support.preimage h.continuous) rfl,
     ← Scheme.IdealSheafData.vanishingIdeal_support (I := J.comap h),
     Scheme.IdealSheafData.support_comap]
@@ -184,7 +184,7 @@ public theorem SliceChart.exists_pullback_of_smooth {k : Type u} [Field k] {B W 
     rw [← Category.assoc, hρPγl, Category.assoc, ρ.comp_eq, ← Category.assoc, hsndL,
       Category.assoc, hg1l, hfS]
   haveI hsm1 : Smooth (snd G (Over.mk (fS ≫ sB))).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
   haveI : Smooth ρP₀.left := inferInstance
   have hDsnd : ((ρ.DS.comap (snd G (Over.mk (ρ.fS ≫ sB))).left).comap (G ◁ g₁).left).radical =
       DS.comap (snd G (Over.mk (fS ≫ sB))).left := by

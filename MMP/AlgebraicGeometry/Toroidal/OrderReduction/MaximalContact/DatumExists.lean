@@ -74,7 +74,7 @@ public theorem HasMaximalLogOrder.nonempty_maximalContactDatum {k : Type u} [Fie
     HasMaximalLogOrder.exists_isMaximalContact hW h𝔞 h𝔞₁ ((hSmem x.1).1 x.2)
   choose Uf hwU Hf hmc _ using hex
   let U0 : W.Opens := ⟨(T.support : Set W)ᶜ, T.support.isClosed.isOpen_compl⟩
-  have hrad := Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+  have hrad := MMP.DerivativeIdealChartGenerators.radical_comap_eq
     hW.isReduced U0.ι
   have hU0 : MMP.logDerivativeIdeal (U0.ι ≫ f) (DW.comap U0.ι) (𝔞.m - 1) (𝔞.I.comap U0.ι) = ⊤ := by
     have h3 := hW.logDerivativeIdeal_comap_of_smooth U0.ι 𝔞.I (𝔞.m - 1)

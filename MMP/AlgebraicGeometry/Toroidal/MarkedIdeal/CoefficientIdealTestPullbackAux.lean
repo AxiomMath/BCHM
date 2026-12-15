@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_mk_functorial_coefficient`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_mk_functorial_coefficient` is a card.
+Pullback of a supremum of ideal sheaves, used to show that coefficient ideals pull back along test
+morphisms (`MMP/AlgebraicGeometry/Toroidal/MarkedIdeal/CoefficientIdealTestPullback.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_mk_functorial_coefficient
+namespace MMP.CoefficientIdealTestPullback
 
 universe u
 
@@ -31,4 +31,4 @@ theorem comap_iSup_sheaf (g : Y ⟶ X) {ι : Sort*}
 
 
 
-end Helpers_lem_tzn1_mk_functorial_coefficient
+end MMP.CoefficientIdealTestPullback

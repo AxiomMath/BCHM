@@ -120,7 +120,7 @@ private theorem exists_ringEquiv_adicCompletion_of_bijective_levels {A B : Type*
         refine RingHom.ext fun x => ?_
         show Ideal.Quotient.factorPow J h (Φ n (AdicCompletion.evalₐ I n x)) =
           Φ m (AdicCompletion.evalₐ I m x)
-        rw [hΦfac, Helpers_lem_tzn1_qt_etale_completions.factorPow_evalₐ])
+        rw [hΦfac, MMP.EtaleCotangentCriterion.factorPow_evalₐ])
   let G : AdicCompletion J B →+* AdicCompletion I A :=
     AdicCompletion.liftRingHom I
       (fun n => ((E n).symm : B ⧸ J ^ n →+* A ⧸ I ^ n).comp
@@ -129,20 +129,20 @@ private theorem exists_ringEquiv_adicCompletion_of_bijective_levels {A B : Type*
         refine RingHom.ext fun x => ?_
         show Ideal.Quotient.factorPow I h ((E n).symm (AdicCompletion.evalₐ J n x)) =
           (E m).symm (AdicCompletion.evalₐ J m x)
-        rw [hEfac, Helpers_lem_tzn1_qt_etale_completions.factorPow_evalₐ])
+        rw [hEfac, MMP.EtaleCotangentCriterion.factorPow_evalₐ])
   have hF : ∀ n x, AdicCompletion.evalₐ J n (F x) = Φ n (AdicCompletion.evalₐ I n x) :=
     fun n x => AdicCompletion.evalₐ_liftRingHom _ _ _ n x
   have hG : ∀ n y, AdicCompletion.evalₐ I n (G y) = (E n).symm (AdicCompletion.evalₐ J n y) :=
     fun n y => AdicCompletion.evalₐ_liftRingHom _ _ _ n y
   refine ⟨RingEquiv.ofBijective F ⟨fun x y hxy => ?_, fun y => ⟨G y, ?_⟩⟩, fun r => ?_⟩
-  · refine Helpers_lem_tzn1_qt_etale_completions.adicCompletion_ext_evalₐ fun n => ?_
+  · refine MMP.EtaleCotangentCriterion.adicCompletion_ext_evalₐ fun n => ?_
     have := congr(AdicCompletion.evalₐ J n $hxy)
     rw [hF, hF] at this
     exact (hbij n).1 this
-  · refine Helpers_lem_tzn1_qt_etale_completions.adicCompletion_ext_evalₐ fun n => ?_
+  · refine MMP.EtaleCotangentCriterion.adicCompletion_ext_evalₐ fun n => ?_
     rw [hF, hG]
     exact (E n).apply_symm_apply _
-  · refine Helpers_lem_tzn1_qt_etale_completions.adicCompletion_ext_evalₐ fun n => ?_
+  · refine MMP.EtaleCotangentCriterion.adicCompletion_ext_evalₐ fun n => ?_
     change AdicCompletion.evalₐ J n (F _) = _
     rw [hF, AdicCompletion.algebraMap_apply, AdicCompletion.algebraMap_apply,
       AdicCompletion.evalₐ_of, AdicCompletion.evalₐ_of]
@@ -225,10 +225,10 @@ private theorem formallyEtale_of_perturb {A B : Type*} [CommRing A] [CommRing B]
     haveI : Algebra.FormallyEtale A B := hFE
     haveI : IsLocalHom (algebraMap A B) := ‹IsLocalHom φ₀›
     choose ψ hψ using
-      Helpers_lem_tzn1_qt_etale_completions.exists_psi (A := A) (B := B) hres₀
+      MMP.EtaleCotangentCriterion.exists_psi (A := A) (B := B) hres₀
     exact ⟨fun n => (ψ n).toRingHom,
-      fun n x => Helpers_lem_tzn1_qt_etale_completions.psi_phi (ψ := ψ) n x,
-      fun n y => Helpers_lem_tzn1_qt_etale_completions.phi_psi hψ n y⟩
+      fun n x => MMP.EtaleCotangentCriterion.psi_phi (ψ := ψ) n x,
+      fun n y => MMP.EtaleCotangentCriterion.phi_psi hψ n y⟩
   have h2 : ∀ b : B, ∃ a : A, b - φ₀ a ∈ maximalIdeal B ^ 2 := by
     intro b
     obtain ⟨a', ha'⟩ := Ideal.Quotient.mk_surjective (Ψ 2 (Ideal.Quotient.mk _ b))
@@ -281,7 +281,7 @@ private theorem formallyEtale_of_perturb {A B : Type*} [CommRing A] [CommRing B]
   letI := φ.toAlgebra
   haveI : Algebra.EssFiniteType A B := hft
   haveI : IsLocalHom (algebraMap A B) := ‹IsLocalHom φ›
-  haveI := Helpers_lem_tzn1_qt_etale_completions.formallyEtale_of_ringEquiv_adicCompletion
+  haveI := MMP.EtaleCotangentCriterion.formallyEtale_of_ringEquiv_adicCompletion
     (A := A) (B := B) hres e he
   exact (RingHom.formallyEtale_algebraMap).2 this
 
@@ -537,8 +537,8 @@ private theorem exists_mem_etale_of_perturb {k : Type u} [Field k] {U M : Scheme
       (M.presheaf.stalkCongr (Inseparable.of_eq hxy)).hom.hom)
     infer_instance
   have hFE : φ₀.FormallyEtale := by
-    have h1 := Helpers_lem_tzn1_qt_etale_completions.stalkMap_formallyEtale ψ₀ x
-    exact (Helpers_lem_tzn1_qt_etale_completions.ringHom_formallyEtale_respectsIso.cancel_left_isIso
+    have h1 := MMP.EtaleCotangentCriterion.stalkMap_formallyEtale ψ₀ x
+    exact (MMP.EtaleCotangentCriterion.ringHom_formallyEtale_respectsIso.cancel_left_isIso
       (M.presheaf.stalkCongr (Inseparable.of_eq hxy)).hom (ψ₀.stalkMap x)).2 h1
   have hφ₀germ : ∀ t : Γ(M, ⊤), φ₀ (M.presheaf.germ ⊤ (ψ x) trivial t) =
       U.presheaf.germ ⊤ x trivial (ψ₀.appTop t) := fun t => germ_transport ψ₀ ψ x hxy t
@@ -639,7 +639,7 @@ private theorem exists_mem_etale_of_perturb {k : Type u} [Field k] {U M : Scheme
   have hft : @Algebra.EssFiniteType _ _ _ _ φ.toAlgebra := LocallyOfFiniteType.stalkMap ψ x
   have hFE' : φ.FormallyEtale :=
     formallyEtale_of_perturb φ₀ φ hFE hres hφdiff hcot hft
-  exact Helpers_lem_tzn1_qt_etale_completions.exists_etale_of_formallyEtale_stalkMap ψ sM x hFE'
+  exact MMP.EtaleCotangentCriterion.exists_etale_of_formallyEtale_stalkMap ψ sM x hFE'
 
 /-- The subring of `t` with `f t - g t ∈ I`, for ring maps `f, g` and an ideal `I`. -/
 private def perturbSubring {R S : Type*} [CommRing R] [CommRing S] (f g : R →+* S) (I : Ideal S) :

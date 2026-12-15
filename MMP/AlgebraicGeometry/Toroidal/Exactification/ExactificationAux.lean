@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_flatten`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_flatten` is a card.
+Supports of products and powers of ideal sheaves and a real perturbation lemma, used for the
+exactification of all charts by a base modification (`Exactification.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_flatten
+namespace MMP.ChartExactification
 
 universe u
 
@@ -86,4 +86,4 @@ theorem exists_delta {n : Type*} [Fintype n] (y₀ y : n → ℝ) (hy₀ : ∀ j
     have h4 : 0 ≤ 1 / (1 + T) * y₀ j := by positivity
     nlinarith
 
-end Helpers_lem_tzn1_or_flatten
+end MMP.ChartExactification

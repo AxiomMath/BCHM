@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `thm_tzn1_qt_coarse_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_tzn1_qt_coarse_model` is a card.
+Finiteness of irreducible components and unit actions on a monoid object, used for the existence of
+coarse data for a cobordant sequence (`CoarseDatumExists.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_tzn1_qt_coarse_model
+namespace MMP.CoarseDatumExistence
 
 universe u
 
@@ -54,4 +54,4 @@ theorem lift_unit_smul_aux {k : Type u} [Field k] (T : Mon (Over (Spec (.of k)))
 
 end CoarseModelAux
 
-end Helpers_thm_tzn1_qt_coarse_model
+end MMP.CoarseDatumExistence

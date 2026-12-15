@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.SpreadingOut.CoefficientModelsModules
 public import MMP.AlgebraicGeometry.Positivity.SemiampleBaseTwist
 
 /-!
-Helpers of card `lem_wpos_mumford_step_vanishing`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_wpos_mumford_step_vanishing` is a card.
+Koszul-type cubes of tensor powers and exact chains of sheaves, used for the vanishing step of
+Mumford's regularity theorem (`MumfordStepVanishing.lean` in the same folder).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_wpos_mumford_step_vanishing
+namespace MMP.MumfordStepVanishing
 
 universe u
 
@@ -270,4 +270,4 @@ theorem chain_exact (L : ℕ) (hw : ∀ p, g (p + 1) ≫ g p = 0)
 
 end Chain
 
-end Helpers_lem_wpos_mumford_step_vanishing
+end MMP.MumfordStepVanishing

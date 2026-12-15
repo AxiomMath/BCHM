@@ -43,7 +43,7 @@ MMP of the flipping procedure (FA 18.12.1, 18.12.3).
 
 ## Implementation notes
 
-* `ℚ`-factoriality (`def_mmp_q_factorial`) is inlined as in `MMP.Flips.SequenceOfLogFlips`:
+* `ℚ`-factoriality (`MMP.Fourfold.IsQFactorial`) is inlined as in `MMP.Flips.SequenceOfLogFlips`:
   every Weil divisor has a positive multiple which is Cartier.
 * The singular locus `Sing Z` of FA 18.12.1.2 (over `ℂ`) is the non-regular locus: the points
   whose local ring is not regular; `Sing(Supp f_*D)` is that of the reduced closed subscheme
@@ -57,7 +57,7 @@ MMP of the flipping procedure (FA 18.12.1, 18.12.3).
 * Relative bigness (FA 17.4.2) is measured on the generic fibre `X_η = X ×_Z Spec κ(η)`
   (`AlgebraicGeometry.Scheme.Hom.fiber`), with `𝒪_{X_η}(k m₀ M)` the pull-back of the invertible
   sheaf `𝒪_X(k m₀ M)` along `X_η ⟶ X`. Kollár–Mori's `MMP.Mori.QDivisor.IsRelativelyBig`
-  (`def_km3b_relatively_big`) instead uses the rank of `h_* 𝒪_X(kD)` at `η` and a strict bound,
+  instead uses the rank of `h_* 𝒪_X(kD)` at `η` and a strict bound,
   so it is not registered for FA 17.4.2.
 * In `ν(X, D)` a closed subvariety `V` of dimension `k` is the reduced closed subscheme on the
   closure of its generic point (`MMP.Mori.curveSubschemeAt`), and `(D^k · V) ≠ 0` is tested on a
@@ -506,7 +506,7 @@ variable (k : Type u) [Field k] {Y Z : Scheme.{u}} (sY : Y ⟶ Spec (.of k))
 
 /-- A *`ℚ`-factorial lt pair* `(Y, Θ)` (with canonical divisor `K` of dimension `n`): a normal
 `ℚ`-factorial variety `Y` (every Weil divisor has a positive multiple which is Cartier,
-`def_mmp_q_factorial`) with a boundary `Θ` such that `K_Y + Θ` is log terminal. -/
+`MMP.Fourfold.IsQFactorial`) with a boundary `Θ` such that `K_Y + Θ` is log terminal. -/
 @[mmp "def_fa18_qfactorial_lt_pair"]
 structure IsQFactorialLogTerminalPair (n : ℕ) (K : Divisor Y) (Θ : RDivisor Y) : Prop where
   /-- `Y` is a normal variety. -/
@@ -552,7 +552,7 @@ variable (k : Type u) [Field k] {X Z : Scheme.{u}} (sZ : Z ⟶ Spec (.of k))
   [IsLocallyNoetherian Z] [IsNormal Z]
 
 /-- The push-forward `f_*D` of an `ℝ`-divisor along a morphism `f : X ⟶ Z`: its birational
-transform under `f` (`def_fa2_divisor_pushforward`). -/
+transform under `f` (`MMP.Mori.RationalMap.transformDivisor`). -/
 abbrev divisorPushforward (f : X ⟶ Z) (D : RDivisor X) : RDivisor Z :=
   Mori.RationalMap.transformDivisor (X := X) f.toRationalMap D
 

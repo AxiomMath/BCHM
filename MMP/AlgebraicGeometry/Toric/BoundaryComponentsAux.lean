@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_boundary_components`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_boundary_components` is a card.
+Saturated submonoids and face projections of monoid algebras, used to describe the toric
+boundary components (`MMP/AlgebraicGeometry/Toric/BoundaryComponents.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_boundary_components
+namespace MMP.ToricBoundaryComponents
 
 universe u
 
@@ -212,4 +212,4 @@ section boundary
 
 end boundary
 
-end Helpers_lem_tzn1_qt_boundary_components
+end MMP.ToricBoundaryComponents

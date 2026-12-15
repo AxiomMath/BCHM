@@ -176,7 +176,7 @@ private theorem isNormalizedBaseChange_comp_of_isIso {B W B'' W'' Z : Scheme.{u}
   · rw [Iso.trans_hom, asIso_hom, Category.assoc, hg]
   · rw [Iso.trans_hom, asIso_hom, Category.assoc, hf]
   · subst hD
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth ψ _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth ψ _ _ rfl
 
 end ReducedPullbackBaseChangeAux
 

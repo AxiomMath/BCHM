@@ -201,7 +201,7 @@ private theorem exists_forms_of_isCommonResolution_aux {U W : Scheme.{u}} {sY : 
   have hKω : divisorOfForm ω = K := Finsupp.ext hω
   rw [← hKω] at hK
   obtain ⟨hKWc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω0 hK p hWp hpq.isBirationalMorphism_fst
   have hKWq : (divisorOfForm (pullbackRationalPluriForms sX' p ω)).IsCanonicalDivisor
       (q ≫ sY) n := by rwa [hss]
@@ -252,7 +252,7 @@ private theorem comap_functionFieldMap_eq_aux {X' Y' W : Scheme.{u}} [IsIntegral
     (v : Valuation W.functionField ℤᵐ⁰) :
     v.comap (functionFieldMap q) = (v.comap (functionFieldMap p)).comap θ := by
   ext y
-  have hy := Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q h hinv
+  have hy := MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q h hinv
     hcomp θ hθ y
   change v (functionFieldMap q y) = v (functionFieldMap p (θ y))
   rw [hy]

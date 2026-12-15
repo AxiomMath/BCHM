@@ -276,7 +276,7 @@ private theorem ord_character_le_one {ι : Type*} [Fintype ι] [DecidableEq ι]
   have hΦ' : Φ = (rationalFunctionsEquivFunctionField Xσ).symm
       (((Xσ).presheaf.germ ⊤ (genericPoint Xσ) trivial).hom a) := by
     funext Z
-    exact (Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    exact (MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
       (X := Xσ) ⊤ a trivial Z trivial).symm
   have hχ0 : χ ≠ 0 := by
     intro h0
@@ -314,7 +314,7 @@ private theorem ord_character_le_one {ι : Type*} [Fintype ι] [DecidableEq ι]
     h10 (by rw [hχ]; simp [AddMonoidAlgebra.of'_apply]) hu.unit hφ E
   have hord : E.ord hu.unit =
       Scheme.ord (((Xσ).presheaf.germ ⊤ (genericPoint Xσ) trivial).hom a) E.genericPoint := by
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' E
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' E
       hu.unit]
     congr 1
     rw [IsUnit.unit_spec, hΦ', RingEquiv.apply_symm_apply]

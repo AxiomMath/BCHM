@@ -203,7 +203,7 @@ public theorem coproduct_contact {k : Type u} [Field k] [CharZero k] {B W : Sche
       refine idealSheafData_le_of_comap_le _ hcov fun α ↦ ?_
       rw [(hres α).1, ← Scheme.IdealSheafData.comap_comp, hιp,
         ← IsLogSmoothOver.logDerivativeIdeal_comap_of_smooth hW,
-        Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+        MMP.DerivativeIdealChartGenerators.radical_comap_eq
           hW.isReduced]
       exact (𝔡.isMaximalContact α).2
   refine ⟨h1, fun n hC ↦ ?_⟩

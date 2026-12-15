@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_boundary`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_boundary` is a card.
+Exponent maps, units and smoothness of monoid algebras with a free group summand, used to describe
+the boundary of the root cover (`Boundary.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_boundary
+namespace MMP.UnitRootCoverBoundary
 
 universe u
 
@@ -305,4 +305,4 @@ lemma forall_of'_notMem_iff {k : Type u} [CommRing k] {V : Type u} [AddCommGroup
 
 end Torus
 
-end Helpers_lem_tzn1_qt_drop_units_boundary
+end MMP.UnitRootCoverBoundary

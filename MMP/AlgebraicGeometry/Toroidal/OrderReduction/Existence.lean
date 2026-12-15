@@ -287,7 +287,7 @@ private theorem SliceChart.exists_restrict {k : Type u} [Field k] {B W : Scheme.
       ∀ z : (G ⊗ Over.mk (ρ.fS ≫ sB)).left, (snd G (Over.mk (ρ.fS ≫ sB))).left z ∈ V →
         ρ.ρ.left z ∈ Set.range ρ'.ρ.left := by
   let ι : Over.mk ((V.ι ≫ ρ.fS) ≫ sB) ⟶ Over.mk (ρ.fS ≫ sB) := Over.homMk V.ι
-  have hpb := Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux G ι
+  have hpb := MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux G ι
   haveI : Etale (G ◁ ι).left :=
     MorphismProperty.of_isPullback (P := @Etale) hpb.flip (inferInstanceAs (Etale V.ι))
   haveI := ρ.isLogSmoothOver.isReduced

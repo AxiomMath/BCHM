@@ -106,7 +106,7 @@ private theorem exists_unit_germ_data {W B : Scheme.{u}} (f : W ⟶ B)
       set T' : TopologicalSpace.Closeds W₀.toScheme :=
         ⟨W₀.ι.base ⁻¹' (T : Set W), T.isClosed.preimage W₀.ι.continuous⟩ with hT'
       have hcomap : J.comap W₀.ι = Scheme.IdealSheafData.vanishingIdeal T' :=
-        Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth W₀.ι T T' rfl
+        MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth W₀.ι T T' rfl
       rw [hcomap]
       obtain ⟨s, hs⟩ : ∃ s : Γ(W₀.toScheme, V.1), s = δ.d (X := op V.1) g := ⟨_, rfl⟩
       rw [← hs]
@@ -312,7 +312,7 @@ private theorem exists_submanifold_data {k : Type u} [Field k] [CharZero k] {B W
     exact hw
   have hU : IsLogSmoothOver sB DB (U.ι ≫ f) (DW.comap U.ι) := by
     have := hW.comp_of_smooth U.ι
-    rwa [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    rwa [MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hW.isReduced U.ι] at this
   refine ⟨U, hwU, H, ?_, hF2, Scheme.IdealSheafData.support_antitone hF2 hwK⟩
   intro u huH
@@ -395,7 +395,7 @@ public theorem HasMaximalLogOrder.exists_isMaximalContact {k : Type u} [Field k]
     exists_submanifold_data hW 𝒯 hw' W₀ δ hδ V g hg y hyV hyw hu
   refine ⟨U, hwU, H, ⟨hsub, ?_⟩, hwH⟩
   show H ≤ MMP.logDerivativeIdeal (U.ι ≫ f) (DW.comap U.ι) (a.m - 1) (a.I.comap U.ι)
-  have hrad := Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+  have hrad := MMP.DerivativeIdealChartGenerators.radical_comap_eq
     hW.isReduced U.ι
   have h3 := hW.logDerivativeIdeal_comap_of_smooth U.ι a.I (a.m - 1)
   rw [hrad] at h3

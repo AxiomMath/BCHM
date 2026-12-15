@@ -433,7 +433,7 @@ private theorem exists_form_on_target {k : Type u} [Field k] {X Y U W : Scheme.{
   have hq := hpq.isBirationalMorphism_snd.functionFieldMap_bijective
   obtain ⟨θ, hθb, hθ', hθ⟩ :=
     exists_functionField_ringHom_of_spec_comp_eq φ.fromFunctionField p q hp hq
-    (Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    (MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       φ p q h hinv hcomp)
   letI := functionFieldAlgebra sX
   letI := functionFieldAlgebra sY

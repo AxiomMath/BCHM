@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Normalization.BlowupActionLiftAux
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_torified_compare`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_torified_compare` is a card.
+Étale, noetherian and pullback lemmas for schemes over a base, used to show that the torified slice
+and the torified model agree over an étale roof (`CompareTorifiedModel.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_torified_compare
+namespace MMP.CompareTorifiedSliceModel
 
 universe u
 
@@ -332,4 +332,4 @@ theorem mem_support_inf_iff_aux {X : Scheme.{u}} (P Q : X.IdealSheafData) (x : X
   rw [support_inf_aux, ← SetLike.mem_coe, TopologicalSpace.Closeds.coe_sup]
   rfl
 
-end Helpers_lem_tzn1_qt_slice_torified_compare
+end MMP.CompareTorifiedSliceModel

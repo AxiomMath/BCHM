@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_simple_chart_coordinates`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_simple_chart_coordinates` is a card.
+Cotangent bases, stalk maps and weighted coordinates at a fixed point of a toroidal chart
+(`MMP/AlgebraicGeometry/Toroidal/Action/WeightedStratumCoordinates.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_simple_chart_coordinates
+namespace MMP.WeightedStratumCoordinates
 
 universe u
 
@@ -404,4 +404,4 @@ end Model
 
 end Helpers
 
-end Helpers_lem_tzn1_qt_simple_chart_coordinates
+end MMP.WeightedStratumCoordinates

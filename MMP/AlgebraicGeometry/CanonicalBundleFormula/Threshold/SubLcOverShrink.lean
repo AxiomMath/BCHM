@@ -138,7 +138,7 @@ private theorem isDominant_morphismRestrict {X U : Scheme.{u}} [IrreducibleSpace
     (π : X ⟶ U) [IsDominant π] (V : U.Opens) [Nonempty (π ⁻¹ᵁ V)] :
     IsDominant (π ∣_ V) := by
   haveI : IsDominant (π ⁻¹ᵁ V).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (π ⁻¹ᵁ V)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty (π ⁻¹ᵁ V)
   have hc : (π ∣_ V) ≫ V.ι = (π ⁻¹ᵁ V).ι ≫ π := morphismRestrict_ι π V
   haveI : IsDominant ((π ⁻¹ᵁ V).ι ≫ π) := inferInstance
   rw [← hc] at this
@@ -182,7 +182,7 @@ private theorem coeff_eq_of_isPullback_restrict {X Z : Scheme.{u}} [IsIntegral X
   have hR := isPullback_comapDomain (Z.homOfLE (g.preimage_mono h)) hQc
   have hT' := Divisor.IsPullback.comp hL hQ hR
     (map_componentGenericPoint_notMem_supp_of_isDominant _ _)
-  have hT'' := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom
+  have hT'' := MMP.DltLogCanonical.isPullback_of_eq_hom
     (homOfLE_comp_morphismRestrict g h)
     (hB' := fun W => map_componentGenericPoint_notMem_supp_of_isDominant _ L W) hT'
   have e := Divisor.IsPullback.eq hL hT hT''
@@ -223,7 +223,7 @@ end Aux
 variable {k : Type u} [Field k] {X : Scheme.{u}} {sX : X ⟶ Spec (.of k)} [IsIntegral X]
   [IsLocallyNoetherian X] [IsNormal X] [CompactSpace X] [LocallyOfFiniteType sX]
 
-open Helpers_lem_bcv_model_dlt_lc
+open MMP.DltLogCanonical
 open scoped WithZero
 
 /-- A valuation is determined by its restriction along a surjective ring homomorphism. -/
@@ -264,7 +264,7 @@ private theorem valuation_eq_comap_restrict (D : DivisorOver k sX) (U : X.Opens)
   have := hY.isNormal
   have := hY.isLocallyNoetherian
   have : IsDominant (D.f ∣_ U) := hf.isDominant
-  have := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  have := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))

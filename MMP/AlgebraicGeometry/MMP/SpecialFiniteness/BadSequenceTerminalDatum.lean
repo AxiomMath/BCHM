@@ -146,7 +146,7 @@ private theorem isExceptionalPrimeDivisor_iff_isExceptional {k : Type} [Field k]
     (hf : IsBirationalMorphism f) (E : Mori.PrimeDivisor Y) :
     Flips.IsExceptionalPrimeDivisor sX f E ↔
       RationalMap.IsExceptional (X := Y) f.toRationalMap E := by
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY hf E]
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY hf E]
   exact (DivisorOver.isExceptional_iff_two_le_coheight hX (⟨Y, f, hY, hf, E⟩ : DivisorOver k sX)).symm
 
 /-- Every nonzero rational `1`-canonical form is a nonzero rational top form. -/
@@ -368,7 +368,7 @@ private lemma isCartierCombination_of_isSmoothScheme_aux {T : Scheme.{0}} {k : T
   have h : G = ∑ R ∈ G.support, G R • (Finsupp.single R (1 : ℝ) : RDivisor T) := by
     conv_lhs => rw [← Finsupp.sum_single G]
     simp [Finsupp.sum]
-  change G ∈ Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T
+  change G ∈ MMP.AvoidingCentresLc.cartierSubmodule T
   rw [h]
   exact Submodule.sum_mem _ fun R _ => Submodule.smul_mem _ _
     (isCartierCombination_single_aux hsm R)
@@ -404,7 +404,7 @@ private theorem isDiscrepancy_of_mori_aux {k : Type} [Field k] [PerfectField k]
       (Divisor.toRDivisor K + QDivisor.toRDivisor Δ) :=
     isCartierCombination_of_isSmoothScheme_aux hsm _
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK hKc E₀
   obtain ⟨E', hE'v, hE'⟩ := exists_properDivisorOver_isLogDiscrepancy_aux ha
   have hP : MMP.Mori.IsPair sT Δ :=
@@ -453,10 +453,10 @@ private theorem coeff_add_coeff_lt_one_of_isRealTerminalPair {k : Type} [Field k
   have h0 : MMP.Flips.IsDiscrepancy sT n K (0 : RDivisor T) E₀.valuation 1 := by
     have h := hval 0 (by simp)
     simpa using h
-  obtain ⟨ℓ, hℓ⟩ := Helpers_lem_bcv_add_divisor_avoiding_centres.exists_linearMap_isMultiplicityAlong
-    hX (Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' E₀) (E := E₀) rfl
+  obtain ⟨ℓ, hℓ⟩ := MMP.AvoidingCentresLc.exists_linearMap_isMultiplicityAlong
+    hX (MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' E₀) (E := E₀) rfl
   have hsingle : ∀ R : Mori.PrimeDivisor T, (Finsupp.single R (1 : ℝ) : RDivisor T) ∈
-      Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T := fun R =>
+      MMP.AvoidingCentresLc.cartierSubmodule T := fun R =>
     isCartierCombination_single_aux hT R
   set g : Mori.PrimeDivisor T → ℝ := fun R => ℓ ⟨Finsupp.single R 1, hsingle R⟩ with hg
   have hg0 : ∀ R, 0 ≤ g R := fun R => by
@@ -485,7 +485,7 @@ private theorem coeff_add_coeff_lt_one_of_isRealTerminalPair {k : Type} [Field k
     hPQ.symm])
   have hgQ : g Q = 1 := hg1 Q hQS (by simp [DivisorWithCoeffs.coeff_apply, Finsupp.single_apply,
     hPQ])
-  have hΨC : Ψ ∈ Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T :=
+  have hΨC : Ψ ∈ MMP.AvoidingCentresLc.cartierSubmodule T :=
     isCartierCombination_of_isSmoothScheme_aux hT Ψ
   have hΨdisc : MMP.Flips.IsDiscrepancy sT n K Ψ E₀.valuation (1 - ℓ ⟨Ψ, hΨC⟩) := by
     obtain ⟨m, r, L, h⟩ := hℓ ⟨Ψ, hΨC⟩
@@ -497,9 +497,9 @@ private theorem coeff_add_coeff_lt_one_of_isRealTerminalPair {k : Type} [Field k
     rw [MMP.Positivity.DivisorOver.center_eq_of_valuation_eq hX.1 hv]; exact hDex
   have hlog := hΨ.2 n E.toDivisorOver _ hEexc hLD
   have hsum : ℓ ⟨Ψ, hΨC⟩ = ∑ R ∈ Ψ.support, Ψ R * g R := by
-    have : (⟨Ψ, hΨC⟩ : Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T) =
+    have : (⟨Ψ, hΨC⟩ : MMP.AvoidingCentresLc.cartierSubmodule T) =
         ∑ R ∈ Ψ.support, Ψ R • (⟨Finsupp.single R 1, hsingle R⟩ :
-          Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T) := by
+          MMP.AvoidingCentresLc.cartierSubmodule T) := by
       apply Subtype.ext
       simp only [Submodule.coe_sum, Submodule.coe_smul]
       conv_lhs => rw [← Finsupp.sum_single Ψ]
@@ -1110,7 +1110,7 @@ public theorem exists_isTerminalDatum {k : Type} [Field k] [IsAlgClosed k] [Char
     hsub (Finset.mem_union_left _ (Finsupp.mem_support_iff.mpr hP))
   have hFRc : ∀ P, FR.coeff P = ((F.coeff P : ℚ) : ℝ) := fun P => QDivisor.coeff_toRDivisor F P
   have hT'nexc : ¬ Flips.IsExceptionalPrimeDivisor sX f T' := by
-    rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hXnv
+    rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hXnv
       hY hf T', hTS, T.coheight_genericPoint]
     decide
   have htR : 0 < (t : ℝ) := by exact_mod_cast ht

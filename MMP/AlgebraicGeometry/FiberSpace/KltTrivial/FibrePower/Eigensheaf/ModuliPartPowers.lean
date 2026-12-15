@@ -88,7 +88,7 @@ private theorem emb_mul {X : Scheme.{u}} [IsIntegral X] (U : X.Opens) (a b : X.f
 private theorem emb_bijective {X : Scheme.{u}} [IsIntegral X] (U : X.Opens)
     (hU : genericPoint X ∈ U) : Function.Bijective (emb U) := by
   have hZ : ∀ Z : irreducibleComponents X, componentGenericPoint X Z ∈ U := fun Z => by
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z]; exact hU
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq Z]; exact hU
   constructor
   · intro g g' h
     exact (rationalFunctionsEquivFunctionField X).symm.injective
@@ -136,20 +136,20 @@ private theorem emb_mem_fibrePowerEigensheaf_iff
         (widePullback T (fun _ : Fin s => V) (fun _ => h) : Scheme.{u}),
       componentGenericPoint _ Z ∈ WidePullback.base (fun _ : Fin s => h) ⁻¹ᵁ U := by
     intro Z
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z]
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq Z]
     change WidePullback.base (fun _ : Fin s => h) (genericPoint _) ∈ U
     rwa [map_genericPoint_of_isDominant]
   let Z0 : irreducibleComponents
       (widePullback T (fun _ : Fin s => V) (fun _ => h) : Scheme.{u}) :=
     ⟨Set.univ, by rw [irreducibleComponents_eq_singleton]; rfl⟩
-  refine and_congr (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' _
+  refine and_congr (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' _
       (WidePullback.base (fun _ : Fin s => h) ⁻¹ᵁ U) u) ?_
   constructor
   · intro H g
     have e : (widePullbackAut (B := T) (Y := fun _ : Fin s => V) (fun _ => h)
         (fun i => gV (g i)) (fun i => hgV (g i))).hom (componentGenericPoint _ Z0) =
         componentGenericPoint _ Z0 := by
-      rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z0]
+      rw [MMP.NonPositiveSections.componentGenericPoint_eq Z0]
       exact map_genericPoint_of_isDominant _
     exact (eigen_component_iff _ _ u Z0 Z0 e).1 (H g Z0 Z0 (hη Z0) (hη Z0) e)
   · intro H g Z' Z hZ' hZ e
@@ -193,7 +193,7 @@ private theorem ord_pullback_mul {W T : Scheme.{u}} [IsIntegral W] [IsIntegral T
       (principalDivisor (pullbackRationalFunction g α hα)).coeff Q +
         (principalDivisor ψ).coeff Q := by
   rw [← eqv_pullbackRationalFunction g hg α hα, ← map_mul, ← Units.val_mul,
-    ← Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
+    ← MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
     ← DivisorWithCoeffs.coeff_add, ← MMP.Mori.principalDivisor_mul]
   rfl
 
@@ -381,7 +381,7 @@ private theorem coeffs_aux
         Scheme.ord (rationalFunctionsEquivFunctionField T (α : RationalFunctions T))
           P.genericPoint + s * MT.coeff P := fun α P => by
     rw [DivisorWithCoeffs.coeff_add, DivisorWithCoeffs.coeff_smul, coeff_principalDivisor,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
       smul_eq_mul]
   refine ⟨fun a ha U hU Q hQ => ?_, fun a ha P => ?_⟩
   · obtain ⟨α, rfl⟩ := exists_unit_eq a ha
@@ -608,7 +608,7 @@ private theorem bijOn_aux
           ⟨?_, eig⟩
         intro Q hQ
         right
-        have hx' := (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'
+        have hx' := (MMP.NonPositiveSections.mem_divisorialSubmodule_iff'
           (s • MT) U a).1 hx
         exact (coeff_conv _ _ Q).1 (hC1 a ha U (fun P hP => (hx' P hP).resolve_left ha) Q hQ)
     · intro x hx y hy hxy
@@ -642,7 +642,7 @@ private theorem bijOn_aux
       subst hu
       refine ⟨emb U (rationalFunctionsEquivFunctionField T aR), ?_, hF _⟩
       show emb U _ ∈ (s • MT).divisorialSubmodule U
-      refine (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'
+      refine (MMP.NonPositiveSections.mem_divisorialSubmodule_iff'
         (s • MT) U _).2 ?_
       intro P hP
       by_cases ha : rationalFunctionsEquivFunctionField T aR = 0
@@ -669,7 +669,7 @@ private theorem bijOn_aux
   · have hsubT : Subsingleton (ToType ((rationalFunctionsPresheaf T).obj (op U))) := by
       have : IsEmpty {Z : irreducibleComponents T // componentGenericPoint T Z ∈ U} :=
         ⟨fun ⟨Z, hZ⟩ => hU (by
-          rwa [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z] at hZ)⟩
+          rwa [MMP.NonPositiveSections.componentGenericPoint_eq Z] at hZ)⟩
       change Subsingleton (∀ Z : {Z : irreducibleComponents T // componentGenericPoint T Z ∈ U},
         T.presheaf.stalk (componentGenericPoint T Z.1))
       infer_instance
@@ -680,7 +680,7 @@ private theorem bijOn_aux
           (widePullback T (fun _ : Fin s => V) (fun _ => h) : Scheme.{0}) //
           componentGenericPoint _ Z ∈ WidePullback.base (fun _ : Fin s => h) ⁻¹ᵁ U} :=
         ⟨fun ⟨Z, hZ⟩ => hU (by
-          rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z] at hZ
+          rw [MMP.NonPositiveSections.componentGenericPoint_eq Z] at hZ
           change WidePullback.base (fun _ : Fin s => h) (genericPoint _) ∈ U at hZ
           rwa [map_genericPoint_of_isDominant] at hZ)⟩
       change Subsingleton (∀ Z : {Z : irreducibleComponents

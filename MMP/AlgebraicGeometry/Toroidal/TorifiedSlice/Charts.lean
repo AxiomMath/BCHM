@@ -203,7 +203,7 @@ private theorem isBaseChart_restrict_units {k : Type u} [Field k] {B : Scheme.{u
   have hWsm : Smooth (AffineSpace.homOfVector (W.ι ≫ sB)
       (fun a : ULift.{u} (Fin r') => W.topIso.inv.hom
         (B.presheaf.map (homOfLE hWV).op (u (e a.down).1)))) := by
-    refine Helpers_lem_tsr_snc_chart_exists.smooth_homOfVector_restrict sB V W hWV ⊤
+    refine MMP.SncChartExistence.smooth_homOfVector_restrict sB V W hWV ⊤
       (fun _ => trivial) (σ := ULift.{u} (Fin r')) (fun a => u (e a.down).1) ?_
     infer_instance
   have hWsm' := MMP.smooth_toSpecΓ_comp_eval₂ (W.ι ≫ sB) _ hWsm
@@ -775,7 +775,7 @@ private theorem exists_kPoint_over {k : Type u} [Field k] [IsAlgClosed k]
 private theorem comap_ofIdealTop_eq_map {Y X : Scheme.{u}} (I₀ : Ideal Γ(X, ⊤)) (h : Y ⟶ X) :
     (Scheme.IdealSheafData.ofIdealTop I₀).comap h =
       Scheme.IdealSheafData.ofIdealTop (I₀.map h.appTop.hom) := by
-  have := Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image' (↑I₀) h
+  have := MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image' (↑I₀) h
   rw [Ideal.span_eq] at this
   exact this
 
@@ -855,7 +855,7 @@ private theorem core_chart {k : Type u} [Field k] [IsAlgClosed k] [CharZero k] {
     haveI : IsLocallyNoetherian (Spec (.of (AddMonoidAlgebra k Q))) := inferInstance
     haveI : Smooth (pullback.snd (uMap sB V u) (thetaSpec k θ)) :=
       MorphismProperty.of_isPullback (P := @Smooth) (IsPullback.of_hasPullback _ _) ‹_›
-    exact Helpers_lem_tzn1_qt_model_torific_reduction.isLocallyNoetherian_affineSpace_of_smooth
+    exact MMP.TorifiedDirectSumReduction.isLocallyNoetherian_affineSpace_of_smooth
       (pullback.snd (uMap sB V u) (thetaSpec k θ)) (ULift.{u} (Fin m))
   haveI hMaff : IsAffine (Mdl k (uMap sB V u) θ m) := inferInstance
   -- the ideal `I` and its stability
@@ -870,7 +870,7 @@ private theorem core_chart {k : Type u} [Field k] [IsAlgClosed k] [CharZero k] {
     exact (comap_ofIdealTop_eq_map _ _).trans
       ((congrArg Scheme.IdealSheafData.ofIdealTop h).trans (comap_ofIdealTop_eq_map _ _).symm)
   haveI : Smooth (Gd k N).hom :=
-    Helpers_lem_tzn1_qt_slice_torified_compare.smooth_finite_diagonalizable_aux
+    MMP.CompareTorifiedSliceModel.smooth_finite_diagonalizable_aux
   obtain ⟨instX', hmodX'⟩ := (existsUnique_modObj_normalization_blowUp (Gd k N)
     (Over.mk (prVB sB V u θ m ≫ sB)) (idealI sB V u θ m l) hIst hXI).exists
   -- the two normalized blow-ups of `S''`

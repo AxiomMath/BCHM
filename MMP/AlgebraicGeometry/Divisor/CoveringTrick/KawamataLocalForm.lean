@@ -654,7 +654,7 @@ private theorem functionFieldMap_germToFunctionField_appLE {X Y : Scheme.{u}} [I
     functionFieldMap g (X.germToFunctionField U a) =
       Y.germToFunctionField W (g.appLE U W hW a) := by
   have hY : genericPoint Y ∈ W :=
-    Helpers_lem_tsr_etale_divisor_lift.genericPoint_mem_of_nonempty (by
+    MMP.EtaleHenselization.genericPoint_mem_of_nonempty (by
       obtain ⟨y⟩ := ‹Nonempty W›
       exact ⟨y.1, y.2⟩)
   have hY' : genericPoint Y ∈ g ⁻¹ᵁ U := hW hY
@@ -723,7 +723,7 @@ private lemma pullback_monomial_equation {B V X V₁ : Scheme.{u}} [IsIntegral B
       appLE_top_apply e₁ (fun _ _ => trivial)]
     have hw' : w t ^ m t = e₁.appTop (ι.appLE V' ⊤ hle (ε t : Γ(V, V'))) := hw t
     rw [← hw', map_pow]
-  rw [Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply (e₁ ≫ ι) q, heq t,
+  rw [MMP.EtaleHenselization.functionFieldMap_comp_apply (e₁ ≫ ι) q, heq t,
     RingHom.map_mul, RingHom.map_mul, hε, map_zpow₀, map_prod]
   congr 1
   · rw [div_pow, zpow_neg, zpow_natCast, div_eq_mul_inv]

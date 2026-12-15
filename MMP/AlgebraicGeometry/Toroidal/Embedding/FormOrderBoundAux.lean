@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Valuation
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 
 /-!
-Helpers of card `lem_tsr_sing_toroidal_form_bound`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_sing_toroidal_form_bound` is a card.
+Orders of pulled-back forms and lattice freeness lemmas, used to bound the orders of local
+generators of `K_X + D_U` on a toroidal embedding (`FormOrderBound.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_sing_toroidal_form_bound
+namespace MMP.ToroidalFormOrderBound
 
 universe u
 
@@ -152,4 +152,4 @@ end Chart
 
 end Helpers
 
-end Helpers_lem_tsr_sing_toroidal_form_bound
+end MMP.ToroidalFormOrderBound

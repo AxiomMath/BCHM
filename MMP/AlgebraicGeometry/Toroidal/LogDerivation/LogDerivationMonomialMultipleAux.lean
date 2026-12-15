@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_or_derivation_monomial_multiple`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_derivation_monomial_multiple` is a card.
+Prime ideals of points of affine opens and iterated derivations of powers, used to show that
+logarithmic derivations divide chart monomials (`LogDerivationMonomialMultiple.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_derivation_monomial_multiple
+namespace MMP.LogDerivationMonomialMultiple
 
 universe u
 
@@ -106,4 +106,4 @@ lemma exists_add_eq_nsmul_sum' {Q ι : Type*} [AddCommMonoid Q] [Fintype ι] (g 
 
 end Toric
 
-end Helpers_lem_tzn1_or_derivation_monomial_multiple
+end MMP.LogDerivationMonomialMultiple

@@ -523,7 +523,7 @@ public theorem Divisor.IsPullback.exists_span_modGerm_sub_eq_top {X Y U : Scheme
       Divisor.IsLocalEquation.isLocalGenerator_invSection hf⟩
   obtain ⟨hst, hid⟩ := Intersection.stalk_relativeBaseIdeal_and_ideal_relativeBaseIdeal π
     M.divisorialSheaf hN
-  have hS := Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux
+  have hS := MMP.MonomialBranches.stalk_comap_aux
     (Intersection.relativeBaseIdeal π M.divisorialSheaf) g y
   rw [hst (g y), Ideal.map_span, hstalkq] at hS
   obtain ⟨τ, ⟨ρ, hρS, rfl⟩, d, hd, hτ⟩ :=

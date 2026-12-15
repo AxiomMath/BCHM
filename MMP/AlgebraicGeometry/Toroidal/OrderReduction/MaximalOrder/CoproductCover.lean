@@ -150,7 +150,7 @@ public theorem coproduct_cover {k : Type u} [Field k] {B W : Scheme.{u}}
     refine ⟨Limits.Sigma.ι (fun α ↦ (𝔡.U α).toScheme) α y, ?_⟩
     rw [← Scheme.Hom.comp_apply, hιp]
   · rw [ker_sigmaMap_comap_sigmaι, Scheme.IdealSheafData.ker_subschemeι]
-  · rw [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+  · rw [MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hW.isReduced p, ← Scheme.IdealSheafData.comap_comp, hιp]
 
 end MaximalContactDatum

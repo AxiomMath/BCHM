@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_submanifold_derivations_lift_chart_lift`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_submanifold_derivations_lift_chart_lift` is a card.
+Linear combinations of derivations and lifts of their coefficients, used to lift logarithmic
+derivations from a coordinate subscheme of a chart (`CoordinateSubschemeLift.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_submanifold_derivations_lift_chart_lift
+namespace MMP.CoordinateSubschemeDerivationLift
 
 universe u
 
@@ -257,4 +257,4 @@ set_option maxHeartbeats 6400000 in
 
 end
 
-end Helpers_lem_tzn1_submanifold_derivations_lift_chart_lift
+end MMP.CoordinateSubschemeDerivationLift

@@ -106,7 +106,7 @@ private lemma word_xi {ι : Type*} (φ : R →+* R') (s : R') (hs : s ∈ nonZer
 
 end Algebra
 
-open Helpers_lem_tzn1_etale_derivations Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open MMP.EtaleDerivationIdeal MMP.DerivativeIdealCoherence
 
 section Transport
 
@@ -288,8 +288,8 @@ public theorem IsCobordantBlowup.pow_sub_mul_foldr_eq_appLE_foldr {k : Type u} [
       exact key
     · refine (hEg c U' V hV hU' y).trans ?_
       congr 1
-      exact (Helpers_lem_tzn1_etale_derivations.appLE_resMap ((σ ⁻¹ᵁ W₀).ι ≫ σ) hU'
-        (Helpers_lem_tzn1_mk_derivative_ideal_coherent.le_image_preimage hV) _).symm
+      exact (MMP.EtaleDerivationIdeal.appLE_resMap ((σ ⁻¹ᵁ W₀).ι ≫ σ) hU'
+        (MMP.DerivativeIdealCoherence.le_image_preimage hV) _).symm
   refine ⟨h1, h2, ?_⟩
   intro V hV e hle g hg
   have hmem : ∀ (w : List (Fin l)) (e' : ℤ) (x : Γ(W, V.1)),
@@ -322,7 +322,7 @@ public theorem IsCobordantBlowup.pow_sub_mul_foldr_eq_appLE_foldr {k : Type u} [
       obtain ⟨c, hc⟩ := CbBasicAux.exists_xi σ (σ ⁻¹ᵁ W₀) s (weightedSectionIdeal K d e) e
         (hσ.comap_le_ofIdealTop_span_pow (le_refl _)) V ⟨P, hPaff⟩ (hPU'.trans hU') g hg
       exact ⟨P, hPU', hzP, c, hc.trans
-        (Helpers_lem_tzn1_etale_derivations.resMap_appLE _ hU' hPU' g).symm⟩)
+        (MMP.EtaleDerivationIdeal.resMap_appLE _ hU' hPU' g).symm⟩)
   exact ⟨y, _, hy, h2 V.1 hV g e hle U' hU' y hy, rfl⟩
 
 end MMP

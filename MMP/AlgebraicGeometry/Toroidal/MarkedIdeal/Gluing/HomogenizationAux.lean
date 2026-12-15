@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.Restriction
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
 
 /-!
-Helpers of card `lem_tzn1_mk_gluing`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_mk_gluing` is a card.
+Iterated Leibniz rules, Taylor expansions and finite sums of ideals, used for the gluing lemma for
+the homogenized ideal (`MMP/AlgebraicGeometry/Toroidal/MarkedIdeal/Gluing/Homogenization.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_mk_gluing
+namespace MMP.HomogenizedIdealGluing
 
 universe u
 
@@ -549,4 +549,4 @@ end Charts
 
 end Schemes
 
-end Helpers_lem_tzn1_mk_gluing
+end MMP.HomogenizedIdealGluing

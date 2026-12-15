@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.LinearSeries
 
 /-!
-Helpers of card `lem_tzn1_lg_equivariant_embedding_segre_closed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_lg_equivariant_embedding_segre_closed` is a card.
+Affine charts of products of projective spaces and closed immersions with a retraction, used
+to show that the Segre morphism is a closed immersion (`SegreClosedImmersion.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_lg_equivariant_embedding_segre_closed
+namespace MMP.SegreClosedImmersion
 
 universe u
 
@@ -391,4 +391,4 @@ theorem isClosedImmersion_restrict_segre {R : Type u} [CommRing R] {S : Type u}
   exact isClosedImmersion_morphismRestrict_of_retraction (fun γ => strMap R (ι γ))
     (strMap R ((γ : S) → ι γ)) s hsR V D hW g hg₀ hg
 
-end Helpers_lem_tzn1_lg_equivariant_embedding_segre_closed
+end MMP.SegreClosedImmersion

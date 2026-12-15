@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_equivariant_chart_map`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_equivariant_chart_map` is a card.
+Twisting ring maps out of a monoid algebra by a family of units, used to build an equivariant map to
+the model (`ModelMap.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_equivariant_chart_map
+namespace MMP.EquivariantModelMap
 
 universe u
 
@@ -110,4 +110,4 @@ lemma twist_comp_mapDomain {k : Type u} [Field k] {ι Q : Type u} [AddCommMonoid
 
 
 
-end Helpers_lem_tzn1_qt_equivariant_chart_map
+end MMP.EquivariantModelMap

@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Geometrically.AlgClosedBaseChange.Basic
 public import MMP.AlgebraicGeometry.Intersection.CurveProjectionFormula
 
 /-!
-Helpers of card `lem_bqp_rho_one_ray_contraction`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_rho_one_ray_contraction` is a card.
+Degrees of pull-backs from the relative to the absolute setting, used to show that a contraction of
+relative Picard number one contracts an extremal ray.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_rho_one_ray_contraction
+namespace MMP.PicardNumberOneRayContraction
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori
@@ -41,4 +41,4 @@ theorem degree_pullback_relativeToAbsolute_eq_zero_aux {k : Type} [Field k]
   rw [ProperCurve.degree_pullback_eq_zero_of_isContractedBy π hπ C (Z.2 hC) L]
   simp
 
-end Helpers_lem_bqp_rho_one_ray_contraction
+end MMP.PicardNumberOneRayContraction

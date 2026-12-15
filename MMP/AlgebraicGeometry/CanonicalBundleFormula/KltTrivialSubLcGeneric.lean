@@ -78,7 +78,7 @@ private theorem isCartierCombination_restrictOpen_aux {X : Scheme.{u}} [IsIntegr
     IsCartierCombination (DivisorWithCoeffs.restrictOpen V D) := by
   obtain ⟨m, r, L, hL, rfl⟩ := h
   refine ⟨m, r, fun j => (L j).restrictOpen V,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hL j) V, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hL j) V, ?_⟩
   ext P
   simp only [← toRDivisor_eq_mapCoeffs, coeff_sum_smul_toRDivisor,
     DivisorWithCoeffs.coeff_restrictOpen]
@@ -146,7 +146,7 @@ private theorem valuation_eq_comap_aux {k : Type u} [Field k] {X : Scheme.{u}}
     LocallyOfFiniteType.isLocallyNoetherian ((D.f ∣_ U) ≫ U.ι ≫ sX)
   have : IsDominant (D.f ∣_ U) := hf.isDominant
   haveI : Nonempty (D.f ⁻¹ᵁ U) := ⟨E'.genericPoint⟩
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -200,12 +200,12 @@ private theorem exists_isSubLcOver_of_resolution {k : Type u} [Field k] [CharZer
     exact hηU⟩⟩
   refine ⟨U, hne, ?_⟩
   set V : X.Opens := f ⁻¹ᵁ U
-  haveI : IsDominant V.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI : IsDominant V.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   haveI : IsNoetherian X := {}
   haveI : CompactSpace V :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   have hbijV : Function.Bijective (functionFieldMap V.ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective V
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective V
   have hKBV : IsCartierCombination (Divisor.toRDivisor (divisorOfForm Ω |>.restrictOpen V) +
       DivisorWithCoeffs.restrictOpen V B) := by
     rw [← restrictOpen_toRDivisor_add_aux]

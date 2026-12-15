@@ -128,7 +128,7 @@ public theorem IsLogSmoothOver.etale_coproduct {k : Type u} [Field k] {B Y : Sch
       Limits.Sigma.ι_desc, Limits.Sigma.ι_desc, hβ β]
   have hrad : ∀ {Z T : Scheme.{u}} {D : Z.IdealSheafData}, IsReduced D.subscheme →
       ∀ (h : T ⟶ Z) [Etale h], (D.comap h).radical = D.comap h := fun hD h _ ↦
-    Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hD h
+    MMP.DerivativeIdealChartGenerators.radical_comap_eq hD h
   have : IsZariskiLocalAtSource @Etale := HasRingHomProperty.instIsZariskiLocalAtSource
   haveI hEt : Etale (Limits.Sigma.desc g) :=
     IsZariskiLocalAtSource.sigmaDesc (P := @Etale) fun β ↦ inferInstance

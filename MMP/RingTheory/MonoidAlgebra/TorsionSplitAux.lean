@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_torsion_split`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torsion_split` is a card.
+A group whose torsion lies in a finitely spanned submonoid has finite torsion, used to split off the
+torsion of a monoid algebra (`TorsionSplit.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torsion_split
+namespace MMP.MonoidAlgebraTorsionSplit
 
 open AddMonoidAlgebra
 
@@ -46,4 +46,4 @@ theorem finite_torsion_of_fg {G : Type*} [AddCommGroup G] (M : AddSubmonoid G)
       have := congrArg (fun x : T' => (x.1 : H).1) h
       exact Subtype.ext this)
 
-end Helpers_lem_tzn1_qt_torsion_split
+end MMP.MonoidAlgebraTorsionSplit

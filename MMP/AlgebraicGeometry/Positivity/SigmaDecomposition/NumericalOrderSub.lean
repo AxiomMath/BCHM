@@ -162,7 +162,7 @@ public theorem sigma_sub_add_ord {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)}
   have hcart : ∀ G : Divisor X, G.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
   have hCC : ∀ G : RDivisor X, MMP.Flips.IsCartierCombination G := fun G =>
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart G
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart G
   apply le_antisymm
   · haveI : IsIntegral X := inferInstance
     obtain ⟨-, -, H, -, -, hHamp, -⟩ :=

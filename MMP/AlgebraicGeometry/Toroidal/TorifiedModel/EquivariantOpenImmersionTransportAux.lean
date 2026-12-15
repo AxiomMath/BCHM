@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_conclusion_transport`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_conclusion_transport` is a card.
+Transporting a module object along an isomorphism of monoid objects, used to transport equivariant
+open immersions along an equivariant isomorphism (`EquivariantOpenImmersionTransport.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_conclusion_transport
+namespace MMP.TorifiedEquivariantTransport
 
 universe u
 
@@ -52,4 +52,4 @@ lemma isModHom_modObjOfIso_hom {C : Type*} [Category C] [MonoidalCategory C]
     A ◁ e.hom ≫ ModObj.smul (M := A) (X := Y)
   simp
 
-end Helpers_lem_tzn1_qt_model_torific_conclusion_transport
+end MMP.TorifiedEquivariantTransport

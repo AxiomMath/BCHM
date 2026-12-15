@@ -95,7 +95,7 @@ private theorem genericPoint_mem_of_nonempty' {X : Scheme.{u}} [IrreducibleSpace
 private theorem exists_resHom_eq {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
     (hV : (V : Set X).Nonempty) (σ : (rationalFunctionsPresheaf X).obj (op V)) :
     ∃ ρ : RationalFunctions X, resHom X V ρ = σ :=
-  ⟨fun Z => σ ⟨Z, (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸
+  ⟨fun Z => σ ⟨Z, (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸
     genericPoint_mem_of_nonempty' hV⟩, by funext Z; rfl⟩
 
 private theorem resHom_injective {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
@@ -103,7 +103,7 @@ private theorem resHom_injective {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
   intro a b h
   funext Z
   have hZ : componentGenericPoint X Z ∈ V :=
-    (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸
+    (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸
       genericPoint_mem_of_nonempty' hV
   exact congrFun h ⟨Z, hZ⟩
 
@@ -175,9 +175,9 @@ private theorem resHom_pbRing_eq_of_algebraMap_eq {W T : Scheme.{u}} [IsIntegral
         (T.presheaf.germ V (genericPoint T) hη a) := by
       funext Z
       have hZ : componentGenericPoint T Z ∈ V :=
-        (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸ hη
+        (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸ hη
       have := congrFun h ⟨Z, hZ⟩
-      rw [Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+      rw [MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
         V a hη Z hZ]
       exact this.symm
     have e : resHom W (f ⁻¹ᵁ V) (pbRing f ψ) = (rationalFunctionsPresheaf W).map
@@ -187,7 +187,7 @@ private theorem resHom_pbRing_eq_of_algebraMap_eq {W T : Scheme.{u}} [IsIntegral
             (functionFieldMap f (rationalFunctionsEquivFunctionField T ψ)))) := rfl
     rw [e, hψ, RingEquiv.apply_symm_apply, functionFieldMap_germ' f V hη a hηW]
     funext ⟨Z, hZ⟩
-    exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
       (f ⁻¹ᵁ V) (f.app V a) hηW Z hZ
   · exact eq_of_not_nonempty f hV _ _
 

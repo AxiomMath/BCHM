@@ -120,11 +120,11 @@ private theorem smooth_tor_hom_lo {k : Type u} [Field k] (e : ℕ) :
   | succ e ih =>
     haveI := ih
     haveI : Smooth ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom :=
-      Helpers_lem_tzn1_al_centre_descends_euler.smooth_spec_laurent k
+      MMP.TorusFactorEulerDerivation.smooth_spec_laurent k
     haveI : Smooth (snd (Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X
         ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have h : ((Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X ⊗
         (Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom =
@@ -213,10 +213,10 @@ private theorem smooth_case_lo {k : Type u} [Field k] [CharZero k]
   haveI := smooth_tor_hom_lo (k := k) e
   haveI := smooth_tor_hom_lo (k := k) n
   obtain ⟨μ, hμ1, hμ2⟩ : ∃ μ : Over.mk (fZ ≫ sB) ⊗
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X ⟶ Over.mk (fX ≫ sB),
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X ⟶ Over.mk (fX ≫ sB),
       α.hom ≫ q = μ.left ∧ μ = lift (snd (Over.mk (fZ ≫ sB))
-        (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X ≫ δ)
-        (fst (Over.mk (fZ ≫ sB)) (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X ≫
+        (MMP.CobordantSequenceSimpleAction.torusMon k e).X ≫ δ)
+        (fst (Over.mk (fZ ≫ sB)) (MMP.CobordantSequenceSimpleAction.torusMon k e).X ≫
           Over.homMk (U := Over.mk (fZ ≫ sB)) (V := Over.mk (fX ≫ sB)) h (by simp [← hfZ])) ≫
           act.smul := ⟨_, hq, rfl⟩
   haveI : Smooth μ.left := by
@@ -224,25 +224,25 @@ private theorem smooth_case_lo {k : Type u} [Field k] [CharZero k]
     infer_instance
   have hXact := seq_isLogAction_lo S
   have hμf : μ.left ≫ fX = (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left ≫ fZ := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left ≫ fZ := by
     rw [hμ2, Over.comp_left, Category.assoc, hXact.smul_comp, ← Category.assoc,
       ← Over.comp_left, lift_snd, Over.comp_left, Category.assoc]
     simp [hfZ]
   have hι' : (lift (𝟙 (Over.mk (fZ ≫ sB))) (toUnit (Over.mk (fZ ≫ sB)) ≫ MonObj.one) :
         Over.mk (fZ ≫ sB) ⟶ Over.mk (fZ ≫ sB) ⊗
-          (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left ≫ μ.left = h := by
+          (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left ≫ μ.left = h := by
     rw [← hμ1]
     exact hι
   have hμD : (DX.comap μ.left).radical = (DZ.comap (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left).radical := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left).radical := by
     rw [← hμ1, Scheme.IdealSheafData.comap_comp, ← radical_comap_radical_lo (DX.comap q) α.hom,
       hbd]
   have hL' : J.comap μ.left = (J.comap h).comap (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left := by
     rw [← hμ1, Scheme.IdealSheafData.comap_comp]
     exact hstable J hJ
   exact logOrder_comap_core hXs hZs
-    (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X h μ hι' hμf hμD J hL' y
+    (MMP.CobordantSequenceSimpleAction.torusMon k e).X h μ hι' hμf hμD J hL' y
 
 /-- The extension of a proper centre along a surjective morphism is proper. -/
 private theorem comap_ne_top_of_surjective_lo {X Y : Scheme.{u}} (h : Y ⟶ X) [Surjective h]

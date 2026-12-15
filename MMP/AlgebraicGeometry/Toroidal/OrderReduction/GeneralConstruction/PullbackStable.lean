@@ -73,11 +73,11 @@ private theorem smooth_torus_hom {k : Type u} [Field k] (e : ℕ) :
   | succ e ih =>
     haveI := ih
     haveI : Smooth ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom :=
-      Helpers_lem_tzn1_al_centre_descends_euler.smooth_spec_laurent k
+      MMP.TorusFactorEulerDerivation.smooth_spec_laurent k
     haveI : Smooth (snd (Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X
         ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have h : ((Nat.rec (motive := fun _ ↦ Mon (Over (Spec (.of k)))) (𝟙_ _)
       (fun _ G ↦ G ⊗ Mon.mk ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))) e).X ⊗
         (Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom =
@@ -313,7 +313,7 @@ public theorem CobordantSequence.IsReducedPullback.exists_isMonHom_smul_comp_eq
   have hst := comap_comap_smul_eq_of_equivariant ι _ heq hK
   haveI := smooth_torus_hom (k := k) m
   exact ⟨hst, fun d hd e => comap_weightedSectionIdeal_eq_of_grpObj _
-    (Helpers_lem_tzn1_cb_simple_stabilizers.exists_grpObj_torus k m)
+    (MMP.CobordantSequenceSimpleAction.exists_grpObj_torus k m)
     (Over.mk (fZ ≫ sB')) hst hd e⟩
 
 end MMP

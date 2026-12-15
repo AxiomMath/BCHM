@@ -163,7 +163,7 @@ public theorem existsUnique_modObj_isModHom_and_map_homogeneousSections {k : Typ
       exact this Finset.univ
     refine ⟨hprod, ?_⟩
     rw [← Ideal.span_eq (∏ j, Ideal.span (homogeneousSections (l j) X₂ ⊤ : Set Γ(X₂.left, ⊤))),
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image', ← Ideal.map_span,
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image', ← Ideal.map_span,
       Ideal.span_eq, hprod]
 
 end MMP

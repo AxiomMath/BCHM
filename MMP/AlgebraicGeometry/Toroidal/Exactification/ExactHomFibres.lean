@@ -376,8 +376,8 @@ private theorem psi_sub {Q ι : Type*} [AddCommMonoid Q] (θ : (ι →₀ ℕ) �
     psi θ (ncast ι a - ncast ι b) = GrothendieckAddGroup.lift
       ((GrothendieckAddGroup.of (M := Q)).comp θ)
         (GrothendieckAddGroup.of a - GrothendieckAddGroup.of b) := by
-  rw [map_sub, map_sub, psi_ncast, psi_ncast, Helpers_lem_tzn1_or_face_splitting.lift_of',
-    Helpers_lem_tzn1_or_face_splitting.lift_of']
+  rw [map_sub, map_sub, psi_ncast, psi_ncast, MMP.ToricFaceGroupSplitting.lift_of',
+    MMP.ToricFaceGroupSplitting.lift_of']
   rfl
 
 private theorem range_lift_eq_range_psi {Q ι : Type*} [AddCommMonoid Q] (θ : (ι →₀ ℕ) →+ Q) :
@@ -386,7 +386,7 @@ private theorem range_lift_eq_range_psi {Q ι : Type*} [AddCommMonoid Q] (θ : (
   ext x
   constructor
   · rintro ⟨d, rfl⟩
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub d
+    obtain ⟨a, b, rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub d
     exact ⟨_, psi_sub θ a b⟩
   · rintro ⟨y, rfl⟩
     obtain ⟨a, b, rfl⟩ := exists_ncast_sub y

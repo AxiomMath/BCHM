@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 public import MMP.AlgebraicGeometry.Morphisms.Birational.TransformBasics
 
 /-!
-Helpers of card `lem_bcv_model_resolve_maps`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_model_resolve_maps` is a card.
+Fibre products of finitely many schemes and finite intersections of dense opens, to resolve maps.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/ResolveFinitelyManyMaps.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_model_resolve_maps
+namespace MMP.ResolveFinitelyManyMaps
 
 universe u v
 
@@ -98,4 +98,4 @@ theorem dense_iInter_of_finite {X : Type*} [TopologicalSpace X] {ι : Type*} [Fi
 
 
 
-end Helpers_lem_bcv_model_resolve_maps
+end MMP.ResolveFinitelyManyMaps

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.StalkValuationRing
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 
 /-!
-Helpers of card `lem_tzn1_model_normal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_model_normal` is a card.
+Normality of affine spaces over normal schemes, used for normality of the toroidal chart model
+(`MMP/AlgebraicGeometry/Toroidal/ChartModel/Normal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_model_normal
+namespace MMP.ChartModelNormal
 
 universe u
 
@@ -26,4 +26,4 @@ lemma isNormal_affineSpace_of_isNormal (n : Type u) [Finite n] (Y : Scheme.{u})
     [IsNormal Y] : IsNormal 𝔸(n; Y) :=
   isNormal_of_smooth (𝔸(n; Y) ↘ Y)
 
-end Helpers_lem_tzn1_model_normal
+end MMP.ChartModelNormal

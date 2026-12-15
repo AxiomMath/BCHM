@@ -245,7 +245,7 @@ public theorem IsRelativelyAntiAmple.coeff_ne_zero_of_isExceptionalPrimeDivisor
   haveI : MMP.Mori.IsVariety k sX := hX
   haveI : MMP.Mori.IsVariety k (f ≫ sX) := hYv
   obtain ⟨n, hn⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim (f ≫ sX)
+    MMP.ExceptionalTransform.exists_nat_topologicalKrullDim (f ≫ sX)
   have hnX : topologicalKrullDim X = n :=
     (MMP.Intersection.topologicalKrullDim_eq_of_isBirationalMorphism sX (f ≫ sX) hfb).trans hn
   have hexc' : topologicalKrullDim (closure ({f E.genericPoint} : Set X)) + 2 ≤ n := by

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.Topology.Sheaves.LeraySpectralSequence
 
 /-!
-Helpers of card `lem_wpos_chase_vanishing`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_wpos_chase_vanishing` is a card.
+Right derived functors of short exact sequences and cokernels, used for vanishing
+along a finite resolution (`MMP/Algebra/Homology/FiniteResolutionDerivedVanishing.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_wpos_chase_vanishing
+namespace MMP.FiniteResolutionDerivedVanishing
 
 open CategoryTheory Limits ComposableArrows
 variable {C : Type*} {D : Type*} [Category C] [Category D] [Abelian C] [Abelian D] [HasInjectiveResolutions C]
@@ -123,4 +123,4 @@ theorem isZero_rightDerived_obj_of_exact_aux (G : C ⥤ D) [G.Additive] {ℓ : �
       rw [e1]
       exact this
 
-end Helpers_lem_wpos_chase_vanishing
+end MMP.FiniteResolutionDerivedVanishing

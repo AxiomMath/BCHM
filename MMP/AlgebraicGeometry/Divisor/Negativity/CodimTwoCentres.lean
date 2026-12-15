@@ -46,7 +46,7 @@ The resolutions come from
 with principalization of a nonzero ideal sheaf). The negativity statements reduce to the
 `ℝ`-divisor form `MMP.Flips.isEffective_of_isNumericallyEquivalentOver_pullback` through
 `QDivisor.toRDivisor`; `h_*` is `MMP.Mori.RationalMap.transformDivisor h.toRationalMap`. The
-auxiliary lemmas of each proof live in the namespace `Proof_<tag>` of its card.
+auxiliary lemmas of each proof live in a separate namespace, before the result they serve.
 
 ## References
 

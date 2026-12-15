@@ -950,7 +950,7 @@ private theorem tzeq5x_card_le_of_etale {R A T : Type*} [CommRing R] [CommRing A
       | add x y _ _ hx hy => rw [map_add, map_add, hx, hy, add_zero]
       | mul x y _ _ hx hy =>
         rw [map_mul, Derivation.leibniz, hx, hy, smul_zero, smul_zero, add_zero]
-    have hE0 : E = 0 := Helpers_lem_tzn1_etale_derivations.derivation_eq_of_etale α hα E 0
+    have hE0 : E = 0 := MMP.EtaleDerivationIdeal.derivation_eq_of_etale α hα E 0
       (fun y => by rw [hzero y (hs ▸ Algebra.mem_top)]; rfl)
     exact hind a (fun x => by rw [← hE, hE0]; rfl)
   have := LinearMap.finrank_le_finrank_of_injective hL
@@ -1290,7 +1290,7 @@ private theorem tzeq5x_le_card_of_mem {k : Type u} [Field k] {B W : Scheme.{u}}
   haveI : Nonempty A' := ⟨⟨x, hxA'⟩⟩
   haveI := Scheme.component_nontrivial c.U A'
   haveI := c.etale_φ
-  have hα := Helpers_lem_tzn1_etale_derivations.etale_appLE c.φ A.2 hA'aff hA'le
+  have hα := MMP.EtaleDerivationIdeal.etale_appLE c.φ A.2 hA'aff hA'le
   obtain ⟨ι, _, ℓ, hli, hcard⟩ := tzeq5x_exists_weights k c.θ c.injective_gp
   obtain ⟨dz, dℓ, h1, h2, h3, h4⟩ := tzeq5x_exists_coordDerivation_weightDerivation c
   let D : Fin c.m ⊕ ι → Derivation ℤ Γ(c.U, A') Γ(c.U, A') :=
@@ -3083,7 +3083,7 @@ private theorem tzeqS3x_genericPoint_notMem_supp {X : Scheme.{u}} [IsIntegral X]
     (D : Mori.Divisor X) : genericPoint X ∉ (D.supp : Set X) := by
   intro hx
   obtain ⟨E, -, hE⟩ := Mori.DivisorWithCoeffs.mem_supp_iff.mp hx
-  apply Helpers_lem_tsr_tor_snc_product.support_ne_univ E
+  apply MMP.SncPairProduct.support_ne_univ E
   have hcl : IsClosed (E.support : Set X) := by
     rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]; exact isClosed_closure
   have := hcl.closure_subset_iff.mpr (Set.singleton_subset_iff.mpr hE)

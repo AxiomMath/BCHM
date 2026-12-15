@@ -130,7 +130,7 @@ end CctAlgebra
 
 section Uniqueness
 
-open Helpers_lem_tzn1_etale_derivations
+open MMP.EtaleDerivationIdeal
 
 private theorem laurentDer_zero {R : Type*} [CommRing R] (x : R[T;T⁻¹]) :
     CbDerivExtAux.laurentDer (0 : Derivation ℤ R R) x = 0 := by
@@ -269,7 +269,7 @@ end Bridge
 
 section Comb
 
-open Helpers_lem_tzn1_etale_derivations
+open MMP.EtaleDerivationIdeal
 
 variable {k : Type u} [Field k] {B W W' : Scheme.{u}} {sB : B ⟶ Spec (.of k)} {f : W ⟶ B}
   {DW : W.IdealSheafData}

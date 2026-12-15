@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_blowup_base_change_normalization`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_blowup_base_change_normalization` is a card.
+Restrictions of normalizations along open immersions, used for the base change of a morphism along a
+base modification.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_blowup_base_change_normalization
+namespace MMP.NormalizedPullbackBaseChange
 
 universe u
 
@@ -199,4 +199,4 @@ theorem core_normalization {X P Y'' : Scheme.{u}} (π : P ⟶ X) [IsIntegralHom 
   exact IsIso.of_isIso_comp_right (ν' ∣_ π ⁻¹ᵁ X0) (π ∣_ X0)
 
 
-end Helpers_lem_tzn1_cb_blowup_base_change_normalization
+end MMP.NormalizedPullbackBaseChange

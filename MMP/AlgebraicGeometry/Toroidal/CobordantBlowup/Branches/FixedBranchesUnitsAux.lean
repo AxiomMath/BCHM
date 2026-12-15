@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_branches_fixed_units`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_branches_fixed_units` is a card.
+Heights, divisibility and torus units, used to show that automorphisms fixing the branches fix the
+monomials up to units.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_branches_fixed_units
+namespace MMP.FixedBranchesUnits
 
 universe u v₁ v₂
 
@@ -182,4 +182,4 @@ theorem locallyOfFiniteType_affineSpaceToBase_fu {k : Type u} [Field k] (r : ℕ
 
 end StalkAux
 
-end Helpers_lem_tzn1_cb_branches_fixed_units
+end MMP.FixedBranchesUnits

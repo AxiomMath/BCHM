@@ -14,13 +14,13 @@ public import MMP.AlgebraicGeometry.Divisor.EffectiveRCartierPositivity
 public import MMP.AlgebraicGeometry.Divisor.Negativity.NegativityLemma
 
 /-!
-Helpers of card `lem_bsl_morphism_near_divisor_disjoint`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_morphism_near_divisor_disjoint` is a card.
+Rational maps of isomorphisms and their inverses, used for the image of a difference of pullbacks.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/PullbackDifferenceImage.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_morphism_near_divisor_disjoint
+namespace MMP.PullbackDifferenceImage
 
 universe u
 
@@ -59,4 +59,4 @@ theorem symm_ofIso_aux {X Y : Scheme.{u}} (f : X ⟶ Y) [IsIso f] :
 
 end Aux
 
-end Helpers_lem_bsl_morphism_near_divisor_disjoint
+end MMP.PullbackDifferenceImage

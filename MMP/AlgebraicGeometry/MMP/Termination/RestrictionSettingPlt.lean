@@ -94,7 +94,7 @@ private theorem not_isExceptional_of_map_eq {X Z : Scheme.{0}} {sX : X ⟶ Spec 
     (h : f Q.genericPoint = P.genericPoint) :
     ¬ MMP.Flips.IsExceptionalPrimeDivisor sX f Q := by
   var_inst hX sX
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hZ
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hZ
     hf Q, h, P.coheight_genericPoint]
   norm_num
 

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 
 /-!
-Helpers of card `lem_bsl_morphism_near_divisor_graph`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_morphism_near_divisor_graph` is a card.
+Graphs, sections and finite fibres, used to show a rational map is defined where fibres contract.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/DefinedWhereFibresContracted.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_morphism_near_divisor_graph
+namespace MMP.DefinedWhereFibresContracted
 
 universe u
 
@@ -193,4 +193,4 @@ theorem isIso_morphismRestrict_of_finite_fibres {k : Type u} [Field k]
 
 end Helpers
 
-end Helpers_lem_bsl_morphism_near_divisor_graph
+end MMP.DefinedWhereFibresContracted

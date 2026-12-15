@@ -78,7 +78,7 @@ private lemma germ_pullback_monomial_ne_zero {k : Type u} [Field k] {Q : Type u}
   let T : Closeds X := ⟨π.base ⁻¹' (S0 : Set _), S0.isClosed.preimage π.continuous⟩
   have hJ : (monoidToricBoundary k Q).comap π = Scheme.IdealSheafData.vanishingIdeal T := by
     rw [hbd]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth π S0 T rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth π S0 T rfl
   rw [hJ] at hdense
   have hT : Dense (T : Set X)ᶜ := by
     rwa [Scheme.IdealSheafData.coe_support_vanishingIdeal] at hdense

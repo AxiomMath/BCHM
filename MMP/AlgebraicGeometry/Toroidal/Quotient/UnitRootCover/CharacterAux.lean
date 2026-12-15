@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_character`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_character` is a card.
+The maps from a monoid and its group completion into the rationalized group, used for characters on
+the monoid with the unit base coordinates removed (`Character.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_character
+namespace MMP.UnitRootCoverCharacters
 
 open TensorProduct
 
@@ -77,4 +77,4 @@ lemma exists_iota_eq_of_mem_closure {P : Type*} [AddCommMonoid P] {ι : Type*}
 
 
 
-end Helpers_lem_tzn1_qt_drop_units_character
+end MMP.UnitRootCoverCharacters

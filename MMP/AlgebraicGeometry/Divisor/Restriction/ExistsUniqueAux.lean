@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.LocalGenerator
 
 /-!
-Helpers of card `lem_bpr_restriction_exists_unique`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_restriction_exists_unique` is a card.
+Common denominators of finitely many rationals, used for the existence and uniqueness of the
+restriction of an `ℝ`-Cartier divisor (`Restriction/ExistsUnique.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_restriction_exists_unique
+namespace MMP.DivisorRestrictionExistsUnique
 
 universe u
 
@@ -52,4 +52,4 @@ variable (j : S ⟶ X)
 
 end Aux
 
-end Helpers_lem_bpr_restriction_exists_unique
+end MMP.DivisorRestrictionExistsUnique

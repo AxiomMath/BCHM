@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParametersCharZero
 
 /-!
-Helpers of card `lem_tzn2_weakly_semistable_of_tsr`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn2_weakly_semistable_of_tsr` is a card.
+Geometric reducedness gives reducedness, used to show that chart-wise weak semistability gives weak
+semistability with reduced fibres (`OfChartwise.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn2_weakly_semistable_of_tsr
+namespace MMP.WeaklySemistableOfChartwise
 
 universe u
 
@@ -31,4 +31,4 @@ theorem isReduced_of_geometricallyReduced_aux {X : Scheme.{u}} {K : Type u} [Fie
   haveI : IsIso (pullback.fst f (𝟙 (Spec (.of K)))) := inferInstance
   exact isReduced_of_isOpenImmersion (inv (pullback.fst f (𝟙 (Spec (.of K)))))
 
-end Helpers_lem_tzn2_weakly_semistable_of_tsr
+end MMP.WeaklySemistableOfChartwise

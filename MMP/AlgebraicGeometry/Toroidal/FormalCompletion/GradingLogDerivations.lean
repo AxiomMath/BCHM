@@ -207,7 +207,7 @@ private theorem exists_weight_derivation_aux {𝒪 P Qs : Type*} [CommRing 𝒪]
   obtain ⟨dC, hdC⟩ := exists_derivation_adicCompletion _ dA hn
   exact ⟨dA, dC, hA1, hA2, hdC⟩
 
-open Helpers_lem_tzn1_log_derivations_chart_existence in
+open MMP.ChartCoordWeightDerivation in
 /-- The weight derivation `∑ bₙ χⁿ ↦ ∑ cc(n) bₙ χⁿ` of `𝒪[Q]`, as an integral derivation. -/
 private theorem exists_weight_derivation {𝒪 Q : Type*} [CommRing 𝒪] [AddCommMonoid Q]
     (cc : Q →+ 𝒪) :

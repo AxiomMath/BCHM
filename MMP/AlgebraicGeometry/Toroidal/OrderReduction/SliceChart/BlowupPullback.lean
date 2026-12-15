@@ -271,7 +271,7 @@ private lemma smooth_snd_asOver {S : Scheme.{u}} (X : Over S) (G : Over S) [Smoo
 private lemma smooth_smul {S : Scheme.{u}} (H X : Over S) [GrpObj H] [Smooth H.hom]
     [ModObj H X] : Smooth (ModObj.smul (M := H) (X := X)).left := by
   haveI := smooth_snd_asOver X H
-  haveI := Helpers_lem_tzn1_qt_normalized_blowup_action.isIso_lift_fst_smul_aux H X
+  haveI := MMP.NormalizationAffineSections.isIso_lift_fst_smul_aux H X
   have h : (ModObj.smul (M := H) (X := X)) =
       CartesianMonoidalCategory.lift (fst H X) (ModObj.smul (M := H) (X := X)) ≫ snd H X := by
     simp
@@ -308,7 +308,7 @@ private theorem comap_boundary_eq {Y W' W : Scheme.{u}} (σ : W' ⟶ W) (s : Γ(
         A.support.isClosed.preimage h.continuous⟩ : TopologicalSpace.Closeds Y) := by
     intro h _
     rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := A)]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h _ _ rfl
   rw [key h₁, key h₂]
   congr 1
   apply TopologicalSpace.Closeds.ext

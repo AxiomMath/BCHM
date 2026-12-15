@@ -371,7 +371,7 @@ private theorem threshold_witness_iff {X' : Scheme.{u}} (s : X' ⟶ Spec (.of k)
     refine (isPullback_comp_iso_iff (g ∣_ (σ ⁻¹ᵁ U₂)) (σ ∣_ U₂) hC hCc
       (fun Z => map_componentGenericPoint_notMem_supp_of_isDominant _ _ Z)
       (fun Z => map_componentGenericPoint_notMem_supp_of_isDominant _ _ Z) P').mp ?_
-    exact Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom (morphismRestrict_comp g σ U₂) hpb
+    exact MMP.DltLogCanonical.isPullback_of_eq_hom (morphismRestrict_comp g σ U₂) hpb
   · rintro ⟨hne', hCc, hB, P', hpb, hsub⟩
     haveI hne : Nonempty ((g ≫ σ) ⁻¹ᵁ U₂) := hne'
     haveI : IsDominant (g ∣_ (σ ⁻¹ᵁ U₂)) := isDominant_morphismRestrict g (σ ⁻¹ᵁ U₂)
@@ -379,7 +379,7 @@ private theorem threshold_witness_iff {X' : Scheme.{u}} (s : X' ⟶ Spec (.of k)
     have hCY := (isCartier_iff_of_comap (σ ∣_ U₂) hC).mpr hCc
     refine ⟨hne, hCY, fun Z => map_componentGenericPoint_notMem_supp_of_isDominant _ _ Z, P', ?_,
       (isSubLcOver_comp_iff' s g σ U₂ n K _).mpr hsub⟩
-    refine Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom (morphismRestrict_comp g σ U₂).symm
+    refine MMP.DltLogCanonical.isPullback_of_eq_hom (morphismRestrict_comp g σ U₂).symm
       (hB := fun Z => map_componentGenericPoint_notMem_supp_of_isDominant
         (g ∣_ (σ ⁻¹ᵁ U₂) ≫ σ ∣_ U₂) _ Z) ?_
     exact (isPullback_comp_iso_iff (g ∣_ (σ ⁻¹ᵁ U₂)) (σ ∣_ U₂) hC hCY

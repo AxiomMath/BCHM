@@ -109,7 +109,7 @@ private theorem algebraSmooth_quotient_aux {k : Type u} [Field k] [CharZero k] {
     have hj : j (φ b).1 = φ.symm ((φ b).1, 0) := by simp [j]
     rw [hj, eq_neg_add_iff_add_eq, add_comm]
     exact (hsplit b).symm
-  obtain ⟨-, hE⟩ := Helpers_lem_tsr_ak_isogeny_etale.finite_and_etale_mapDomain (k := k) j d hdu
+  obtain ⟨-, hE⟩ := MMP.TorusIsogenyEtale.finite_and_etale_mapDomain (k := k) j d hdu
     hdB (Or.inl ⟨hinj, hfin⟩)
   letI : Algebra (AddMonoidAlgebra k (Fin n →₀ ℤ)) (AddMonoidAlgebra k (M ⧸ Λ)) :=
     (AddMonoidAlgebra.mapDomainAlgHom k k j).toRingHom.toAlgebra
@@ -118,7 +118,7 @@ private theorem algebraSmooth_quotient_aux {k : Type u} [Field k] [CharZero k] {
   haveI : Algebra.Etale (AddMonoidAlgebra k (Fin n →₀ ℤ)) (AddMonoidAlgebra k (M ⧸ Λ)) :=
     RingHom.etale_algebraMap.1 hE
   haveI : Algebra.Smooth k (AddMonoidAlgebra k (Fin n →₀ ℤ)) :=
-    Helpers_lem_tzn1_qt_drop_units_boundary.algebraSmooth_addMonoidAlgebra_of_free
+    MMP.UnitRootCoverBoundary.algebraSmooth_addMonoidAlgebra_of_free
   exact Algebra.Smooth.comp k (AddMonoidAlgebra k (Fin n →₀ ℤ)) _
 
 private theorem smooth_hom_quotient_aux {k : Type u} [Field k] [CharZero k] {M : Type u}
@@ -190,17 +190,17 @@ private theorem ext_nbOver_aux {S : Scheme.{u}} {T H X₀ : Over S} [Smooth T.ho
       (snd T X₀).left ((T ◁ nbHom X₀ J hI₀).left ((snd H (T ⊗ nbOver X₀ J hI₀)).left x)) ∈
         J.support) :
     g₁ = g₂ := by
-  haveI : Smooth (snd T X₀).left := Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux T X₀
+  haveI : Smooth (snd T X₀).left := MMP.NormalizationAffineSections.smooth_snd_left_aux T X₀
   haveI : IsNormal (T ⊗ X₀).left := isNormal_of_smooth (snd T X₀).left
   haveI : IsLocallyNoetherian (T ⊗ X₀).left :=
     @LocallyOfFiniteType.isLocallyNoetherian (T ⊗ X₀).left X₀.left (snd T X₀).left inferInstance
       inferInstance
   haveI : IsNormal (nbOver X₀ J hI₀).left := Scheme.isNormal_normalizationScheme _ hI₀
   haveI : Smooth (snd T (nbOver X₀ J hI₀)).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux T _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux T _
   haveI : IsNormal (T ⊗ nbOver X₀ J hI₀).left := isNormal_of_smooth (snd T (nbOver X₀ J hI₀)).left
   haveI : Smooth (snd H (T ⊗ nbOver X₀ J hI₀)).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux H _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux H _
   haveI : IsNormal (H ⊗ (T ⊗ nbOver X₀ J hI₀)).left :=
     isNormal_of_smooth (snd H (T ⊗ nbOver X₀ J hI₀)).left
   haveI : AlgebraicGeometry.IsReduced (H ⊗ (T ⊗ nbOver X₀ J hI₀)).left := inferInstance
@@ -214,7 +214,7 @@ private theorem ext_nbOver_aux {S : Scheme.{u}} {T H X₀ : Over S} [Smooth T.ho
   obtain ⟨φD, hD⟩ := exists_isPullback_normalizedBlowUp_comap_of_smooth J (snd T X₀).left hI₀ hK
   have hW0 : IsPullback (snd T (nbOver X₀ J hI₀)).left (T ◁ nbHom X₀ J hI₀).left
       (normalizedBlowUp J hI₀) (snd T X₀).left :=
-    (Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux T
+    (MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux T
       (nbHom X₀ J hI₀)).flip
   let e : (T ⊗ nbOver X₀ J hI₀).left ≅
       (blowUp (J.comap (snd T X₀).left)).normalizationScheme hK := hW0.isoIsPullback _ _ hD

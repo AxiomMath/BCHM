@@ -62,7 +62,7 @@ namespace MMP
 
 namespace MaxContactAux
 
-open Opposite Helpers_lem_tzn1_mk_derivative_ideal_coherent Helpers_lem_tzn1_etale_derivations
+open Opposite MMP.DerivativeIdealCoherence MMP.EtaleDerivationIdeal
 
 variable {W B : Scheme.{u}}
 

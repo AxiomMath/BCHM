@@ -114,8 +114,8 @@ private theorem gs_stable {k : Type u} [Field k] {B W : Scheme.{u}}
     haveI : Smooth (GSTor k (n + 1)).X.hom := smooth_torusMon k (n + 1)
     letI := act'
     haveI hsnd : Smooth (snd (GSTor k (n + 1)).X (Over.mk ((σ ≫ fX) ≫ sB))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
-    haveI hshear := Helpers_lem_tzn1_qt_normalized_blowup_action.isIso_lift_fst_smul_aux
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
+    haveI hshear := MMP.NormalizationAffineSections.isIso_lift_fst_smul_aux
       (GSTor k (n + 1)).X (Over.mk ((σ ≫ fX) ≫ sB))
     haveI hshearL : IsIso (lift (fst (GSTor k (n + 1)).X (Over.mk ((σ ≫ fX) ≫ sB)))
         (ModObj.smul (M := (GSTor k (n + 1)).X) (X := Over.mk ((σ ≫ fX) ≫ sB)))).left :=
@@ -317,14 +317,14 @@ private theorem gs_cat_core [CharZero k]
       haveI := hiso
       refine ⟨hiso, ?_, ?_, ?_⟩
       · rw [← Category.assoc, hcomm, Category.assoc, hf₀]
-      · rw [Helpers_lem_tzn1_al_centre_descends_torus_reduction.comap_rad_of_isIso,
-          Helpers_lem_tzn1_al_centre_descends_torus_reduction.rad_rad,
-          Helpers_lem_tzn1_qt_model_torific_reduction.comap_inf_of_isIso,
+      · rw [MMP.ToroidalCentreReassociation.comap_rad_of_isIso,
+          MMP.ToroidalCentreReassociation.rad_rad,
+          MMP.TorifiedDirectSumReduction.comap_inf_of_isIso,
           ← Scheme.IdealSheafData.comap_comp,
-          Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+          MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
           Set.image_singleton, happ, hcomm, Scheme.IdealSheafData.comap_comp,
           Scheme.IdealSheafData.radical_inf, Scheme.IdealSheafData.radical_inf, ← hD₀,
-          Helpers_lem_tzn1_al_centre_descends_torus_reduction.rad_comap_rad]
+          MMP.ToroidalCentreReassociation.rad_comap_rad]
       · have hadm' : IsAdmissibleFor K' d' (S'₀.transform I a) a := by
           change S'₀.transform I a ≤ weightedSectionIdeal K' d' a
           rw [E₀, ← hws a]

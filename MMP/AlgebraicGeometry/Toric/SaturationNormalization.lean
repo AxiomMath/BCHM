@@ -406,11 +406,11 @@ lemma isToricAddMonoid_of_fg_of_sat {G : Type*} [AddCommGroup G] [IsAddTorsionFr
   refine ⟨fun {n} x hn hx => ?_⟩
   let Λ : Algebra.GrothendieckAddGroup S →+ G := Algebra.GrothendieckAddGroup.lift S.subtype
   have hΛ : Function.Injective Λ :=
-    Helpers_lem_tzn1_or_face_splitting.lift_injective' _ Subtype.val_injective
+    MMP.ToricFaceGroupSplitting.lift_injective' _ Subtype.val_injective
   have hΛof : ∀ s : S, Λ (Algebra.GrothendieckAddGroup.of s) = s := fun s =>
-    Helpers_lem_tzn1_or_face_splitting.lift_of' S.subtype s
+    MMP.ToricFaceGroupSplitting.lift_of' S.subtype s
   obtain ⟨s, hs⟩ := hx
-  obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_or_face_splitting.exists_of_sub x
+  obtain ⟨a, b, rfl⟩ := MMP.ToricFaceGroupSplitting.exists_of_sub x
   have h1 : n • ((a : G) - b) = s := by
     have := congrArg Λ hs
     rw [map_nsmul, map_sub, hΛof, hΛof, hΛof] at this

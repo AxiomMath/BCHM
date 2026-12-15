@@ -156,7 +156,7 @@ public theorem le_stableBaseLocusOver_of_isRCartierPullback_add_exceptional
       rw [← Finsupp.sum_single E, Finsupp.sum, map_sum]
       exact Finset.sum_eq_zero fun Q' hQ' =>
         RationalMap.transformDivisor_single_of_eq_none
-          (Helpers_lem_bqp_exceptional_contracted.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
+          (MMP.ExceptionalTransform.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
             sZ hZ g (hEexc Q' hQ')) _
     rw [map_add, transformDivisor_of_isRCartierPullback hZ hY hg hG, hEzero,
       add_zero] at hpush

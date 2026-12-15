@@ -125,13 +125,13 @@ private theorem smoothLocus_nonempty {k : Type u} [Field k] {𝕜 : Type*} [Fiel
   have hιcomp : ι ≫ Spec.map (CommRingCat.ofHom
       (algebraMap k (supportedSubalgebra k (toricMonoid 𝕜 p (σ : Set (𝕜 ⊗[ℤ] N)))))) =
       Spec.map (CommRingCat.ofHom (algebraMap k (AddMonoidAlgebra k M))) :=
-    Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _
+    MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _
       (supportedSubalgebra k (toricMonoid 𝕜 p (σ : Set (𝕜 ⊗[ℤ] N)))).val
   haveI : Smooth (ι ≫ Spec.map (CommRingCat.ofHom
       (algebraMap k (supportedSubalgebra k (toricMonoid 𝕜 p (σ : Set (𝕜 ⊗[ℤ] N))))))) := by
     rw [hιcomp]; exact smooth_spec_addMonoidAlgebra
   obtain ⟨s⟩ : Nonempty (Spec (.of (AddMonoidAlgebra k M))) := inferInstance
-  exact ⟨ι.base s, Helpers_lem_tsr_smooth_chart.smoothLocus_base_of_mem_comp _ ι s
+  exact ⟨ι.base s, MMP.ExistsSmoothToroidalChart.smoothLocus_base_of_mem_comp _ ι s
     (mem_smoothLocus_iff.2 ⟨⊤, trivial, inferInstance⟩)⟩
 
 end Torus
@@ -204,7 +204,7 @@ private theorem exists_of_monoidChart {k : Type u} [Field k] {𝕜 : Type*} [Fie
       (algebraMap k (supportedSubalgebra k (toricMonoid 𝕜 p (σ : Set (𝕜 ⊗[ℤ] N)))))) =
       Spec.map (CommRingCat.ofHom (algebraMap k (supportedSubalgebra k S))) := by
     rw [← Category.assoc, hcomp]
-    exact Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _ _
+    exact MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _ _
   haveI hsm : Smooth (Spec.map (CommRingCat.ofHom (algebraMap k (supportedSubalgebra k S)))) := by
     rw [← hstr]; infer_instance
   haveI : IsAddTorsionFree M := by

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_blowup_base_change_rees_model_chart_finite`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_blowup_base_change_rees_model_chart_finite` is a card.
+Integrality over subalgebras, used to show that the chart homomorphism of the Rees model of a base
+change is finite (`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/BaseChange/ReesChartFinite.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_blowup_base_change_rees_model_chart_finite
+namespace MMP.ReesChartFinite
 
 universe u
 
@@ -52,4 +52,4 @@ lemma isIntegralElem_of_isIntegral_subalgebra {R S L : Type*} [CommRing R] [Comm
   rw [this, hqm]; exact hev
 
 
-end Helpers_lem_tzn1_cb_blowup_base_change_rees_model_chart_finite
+end MMP.ReesChartFinite

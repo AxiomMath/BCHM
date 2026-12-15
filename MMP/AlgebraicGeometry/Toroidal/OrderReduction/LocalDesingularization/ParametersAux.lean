@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.IdealSheafComap
 public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
-Helpers of card `lem_tzn1_al_local_desingularization_parameters`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_local_desingularization_parameters` is a card.
+Cotangent spans, Kähler bases and étaleness from localizations, used to show that chart coordinates
+cutting out a closed subscheme give relative parameters (`Parameters.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_local_desingularization_parameters
+namespace MMP.ClosedSubschemeRelativeParameters
 
 universe u
 
@@ -297,7 +297,7 @@ theorem stalk_comap_eq_map_appLE {X W : Scheme.{u}} (φ : X ⟶ W) (I : W.IdealS
     IdealSheafData.stalk (I.comap φ) x =
       (I.ideal V).map ((X.presheaf.germ ⊤ x trivial).hom.comp
         (φ.appLE V.1 ⊤ (fun y _ => hV' y)).hom) := by
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux,
+  rw [MMP.MonomialBranches.stalk_comap_aux,
     IdealSheafData.stalk_eq_map_germ _ (φ x) V (hV' x), Ideal.map_map]
   congr 1
   ext t
@@ -395,4 +395,4 @@ theorem germ_mem_maximalIdeal_of_mem_support {W : Scheme.{u}} (I : W.IdealSheafD
 
 end Assembly
 
-end Helpers_lem_tzn1_al_local_desingularization_parameters
+end MMP.ClosedSubschemeRelativeParameters

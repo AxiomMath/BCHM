@@ -6,18 +6,18 @@ public import MMP.AlgebraicGeometry.RegularEmbedding.ConesBlowups
 public import MMP.AlgebraicGeometry.ProjectiveSpectrum.VeroneseDegreeOneLocalAux
 
 /-!
-Helpers of card `lem_tzn1_qt_proj_projective_global_degree`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_proj_projective_global_degree` is a card.
+The subring generated in degrees `0` and `d` and its behaviour on affine covers, used for
+a uniform Veronese degree (`UniformVeroneseDegree.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_proj_projective_global_degree
+namespace MMP.UniformVeroneseDegree
 
 universe u
 
 open CategoryTheory AlgebraicGeometry Opposite Stacks.RelativeProj
-open Helpers_lem_tzn1_qt_proj_projective_degree_one_local
+open MMP.VeroneseDegreeOneLocal
 
 
 
@@ -242,4 +242,4 @@ theorem adjoin_toSubring_eq_genSub0 (d : ℕ) (U : R.base.Opens) :
 
 end Helpers
 
-end Helpers_lem_tzn1_qt_proj_projective_global_degree
+end MMP.UniformVeroneseDegree

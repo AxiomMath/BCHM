@@ -77,7 +77,7 @@ theorem IsBirationalMorphism.exists_isInverse_compHom_of_fromFunctionField {W X 
   have : IsIso (CommRingCat.ofHom θ) := (ConcreteCategory.isIso_iff_bijective _).2 hθb
   rw [← cancel_epi (Spec.map (CommRingCat.ofHom θ)), hg,
     Flips.RationalMap.fromFunctionField_compHom, ← Category.assoc,
-    Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse' hinv θ
+    MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse' hinv θ
       (hθ.trans (Flips.RationalMap.fromFunctionField_hom p).symm)]
 
 /-- Let `p' : W ⟶ X'` and `f : X' ⟶ X` be birational morphisms of integral schemes, with
@@ -94,7 +94,7 @@ theorem IsBirationalMorphism.exists_isInverse_compHom_comp {W X' X Z : Scheme.{u
   obtain ⟨h, hinv, hcomp⟩ := hex
   have := hp'.isDominant
   have key :=
-    Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       (f.toRationalMap.comp g) p' q h hinv hcomp
   rw [Scheme.RationalMap.fromFunctionField_toRationalMap_comp, ← Category.assoc,
     ← Spec.map_comp, ← CommRingCat.ofHom_comp] at key

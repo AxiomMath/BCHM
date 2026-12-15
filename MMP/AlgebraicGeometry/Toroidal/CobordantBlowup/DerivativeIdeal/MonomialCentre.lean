@@ -425,7 +425,7 @@ private theorem chart_case {k : Type u} [Field k] [CharZero k] {B W W' : Scheme.
   haveI hfin : Module.Finite k ((Algebra.GrothendieckAddGroup c.Q ⧸
       (Algebra.GrothendieckAddGroup.lift
         ((Algebra.GrothendieckAddGroup.of (M := c.Q)).comp c.θ)).range) →+ k) :=
-    Helpers_lem_tzn1_submanifold_derivations_lift_chart_lift.finite_addMonoidHom k
+    MMP.CoordinateSubschemeDerivationLift.finite_addMonoidHom k
   obtain ⟨ιb, instFin, ⟨b⟩⟩ : ∃ (ι : Type u) (_ : Fintype ι),
       Nonempty (Module.Basis ι k ((Algebra.GrothendieckAddGroup c.Q ⧸
       (Algebra.GrothendieckAddGroup.lift

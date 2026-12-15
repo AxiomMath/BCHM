@@ -112,7 +112,7 @@ private theorem isExceptionalPrimeDivisor_comp_of_coeff_ne_zero {k : Type u} [Fi
     rw [Finsupp.mem_support_iff]
     intro h0
     exact hP' (hcoeff.trans h0)
-  exact Helpers_lem_voc_sections_non_positive.false_of_isExceptionalPrimeDivisor sX hQ'
+  exact MMP.NonPositiveSections.false_of_isExceptionalPrimeDivisor sX hQ'
     (hEexc Q' hmem)
 
 private theorem rLE_congr {X U : Scheme.{u}} [IsLocallyNoetherian X] [CompactSpace X] [IsNormal X]
@@ -156,7 +156,7 @@ public theorem IsAmpleModel.pullback_add_exceptional {k : Type u} [Field k] {X X
   · have hfDc : IsCartierCombination fD := by
       obtain ⟨m, r, L, L', hLc, -, hpb, rfl⟩ := hfD
       exact ⟨m, r, L', fun j => Divisor.IsPullback.isCartier (hpb j).2 (hLc j), rfl⟩
-    exact Helpers_lem_bsl_snc_terminal.isCartierCombination_add hfDc hEc
+    exact MMP.SncTerminalCriterion.isCartierCombination_add hfDc hEc
   · intro W p' q hW hp'proj hb hex
     have hWi : IsIntegral W := hW.1.toIsIntegral
     haveI : IsDominant p' := hb.isDominant

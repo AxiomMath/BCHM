@@ -73,7 +73,7 @@ private theorem transformDivisor_eq_zero_aux (hX : IsNormalVariety 𝕜 sX) {π 
     hX hY hπ P
   rw [htr]
   refine hE Q ?_
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY hπ Q,
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY hπ Q,
     hQ, P.coheight_genericPoint]
   norm_num
 

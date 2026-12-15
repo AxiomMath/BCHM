@@ -93,7 +93,7 @@ end IsoTransport
 
 section Discrepancy
 
-open Helpers_lem_bcv_model_dlt_lc
+open MMP.DltLogCanonical
 
 variable {k : Type u} [Field k] [PerfectField k] {P P' : Scheme.{u}} {sP : P ⟶ Spec (.of k)} {sP' : P' ⟶ Spec (.of k)}
   [IsIntegral P] [IsLocallyNoetherian P] [IsNormal P] [CompactSpace P] [LocallyOfFiniteType sP]
@@ -226,7 +226,7 @@ private theorem valuation_eq_comap_aux {k : Type u} [Field k] {X : Scheme.{u}}
     LocallyOfFiniteType.isLocallyNoetherian ((D.f ∣_ U) ≫ U.ι ≫ sX)
   have : IsDominant (D.f ∣_ U) := hf.isDominant
   haveI : Nonempty (D.f ⁻¹ᵁ U) := ⟨E'.genericPoint⟩
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -290,7 +290,7 @@ private theorem isSubLcOver_restrict_source_iff_aux [PerfectField k] (V V₁ : X
   have hbj : Function.Bijective (functionFieldMap (V₁.ι ∣_ V)) :=
     (isBirationalMorphism_of_isIso (V₁.ι ∣_ V)).functionFieldMap_bijective
   have hbij₁ : Function.Bijective (functionFieldMap V₁.ι) :=
-    Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective V₁
+    MMP.DltLogCanonical.functionFieldMap_ι_bijective V₁
   have hCart : IsCartierCombination (Divisor.toRDivisor (K.restrictOpen V) + D) ↔
       IsCartierCombination (Divisor.toRDivisor ((K.restrictOpen V₁).restrictOpen (V₁.ι ⁻¹ᵁ V)) +
         D₁) := by
@@ -369,7 +369,7 @@ private theorem isSubLcOver_restrict_source_iff_aux [PerfectField k] (V V₁ : X
       rw [morphismRestrict_ι] at h
       have h2 : V₁.ι (E₁.f E₁.E.genericPoint) = E.f E.E.genericPoint := by
         refine h.symm.trans ?_
-        rw [Scheme.Hom.comp_apply, Helpers_lem_bcv_model_dlt_lc.ι_genericPoint_eq E.toDivisorOver
+        rw [Scheme.Hom.comp_apply, MMP.DltLogCanonical.ι_genericPoint_eq E.toDivisorOver
           V₁ E' hE']
       show V₁.ι (E₁.f E₁.E.genericPoint) ∈ V
       rw [h2]
@@ -426,10 +426,10 @@ public theorem isSubLcOver_restrict_source_iff [PerfectField k] {Y : Scheme.{u}}
   haveI : CompactSpace (f ⁻¹ᵁ U₁) := isCompact_iff_compactSpace.mp (NoetherianSpace.isCompact _)
   haveI : CompactSpace ((f ⁻¹ᵁ U₁).ι ⁻¹ᵁ f ⁻¹ᵁ U) :=
     isCompact_iff_compactSpace.mp (NoetherianSpace.isCompact _)
-  haveI : IsDominant (f ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
-  haveI : IsDominant (f ⁻¹ᵁ U₁).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (f ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
+  haveI : IsDominant (f ⁻¹ᵁ U₁).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsDominant ((f ⁻¹ᵁ U₁).ι ⁻¹ᵁ f ⁻¹ᵁ U).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   exact isSubLcOver_restrict_source_iff_aux sX (f ⁻¹ᵁ U) (f ⁻¹ᵁ U₁) hVV n K hX hK D _
     (fun Q => rfl)
 

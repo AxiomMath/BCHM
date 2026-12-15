@@ -995,9 +995,9 @@ private theorem crP3_mem_divisorialSubmodule_top_iff [IsLocallyNoetherian X] [Is
   rw [MMP.Mori.Divisor.mem_divisorialSubmodule]
   constructor
   · intro h Γ
-    exact (Helpers_lem_voc_sections_non_positive.ordGE_iff Γ _ ψ).1 (h Γ (hne Γ))
+    exact (MMP.NonPositiveSections.ordGE_iff Γ _ ψ).1 (h Γ (hne Γ))
   · intro h Γ _
-    exact (Helpers_lem_voc_sections_non_positive.ordGE_iff Γ _ ψ).2 (h Γ)
+    exact (MMP.NonPositiveSections.ordGE_iff Γ _ ψ).2 (h Γ)
 
 /-- **(P4) Constants.** A constant `z ∈ ℂ`, as a global section of `𝒪_X` read in `K(X)` through
 `𝒦_X`, is `algebraMap ℂ K(X) z`. -/

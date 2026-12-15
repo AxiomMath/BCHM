@@ -705,7 +705,7 @@ public theorem IsGoodQuotient.isFinite_of_isGoodQuotient_normalizedBlowUp {k : T
     refine ⟨hWp, hι, hιr, ?_⟩
     by_cases h0 : g μ = 0
     · obtain ⟨e0, -⟩ :=
-        Helpers_lem_tzn1_qt_torific_quotient_charts_blowup_charts.exists_chartRingEquiv J V
+        MMP.BlowupAffineOpenCharts.exists_chartRingEquiv J V
           ⟨g μ, hmem⟩
       have hsub : Subsingleton Γ(Y, Y.basicOpen (g μ)) := by
         rw [h0, Scheme.basicOpen_zero]; infer_instance

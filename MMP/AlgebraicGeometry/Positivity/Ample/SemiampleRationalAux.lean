@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.MMP.Abundance.ComplementedNefThreefold
 public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 
 /-!
-Helpers of card `lem_voc_semiample_rational`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_voc_semiample_rational` is a card.
+Irreducibility of the source of a dominant morphism, used to show that semiample `ℚ`-divisors are
+`ℚ`-semiample (`SemiampleRational.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_voc_semiample_rational
+namespace MMP.SemiampleRationalDivisor
 
 universe u
 
@@ -41,4 +41,4 @@ variable {X Y Z : Scheme.{u}} [IsLocallyNoetherian X] [IsNormal X] [IsLocallyNoe
 end Helpers
 
 
-end Helpers_lem_voc_semiample_rational
+end MMP.SemiampleRationalDivisor

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_algebraization_general_closure`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_algebraization_general_closure` is a card.
+Generic sets of stalk ideals and maximal ideals under stalk maps, used to show that the closure of
+the monomial locus is cut out by monomials (`AlgebraizationMonomialClosure.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_algebraization_general_closure
+namespace MMP.MonomialLocusClosure
 
 universe u
 
@@ -156,4 +156,4 @@ theorem map_le_comap_maximalIdeal_of_eq {B B' X : Scheme.{u}} (m : B' ⟶ B) (n 
 
 
 
-end Helpers_lem_tzn1_or_algebraization_general_closure
+end MMP.MonomialLocusClosure

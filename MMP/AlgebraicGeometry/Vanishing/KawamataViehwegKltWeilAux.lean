@@ -16,13 +16,13 @@ public import MMP.AlgebraicGeometry.Singularities.LogCanonicalOneResolution
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bnv_kv_klt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_kv_klt` is a card.
+Lemmas on degrees, intersection numbers, divisorial sheaves and cohomology, used to prove
+Kawamata–Viehweg vanishing for Weil divisors on klt varieties (`KawamataViehwegKltWeil.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_kv_klt
+namespace MMP.KawamataViehwegKltWeil
 
 open CategoryTheory AlgebraicGeometry
 open scoped Stacks.SmallDerivedModel
@@ -125,7 +125,7 @@ theorem rho_germ' {X : Scheme.{0}} [IsIntegral X] (O : X.Opens) (h : genericPoin
       algebraMap Γ(X, O) _ s := by
   funext Z
   have hZ : componentGenericPoint X Z.1 ∈ O := Z.2
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     O s h Z.1 hZ
   change ((rationalFunctionsEquivFunctionField X).symm _ ) Z.1 = X.presheaf.germ O _ hZ s
   exact this
@@ -170,9 +170,9 @@ theorem nonempty_iso_pushforward_divisorialSheaf_of_forall_mem_iff
     · have h1 : genericPoint W ∉ g ⁻¹ᵁ V := fun h => hV (by
         change g (genericPoint W) ∈ V at h
         rwa [MMP.Positivity.map_genericPoint_eq_of_isDominant g] at h)
-      haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+      haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
         _ h1
-      haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+      haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
         ((𝟙 X) ⁻¹ᵁ V) hV
       exact ⟨0, Subsingleton.elim _ _, Subsingleton.elim _ _⟩
   obtain ⟨e⟩ := nonempty_iso_pushforward_divisorialSheaf
@@ -315,4 +315,4 @@ theorem exists_isCartier_isAmple' {k : Type} [Field k] {X : Scheme.{0}}
   exact ⟨H, hHc, (Stacks.RelativeVeryAmple.isAmple_congr _ _ (eX ≪≫ eH.symm)).mp
     (Stacks.AmplePositivePower.isAmple_tensorPowModule_of_isAmple L n hn hL)⟩
 
-end Helpers_lem_bnv_kv_klt
+end MMP.KawamataViehwegKltWeil

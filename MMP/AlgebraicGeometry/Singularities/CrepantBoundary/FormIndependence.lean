@@ -165,7 +165,7 @@ theorem formDivisor_eq_add_principalDivisor {n : ℕ} (hn : topologicalKrullDim 
     formDivisor sX σ' = formDivisor sX σ + principalDivisor φ := by
   ext P
   rw [DivisorWithCoeffs.coeff_add, coeff_principalDivisor,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P φ,
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P φ,
     hφc]
   change P.ordForm (σ'.toPluriForms sX) = P.ordForm (σ.toPluriForms sX) + _
   rw [← hc, P.ordForm_smul_of_topologicalKrullDim_eq hn hc0 hτ0]
@@ -185,7 +185,7 @@ theorem divisorOfForm_pullback_eq_add_principalDivisor {f : Y ⟶ X} [IsDominant
   subst hc
   ext F
   rw [DivisorWithCoeffs.coeff_add, coeff_principalDivisor,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' F ψ,
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' F ψ,
     hψc, coeff_divisorOfForm, coeff_divisorOfForm, pullbackRationalPluriForms_smul_aux,
     F.ordForm_smul hdY ((map_ne_zero _).mpr hc0) hτp0]
   ring

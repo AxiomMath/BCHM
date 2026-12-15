@@ -72,7 +72,7 @@ public theorem Divisor.isPullback_principalDivisor_functionFieldMap {X Y : Schem
       (Set.mem_univ (componentGenericPoint Y Z)))).hom
       ((rationalFunctionsEquivFunctionField Y).symm
         (functionFieldMap f (rationalFunctionsEquivFunctionField X φ)) Z)
-    rw [Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm]
+    rw [MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm]
     change algebraMap (Y.presheaf.stalk (componentGenericPoint Y Z)) Y.functionField
       ((f.stalkMap (componentGenericPoint Y Z)).hom (a : X.presheaf.stalk _)) = _
     rw [← functionFieldMap_algebraMap_stalk, ← algebraMap_stalkSpecializes
@@ -82,7 +82,7 @@ public theorem Divisor.isPullback_principalDivisor_functionFieldMap {X Y : Schem
       ((stalkToRationalFunctions X (mem_pointComponent _)).hom
         (a : X.presheaf.stalk (f (componentGenericPoint Y Z))))) = _
     rw [ha]
-    have := Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+    have := MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
       (pointComponent (f (componentGenericPoint Y Z))) (rationalFunctionsEquivFunctionField X φ)
     rw [RingEquiv.symm_apply_apply] at this
     rw [this]

@@ -65,7 +65,7 @@ private theorem ffEquiv_algebraMap {X : Scheme.{u}} [IsIntegral X] (s : Γ(X, �
   rw [show (rationalFunctionsEquivFunctionField X).symm (ffEquiv X _) = _ from
     RingEquiv.symm_apply_apply _ _]
   funext Z
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) ⊤ s (by simp) Z trivial
   exact this.symm
 

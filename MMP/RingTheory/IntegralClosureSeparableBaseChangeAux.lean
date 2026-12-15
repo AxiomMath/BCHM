@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_cbf_base_extension_integral_closure`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_cbf_base_extension_integral_closure` is a card.
+A tensor product equivalence and integrality in ranges, used to show that integral closure commutes
+with separable base extension (`IntegralClosureSeparableBaseChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_cbf_base_extension_integral_closure
+namespace MMP.IntegralClosureSeparableBaseChange
 
 open TensorProduct
 
@@ -83,4 +83,4 @@ theorem mem_range_iff_isIntegral {R K S T : Type*} [CommRing R] [CommRing K] [Co
     obtain ⟨s, hs⟩ := hA _ (hx.map e.symm)
     exact ⟨s, by rw [← h, ← hs]; simp⟩
 
-end Helpers_lem_cbf_base_extension_integral_closure
+end MMP.IntegralClosureSeparableBaseChange

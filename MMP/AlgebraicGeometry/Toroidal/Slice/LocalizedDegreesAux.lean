@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_pullback_localized_degrees`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_pullback_localized_degrees` is a card.
+Basic opens and restriction maps, used for degrees on an invariant basic open
+(`LocalizedDegrees.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_pullback_localized_degrees
+namespace MMP.InvariantBasicOpenDegrees
 
 universe u
 
@@ -143,4 +143,4 @@ lemma mem_basicOpen_iff_aux {X Y : Scheme.{u}} [IsAffine X] [IsAffine Y] (a pr :
 
 end Aux
 
-end Helpers_lem_tzn1_qt_slice_pullback_localized_degrees
+end MMP.InvariantBasicOpenDegrees

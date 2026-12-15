@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toric.FiniteKernelCharactersAux
 
 /-!
-Helpers of card `lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms` is a card.
+Points of a diagonalizable group scheme and module objects from colimits, used to build actions of a
+finite diagonalizable group from automorphisms (`ActionFromAutomorphisms.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+namespace MMP.DiagonalizableActionFromAut
 
 universe u
 
@@ -144,15 +144,15 @@ variable {k : Type u} [Field k] {N : Type u} [AddCommGroup N]
 /-- The `k`-algebra homomorphism `k[N] → k` of a `k`-point of `Spec k[N]`. -/
 noncomputable def ptAlg (s : Pts k N) : AddMonoidAlgebra k N →ₐ[k] k :=
   ((Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k)).symm
-    (Helpers_lem_tzn1_qt_kernel_characters.precompEquiv s)).ofConv
+    (MMP.FiniteKernelCharacters.precompEquiv s)).ofConv
 
 lemma left_eq_ptAlg (s : Pts k N) :
     s.left = Spec.map (CommRingCat.ofHom (ptAlg s).toRingHom) := by
   obtain ⟨g, hg⟩ := (Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k)).surjective
-    (Helpers_lem_tzn1_qt_kernel_characters.precompEquiv s)
-  have h1 : s = Helpers_lem_tzn1_qt_kernel_characters.precompEquiv.symm
+    (MMP.FiniteKernelCharacters.precompEquiv s)
+  have h1 : s = MMP.FiniteKernelCharacters.precompEquiv.symm
       (Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k) g) := by
-    rw [hg]; exact (Helpers_lem_tzn1_qt_kernel_characters.precompEquiv.symm_apply_apply s).symm
+    rw [hg]; exact (MMP.FiniteKernelCharacters.precompEquiv.symm_apply_apply s).symm
   have h2 : ptAlg s = g.ofConv := by
     unfold ptAlg; rw [← hg]; simp
   rw [h2]
@@ -163,11 +163,11 @@ lemma ptAlg_bijective : Function.Bijective (ptAlg (k := k) (N := N)) := by
   have h1 : Function.Bijective
       (fun f : WithConv (AddMonoidAlgebra k N →ₐ[k] k) => f.ofConv) := (WithConv.equiv _).bijective
   exact h1.comp ((Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k)).symm.bijective.comp
-    Helpers_lem_tzn1_qt_kernel_characters.precompEquiv.bijective)
+    MMP.FiniteKernelCharacters.precompEquiv.bijective)
 
 
 
 
 end Points
 
-end Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+end MMP.DiagonalizableActionFromAut

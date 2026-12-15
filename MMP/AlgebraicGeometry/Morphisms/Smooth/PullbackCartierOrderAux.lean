@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.Pullback
 
 /-!
-Helpers of card `lem_tsr_ak_smooth_pullback_order`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_smooth_pullback_order` is a card.
+Valuations under extensions of discrete valuation rings, for orders of Cartier divisors.
+Used in `MMP/AlgebraicGeometry/Morphisms/Smooth/PullbackCartierOrder.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_smooth_pullback_order
+namespace MMP.SmoothPullbackMaximalIdeal
 
 universe u
 
@@ -101,4 +101,4 @@ theorem valuation_comp_eq {R R' S K K' : Type*} [CommRing R] [IsDomain R]
 
 end Helpers
 
-end Helpers_lem_tsr_ak_smooth_pullback_order
+end MMP.SmoothPullbackMaximalIdeal

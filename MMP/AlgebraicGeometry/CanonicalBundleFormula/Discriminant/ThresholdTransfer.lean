@@ -235,7 +235,7 @@ private theorem thrWit_iff (U : Y'.Opens) (hU : U ≤ U') (t : ℝ) :
     haveI hdc : IsDominant ((h ∣_ U'.ι ⁻¹ᵁ U) ≫ (U'.ι ∣_ U)) := inferInstance
     refine ⟨hη, hne, hC₀, fun Z => map_componentGenericPoint_notMem_supp_of_isDominant _ _ Z,
       P₁, ?_, hs⟩
-    have hpb' := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom e
+    have hpb' := MMP.DltLogCanonical.isPullback_of_eq_hom e
       (hB' := fun W => map_componentGenericPoint_notMem_supp_of_isDominant
         ((h ∣_ U'.ι ⁻¹ᵁ U) ≫ (U'.ι ∣_ U)) _ W) hpb
     exact (isPullback_comp_iff_of_isPullback (h ∣_ U'.ι ⁻¹ᵁ U) (U'.ι ∣_ U) hC hpq P₁).mp hpb'
@@ -255,7 +255,7 @@ private theorem thrWit_iff (U : Y'.Opens) (hU : U ≤ U') (t : ℝ) :
       P₁, ?_, hs⟩
     have hpb' := (isPullback_comp_iff_of_isPullback (h ∣_ U'.ι ⁻¹ᵁ U) (U'.ι ∣_ U) hC hpq
       (hB := fun W => map_componentGenericPoint_notMem_supp_of_isDominant _ _ W) P₁).mpr hpb
-    exact Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom e.symm
+    exact MMP.DltLogCanonical.isPullback_of_eq_hom e.symm
       (hB' := fun W => map_componentGenericPoint_notMem_supp_of_isDominant
         ((h ≫ U'.ι) ∣_ U) _ W) hpb'
 
@@ -787,7 +787,7 @@ public theorem IsInducedFibration.lcThresholdSet_eq_pullbackSnd {k : Type u} [Fi
     haveI : IsProper (r₁ ≫ (f' ∣_ U')) := by rw [hr₁g]; exact hgpr
     haveI hr₁p : IsProper r₁ := IsProper.of_comp r₁ (f' ∣_ U')
     refine ⟨hr₁p, ?_⟩
-    haveI : IsDominant (f' ⁻¹ᵁ U').ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+    haveI : IsDominant (f' ⁻¹ᵁ U').ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
     haveI hr₁d : IsDominant r₁ := by
       refine isDominant_of_apply_generic _ ?_
       refine (f' ⁻¹ᵁ U').ι.isOpenEmbedding.injective ?_
@@ -803,10 +803,10 @@ public theorem IsInducedFibration.lcThresholdSet_eq_pullbackSnd {k : Type u} [Fi
         | zero => rw [map_zero, map_zero, map_zero]
         | tmul a c =>
           rw [hε, heW, map_mul,
-            ← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply r νX,
-            ← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply r f',
-            Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hrX,
-            Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hrY]
+            ← MMP.EtaleHenselization.functionFieldMap_comp_apply r νX,
+            ← MMP.EtaleHenselization.functionFieldMap_comp_apply r f',
+            MMP.EtaleHenselization.functionFieldMap_congr hrX,
+            MMP.EtaleHenselization.functionFieldMap_congr hrY]
         | add x y hx hy => rw [map_add, map_add, hx, hy, map_add]
       have hbr : Function.Bijective (functionFieldMap r) := by
         have : (functionFieldMap r : _ → _) = eW ∘ ε.symm := by
@@ -822,14 +822,14 @@ public theorem IsInducedFibration.lcThresholdSet_eq_pullbackSnd {k : Type u} [Fi
       have hcomp : ∀ a, functionFieldMap r a =
           functionFieldMap r₁ (functionFieldMap (f' ⁻¹ᵁ U').ι a) := by
         intro a
-        rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply r₁ (f' ⁻¹ᵁ U').ι]
-        exact Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hr₁.symm a
+        rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply r₁ (f' ⁻¹ᵁ U').ι]
+        exact MMP.EtaleHenselization.functionFieldMap_congr hr₁.symm a
       refine ⟨(functionFieldMap r₁).injective, fun y => ?_⟩
       obtain ⟨a, ha⟩ := hbr.2 y
       exact ⟨functionFieldMap (f' ⁻¹ᵁ U').ι a, by rw [← hcomp]; exact ha⟩
     exact isBirationalMorphism_of_functionFieldMap_bijective_aux r₁ hbij
   obtain ⟨r₁, hr₁X, hr₁Y, hr₁p, hr₁b⟩ := key
-  haveI : IsDominant (f' ⁻¹ᵁ U').ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (f' ⁻¹ᵁ U').ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsDominant r₁ := hr₁b.isDominant
   have hX₁ : IsNormalVariety k ((f' ⁻¹ᵁ U').ι ≫ νX ≫ sX) := hX'.restrictOpen _
   have hs₁ : r₁ ≫ (f' ⁻¹ᵁ U').ι ≫ νX ≫ sX =
@@ -839,14 +839,14 @@ public theorem IsInducedFibration.lcThresholdSet_eq_pullbackSnd {k : Type u} [Fi
   have hX₂ : IsNormalVariety k (r₁ ≫ (f' ⁻¹ᵁ U').ι ≫ νX ≫ sX) := by
     rw [hs₁]; exact ⟨hWv, inferInstance⟩
   have hnU : topologicalKrullDim (f' ⁻¹ᵁ U') = n :=
-    (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq hX' (f' ⁻¹ᵁ U')).trans hn'
+    (MMP.DltLogCanonical.topologicalKrullDim_opens_eq hX' (f' ⁻¹ᵁ U')).trans hn'
   have hΩ₁ := IsSubLcOverGenericPoint.pullbackRationalPluriForms_ne_zero_of_dim_eq'
     (f' ⁻¹ᵁ U').ι hn' hnU hΩ'
   have hK₁ := IsSubLcOverGenericPoint.isCanonicalDivisor_divisorOfForm' hX₁ hnU hΩ₁
   have hdivK : (divisorOfForm (pullbackRationalPluriForms sX νX Ω)).restrictOpen (f' ⁻¹ᵁ U') =
       divisorOfForm (pullbackRationalPluriForms (νX ≫ sX) (f' ⁻¹ᵁ U').ι
         (pullbackRationalPluriForms sX νX Ω)) :=
-    (Helpers_lem_bcv_model_dlt_lc.divisorOfForm_pullback_ι (f' ⁻¹ᵁ U') hn' _).symm
+    (MMP.DltLogCanonical.divisorOfForm_pullback_ι (f' ⁻¹ᵁ U') hn' _).symm
   have hKeq : divisorOfForm (pullbackRationalPluriForms ((f' ⁻¹ᵁ U').ι ≫ νX ≫ sX) r₁
       (pullbackRationalPluriForms (νX ≫ sX) (f' ⁻¹ᵁ U').ι
         (pullbackRationalPluriForms sX νX Ω))) =

@@ -77,7 +77,7 @@ public theorem IsPseudoEffectiveOver.of_isRCartierPullback {X Y : Scheme.{0}}
     ⟨1, fun _ => 1, fun _ => H, fun _ => hH.1, by simp [MMP.Flips.toRDivisor_eq_mapCoeffs]⟩
   obtain ⟨GH, hGH, -⟩ := MMP.Flips.existsUnique_isRCartierPullback π hHc
   have hGHc : MMP.Flips.IsCartierCombination GH :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hGH).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hGH).2
   have hεA : MMP.Flips.IsRelativelyAmple sY (ε • A) := by
     obtain ⟨m, r, L, hm, hr, hL, rfl⟩ := hA
     refine ⟨m, fun j => ε * r j, L, hm, fun j => mul_pos hε (hr j), hL, ?_⟩

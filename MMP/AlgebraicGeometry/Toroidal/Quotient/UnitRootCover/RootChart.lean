@@ -751,7 +751,7 @@ private theorem homOfLE_comp_aMor {k : Type u} [Field k] {B : Scheme.{u}}
   · change (B.homOfLE hle).appTop.hom (MvPolynomial.eval₂Hom _ _ (MvPolynomial.X i)) =
       MvPolynomial.eval₂Hom _ _ (MvPolynomial.X i)
     rw [MvPolynomial.eval₂Hom_X', MvPolynomial.eval₂Hom_X']
-    exact Helpers_lem_tsr_snc_chart_exists.appTop_homOfLE_topIso_inv W W' hle (s i)
+    exact MMP.SncChartExistence.appTop_homOfLE_topIso_inv W W' hle (s i)
 
 private theorem appTop_specMap_inv {R S : Type u} [CommRing R] [CommRing S] (φ : R →+* S)
     (x : R) :
@@ -796,7 +796,7 @@ private theorem isUnit_fst_appTop {k : Type u} [Field k] {B : Scheme.{u}}
 private theorem mem_basicOpen_topIso_inv {B : Scheme.{u}} (V : B.Opens) (f : Γ(B, V))
     (x : V.toScheme) :
     x ∈ V.toScheme.basicOpen (V.topIso.inv.hom f) ↔ x.1 ∈ B.basicOpen f := by
-  have := Helpers_lem_tzn1_base_chart_exists.mem_zeroLocus_iff_of_mem V f x
+  have := MMP.BaseChartExistence.mem_zeroLocus_iff_of_mem V f x
   simp only [Scheme.mem_zeroLocus_iff, Set.mem_singleton_iff, forall_eq] at this
   exact (not_iff_not.mp this).symm
 

@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.MMP.Fourfold.GoodModelFixedParts
 
 /-!
-Helpers of card `lem_bcv_scaling_pushforward_linear_equivalence`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_pushforward_linear_equivalence` is a card.
+Separatedness of schemes over a field, used to show that push-forward preserves relative
+`ℝ`-linear equivalence (`Birational/PushforwardRelativeLinearEquivalence.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_pushforward_linear_equivalence
+namespace MMP.PushforwardRelativeLinearEquivalence
 
 universe u
 
@@ -30,4 +30,4 @@ theorem scheme_isSeparated_aux {k : Type u} [Field k] {X : Scheme.{u}}
   ⟨by rw [← Limits.terminal.comp_from sX]; infer_instance⟩
 
 
-end Helpers_lem_bcv_scaling_pushforward_linear_equivalence
+end MMP.PushforwardRelativeLinearEquivalence

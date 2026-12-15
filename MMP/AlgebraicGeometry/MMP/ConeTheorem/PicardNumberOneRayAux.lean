@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleContractedCurve
 public import MMP.AlgebraicGeometry.Intersection.CurveDegreeAdditive
 
 /-!
-Helpers of card `lem_bcv_scaling_rho_one_ray`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_rho_one_ray` is a card.
+Degrees of curves and Cartier divisors, used to show that for relative Picard number one the
+relative cone of curves is a negative extremal ray.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_rho_one_ray
+namespace MMP.PicardNumberOneNegativeRay
 
 universe u
 
@@ -102,4 +102,4 @@ theorem coe_relativeClosedConeOfCurves_eq_of_forall_pos
 
 end Helpers
 
-end Helpers_lem_bcv_scaling_rho_one_ray
+end MMP.PicardNumberOneNegativeRay

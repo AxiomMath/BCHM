@@ -144,11 +144,11 @@ private theorem isLogPair_restrictOpen' {X : Scheme.{0}} {sX : X ⟶ Spec (.of �
     {Δ : RDivisor X} (hΔ : IsLogPair sX Δ) (U : X.Opens)
     [Nonempty U] : IsLogPair (U.ι ≫ sX) (DivisorWithCoeffs.restrictOpen U Δ) := by
   have hX := hΔ.isNormalVariety
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
   obtain ⟨n, K, hK, m, r, L, hLc, hsum⟩ := hΔ.exists_isCanonicalDivisor
   refine ⟨hX.restrictOpen U, fun P => ?_, n, K.restrictOpen U, hK.restrictOpen hX U, m, r,
     fun j => (L j).restrictOpen U,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc j) U, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hLc j) U, ?_⟩
   · rw [DivisorWithCoeffs.coeff_restrictOpen]
     exact hΔ.isEffective _
   · ext P
@@ -338,7 +338,7 @@ public theorem IsMMPStep.isDivisoriallyLogTerminal_transformDivisor {π : X ⟶ 
   have hover : φ.compHom sY = sX.toRationalMap := by
     calc φ.compHom sY = φ.compHom ((fY ≫ πZ) ≫ sU) := by rw [hπYs]
       _ = (φ.compHom (fY ≫ πZ)).compHom sU :=
-        (Helpers_lem_bsl_nef_not_contracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
+        (MMP.NefDivisorNotContracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
       _ = π.toRationalMap.compHom sU := by rw [hbc.isOver]
       _ = (π ≫ sU).toRationalMap := by
         rw [← Scheme.RationalMap.compHom_toRationalMap]
@@ -427,7 +427,7 @@ public theorem IsMMPStep.isDivisoriallyLogTerminal_transformDivisor {π : X ⟶ 
   let θ' : X.functionField →+* Y.functionField := (e.symm : X.functionField →+* Y.functionField)
   have hθ' : Spec.map (CommRingCat.ofHom θ') ≫ X.fromSpecStalk (genericPoint X) =
       ψ.fromFunctionField := by
-    have h1 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+    have h1 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
       hψ θ hθ
     have h2 : Spec.map (CommRingCat.ofHom θ') ≫ Spec.map (CommRingCat.ofHom θ) = 𝟙 _ := by
       rw [← Spec.map_comp]

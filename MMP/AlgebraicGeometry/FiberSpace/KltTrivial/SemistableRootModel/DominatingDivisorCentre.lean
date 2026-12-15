@@ -182,10 +182,10 @@ public theorem IsSemistableRootModel.exists_apply_eq_genericPoint_and_dominated
   have hA : ∀ a : T.functionField, w (functionFieldMap h a) ≤ 1 := by
     intro a
     have h1 := hq' (functionFieldMap fT a)
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply E.f fT a,
-      ← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply q' (E.f ≫ fT) a,
-      ← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ν fT a,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hM.ν_comp_fT] at h1
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply E.f fT a,
+      ← MMP.EtaleHenselization.functionFieldMap_comp_apply q' (E.f ≫ fT) a,
+      ← MMP.EtaleHenselization.functionFieldMap_comp_apply ν fT a,
+      MMP.EtaleHenselization.functionFieldMap_congr hM.ν_comp_fT] at h1
     obtain ⟨r, hr⟩ := centre_exists_stalk_eq (q' ≫ E.f ≫ fT) E'.genericPoint hg a
     rw [hw_apply]
     change E'.divisorialValuation (algebraMap V.functionField Y'.functionField _) ≤ 1

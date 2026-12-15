@@ -380,7 +380,7 @@ private theorem exists_alpha {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)} [IsSmo
   have hcart : ∀ D : Divisor X, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
   have hCC : ∀ G : RDivisor X, IsCartierCombination G := fun G =>
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart G
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart G
   obtain ⟨δ, hδ, hamp⟩ := exists_pos_isRelativelyAmple_add_sum_smul ℂ sX (𝟙 (Spec (.of ℂ)))
     hXn isNormalVariety_specComplex sX (Category.comp_id sX) hH (ι := B.support)
     (fun P => Finsupp.single (P : Mori.PrimeDivisor X) (1 : ℝ)) (fun P => hCC _)

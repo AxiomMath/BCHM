@@ -204,7 +204,7 @@ private theorem isKawamataLogTerminal_of_isIso' {X Z : Scheme.{0}} {sX : X ⟶ S
   haveI : IsDominant (inv e) := inferInstance
   obtain ⟨G, hG, -⟩ := existsUnique_isRCartierPullback (inv e) hc
   have hGc : IsCartierCombination G :=
-    Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback hG
+    MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback hG
   obtain ⟨G', hG', -⟩ := existsUnique_isRCartierPullback e hGc
   have h1 := IsRCartierPullback.comp hG hG'
   rw [IsIso.hom_inv_id] at h1
@@ -394,7 +394,7 @@ private theorem isKawamataLogTerminal_of_isCanonicalDivisor' {X : Scheme.{0}}
         abel
       simpa only [toRDivisor_eq_mapCoeffs] using this
   exact ⟨h.1, hK', hc, fun F hF b hb => h.2.2.2 F hF b
-    (Helpers_lem_bcv_non_klt_centres_strata.isLogDiscrepancy_of_canonical_aux hK h.2.2.1 hb)⟩
+    (MMP.NonKltCentresStrata.isLogDiscrepancy_of_canonical_aux hK h.2.2.1 hb)⟩
 
 section QFactorial
 

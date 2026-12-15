@@ -113,7 +113,7 @@ private theorem resHom_mem_iff {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoether
       ∀ E : PrimeDivisor X, (E.support ∩ V).Nonempty →
         rationalFunctionsEquivFunctionField X ψ = 0 ∨
           -D.coeff E ≤ X.ord (rationalFunctionsEquivFunctionField X ψ) E.genericPoint := by
-  have := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' D V
+  have := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' D V
     (rationalFunctionsEquivFunctionField X ψ)
   rwa [RingEquiv.symm_apply_apply] at this
 
@@ -134,7 +134,7 @@ private theorem resHom_mul_mem {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoether
       rw [map_mul, h0, mul_zero]
     · right
       rw [map_mul, Scheme.ord_mul hχ h0]
-      have h1 := Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'
+      have h1 := MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'
         E χ
       have h2 := h E hE
       omega
@@ -186,14 +186,14 @@ private theorem pbHom_eq_of_algebraMap_eq {W T : Scheme.{u}} [IsIntegral W] [IsI
         (T.presheaf.germ V (genericPoint T) hη a) := by
       funext Z
       have hZ : componentGenericPoint T Z ∈ V :=
-        (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸ hη
+        (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸ hη
       have := congrFun h ⟨Z, hZ⟩
-      rw [Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+      rw [MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
         V a hη Z hZ]
       exact this.symm
     rw [pbHom_apply, hψ, RingEquiv.apply_symm_apply, functionFieldMap_germ' f V hη a hηW]
     funext ⟨Z, hZ⟩
-    exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
       (f ⁻¹ᵁ V) (f.app V a) hηW Z hZ
   · exact eq_of_not_nonempty f hV _ _
 
@@ -220,7 +220,7 @@ private theorem resHom_pb_mul_mem_iff {W T : Scheme.{u}} [IsIntegral W] [IsLocal
   rw [resHom_mem_iff, resHom_mem_iff]
   refine forall₂_congr fun F hF => ?_
   have hF' : f F.genericPoint ∈ V := (F.genericPoint_mem_iff (f ⁻¹ᵁ V)).mpr hF
-  have hcoeff := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' f hP hg F hF'
+  have hcoeff := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' f hP hg F hF'
   have hg0 : functionFieldMap f (rationalFunctionsEquivFunctionField T (g : RationalFunctions T))
       ≠ 0 :=
     (map_ne_zero_iff _ (functionFieldMap f).injective).mpr
@@ -397,7 +397,7 @@ private theorem TwSpec.mul_mem {tw : TwFun f} (htw : TwSpec f tw)
 private theorem exists_resHom_eq {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
     (hV : (V : Set X).Nonempty) (σ : (rationalFunctionsPresheaf X).obj (op V)) :
     ∃ ρ : RationalFunctions X, resHom X V ρ = σ :=
-  ⟨fun Z => σ ⟨Z, (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸
+  ⟨fun Z => σ ⟨Z, (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸
     genericPoint_mem_of_nonempty' hV⟩, by funext Z; rfl⟩
 
 private theorem pbHom_mul_mem_iff {E : Divisor T} {P : Divisor W}

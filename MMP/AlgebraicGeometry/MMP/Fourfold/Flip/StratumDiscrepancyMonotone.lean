@@ -71,9 +71,9 @@ import MMP.AlgebraicGeometry.Resolution.Surface.PointBlowupCurvePullback
 import MMP.AlgebraicGeometry.Intersection.Surface.Symmetry
 
 /-!
-# lem mmp stratum discrepancy nondecreasing
+# Discrepancies of strata do not decrease under a flip
 
-Chain fold of: `lem_mmp_stratum_discrepancy_nondecreasing`.
+Discrepancies on corresponding strata do not decrease under a flip.
 -/
 
 namespace MMP.Fold06.LemMmpStratumDiscrepancyNondecreasing

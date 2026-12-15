@@ -299,7 +299,7 @@ private theorem xi_mem_roundDown_divisorialSubmodule_top_iff {X : Scheme.{u}} [I
           0 ≤ (X.ord (rationalFunctionsEquivFunctionField X
             (rationalFunctionsPresheafTopEquiv X x)) P.genericPoint : ℚ) + N.coeff P) := by
   set g := rationalFunctionsEquivFunctionField X (rationalFunctionsPresheafTopEquiv X x) with hg
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff'
     (DivisorWithCoeffs.roundDown N) ⊤ g
   have hid : ∀ y, (rationalFunctionsPresheaf X).map (homOfLE le_top : (⊤ : X.Opens) ⟶ ⊤).op y
       = y := fun y => by
@@ -381,7 +381,7 @@ public theorem IsFujinoMoriModel.divisorialSubmodule_verticalMinimum_add_negPart
       X'.ord ψ' Q.genericPoint + ((b : ℚ) • K').coeff Q := fun Q => by
     rw [hG']
     simp only [DivisorWithCoeffs.coeff_add, Divisor.coeff_toQDivisor, coeff_principalDivisor]
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q φ']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q φ']
   set GΞ : QDivisor X' := G' + (b : ℚ) • Θ'⁻ with hGΞ
   set D1 : QDivisor C' := verticalMinimum f' GΞ with hD1
   set D0 : QDivisor C' := verticalMinimum f' G' with hD0

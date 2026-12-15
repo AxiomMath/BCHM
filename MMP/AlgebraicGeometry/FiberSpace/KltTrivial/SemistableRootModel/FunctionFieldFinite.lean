@@ -246,7 +246,7 @@ private theorem rcf_finite_comp {X Z V : Scheme.{u}} [IsIntegral X] [IsIntegral 
   letI := functionFieldMapAlgebra (ν ≫ g)
   haveI : IsScalarTower X.functionField Z.functionField V.functionField :=
     IsScalarTower.of_algebraMap_eq fun a =>
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ν g a
+      MMP.EtaleHenselization.functionFieldMap_comp_apply ν g a
   haveI := hg
   haveI := hν
   exact Module.Finite.trans Z.functionField V.functionField
@@ -263,7 +263,7 @@ private theorem rcf_finite_of_tower {X Z V : Scheme.{u}} [IsIntegral X] [IsInteg
   letI := functionFieldMapAlgebra (ν ≫ g)
   haveI : IsScalarTower X.functionField Z.functionField V.functionField :=
     IsScalarTower.of_algebraMap_eq fun a =>
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply ν g a
+      MMP.EtaleHenselization.functionFieldMap_comp_apply ν g a
   haveI := h
   exact Module.Finite.of_restrictScalars_finite X.functionField Z.functionField V.functionField
 

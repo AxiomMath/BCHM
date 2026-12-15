@@ -729,7 +729,7 @@ private theorem coeff_pullback_single_eq_one {V Y U : Scheme.{u}} (p : V ⟶ Y) 
   haveI : IsNoetherian (pullback p β : Scheme.{u}) := {}
   haveI : CompactSpace Wo :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
-  haveI hdι : IsDominant Wo.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty Wo
+  haveI hdι : IsDominant Wo.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty Wo
   have hsmO : Smooth (O.ι ≫ β) := by
     rw [← Scheme.Hom.smoothLocus_eq_top_iff, ← Scheme.Hom.preimage_smoothLocus_eq]
     exact eq_top_iff.2 fun x _ => x.2
@@ -740,7 +740,7 @@ private theorem coeff_pullback_single_eq_one {V Y U : Scheme.{u}} (p : V ⟶ Y) 
     MorphismProperty.of_isPullback (P := @Smooth) hsq.flip hsmO
   haveI : IsDominant (Wo.ι ≫ pullback.fst p β) := inferInstance
   have hPc : Divisor.IsCartier L' := h.isCartier hFc
-  have hres := Helpers_lem_bcv_model_dlt_lc.isPullback_ι_restrictOpen Wo hPc
+  have hres := MMP.DltLogCanonical.isPullback_ι_restrictOpen Wo hPc
   have hcomp := Divisor.IsPullback.comp hFc h hres
     (fun Z => Flips.map_componentGenericPoint_notMem_supp_of_isDominant
       (Wo.ι ≫ pullback.fst p β) _ Z)
@@ -1426,7 +1426,7 @@ public theorem IsContraction.one_add_mem_lcThresholdSet_pullback {k : Type u}
   have hKB : IsCartierCombination (Divisor.toRDivisor (divisorOfForm
       (pullbackRationalPluriForms (μ ≫ sX) (pullback.fst (μ ≫ f) (U'.ι ≫ α))
         (pullbackRationalPluriForms sX μ Ω))) + B'') :=
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hB'').2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hB'').2
   have hPcart : Divisor.IsCartier (DivisorWithCoeffs.restrictOpen (⊤ : U'.toScheme.Opens)
       (Finsupp.single P 1 : Divisor U'.toScheme)) :=
     MMP.Threefold.Resolution.isCartier_of_isSmoothScheme

@@ -163,8 +163,8 @@ private theorem coeff_pullback_eq_one {k : Type u} [Field k] {V T : Scheme.{u}}
     haveI := hh.surjective
     infer_instance
   haveI hUne : Nonempty U := ⟨⟨P.genericPoint, hηU⟩⟩
-  haveI : IsDominant U.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
-  haveI : IsDominant (h ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant U.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
+  haveI : IsDominant (h ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsNoetherian V := {}
   haveI : CompactSpace U :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
@@ -172,9 +172,9 @@ private theorem coeff_pullback_eq_one {k : Type u} [Field k] {V T : Scheme.{u}}
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   have hCc : Divisor.IsCartier (Finsupp.single P 1 : Divisor T) :=
     MMP.Threefold.Mori.isCartier_single_of_isSmoothScheme hh.isSNCPair.isSmoothScheme P
-  have hU1 := Helpers_lem_bqp_exceptional_contracted.isPullback_restrictOpen U hCc
+  have hU1 := MMP.ExceptionalTransform.isPullback_restrictOpen U hCc
   have hΔc := hΔ.isCartier hCc
-  have hV1 := Helpers_lem_bqp_exceptional_contracted.isPullback_restrictOpen (h ⁻¹ᵁ U) hΔc
+  have hV1 := MMP.ExceptionalTransform.isPullback_restrictOpen (h ⁻¹ᵁ U) hΔc
   haveI : IsDominant ((h ∣_ U) ≫ U.ι) := by
     rw [morphismRestrict_ι]; infer_instance
   haveI : IsDominant ((h ⁻¹ᵁ U).ι ≫ h) := inferInstance
@@ -184,7 +184,7 @@ private theorem coeff_pullback_eq_one {k : Type u} [Field k] {V T : Scheme.{u}}
   have hc2 := Divisor.IsPullback.comp hCc hΔ hV1
     (fun W => MMP.Fourfold.map_componentGenericPoint_notMem_supp_of_isDominant
       ((h ⁻¹ᵁ U).ι ≫ h) _ W)
-  have hc1' := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom (morphismRestrict_ι h U)
+  have hc1' := MMP.DltLogCanonical.isPullback_of_eq_hom (morphismRestrict_ι h U)
     (hB' := fun W => MMP.Fourfold.map_componentGenericPoint_notMem_supp_of_isDominant
       ((h ⁻¹ᵁ U).ι ≫ h) _ W) hc1
   have heq := Divisor.IsPullback.eq hCc hc1' hc2

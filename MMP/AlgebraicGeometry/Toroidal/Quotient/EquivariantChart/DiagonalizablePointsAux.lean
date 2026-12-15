@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_equivariant_neighbourhood_points`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_equivariant_neighbourhood_points` is a card.
+The number of additive characters of a finite abelian group, used to show that a finite
+diagonalizable group is the disjoint union of its points (`DiagonalizablePoints.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_equivariant_neighbourhood_points
+namespace MMP.DiagonalizableGroupPoints
 
 open Function
 
@@ -32,4 +32,4 @@ lemma card_addChar_eq {k N : Type*} [Field k] [AddCommGroup N]
     _ = Nat.card (Multiplicative N) := CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity _ _
     _ = Nat.card N := Nat.card_congr Multiplicative.toAdd
 
-end Helpers_lem_tzn1_qt_equivariant_neighbourhood_points
+end MMP.DiagonalizableGroupPoints

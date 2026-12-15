@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_tower`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_tower` is a card.
+Schemes of finite type over a field are quasi-compact and quasi-separated, used for the quotient
+tower of a cobordant sequence (`Tower.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_tower
+namespace MMP.CobordantQuotientTower
 
 universe u
 
@@ -41,4 +41,4 @@ theorem compact_qsep_aux {k : Type u} [Field k] {W : Scheme.{u}} (g : W ⟶ Spec
 
 end Aux
 
-end Helpers_lem_tzn1_qt_tower
+end MMP.CobordantQuotientTower

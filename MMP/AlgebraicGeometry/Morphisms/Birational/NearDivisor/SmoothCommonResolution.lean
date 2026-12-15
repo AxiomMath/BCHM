@@ -128,7 +128,7 @@ private theorem genericPoint_mem_preimage {A X : Scheme.{0}} [IsIntegral A] [IsI
     genericPoint A ∈ a ⁻¹ᵁ U := by
   change a _ ∈ U
   rw [map_genericPoint_of_isDominant]
-  exact Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense hU
+  exact MMP.NonPositiveSections.genericPoint_mem_of_dense hU
 
 /-- The transform of a prime divisor `P` under `φ`, when `φ` is defined at `η_P`, is the closure
 of the image of `η_P`. -/
@@ -187,7 +187,7 @@ private theorem preimage_ι_comp_eq_of_specMap_fromFunctionField_eq {W X Y : Sch
     (g : X.PartialMap Y) (hg : g.toRationalMap = χ) :
     (a ⁻¹ᵁ g.domain).ι ≫ b = (a ∣_ g.domain) ≫ g.hom := by
   have hx : genericPoint X ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hA : genericPoint W ∈ a ⁻¹ᵁ g.domain := genericPoint_mem_preimage a g.dense_domain
   refine hom_eq_of_fromSpecStalkOfMem_eq _ hA ?_
   have c1 : Spec.map (CommRingCat.ofHom (functionFieldMap a)) ≫
@@ -197,7 +197,7 @@ private theorem preimage_ι_comp_eq_of_specMap_fromFunctionField_eq {W X Y : Sch
       Category.assoc, morphismRestrict_ι, ← Category.assoc, Scheme.Opens.fromSpecStalkOfMem_ι]
     exact functionFieldMap_fromSpecStalk a
   rw [← Category.assoc, Scheme.Opens.fromSpecStalkOfMem_ι, ← Category.assoc, ← c1,
-    Category.assoc, ← Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' g hx,
+    Category.assoc, ← MMP.NonPositiveSections.partialMap_fromFunctionField_eq' g hx,
     ← Scheme.RationalMap.fromFunctionField_toRationalMap, hg]
   exact H.symm
 
@@ -263,12 +263,12 @@ private theorem fromFunctionField_comp_toPartialMap {A B C : Scheme.{0}} [IsInte
     ((Scheme.Hom.toPartialMap a).comp g).fromFunctionField =
       Spec.map (CommRingCat.ofHom (functionFieldMap a)) ≫ g.fromFunctionField := by
   have hB : genericPoint B ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hD : genericPoint A ∈ ((Scheme.Hom.toPartialMap a).comp g).domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense
+    MMP.NonPositiveSections.genericPoint_mem_of_dense
       ((Scheme.Hom.toPartialMap a).comp g).dense_domain
-  rw [Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' _ hD,
-    Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' g hB]
+  rw [MMP.NonPositiveSections.partialMap_fromFunctionField_eq' _ hD,
+    MMP.NonPositiveSections.partialMap_fromFunctionField_eq' g hB]
   have key : ((Scheme.Hom.toPartialMap a).comp g).domain.fromSpecStalkOfMem (genericPoint A) hD ≫
       ((Scheme.Hom.toPartialMap a).domain.ι.isoImage
         ((Scheme.Hom.toPartialMap a).hom ⁻¹ᵁ g.domain)).inv ≫
@@ -326,7 +326,7 @@ private theorem comp_toRationalMap_eq_of_isRestriction {W X Y : Scheme.{0}} [IsR
   change ((Scheme.Hom.toPartialMap pR).toRationalMap.comp ind.toRationalMap).fromFunctionField = _
   rw [Scheme.RationalMap.toRationalMap_comp, Scheme.RationalMap.fromFunctionField_toRationalMap,
     fromFunctionField_comp_toPartialMap,
-    Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom']
+    MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom']
   have hU : genericPoint S.idealSheaf.subscheme ∈ S.idealSheaf.subschemeι ⁻¹ᵁ g.domain := hS
   have hV : genericPoint R.idealSheaf.subscheme ∈
       pR ⁻¹ᵁ (S.idealSheaf.subschemeι ⁻¹ᵁ g.domain) := by
@@ -366,7 +366,7 @@ private theorem comp_toRationalMap_eq_of_isRestriction {W X Y : Scheme.{0}} [IsR
       rw [← Category.assoc, ← Category.assoc, Scheme.Hom.resLE_comp_ι]
     rw [e0]
     exact e1
-  rw [Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' ind hU,
+  rw [MMP.NonPositiveSections.partialMap_fromFunctionField_eq' ind hU,
     ← Category.assoc, c1, Category.assoc]
   refine (congrArg (_ ≫ ·) star.symm).trans ?_
   refine (Category.assoc _ _ _).symm.trans ?_
@@ -456,7 +456,7 @@ public theorem exists_isCommonResolution_comp_inducedMap_eq
   haveI : IsProper p₀ := hpq₀.isGrothendieckProjective_fst.isProper
   haveI : IsProper q₀ := hpq₀.isGrothendieckProjective_snd.isProper
   obtain ⟨h₀, hinv₀, hcomp₀⟩ := hpq₀.exists_isInverse_compHom
-  have KF₀ := Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+  have KF₀ := MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
     φ p₀ q₀ h₀ hinv₀ hcomp₀
   -- the strict transform `R₀` of `S` on `W₀`
   obtain ⟨R₀, hR₀⟩ := (BCHM.existsUnique_transformPrimeDivisor_eq_some hX hW₀n.1 hp₀b S).exists

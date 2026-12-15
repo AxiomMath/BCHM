@@ -77,7 +77,7 @@ private theorem coeff_pullback_eq_ite {X Y : Scheme.{u}} [IsIntegral X] [IsLocal
       intro Γ hΓ
       rw [hh Γ hΓ, h0, Scheme.ord_zero, MMP.Mori.PrimeDivisor.ord_one]
       rfl
-    have := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' f hp hl F hF
+    have := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' f hp hl F hF
     rw [this, if_pos h0]
     simp [map_one]
   · let ψ : (MMP.Mori.RationalFunctions X)ˣ :=
@@ -88,9 +88,9 @@ private theorem coeff_pullback_eq_ite {X Y : Scheme.{u}} [IsIntegral X] [IsLocal
     have hl : D.IsLocalEquation U ψ := by
       intro Γ hΓ
       rw [hh Γ hΓ,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
         hψ]
-    have := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' f hp hl F hF
+    have := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' f hp hl F hF
     rw [this, hψ, if_neg h0]
 
 /-- **Log discrepancies and a Cartier boundary.** Let `X` be a normal variety, `D` a Cartier

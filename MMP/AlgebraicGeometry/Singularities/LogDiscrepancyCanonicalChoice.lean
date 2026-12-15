@@ -119,9 +119,9 @@ theorem ProperDivisorOver.exists_isDiscrepancy (hX : IsNormalVariety k sX) {n : 
 end MMP.Flips
 
 @[deprecated MMP.Flips.IsLogDiscrepancy.of_isCanonicalDivisor (since := "2026-11-28")]
-alias Helpers_lem_bcv_general_ample_lc_centres.isLogDiscrepancy_of_canonical_aux :=
+alias MMP.GeneralAmpleNonKltCentres.isLogDiscrepancy_of_canonical_aux :=
   MMP.Flips.IsLogDiscrepancy.of_isCanonicalDivisor
 
 @[deprecated MMP.Flips.ProperDivisorOver.hasNonemptyCenter (since := "2026-11-28")]
-alias Helpers_lem_bcv_general_ample_lc_centres.hasNonemptyCenter_valuation_aux' :=
+alias MMP.GeneralAmpleNonKltCentres.hasNonemptyCenter_valuation_aux' :=
   MMP.Flips.ProperDivisorOver.hasNonemptyCenter

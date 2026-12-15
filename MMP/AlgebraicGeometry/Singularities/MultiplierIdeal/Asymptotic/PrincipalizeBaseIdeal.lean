@@ -215,7 +215,7 @@ private theorem stalk_comap_baseIdeal_eq_span [CompactSpace X] {ι : Type v} {X'
       Ideal.span {z | ∃ (g : Γ(X, U)) (i : ι),
         (toRationalFunctionsPresheaf X).app (op U) g = resTop U (σ i).1 * resTop U (unitTop φ) ∧
         z = (μ.stalkMap x').hom (X.presheaf.germ U (μ x') hy g)} := by
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux,
+  rw [MMP.MonomialBranches.stalk_comap_aux,
     IdealSheafData.stalk_eq_map_germ _ (μ x') ⟨U, hU⟩ hy]
   change Ideal.map _ (Ideal.map _ (baseIdealAux D σ U)) = _
   rw [baseIdealAux_eq_span D σ hφ, Ideal.map_span, Ideal.map_span]
@@ -249,8 +249,8 @@ private theorem algebraMap_germ_eq_mul {U : X.Opens} {y : X} (hy : y ∈ U) (g :
   rw [RingEquiv.symm_apply_apply]
   funext Z
   have hZ : componentGenericPoint X Z ∈ U := by
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z]; exact hη
-  have h1 := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq Z]; exact hη
+  have h1 := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     U g hη Z hZ
   change (rationalFunctionsEquivFunctionField X).symm
       (X.presheaf.germ U (genericPoint X) hη g) Z = _
@@ -303,11 +303,11 @@ private theorem exists_min_ord [CompactSpace X] {ι : Type v} {D : Divisor X} (h
   obtain ⟨U, hU, hyU, hUU₀⟩ := exists_isAffineOpen_mem_and_subset hyU₀
   have hφU : D.IsLocalEquation U φ := hφ.mono hUU₀
   obtain ⟨t, ht, hst0⟩ :=
-    Helpers_lem_iit_fixed_part_resolution.exists_stalk_eq_span_mem_nonZeroDivisors' _ hcart x'
+    MMP.FixedPartResolution.exists_stalk_eq_span_mem_nonZeroDivisors' _ hcart x'
   have hst := hst0
   rw [stalk_comap_baseIdeal_eq_span μ D σ x' hU hyU hφU] at hst
   obtain ⟨z₀, ⟨g₀, i₀, hg₀, rfl⟩, hz₀⟩ :=
-    Helpers_lem_iit_fixed_part_resolution.exists_mem_span_eq_of_span_eq_span_singleton _ t ht hst
+    MMP.FixedPartResolution.exists_mem_span_eq_of_span_eq_span_singleton _ t ht hst
   set φK := rationalFunctionsEquivFunctionField X (φ : RationalFunctions X)
   have hφK : φK ≠ 0 := (φ.isUnit.map (rationalFunctionsEquivFunctionField X)).ne_zero
   have hffφ : functionFieldMap μ φK ≠ 0 := (map_ne_zero _).mpr hφK
@@ -334,7 +334,7 @@ private theorem exists_min_ord [CompactSpace X] {ι : Type v} {D : Divisor X} (h
       rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure] at hP
       exact (μ.base.hom.map_specializes (specializes_iff_mem_closure.mpr hP)).mem_open U.isOpen hyU
     rw [hζ, Scheme.ord_mul ((map_ne_zero _).mpr (hσ i)) hffφ,
-      ← Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ hL' hφU P hμη]
+      ← MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ hL' hφU P hμη]
   have hsK₀ := hσ i₀
   have eσ := himg g₀ (σ i₀).1 hg₀
   refine ⟨i₀, fun i P hP => ?_, fun htop P hP => ?_⟩
@@ -359,16 +359,16 @@ private theorem exists_min_ord [CompactSpace X] {ι : Type v} {D : Divisor X} (h
           X'.ord (algebraMap (X'.presheaf.stalk x') X'.functionField
             ((μ.stalkMap x').hom (X.presheaf.germ U (μ x') hyU g₀))) P.genericPoint := by
       rw [← hc, map_mul, Scheme.ord_mul hac hAσ]
-    have e4 := Helpers_lem_iit_fixed_part_resolution.ord_algebraMap_stalk_nonneg P hP c
-    have e5 := Helpers_lem_iit_fixed_part_resolution.ord_algebraMap_stalk_nonneg P hP ζτ
+    have e4 := MMP.FixedPartResolution.ord_algebraMap_stalk_nonneg P hP c
+    have e5 := MMP.FixedPartResolution.ord_algebraMap_stalk_nonneg P hP ζτ
     exact ⟨by linarith, by linarith⟩
   · have hsp : Ideal.span {(μ.stalkMap x').hom (X.presheaf.germ U (μ x') hyU g₀)} = ⊤ :=
       hz₀.trans (hst0.symm.trans htop)
     have hu : IsUnit ((μ.stalkMap x').hom (X.presheaf.germ U (μ x') hyU g₀)) :=
       Ideal.span_singleton_eq_top.mp hsp
     obtain ⟨u, hu'⟩ := hu
-    have h1 := Helpers_lem_iit_fixed_part_resolution.ord_algebraMap_stalk_nonneg P hP (u : _)
-    have h2 := Helpers_lem_iit_fixed_part_resolution.ord_algebraMap_stalk_nonneg P hP (↑u⁻¹ : _)
+    have h1 := MMP.FixedPartResolution.ord_algebraMap_stalk_nonneg P hP (u : _)
+    have h2 := MMP.FixedPartResolution.ord_algebraMap_stalk_nonneg P hP (↑u⁻¹ : _)
     have hune : algebraMap (X'.presheaf.stalk x') X'.functionField (u : _) ≠ 0 :=
       (u.isUnit.map _).ne_zero
     have huine : algebraMap (X'.presheaf.stalk x') X'.functionField (↑u⁻¹ : _) ≠ 0 :=
@@ -390,7 +390,7 @@ private theorem mem_range_sections_iff (M : Divisor X) (g : X.functionField) :
     g ∈ Set.range (fun ψ : M.divisorialSubmodule ⊤ =>
       rationalFunctionsEquivFunctionField X (sectionToRationalFunctions ψ)) ↔
       ∀ E : PrimeDivisor X, g = 0 ∨ -M.coeff E ≤ X.ord g E.genericPoint := by
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' M ⊤ g
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' M ⊤ g
   constructor
   · rintro ⟨ψ, rfl⟩ E
     have h1 : (rationalFunctionsPresheaf X).map (homOfLE (le_top : (⊤ : X.Opens) ≤ ⊤)).op
@@ -602,7 +602,7 @@ public theorem exists_principalization_of_nonneg_add_principalDivisor
     right
     have h1 : 0 ≤ (N + principalDivisor (ψ i)).coeff E := hψ i E
     rw [DivisorWithCoeffs.coeff_add, coeff_principalDivisor,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'] at h1
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'] at h1
     linarith
   choose σ hσ using hrange
   have hsK : ∀ i, sK N (σ i) = rationalFunctionsEquivFunctionField X (ψ i : RationalFunctions X) :=
@@ -655,9 +655,9 @@ public theorem exists_principalization_of_nonneg_add_principalDivisor
       L'.coeff E + Y.ord (functionFieldMap μ (sK N (σ i))) E.genericPoint := by
     intro i E
     obtain ⟨U₀, hyU₀, φ, hφ⟩ := hNc (μ E.genericPoint)
-    have h1 := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ (hP i)
+    have h1 := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ (hP i)
       (hLoc i U₀ φ hφ) E hyU₀
-    have h2 := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ hL' hφ E hyU₀
+    have h2 := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ hL' hφ E hyU₀
     have hφK : rationalFunctionsEquivFunctionField X (φ : RationalFunctions X) ≠ 0 :=
       (φ.isUnit.map (rationalFunctionsEquivFunctionField X)).ne_zero
     have hff1 : functionFieldMap μ (rationalFunctionsEquivFunctionField X (φ : RationalFunctions X))
@@ -686,7 +686,7 @@ public theorem exists_principalization_of_nonneg_add_principalDivisor
     show (P i₀).coeff E ≤ (P i).coeff E
     rw [hPc, hPc]
     exact this
-  obtain ⟨F₀, hF0, hFle, hFloc⟩ := Helpers_lem_iit_fixed_part_resolution.exists_finsupp_min
+  obtain ⟨F₀, hF0, hFle, hFloc⟩ := MMP.FixedPartResolution.exists_finsupp_min
     (fun (x : Y) (E : PrimeDivisor Y) => x ∈ E.support) c hc i₁ hfin hloc
   set F : Divisor Y := F₀
   have hsub : ∀ (A B : Divisor Y) (E : PrimeDivisor Y), (A - B).coeff E = A.coeff E - B.coeff E :=

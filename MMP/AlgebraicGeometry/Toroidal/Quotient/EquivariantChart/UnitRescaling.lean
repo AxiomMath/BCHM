@@ -91,7 +91,7 @@ private theorem exists_comap_monoidToricBoundary_eq {k : Type u} [CommRing k] {Q
     change ((Y.basicOpen (h.app ⊤ _) : Y.Opens) : Set Y) = _
     rw [← this]
     exact congrArg (h.base ⁻¹' ·) hrange.symm
-  rw [eP, Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h _
+  rw [eP, MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h _
     ⟨h.base ⁻¹' Rᶜ, hRopen.isClosed_compl.preimage h.continuous⟩ rfl]
   congr 1
   refine TopologicalSpace.Closeds.ext ?_

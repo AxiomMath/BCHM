@@ -49,7 +49,7 @@ internal Hom `Stacks.SheafOfModules.internalHomSchemeOpenIso`. That `L|_{X⁰}` 
 comes from its being locally free of finite type, with fibre rank locally constant, hence
 constant on the irreducible scheme `X⁰`, equal to the generic rank `1`.
 
-Injectivity of `g^* : Pic(Z) → Pic(X)` for a contraction (`lem_km3b_pic_pullback_injective`) is
+Injectivity of `g^* : Pic(Z) → Pic(X)` for a contraction is
 the Stacks project's `AlgebraicGeometry.Scheme.Modules.injective_schemePullbackClass_of_isIso_c`;
 it is not restated here.
 

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_etale_base_saturated`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_etale_base_saturated` is a card.
+Transport of morphisms to an étale base change, used to show that étale base change preserves
+`𝒟`-saturation (`MMP/AlgebraicGeometry/Toroidal/EtaleBaseChange/DSaturated.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_etale_base_saturated
+namespace MMP.EtaleBaseChangeSaturation
 
 universe u
 
@@ -47,4 +47,4 @@ theorem foldr_map_ofBase {X B₁ B : Scheme.{u}} (a : X ⟶ B₁) (π : B₁ ⟶
   | cons δ l ih => exact congrArg (fun x => δ.d (X := op V) x) ih
 
 
-end Helpers_lem_tzn1_or_etale_base_saturated
+end MMP.EtaleBaseChangeSaturation

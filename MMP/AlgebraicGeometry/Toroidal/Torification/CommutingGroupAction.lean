@@ -338,12 +338,12 @@ private theorem exists_groupAction_aux {k : Type u} [Field k] {M : Type u} [AddC
   refine ⟨MonoidHom.mk' ρ'f (fun g h => Aut.ext (Iso.ext (hφmul g h))), fun g => ⟨?_, hφb g⟩⟩
   haveI hNA : IsNormal (Over.mk (b ≫ X.hom)).left := (inferInstance : IsNormal N)
   haveI hsm : Smooth (snd (torusObj k M) (Over.mk (b ≫ X.hom))).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux (torusObj k M) _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux (torusObj k M) _
   haveI : IsNormal (torusObj k M ⊗ Over.mk (b ≫ X.hom)).left :=
     isNormal_of_smooth (snd (torusObj k M) (Over.mk (b ≫ X.hom))).left
   haveI : UniversallyOpen (snd (torusObj k M) (Over.mk (b ≫ X.hom))).left := UniversallyOpen.of_flat _
   have hopen : IsOpenMap (ModObj.smul (M := torusObj k M) (X := Over.mk (b ≫ X.hom))).left := by
-    haveI := Helpers_lem_tzn1_qt_normalized_blowup_action.isIso_lift_fst_smul_aux (torusObj k M)
+    haveI := MMP.NormalizationAffineSections.isIso_lift_fst_smul_aux (torusObj k M)
       (Over.mk (b ≫ X.hom))
     haveI : IsIso (lift (fst (torusObj k M) (Over.mk (b ≫ X.hom)))
       (ModObj.smul (M := torusObj k M) (X := Over.mk (b ≫ X.hom)))).left := inferInstance

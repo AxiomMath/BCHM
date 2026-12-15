@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Intersection.RCartierCurveDegree
 public import MMP.AlgebraicGeometry.Dimension.IntegralLocallyOfFiniteType
 
 /-!
-Helpers of card `lem_bpr_ample_plus_effective_big`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_ample_plus_effective_big` is a card.
+An arithmetic lemma on dimensions in `WithBot ℕ∞`, used to show that ample plus effective is
+big over the base (`AmplePlusEffectiveBigOver.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_ample_plus_effective_big
+namespace MMP.AmplePlusEffectiveBigOver
 
 universe u
 
@@ -60,4 +60,4 @@ theorem eq_natCast_sub_of_add_eq {a b : ℕ} {d : WithBot ℕ∞}
 
 end Helpers
 
-end Helpers_lem_bpr_ample_plus_effective_big
+end MMP.AmplePlusEffectiveBigOver

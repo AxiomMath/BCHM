@@ -344,7 +344,7 @@ public theorem isBirationalContractionOver_inducedMap
   haveI : IsDominant p := hCR.isBirationalMorphism_fst.isDominant
   have hpπ : p ≫ π = q ≫ πY := by
     obtain ⟨h', hinv, hcomp⟩ := hCR.exists_isInverse_compHom
-    exact Helpers_lem_voc_sections_non_positive.comp_eq_comp_of_isOver φ p q h' hinv hcomp
+    exact MMP.NonPositiveSections.comp_eq_comp_of_isOver φ p q h' hinv hcomp
       hφ.isOver
   have hgm : g ≫ T.idealSheaf.subschemeι ≫ πY = f ≫ S.idealSheaf.subschemeι ≫ π := by
     rw [← Category.assoc, hA.comp_snd, Category.assoc, ← hpπ, ← Category.assoc,
@@ -371,11 +371,11 @@ public theorem isBirationalContractionOver_inducedMap
         R.idealSheaf.subscheme.fromSpecStalk (genericPoint R.idealSheaf.subscheme) ≫ g := by
       have := congrArg Scheme.RationalMap.fromFunctionField hA.comp_inducedMap
       rwa [Scheme.RationalMap.fromFunctionField_toRationalMap_comp,
-        Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at this
-    have e2 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+        MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at this
+    have e2 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
       hbf.isInverse_inverse (functionFieldMap f)
       ((functionFieldMap_fromSpecStalk f).trans
-        (Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom' f).symm)
+        (MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom' f).symm)
     rw [e1, ← Category.assoc, e2]
   refine ⟨hπS, hπT, (RationalMap.isBirational_inducedMap hX.1 hYv hφ.isBirational hφk hST).1,
     hover, RationalMap.isMorphismInCodimOne_of_isOver_of_isGrothendieckProjective hSv hπT hover,

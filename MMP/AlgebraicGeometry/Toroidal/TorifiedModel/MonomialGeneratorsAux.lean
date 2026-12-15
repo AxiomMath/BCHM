@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_finite_generators`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_finite_generators` is a card.
+Finite spanning sets of ideals in noetherian rings, used to give monomial generators of a product of
+homogeneous ideals over a monoid algebra (`MonomialGenerators.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_finite_generators
+namespace MMP.MonomialIdealGenerators
 
 universe u
 
@@ -82,4 +82,4 @@ theorem exists_fin_span_range_aux {R P : Type*} [CommRing R] [IsNoetherianRing R
     fun i => (Q.equivFin.symm i : P), fun i => hQJ (Q.equivFin.symm i).2, ?_⟩
   rw [hr]; exact hIP
 
-end Helpers_lem_tzn1_qt_model_torific_finite_generators
+end MMP.MonomialIdealGenerators

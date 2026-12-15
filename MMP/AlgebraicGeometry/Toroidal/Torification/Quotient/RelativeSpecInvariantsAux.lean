@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Singularities.CyclicCover.Basic
 public import MMP.AlgebraicGeometry.Singularities.CyclicCover.AlgebraSheaf
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_quotient_relative_spec`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_quotient_relative_spec` is a card.
+Invariant sections and their localization, used to identify the relative spectrum of the invariants
+(`RelativeSpecInvariants.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_quotient_relative_spec
+namespace MMP.RelativeSpecInvariants
 
 universe u
 
@@ -593,4 +593,4 @@ variable {k : Type u} [Field k] {M : Type u} [AddCommMonoid M] {X : Over (Spec (
 
 end Hom
 
-end Helpers_lem_tzn1_qt_torific_quotient_relative_spec
+end MMP.RelativeSpecInvariants

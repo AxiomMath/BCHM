@@ -265,7 +265,7 @@ end MMP.Mori
 
 /-- Deprecated: use `MMP.Flips.IsRelativelyAmple.smul`. -/
 @[deprecated MMP.Flips.IsRelativelyAmple.smul (since := "2026-11-28")]
-theorem Helpers_lem_bqp_pl_flip_from_rational.isRelativelyAmple_smul' {Y Z : Scheme.{0}}
+theorem MMP.PlFlipOfPlFlippingContraction.isRelativelyAmple_smul' {Y Z : Scheme.{0}}
     [IsLocallyNoetherian Y] [IsNormal Y] [CompactSpace Y] {g : Y ⟶ Z} {A : MMP.Mori.RDivisor Y}
     (hA : MMP.Flips.IsRelativelyAmple g A) {a : ℝ} (ha : 0 < a) :
     MMP.Flips.IsRelativelyAmple g (a • A) :=

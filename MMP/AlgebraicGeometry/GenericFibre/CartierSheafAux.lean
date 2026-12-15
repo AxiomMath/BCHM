@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 
 /-!
-Helpers of card `lem_bpr_generic_fibre_cartier_sheaf`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_generic_fibre_cartier_sheaf` is a card.
+Irreducibility of the source of a dominant morphism, used for the divisorial sheaf of a Cartier
+divisor restricted to the generic fibre (`MMP/AlgebraicGeometry/GenericFibre/CartierSheaf.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_generic_fibre_cartier_sheaf
+namespace MMP.GenericFibreCartierSheaf
 
 universe u
 
@@ -36,4 +36,4 @@ theorem irreducibleSpace_of_isDominant' {A B : Scheme.{u}} (f : A ⟶ B) [IsDomi
   have := h.closure
   rwa [f.denseRange.closure_range] at this
 
-end Helpers_lem_bpr_generic_fibre_cartier_sheaf
+end MMP.GenericFibreCartierSheaf

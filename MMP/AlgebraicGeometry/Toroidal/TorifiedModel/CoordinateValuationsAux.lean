@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_coordinate_valuations`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_coordinate_valuations` is a card.
+The order of vanishing of a monomial at a prime, used for the valuations of the free coordinates of
+the localized model (`CoordinateValuations.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_coordinate_valuations
+namespace MMP.TorifiedCoordinateValuations
 
 universe u v
 
@@ -41,4 +41,4 @@ noncomputable abbrev ordMcv (k : Type u) [Field k] (Q : Type u) [AddCommMonoid Q
 
 local notation "𝔬" => Algebra.GrothendieckAddGroup.of
 
-end Helpers_lem_tzn1_qt_model_torific_coordinate_valuations
+end MMP.TorifiedCoordinateValuations

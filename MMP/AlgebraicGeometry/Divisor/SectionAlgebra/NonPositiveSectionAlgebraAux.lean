@@ -5,18 +5,18 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
-Helpers of card `lem_voc_section_algebra_non_positive`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_voc_section_algebra_non_positive` is a card.
+Germs of rational functions and function-field maps, used for section algebras under a
+non-positive birational contraction (`SectionAlgebra/NonPositiveSectionAlgebra.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_voc_section_algebra_non_positive
+namespace MMP.NonPositiveSectionAlgebra
 
 universe u
 
 open CategoryTheory AlgebraicGeometry Opposite
-open MMP.Mori Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.NonPositiveSections
 
 
 
@@ -52,4 +52,4 @@ theorem subsingleton_rationalFunctionsPresheaf_obj {X : Scheme.{u}} [IsIntegral 
     Subsingleton ((rationalFunctionsPresheaf X).obj (op O)) :=
   ⟨fun a b => funext fun Z => absurd ((componentGenericPoint_eq Z.1) ▸ Z.2) h⟩
 
-end Helpers_lem_voc_section_algebra_non_positive
+end MMP.NonPositiveSectionAlgebra

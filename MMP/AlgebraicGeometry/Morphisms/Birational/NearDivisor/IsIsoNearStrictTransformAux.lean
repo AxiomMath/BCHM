@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Morphisms.Birational.TransformBasics
 
 /-!
-Helpers of card `lem_bsl_iso_near_transform`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_iso_near_transform` is a card.
+Composites of rational maps and closed images under proper maps, for isomorphisms near transforms.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/IsIsoNearStrictTransform.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_iso_near_transform
+namespace MMP.IsIsoNearStrictTransform
 
 universe u
 
@@ -110,4 +110,4 @@ theorem isClosed_image_of_isProper {Y₁ Y₂ U : Scheme.{u}} {π₁ : Y₁ ⟶ 
     rw [← Scheme.Hom.comp_apply, hl, ← Scheme.IdealSheafData.range_subschemeι]
     exact ⟨s, rfl⟩
 
-end Helpers_lem_bsl_iso_near_transform
+end MMP.IsIsoNearStrictTransform

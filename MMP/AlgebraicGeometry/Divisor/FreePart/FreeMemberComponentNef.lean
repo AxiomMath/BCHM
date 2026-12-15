@@ -88,7 +88,7 @@ private theorem degreeOn_nonneg_of_isRelativelyFreeDivisor (ρ : Y ⟶ U) {L : D
   haveI : QuasiCompact (W.ι ≫ sY) := inferInstance
   have hB'c : (L + principalDivisor ψ).IsCartier :=
     hL.add (Divisor.isCartier_principalDivisor ψ)
-  have hp := Helpers_lem_bqp_exceptional_contracted.isPullback_restrictOpen W hB'c
+  have hp := MMP.ExceptionalTransform.isPullback_restrictOpen W hB'c
   have hBWc := hp.isCartier hB'c
   have hr : Set.range C.ι ⊆ Set.range W.ι := by
     rintro _ ⟨c, rfl⟩

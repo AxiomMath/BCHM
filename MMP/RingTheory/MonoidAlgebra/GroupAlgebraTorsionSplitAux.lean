@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_chart_torsion_split`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_chart_torsion_split` is a card.
+Characters of the torsion subgroup and their linear independence, used to split off the torsion of a
+group algebra (`GroupAlgebraTorsionSplit.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_chart_torsion_split
+namespace MMP.GroupAlgebraTorsionSplit
 
 open AddMonoidAlgebra
 
@@ -226,4 +226,4 @@ lemma exists_map_eq_pi_single [IsAlgClosed k] [CharZero k]
 
 end
 
-end Helpers_lem_tzn1_base_change_chart_torsion_split
+end MMP.GroupAlgebraTorsionSplit

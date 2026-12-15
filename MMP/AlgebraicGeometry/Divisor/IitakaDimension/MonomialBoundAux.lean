@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
-Helpers of card `lem_iit_monomial_bound`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_iit_monomial_bound` is a card.
+Algebraically independent elements and linear independence of monomials, used for a monomial lower
+bound for section spaces (`IitakaDimension/MonomialBound.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_iit_monomial_bound
+namespace MMP.SectionMonomialBound
 
 universe u v
 
@@ -127,4 +127,4 @@ theorem linearIndependent_mul_prod_pow_of_algebraicIndependent {k K : Type u} [F
 
 
 
-end Helpers_lem_iit_monomial_bound
+end MMP.SectionMonomialBound

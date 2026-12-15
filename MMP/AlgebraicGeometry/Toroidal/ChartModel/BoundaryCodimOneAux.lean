@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_model_boundary_codim_one`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_model_boundary_codim_one` is a card.
+Heights and coheights of primes under comap, used to show that the boundary of a toroidal chart
+model is a divisor (`MMP/AlgebraicGeometry/Toroidal/ChartModel/BoundaryCodimOne.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_model_boundary_codim_one
+namespace MMP.ChartModelBoundaryCodimOne
 
 universe u
 
@@ -193,4 +193,4 @@ lemma coheight_eq_one_of_maximal_preimage {X Y : Scheme.{u}} (f : X ⟶ Y) [Flat
   rw [← hZe, Order.coheight_orderIso]
   exact le_antisymm (hcoξ ▸ hle) hge
 
-end Helpers_lem_tzn1_model_boundary_codim_one
+end MMP.ChartModelBoundaryCodimOne

@@ -19,5 +19,5 @@ Only a deprecated alias of the first remains.
 public section
 
 @[deprecated (since := "2026-11-28")]
-alias Helpers_lem_bcv_model_exceptional_fixed.isRCartier_of_isRCartierPullback' :=
+alias MMP.ExceptionalEffectiveFixed.isRCartier_of_isRCartierPullback' :=
   MMP.Flips.IsRCartierPullback.isRCartier

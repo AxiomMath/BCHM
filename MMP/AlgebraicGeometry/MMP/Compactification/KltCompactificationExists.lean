@@ -256,7 +256,7 @@ private theorem intNum_eq_zero_of_isRCartierPullback_restrict
   have hUv : IsNormalVariety ℂ (U.ι ≫ s0) := h0.restrictOpen U
   var_inst hVv ((y ⁻¹ᵁ U).ι ≫ sY)
   var_inst hUv (U.ι ≫ s0)
-  haveI : IsDominant (y ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (y ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   obtain ⟨CV, hCVpt⟩ := MMP.Threefold.Resolution.exists_properCurve_of_closure_subset ℂ
     (y ⁻¹ᵁ U) C hCV
   have hcomm : (y ∣_ U) ≫ U.ι ≫ s0 = (y ⁻¹ᵁ U).ι ≫ sY := by
@@ -273,7 +273,7 @@ private theorem intNum_eq_zero_of_isRCartierPullback_restrict
     exact (hC _ (specializes_iff_mem_closure.mp h2)).trans (by rw [hCVpt])
   have hc := not_isProperCurve_of_isContractedBy' (sY := U.ι ≫ s0) (y ∣_ U) hcomm CV hCVc
   have h1 := hM.hasIntersectionNumber_zero hcomm CV hc
-  have hpb := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen (y ⁻¹ᵁ U) hD
+  have hpb := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen (y ⁻¹ᵁ U) hD
   have h2 := hpb.hasIntersectionNumber (sW := (y ⁻¹ᵁ U).ι ≫ sY) rfl CV C hCVpt hx
   have h3 := h1.unique h2
   rw [residueFieldDegree_of_isOpenImmersion'] at h3
@@ -851,7 +851,7 @@ public theorem ExistenceOfLogTerminalModels.exists_kltCompactification {n : ℕ}
   have hkltU := isKawamataLogTerminal_of_isIso e hes hU0v hΔ
   have hdimU : topologicalKrullDim U0.toScheme = n := hkltU.2.1.topologicalKrullDim_eq
   have hdim0 : topologicalKrullDim X0 = n :=
-    (Helpers_lem_bcv_model_dlt_lc.topologicalKrullDim_opens_eq hX0v U0).symm.trans hdimU
+    (MMP.DltLogCanonical.topologicalKrullDim_opens_eq hX0v U0).symm.trans hdimU
   obtain ⟨K0, hK0⟩ := MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety s0 hX0v hdim0
   have hK0U : Divisor.IsCanonicalDivisor (U0.ι ≫ s0) n (K0.restrictOpen U0) :=
     Divisor.IsCanonicalDivisor.restrictOpen hX0v hK0 U0

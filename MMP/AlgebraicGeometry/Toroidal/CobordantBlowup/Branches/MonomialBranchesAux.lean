@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.IdealSheafComap
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.IrreducibleComponents
 
 /-!
-Helpers of card `lem_tzn1_cb_branches_monomial`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_branches_monomial` is a card.
+Minimal primes, faces and stalks of monoid algebras, used to show that the branches of the boundary
+in a toroidal chart are monomial.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_branches_monomial
+namespace MMP.MonomialBranches
 
 universe u v₁ v₂
 
@@ -314,4 +314,4 @@ theorem map_mem_minimalPrimes_of_bijective_aux {A B : Type*} [CommRing A] [CommR
 
 end BranchesMonomialAux
 
-end Helpers_lem_tzn1_cb_branches_monomial
+end MMP.MonomialBranches

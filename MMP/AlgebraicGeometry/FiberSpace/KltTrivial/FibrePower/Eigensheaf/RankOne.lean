@@ -424,7 +424,7 @@ private theorem rationalFunctionsPullbackHom_eq {X' X : Scheme.{u}} [IsIntegral 
   set r := rationalFunctionsPresheafTopEquiv X'
       (rationalFunctionsPullbackHom hp (V := ⊤) (U' := ⊤) (fun _ _ => trivial)
         ((rationalFunctionsPresheafTopEquiv X).symm a)) with hr_def
-  have h0 := Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+  have h0 := MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
     Z' (rationalFunctionsEquivFunctionField X' r)
   rw [RingEquiv.symm_apply_apply] at h0
   have hr : r Z' = (p.stalkMap (componentGenericPoint X' Z')).hom
@@ -432,7 +432,7 @@ private theorem rationalFunctionsPullbackHom_eq {X' X : Scheme.{u}} [IsIntegral 
         (a (hp Z').choose)) := rfl
   have h0' : algebraMap (X'.presheaf.stalk (componentGenericPoint X' Z')) X'.functionField
       (r Z') = rationalFunctionsEquivFunctionField X' r := h0
-  have hZ := Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+  have hZ := MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
     (hp Z').choose (rationalFunctionsEquivFunctionField X a)
   rw [RingEquiv.symm_apply_apply] at hZ
   have hZ' : algebraMap (X.presheaf.stalk (componentGenericPoint X (hp Z').choose))
@@ -568,9 +568,9 @@ private theorem eigenV_iff {k : Type u} [Field k] {T V : Scheme.{u}} [IsIntegral
   have hφ : functionFieldMap (fibAut h (genericPoint T) e he).hom
       (functionFieldMap (h.fiberι (genericPoint T)) v) =
       functionFieldMap (h.fiberι (genericPoint T)) (functionFieldMap e.hom v) := by
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr (fibAut_hom_ι h _ e he),
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr (fibAut_hom_ι h _ e he),
+      MMP.EtaleHenselization.functionFieldMap_comp_apply]
   rw [hφ, ← functionFieldMap_fiberι_algebraMap sT h c, ← map_mul]
   exact (functionFieldMap (h.fiberι (genericPoint T))).injective.eq_iff.symm
 
@@ -606,10 +606,10 @@ private theorem eigenW_iff {k : Type u} [Field k] {T V : Scheme.{u}} [IsIntegral
       functionFieldMap (fibιPow h (genericPoint T) s)
         (functionFieldMap (widePullbackAut (B := T) (Y := fun _ : Fin s => V) (fun _ => h) e he).hom
           w) := by
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr
         (widePullbackAut_fibιPow h (genericPoint T) s e he),
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+      MMP.EtaleHenselization.functionFieldMap_comp_apply]
   rw [hφ, ← functionFieldMap_fibιPow_algebraMap sT h s c, ← map_mul]
   exact (functionFieldMap (fibιPow h (genericPoint T) s)).injective.eq_iff.symm
 
@@ -709,17 +709,17 @@ private theorem mem_divisorialSubmodule_fibAut {T V : Scheme.{u}} [IsIntegral T]
   have hφ : functionFieldMap (fibAut h (genericPoint T) e he).hom
       (functionFieldMap (h.fiberι (genericPoint T)) v) =
       functionFieldMap (h.fiberι (genericPoint T)) (functionFieldMap e.hom v) := by
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr (fibAut_hom_ι h _ e he),
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr (fibAut_hom_ι h _ e he),
+      MMP.EtaleHenselization.functionFieldMap_comp_apply]
   rw [hφ, ← hψ']
   refine (hhor uV').1 ?_
   intro Q hQ
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField', hψ']
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField', hψ']
   refine horizontal_nonneg_functionFieldMap h K e he hKe v ?_ Q hQ
   intro Q' hQ'
   have := hhor1 Q' hQ'
-  rwa [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+  rwa [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
     hψ] at this
 
 /-- Every non-zero rational function is the image of a unit of `K(X)`. -/
@@ -864,26 +864,26 @@ private theorem exists_iff_mem_span_prod {k : Type u} [Field k] {T V : Scheme.{u
         (fun _ : Fin s => h.fiberToSpecResidueField (genericPoint T)) i)
         (functionFieldMap (h.fiberι (genericPoint T)) y) := by
     intro i y
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr
         (fibιPow_π h (genericPoint T) s i),
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+      MMP.EtaleHenselization.functionFieldMap_comp_apply]
   have T2 : ∀ a : T.functionField,
       functionFieldMap (fibιPow h (genericPoint T) s)
         (functionFieldMap (WidePullback.base (fun _ : Fin s => h)) a) =
       functionFieldMap (resMapPow h (genericPoint T) s)
         (functionFieldMap (T.fromSpecResidueField (genericPoint T)) a) := by
     intro a
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr
         (fibιPow_base h (genericPoint T) s),
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply]
+      MMP.EtaleHenselization.functionFieldMap_comp_apply]
   have T3 : ∀ (i : Fin s) (a : T.functionField),
       functionFieldMap (WidePullback.π (fun _ : Fin s => h) i) (functionFieldMap h a) =
       functionFieldMap (WidePullback.base (fun _ : Fin s => h)) a := by
     intro i a
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      MMP.EtaleHenselization.functionFieldMap_congr
         (WidePullback.π_arrow (fun _ : Fin s => h) i)]
   obtain ⟨hA, hB⟩ := exists_algebraMap_eq_functionFieldMap_residue
     (resMapPow h (genericPoint T) s)
@@ -904,7 +904,7 @@ private theorem exists_iff_mem_span_prod {k : Type u} [Field k] {T V : Scheme.{u
       simp only [hv, false_or]
       rw [← this]
       refine forall₂_congr fun Q _ => ?_
-      rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField', hψ]
+      rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField', hψ]
   constructor
   · rintro ⟨hM, hE⟩
     have hspan := EL.1 ⟨hM, hE⟩
@@ -1130,7 +1130,7 @@ private theorem IsSemistableRootModel.mem_stalk_fibrePowerEigensheaf_iff_aux
     obtain ⟨uV, hψ⟩ := exists_unit_eq v hv0
     have key := IsSemistableRootModel.exists_coeff_nonneg_iff_forall_isHorizontal hωT hM uV
     simp only [DivisorWithCoeffs.coeff_add, MMP.Mori.coeff_principalDivisor,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
       hψ] at key
     exact key.symm
   obtain ⟨_, _, _, hbijZ, hN, _, hhor, _, _, hIntZs, hιdom, hbijι, hgen, _, hWhor⟩ := gf2
@@ -1164,7 +1164,7 @@ private theorem IsSemistableRootModel.mem_stalk_fibrePowerEigensheaf_iff_aux
       (fun u => by
         refine Iff.trans ?_ (hWhor u)
         refine forall₂_congr fun Q _ => ?_
-        rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'])
+        rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'])
       w
     refine Iff.trans (and_congr (forall_congr' fun g => ?_) hHor) and_comm
     exact (eigenW_iff sT h s (fun i => gV (g i)) (fun i => hM.gV_comp_h (g i))

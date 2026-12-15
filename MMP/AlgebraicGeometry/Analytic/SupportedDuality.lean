@@ -987,18 +987,18 @@ public theorem bijective_dualityMap_natural_of_isVarietyFundamentalClass
   let M' : TopCat.{0} := TopCat.of (UnderlyingSpace ℂ Y)
   let X : Set M' := pointsOver (K := ℂ) (D : Set Y)
   refine ⟨fun k ↦ bijective_dualityMap_of_isVarietyFundamentalClass hY hμ D k, ?_, ?_, ?_, ?_⟩
-  · -- (2a) forgetting supports, `lem_ext_c19_cap_forget_support`
+  · -- (2a) compatibility with forgetting supports
     intro D' hDD' k c
     rw [dualityMap_apply, dualityMap_apply, MMP.borelMooreHomology.pushforward_congrDegree,
       pushforward_subsetInclusionOfSubset_capProductSupport]
-  · -- (2b) restriction to open subsets, `lem_ext_c19_cap_restriction`
+  · -- (2b) compatibility with restriction to open subsets
     intro U hUd k c
     rw [dualityMap_apply, dualityMap_apply, ← MMP.congrDegree_restrict,
       MMP.borelMooreHomology.pushforward_congrDegree,
       pushforward_opensInterMap_restrict_capProductSupport ℚ M' U (isClosed_pointsOver D.isClosed)
         (hasProperNeighbourhoodDeformations_pointsOver Y D) hUd, capProductSupportPullback_apply]
     rfl
-  · -- (3) `u_{Z,U} ∩ μ_U = μ_Z`, `lem_ext_c19_orientation_class_cap_fundamental`
+  · -- (3) `u_{Z,U} ∩ μ_U = μ_Z`: the orientation class capped with the fundamental class
     letI := regularChartedSpace (𝕜 := ℂ)
       (natCast_eq_dimension_of_isVariety (K := ℂ) (Y := Y) d)
     intro U Z _hZ E' _ _ _ _ hZm hZc hZd F _ _ _ N _ _ _ _ _ _ φ u hu hdeg

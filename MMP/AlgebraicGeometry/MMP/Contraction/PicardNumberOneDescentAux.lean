@@ -12,13 +12,13 @@ public import MMP.AlgebraicGeometry.Divisor.ExceptionalNullDivisor
 public import MMP.AlgebraicGeometry.FiberSpace.NumericallyTrivialDescent
 
 /-!
-Helpers of card `lem_bcv_scaling_rho_one_descent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_rho_one_descent` is a card.
+Degrees of relative classes and vanishing combinations, used to descend numerically trivial divisors
+along contractions of relative Picard number one.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_rho_one_descent
+namespace MMP.PicardNumberOneDescent
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori
@@ -61,4 +61,4 @@ theorem degree_relativeClass_eq {k : Type} [Field k] {X Z : Scheme.{0}}
   rw [ProperCurve.relativeClass, RelativeNumericalCurveClasses.degree_relativeNumericalClass]
   exact OneCycle.degree_cycle ℝ L C
 
-end Helpers_lem_bcv_scaling_rho_one_descent
+end MMP.PicardNumberOneDescent

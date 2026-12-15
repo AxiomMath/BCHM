@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
 
 /-!
-Helpers of card `lem_tzn1_or_algebraization_general_etale_descent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_algebraization_general_etale_descent` is a card.
+Dense images under étale maps and noetherianity of affine opens, used to show that tameness descends
+along étale base changes (`MMP/AlgebraicGeometry/Toroidal/Monomialization/TameEtaleDescent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_algebraization_general_etale_descent
+namespace MMP.TameEtaleDescent
 
 universe u
 
@@ -122,4 +122,4 @@ theorem noetherianSpace_of_isAffineOpen {X : Scheme.{u}} [IsLocallyNoetherian X]
   haveI : IsNoetherian V.toScheme := {}
   exact (inferInstance : TopologicalSpace.NoetherianSpace V.toScheme)
 
-end Helpers_lem_tzn1_or_algebraization_general_etale_descent
+end MMP.TameEtaleDescent

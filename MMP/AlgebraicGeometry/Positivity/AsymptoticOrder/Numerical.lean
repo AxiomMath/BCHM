@@ -115,7 +115,7 @@ private theorem asymptoticOrder_le_of_isWeilNumericallyEquivalentOver {X : Schem
     Flips.exists_isRelativelyAmpleCartier_divisorialSheaf_iso_pullback_twistOne sX hproj
   have hcart : ∀ D : Divisor X, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
-  have hCC := Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart
+  have hCC := MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart
   obtain ⟨δ, hδ, hbig⟩ := hD.exists_pos_isBigOver_add_sum_smul (ι := Unit)
     (fun _ => -(Divisor.toRDivisor H))
   obtain ⟨t₀, ht₀0, ht₀δ⟩ := exists_rat_btwn hδ

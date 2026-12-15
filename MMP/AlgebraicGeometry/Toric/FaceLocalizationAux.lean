@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_centred_chart_face_monoid`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_centred_chart_face_monoid` is a card.
+Saturations of subgroups, complements and the face localization of a toric monoid, used to
+localize at a face (`MMP/AlgebraicGeometry/Toric/FaceLocalization.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_centred_chart_face_monoid
+namespace MMP.FaceLocalization
 
 open Algebra
 
@@ -358,4 +358,4 @@ theorem of_theta_injective {Q : Type*} [AddCommMonoid Q] {ι : Type*}
 
 end FaceCore
 
-end Helpers_lem_tzn1_centred_chart_face_monoid
+end MMP.FaceLocalization

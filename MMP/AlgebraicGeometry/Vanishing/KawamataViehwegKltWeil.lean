@@ -287,7 +287,7 @@ private theorem isExceptionalPrimeDivisor_of_isExceptional
   haveI : IsLocallyNoetherian X := LocallyOfFiniteType.isLocallyNoetherian sX
   haveI : LocallyOfFiniteType (g ≫ sX) := hWn.1.toLocallyOfFiniteType
   haveI : IsLocallyNoetherian W := LocallyOfFiniteType.isLocallyNoetherian (g ≫ sX)
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hXn hWn
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hXn hWn
     hgb F]
   have h2 := (MMP.Positivity.isExceptional_toRationalMap_iff (f := g) F).1 hex
   exact (MMP.Flips.le_closedsCodimension_iff_le_coheight.mp h2) (g F.genericPoint)
@@ -343,7 +343,7 @@ private theorem mem_support_of_isExceptional_or_mem_support_inverseTransformDivi
     rcases h with h | h
     · exact absurd (isExceptionalPrimeDivisor_of_isExceptional hXn hWn hgb h) hex
     obtain ⟨E, hEF, -, -⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hXn g hWn hgb F hex
     have hV : E.genericPoint ∈ biregularLocus g :=
       MMP.Spreading.mem_biregularLocus_of_coheight_le_one_of_isNormal g hgb
@@ -378,7 +378,7 @@ private theorem rho_germ' {X : Scheme.{0}} [IsIntegral X] (O : X.Opens) (h : gen
       algebraMap Γ(X, O) _ s := by
   funext Z
   have hZ : componentGenericPoint X Z.1 ∈ O := Z.2
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     O s h Z.1 hZ
   change ((rationalFunctionsEquivFunctionField X).symm _ ) Z.1 = X.presheaf.germ O _ hZ s
   exact this
@@ -423,9 +423,9 @@ private theorem nonempty_iso_pushforward_divisorialSheaf_of_forall_mem_iff
     · have h1 : genericPoint W ∉ g ⁻¹ᵁ V := fun h => hV (by
         change g (genericPoint W) ∈ V at h
         rwa [MMP.Positivity.map_genericPoint_eq_of_isDominant g] at h)
-      haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+      haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
         _ h1
-      haveI := Helpers_lem_voc_section_algebra_non_positive.subsingleton_rationalFunctionsPresheaf_obj
+      haveI := MMP.NonPositiveSectionAlgebra.subsingleton_rationalFunctionsPresheaf_obj
         ((𝟙 X) ⁻¹ᵁ V) hV
       exact ⟨0, Subsingleton.elim _ _, Subsingleton.elim _ _⟩
   obtain ⟨e⟩ := nonempty_iso_pushforward_divisorialSheaf

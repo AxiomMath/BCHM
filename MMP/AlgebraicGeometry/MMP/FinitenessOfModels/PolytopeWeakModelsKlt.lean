@@ -100,7 +100,7 @@ private theorem isNonPositive_of_isRCartierPullback_kl
   haveI : IsProper q := hqp.isProper
   haveI : IsProper πZ := hπZ.isProper
   haveI : IsDominant q := hqb.isDominant
-  haveI := Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hZ
+  haveI := MMP.KltCompactificationExistence.isSeparated_terminal_of' hZ
   have hover : MMP.Flips.RationalMap.IsOver π πZ q.toRationalMap := by
     rw [MMP.Flips.RationalMap.IsOver, ← hqπ, Scheme.Hom.toRationalMap,
       ← Scheme.RationalMap.compHom_toRationalMap]
@@ -116,7 +116,7 @@ private theorem isNonPositive_of_isRCartierPullback_kl
   obtain ⟨m, r, L, L', hL, hD', hpbj, hG⟩ := hpb
   have hL' : ∀ j, (L' j).IsCartier := fun j => (hpbj j).choose_spec.isCartier (hL j)
   have hid : IsRCartierPullback (𝟙 Y) D D :=
-    Helpers_thm_bqp_klt_compactification.isRCartierPullback_id' hL' hG
+    MMP.KltCompactificationExistence.isRCartierPullback_id' hL' hG
   have hcr : IsCommonResolution sY sZ q.toRationalMap (𝟙 Y) q :=
     { isNormalVariety := by rw [Category.id_comp]; exact hY
       isGrothendieckProjective_fst := AlgebraicGeometry.isProjective_id Y
@@ -126,7 +126,7 @@ private theorem isNonPositive_of_isRCartierPullback_kl
       comp_eq_comp := by rw [Category.id_comp]; exact hqs
       exists_isInverse_compHom := by
         refine ⟨Scheme.Hom.toRationalMap (𝟙 Y), ?_, ?_⟩
-        · simpa using Helpers_thm_bqp_klt_compactification.isInverse_of_isIso' (𝟙 Y)
+        · simpa using MMP.KltCompactificationExistence.isInverse_of_isIso' (𝟙 Y)
         · rw [Scheme.Hom.toRationalMap, Scheme.Hom.toRationalMap,
             ← Scheme.RationalMap.compHom_toRationalMap]
           simp }
@@ -151,14 +151,14 @@ private theorem klt_of_isIso_kl {X Z : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)}
   haveI : IsDominant (inv e) := inferInstance
   obtain ⟨G, hG, -⟩ := existsUnique_isRCartierPullback (inv e) hc
   have hGc : IsCartierCombination G :=
-    Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback hG
+    MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback hG
   obtain ⟨G', hG', -⟩ := existsUnique_isRCartierPullback e hGc
   have h1 := IsRCartierPullback.comp hG hG'
   rw [IsIso.hom_inv_id] at h1
   obtain ⟨m, r, L, hL, hKΔ⟩ := hc
   have hKΔ' : Divisor.toRDivisor K + Δ = ∑ j, r j • Divisor.toRDivisor (L j) := by
     simpa only [toRDivisor_eq_mapCoeffs] using hKΔ
-  have h2 := Helpers_thm_bqp_klt_compactification.isRCartierPullback_id' hL hKΔ'
+  have h2 := MMP.KltCompactificationExistence.isRCartierPullback_id' hL hKΔ'
   obtain rfl := IsRCartierPullback.eq (𝟙 X) h1 h2
   have hnp := isNonPositive_of_isRCartierPullback_kl (π := e) (πZ := 𝟙 Z)
     (isProjective_of_isIso_kl e) (AlgebraicGeometry.isProjective_id Z) e hes
@@ -223,7 +223,7 @@ private theorem klt_restrict_idOpens_kl {X : Scheme.{0}} {sX : X ⟶ Spec (.of �
   haveI : CompactSpace (idOpens X) :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
   have hX : IsNormalVariety ℂ sX := h.1.isNormalVariety
-  haveI := Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hX
+  haveI := MMP.KltCompactificationExistence.isSeparated_terminal_of' hX
   let V : X.Opens := idOpens X
   haveI hne : Nonempty V := nonempty_idOpens X
   let e : X ⟶ V.toScheme := Scheme.Hom.isoOpensRange (𝟙 X : X ⟶ X) |>.hom
@@ -233,7 +233,7 @@ private theorem klt_restrict_idOpens_kl {X : Scheme.{0}} {sX : X ⟶ Spec (.of �
   haveI := hVv.1.toIsIntegral
   haveI := hVv.2
   haveI := hVv.1.toLocallyOfFiniteType
-  haveI := Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hVv
+  haveI := MMP.KltCompactificationExistence.isSeparated_terminal_of' hVv
   have hes : e ≫ V.ι ≫ sX = sX := by rw [← Category.assoc, he, Category.id_comp]
   have hkltV := klt_of_isIso_kl e hes hVv h
   have hK1V : Divisor.IsCanonicalDivisor (V.ι ≫ sX) n (K.restrictOpen V) :=
@@ -245,7 +245,7 @@ private theorem klt_restrict_idOpens_kl {X : Scheme.{0}} {sX : X ⟶ Spec (.of �
     Finsupp.ext fun P => coeff_closure_of_genericPoint_eq_kl (𝟙 X) Δ (P' := P) (P := P) rfl
   rw [hcl] at hΔ1V
   rw [hΔ1V]
-  exact Helpers_thm_bqp_klt_compactification.isKawamataLogTerminal_of_isCanonicalDivisor hVv
+  exact MMP.KltCompactificationExistence.isKawamataLogTerminal_of_isCanonicalDivisor hVv
     hkltV.2.1 hK1V hkltV
 
 end KltTop
@@ -392,7 +392,7 @@ private theorem isBigOver_strict_kl {X X' U : Scheme.{0}} {sX : X ⟶ Spec (.of 
       ⟨0, 0, Fin.elim0, Fin.elim0, Fin.elim0, Fin.elim0, fun j => j.elim0, by simp⟩
   have hcart : IsCartierCombination (Divisor.toRDivisor (0 : Divisor X) + A.toRDivisor) := by
     rw [map_zero, zero_add]
-    exact Helpers_lem_bcv_linear_ample.isCartierCombination_of_isRelativelyAmple hAample
+    exact MMP.BigBoundaryToAmpleLinear.isCartierCombination_of_isRelativelyAmple hAample
   have hpb := isRCartierPullback_add_birationalInverseTransform hXn hX' hν hne (K := 0) (K' := 0)
     (map_zero _) hcart
   rw [map_zero, zero_add, map_zero, zero_add] at hpb
@@ -884,7 +884,7 @@ public theorem ExistenceOfLogTerminalModels.exists_eq_compHom_of_forall_isKawama
   have hX'n : IsNormalVariety ℂ sX' := hkltΓ.1.isNormalVariety
   have hK'can : K'.IsCanonicalDivisor sX' n := hkltΓ.2.1
   have hX'n' : IsNormalVariety ℂ (ν ≫ sX) := hνs ▸ hX'n
-  haveI hsepX := Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hXn
+  haveI hsepX := MMP.KltCompactificationExistence.isSeparated_terminal_of' hXn
   have hne' : ∀ P' : Mori.PrimeDivisor X',
       Mori.RationalMap.transformPrimeDivisor ν.toRationalMap P' ≠ none := by
     intro P'
@@ -951,7 +951,7 @@ public theorem ExistenceOfLogTerminalModels.exists_eq_compHom_of_forall_isKawama
     rw [hLapp]
     exact (hmain _ (hmem Δ hΔ)).1
   haveI : Surjective ν :=
-    ⟨Helpers_thm_bqp_klt_compactification.surjective_of_isProper_of_isDominant ν⟩
+    ⟨MMP.KltCompactificationExistence.surjective_of_isProper_of_isDominant ν⟩
   haveI : Surjective (ν ≫ π) := inferInstance
   obtain ⟨l, Z, i1, i2, sZ, πZ, ψ', hprops, hcover⟩ :=
     ExistenceOfLogTerminalModels.exists_weakLogCanonicalModel_factorization_of_isQFactorial hC hD

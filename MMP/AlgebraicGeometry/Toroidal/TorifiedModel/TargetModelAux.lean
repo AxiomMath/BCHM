@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_target`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_target` is a card.
+Lemmas on Grothendieck groups, corestrictions and global sections, used to construct the target
+model of the torified model and its action (`TargetModel.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_target
+namespace MMP.TorifiedTargetModel
 
 universe u
 
@@ -108,4 +108,4 @@ theorem appTop_mul_one {P Y Z : Scheme.{u}} (pr : P ⟶ Y) (F : P ⟶ Z)
   rw [map_one, one_mul]
 
 
-end Helpers_lem_tzn1_qt_model_torific_target
+end MMP.TorifiedTargetModel

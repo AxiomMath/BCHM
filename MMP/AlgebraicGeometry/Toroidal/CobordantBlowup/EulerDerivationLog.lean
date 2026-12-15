@@ -712,11 +712,11 @@ private theorem derAt_resMap_eq
     (ξ : (PresheafOfModulesOfCommRing.unit W'.presheaf).Derivation ψ)
     {Zo P : W'.Opens} (hple : P ≤ Zo) (y : Γ(W', Zo)) (m : ℤ)
     (h : ξ.d (X := op Zo) y = (m : Γ(W', Zo)) * y) :
-    Helpers_lem_tzn1_etale_derivations.derAt ξ P
-        (Helpers_lem_tzn1_etale_derivations.resMap hple y) =
-      (m : Γ(W', P)) * Helpers_lem_tzn1_etale_derivations.resMap hple y := by
-  rw [← Helpers_lem_tzn1_etale_derivations.resMap_derAt ξ hple]
-  change Helpers_lem_tzn1_etale_derivations.resMap hple (ξ.d (X := op Zo) y) = _
+    MMP.EtaleDerivationIdeal.derAt ξ P
+        (MMP.EtaleDerivationIdeal.resMap hple y) =
+      (m : Γ(W', P)) * MMP.EtaleDerivationIdeal.resMap hple y := by
+  rw [← MMP.EtaleDerivationIdeal.resMap_derAt ξ hple]
+  change MMP.EtaleDerivationIdeal.resMap hple (ξ.d (X := op Zo) y) = _
   rw [h, map_mul, map_intCast]
 
 /-- The local statement for an abstract affine open `P` of `W'` with a chart `φ : A → Γ(W', P)`
@@ -734,7 +734,7 @@ private theorem local_log_core {σ : W' ⟶ W} {s : Γ(W', ⊤)} (DW : W.IdealSh
     (P : W'.Opens) (hP : IsAffineOpen P) (hPZ : P ≤ Zo) (hPσ : P ≤ σ ⁻¹ᵁ U.1)
     (φ : Asub →+* Γ(W', P))
     (hloc : letI := φ.toAlgebra; IsLocalization.Away h Γ(W', P))
-    (hφ : ∀ a, φ a = Helpers_lem_tzn1_etale_derivations.resMap hPZ (y a))
+    (hφ : ∀ a, φ a = MMP.EtaleDerivationIdeal.resMap hPZ (y a))
     (hs : φ x0 = (W'.presheaf.map (homOfLE le_top).op).hom s)
     (hg : ∀ g : Γ(W, U.1), (σ.appLE U.1 P hPσ).hom g = φ (algebraMap Γ(W, U.1) Asub g))
     (r : Γ(W', P))
@@ -747,7 +747,7 @@ private theorem local_log_core {σ : W' ⟶ W} {s : Γ(W', ⊤)} (DW : W.IdealSh
   obtain ⟨d, hd⟩ := hh
   letI : Algebra Asub Γ(W', P) := φ.toAlgebra
   haveI : IsLocalization.Away h Γ(W', P) := hloc
-  let Dr := Helpers_lem_tzn1_etale_derivations.derAt ξ P
+  let Dr := MMP.EtaleDerivationIdeal.derAt ξ P
   have hD : ∀ (n : ℤ) (a : Asub), (a : Γ(W, U.1)[T;T⁻¹]) ∈ AddMonoidAlgebra.grade Γ(W, U.1) n →
       Dr (algebraMap Asub Γ(W', P) a) = ((-n : ℤ) : Γ(W', P)) * algebraMap Asub Γ(W', P) a := by
     intro n a ha
@@ -818,7 +818,7 @@ private theorem global_log {C : Type*} [Category C] {X : Scheme.{u}} {S : Cᵒ�
       ∀ r ∈ I.ideal P, ξ.d (X := op P.1) r ∈ I.ideal P) :
     ∀ (V : X.affineOpens), ∀ a ∈ I.ideal V, ξ.d (X := op V.1) a ∈ I.ideal V := by
   intro V a ha
-  change Helpers_lem_tzn1_etale_derivations.derAt ξ V.1 a ∈ I.ideal V
+  change MMP.EtaleDerivationIdeal.derAt ξ V.1 a ∈ I.ideal V
   rw [V.2.mem_ideal_iff]
   intro x hxV
   obtain ⟨P, hxP, hP⟩ := H x
@@ -831,18 +831,18 @@ private theorem global_log {C : Type*} [Category C] {X : Scheme.{u}} {S : Cᵒ�
   have hxQ : x ∈ Q.1 := by rw [hQf]; exact hxf
   have hIV := map_ideal_of_eq I V f Q hQf
   have hIP := map_ideal_of_eq I P g Q hQg
-  have hQa : Helpers_lem_tzn1_etale_derivations.resMap hQV a ∈ I.ideal Q := by
+  have hQa : MMP.EtaleDerivationIdeal.resMap hQV a ∈ I.ideal Q := by
     rw [← hIV]; exact Ideal.mem_map_of_mem _ ha
-  have hξQ : Helpers_lem_tzn1_etale_derivations.derAt ξ Q.1
-      (Helpers_lem_tzn1_etale_derivations.resMap hQV a) ∈ I.ideal Q := by
+  have hξQ : MMP.EtaleDerivationIdeal.derAt ξ Q.1
+      (MMP.EtaleDerivationIdeal.resMap hQV a) ∈ I.ideal Q := by
     rw [← hIP] at hQa ⊢
-    exact derivation_map_mem (Helpers_lem_tzn1_etale_derivations.resMap hQP)
-      (Helpers_lem_tzn1_etale_derivations.derAt ξ P.1)
-      (Helpers_lem_tzn1_etale_derivations.derAt ξ Q.1)
-      (fun r => (Helpers_lem_tzn1_etale_derivations.resMap_derAt ξ hQP r).symm) (I.ideal P)
+    exact derivation_map_mem (MMP.EtaleDerivationIdeal.resMap hQP)
+      (MMP.EtaleDerivationIdeal.derAt ξ P.1)
+      (MMP.EtaleDerivationIdeal.derAt ξ Q.1)
+      (fun r => (MMP.EtaleDerivationIdeal.resMap_derAt ξ hQP r).symm) (I.ideal P)
       (fun r hr => hP r hr) _ hQa
   have hgerm := X.presheaf.germ_res_apply (homOfLE hQV) x hxQ
-    (Helpers_lem_tzn1_etale_derivations.derAt ξ V.1 a)
+    (MMP.EtaleDerivationIdeal.derAt ξ V.1 a)
   have e : Ideal.map (X.presheaf.germ Q.1 x hxQ).hom (I.ideal Q) =
       Ideal.map (X.presheaf.germ V.1 x hxV).hom (I.ideal V) := by
     rw [← hIV, Ideal.map_map]
@@ -850,7 +850,7 @@ private theorem global_log {C : Type*} [Category C] {X : Scheme.{u}} {S : Cᵒ�
     exact congrArg CommRingCat.Hom.hom (X.presheaf.germ_res (homOfLE hQV) x hxQ)
   rw [← e]
   have := Ideal.mem_map_of_mem (X.presheaf.germ Q.1 x hxQ).hom hξQ
-  rw [← Helpers_lem_tzn1_etale_derivations.resMap_derAt ξ hQV a] at this
+  rw [← MMP.EtaleDerivationIdeal.resMap_derAt ξ hQV a] at this
   exact hgerm.symm ▸ this
 
 end Global

@@ -335,7 +335,7 @@ private theorem isBaseChart_preimage {k : Type u} [Field k] {B B₁ : Scheme.{u}
     congr 1
     haveI : Smooth π := inferInstance
     rw [Mori.DivisorWithCoeffs.suppIdeal, Mori.DivisorWithCoeffs.suppIdeal]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth π DB.supp _
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth π DB.supp _
       (supp_preimageDivisor_of_etale hB π)
 
 /-- Points of a pullback: if `f x = g y`, some point of the pullback lies over `x` and `y`. -/
@@ -576,7 +576,7 @@ public theorem ToroidalChartOverBase.exists_chart_of_isEtaleBaseChange {k : Type
         c.comap_eq, hTb]
       simp only [← Scheme.IdealSheafData.comap_comp, Category.assoc, P]
       rfl
-    have h1 := Helpers_lem_tzn1_submanifold_chart.radical_comap_eq_of_comap_eq (DW.comap g) Tb φ₁
+    have h1 := MMP.SubmanifoldToroidalChart.radical_comap_eq_of_comap_eq (DW.comap g) Tb φ₁
       (p₁ ≫ P ≫ pullback.snd uV q₀) hJ
     rw [h1, hTb, ← Scheme.IdealSheafData.comap_comp, hmono]
     simp only [← Scheme.IdealSheafData.comap_comp, Category.assoc, P]

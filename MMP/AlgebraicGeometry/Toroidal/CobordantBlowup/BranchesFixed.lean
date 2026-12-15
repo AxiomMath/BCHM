@@ -224,7 +224,7 @@ private theorem stalk_equivariant {X Y : Scheme.{u}} (σ : X ⟶ Y) (a' : X ⟶ 
       (((X.presheaf.stalkCongr (.of_eq hx.symm)).hom ≫ a'.stalkMap x).hom).comp
         (σ.stalkMap x).hom := by
   ext t
-  have := Helpers_lem_tzn1_qt_submanifold_branches.stalk_square a' σ σ a hc hx hy t
+  have := MMP.SubmanifoldBranches.stalk_square a' σ σ a hc hx hy t
   simp only [RingHom.comp_apply, CommRingCat.hom_comp]
   rw [stalkCongr_symm_hom hx, stalkCongr_symm_hom hy]
   exact this.symm
@@ -770,7 +770,7 @@ public theorem IsCobordantBlowup.map_branches_of_map_branches {k : Type u} [Fiel
       𝔭.map g' = 𝔭 := by
     intro w₀ w₀' c c'' p hp hR hs0 x'' hx'' hxy hw'x
     exact core_monomials c c'' p hp hR hs0 x'' hx'' hxy hw'x _ hτWb _ hτ'b (σ.stalkMap w').hom
-      hcomm (fun t' => Helpers_lem_tzn1_qt_submanifold_branches.stalk_square c''.φ σ p c.φ
+      hcomm (fun t' => MMP.SubmanifoldBranches.stalk_square c''.φ σ p c.φ
         hp.symm hw'x hxy t') _ (hvu.map _) hsv hbr Rh' g' hg'
   by_cases hsup : σ w' ∈ K.support
   · obtain ⟨c, n, -, r, q, -, hJ⟩ := hK.exists_adapted _ hsup
@@ -788,7 +788,7 @@ public theorem IsCobordantBlowup.map_branches_of_map_branches {k : Type u} [Fiel
     haveI := c''.lft_bf
     obtain ⟨z0, hz0⟩ := c''.mem_range
     obtain ⟨z, hz, hzw⟩ :=
-      Helpers_lem_tzn1_qt_submanifold_branches.exists_isClosed_singleton_over
+      MMP.SubmanifoldBranches.exists_isClosed_singleton_over
         ((c''.φ ≫ σ ≫ f) ≫ sB) c''.φ hw' z0 hz0
     have hcond : σ (CategoryTheory.Limits.pullback.fst σ c.φ z) =
         c.φ (CategoryTheory.Limits.pullback.snd σ c.φ z) :=
@@ -856,7 +856,7 @@ public theorem IsCobordantBlowup.map_branches_of_map_branches {k : Type u} [Fiel
     haveI := c''.lft_bf
     obtain ⟨z0, hz0⟩ := c''.mem_range
     obtain ⟨z, hz, hzw⟩ :=
-      Helpers_lem_tzn1_qt_submanifold_branches.exists_isClosed_singleton_over
+      MMP.SubmanifoldBranches.exists_isClosed_singleton_over
         ((c''.φ ≫ σ ≫ f) ≫ sB) c''.φ hw' z0 hz0
     have hp : (U''.ι ≫ CategoryTheory.Limits.pullback.fst c.φ ((σ ⁻¹ᵁ Wo).ι ≫ σ)) ≫ c.φ =
         c''.φ ≫ σ := by

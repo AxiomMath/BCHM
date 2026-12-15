@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_monoid_algebra_pushout`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_monoid_algebra_pushout` is a card.
+Algebra maps out of monoid algebras and tensor products of monomials, used to describe monoid
+algebras of pushouts of commutative monoids (`Pushout.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_monoid_algebra_pushout
+namespace MMP.MonoidAlgebraPushout
 
 open TensorProduct
 
@@ -103,4 +103,4 @@ variable [IsScalarTower k (AddMonoidAlgebra k R) (AddMonoidAlgebra k P)] [IsScal
 
 end inv
 
-end Helpers_lem_tzn1_qt_monoid_algebra_pushout
+end MMP.MonoidAlgebraPushout

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Resolution.MaximalOrderAttained
 public import MMP.AlgebraicGeometry.Morphisms.Smooth.RegularParametersCharZero
 
 /-!
-Helpers of card `lem_tsr_snc_chart_exists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_snc_chart_exists` is a card.
+Germs of restricted sections, preimages of supports and zero loci of products, used for the
+existence of snc charts (`SncChartExists.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_snc_chart_exists
+namespace MMP.SncChartExistence
 
 universe u
 
@@ -162,4 +162,4 @@ theorem zeroLocus_prod_eq_iUnion {Y : Scheme.{u}} {m : ℕ} (z : Fin m → Γ(Y,
   exact not_forall
 
 
-end Helpers_lem_tsr_snc_chart_exists
+end MMP.SncChartExistence

@@ -9,23 +9,23 @@ public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 
 /-!
-Helpers of card `lem_bqp_mmp_f_fg`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_mmp_f_fg` is a card.
+Restrictions of sections, round-downs of multiples of divisors and finite generators, used for the
+finite generation of the canonical ring over an affine birational base.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_mmp_f_fg
+namespace MMP.CanonicalRingAffineBase
 
 universe u
 
 open CategoryTheory AlgebraicGeometry Opposite
-open MMP.Mori MMP.Flips MMP.Fourfold Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.Flips MMP.Fourfold MMP.NonPositiveSections
 
 
 
 
-  Helpers_lem_voc_section_algebra_non_positive
+  MMP.NonPositiveSectionAlgebra
 
 /-- Over an open containing the generic point, the restriction from `K(X)` to `𝒦_X(O)` is
 bijective. -/
@@ -169,4 +169,4 @@ theorem exists_pos_smul_mem_range_toQDivisor {Y : Scheme.{u}} (B : QDivisor Y) :
 
 
 
-end Helpers_lem_bqp_mmp_f_fg
+end MMP.CanonicalRingAffineBase

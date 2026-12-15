@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_face_quotient`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_face_quotient` is a card.
+Face projections of monoid algebras and retracts of normal domains, used to describe the
+quotient of `k[Q]` by a face ideal (`MMP/AlgebraicGeometry/Toric/FaceIdealQuotient.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_face_quotient
+namespace MMP.FaceIdealQuotient
 
 
 /-- A retract of an integrally closed domain is an integrally closed domain. -/
@@ -127,4 +127,4 @@ lemma faceProj_of'_of_notMem (k : Type*) [CommSemiring k] {Q : Type*}
   rw [AddMonoidAlgebra.of'_apply, AddMonoidAlgebra.lift_single]
   simp [faceHom, hq]
 
-end Helpers_lem_tzn1_cb_face_quotient
+end MMP.FaceIdealQuotient

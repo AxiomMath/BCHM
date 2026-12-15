@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_quotient_iso`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_quotient_iso` is a card.
+Isomorphisms over affine opens and homogeneous sections, used to show that the torific quotient is
+an isomorphism off the descended centre (`IsoOffCentre.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_quotient_iso
+namespace MMP.TorificQuotientIsoOffCentre
 
 universe u
 
@@ -182,4 +182,4 @@ theorem appLE_homogeneous_aux'' {A₁ A₂ X₁ X₂ B : Scheme} (a₁ pr₁ : A
   rw [k1', k2', ← k3', hs, map_mul]
 
 
-end Helpers_lem_tzn1_qt_torific_quotient_iso
+end MMP.TorificQuotientIsoOffCentre

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn2_geometric_integrality_birational`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn2_geometric_integrality_birational` is a card.
+Preimages of dense sets under generalizing maps, used to show that geometric integrality is a
+birational property (`MMP/AlgebraicGeometry/Geometrically/IntegralBirational.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn2_geometric_integrality_birational
+namespace MMP.GeometricIntegralityBirational
 
 universe u
 
@@ -37,4 +37,4 @@ theorem dense_preimage_of_generalizing {P Y : Type*} [TopologicalSpace P]
 
 
 
-end Helpers_lem_tzn2_geometric_integrality_birational
+end MMP.GeometricIntegralityBirational

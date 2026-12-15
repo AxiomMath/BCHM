@@ -48,7 +48,7 @@ private theorem mem_divisorialSubmodule_iff_ord {X : Scheme.{u}} [IsIntegral X]
           ((rationalFunctionsEquivFunctionField X).symm φ)) ∈ D.divisorialSubmodule U ↔
       ∀ E : MMP.Mori.PrimeDivisor X, E.genericPoint ∈ U →
         (φ = 0 ∨ -D.coeff E ≤ X.ord φ E.genericPoint) := by
-  rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+  rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
   exact forall_congr' fun E =>
     ⟨fun h hU => h ((E.genericPoint_mem_iff U).mp hU),
       fun h hne => h (E.genericPoint_mem_of_nonempty hne)⟩
@@ -103,7 +103,7 @@ public theorem neg_coeff_le_ord_functionFieldMap_of_roundDown_le {g : W ⟶ X} [
     have h1 := h P' (P'.genericPoint_mem_of_nonempty hP')
     rw [DivisorWithCoeffs.coeff_add]
     change 0 ≤ ((P'.ord ψ : ℤ) : ℝ) + ((N.coeff P' : ℤ) : ℝ)
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
       hψ]
     have : (0 : ℤ) ≤ X.ord φ P'.genericPoint + N.coeff P' := by omega
     exact_mod_cast this
@@ -113,7 +113,7 @@ public theorem neg_coeff_le_ord_functionFieldMap_of_roundDown_le {g : W ⟶ X} [
   rw [DivisorWithCoeffs.coeff_add] at key
   change 0 ≤ ((F.ord (pullbackUnit' g ψ) : ℤ) : ℝ) + P.coeff F at key
   have hord : F.ord (pullbackUnit' g ψ) = W.ord (functionFieldMap g φ) F.genericPoint := by
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
       equiv_pullbackUnit', hψ]
   rw [hord] at key
   have hfl : -(W.ord (functionFieldMap g φ) F.genericPoint) ≤ ⌊P.coeff F⌋ :=

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bfm_rational_polytope_vertices`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_rational_polytope_vertices` is a card.
+Extreme points of polyhedra cut out by finitely many inequalities, used to show that rational
+polytopes are convex hulls of finitely many rational points (`Vertices.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_rational_polytope_vertices
+namespace MMP.RationalPolytopeVertices
 
 open Filter Topology
 
@@ -149,4 +149,4 @@ theorem exists_finset_ratPolyhedron_eq_convexHull (a : κ → ι → ℚ) (b : �
 
 end Polyhedra
 
-end Helpers_lem_bfm_rational_polytope_vertices
+end MMP.RationalPolytopeVertices

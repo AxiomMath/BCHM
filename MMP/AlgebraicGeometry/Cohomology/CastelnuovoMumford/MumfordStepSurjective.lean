@@ -558,7 +558,7 @@ private theorem tensorFlip_additive (𝓕' : X.Modules) : ((tensorM X).flip.obj 
 
 private theorem rightDerived_additive {X Y : Scheme.{u}} (f : X ⟶ Y) (p : ℕ) :
     ((Scheme.Modules.pushforward f).rightDerived p).Additive := by
-  haveI := Helpers_lem_wpos_chase_vanishing.enoughInjectives_of_hasInjectiveResolutions
+  haveI := MMP.FiniteResolutionDerivedVanishing.enoughInjectives_of_hasInjectiveResolutions
     (C := X.Modules)
   letI := HasDerivedCategory.standard X.Modules
   letI := HasDerivedCategory.standard Y.Modules

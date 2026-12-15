@@ -78,7 +78,7 @@ private theorem genericPoint_mem_of_nonempty'' {X : Scheme.{u}} [IrreducibleSpac
 private theorem exists_rfRes_eq {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
     (hV : (V : Set X).Nonempty) (σ : (rationalFunctionsPresheaf X).obj (op V)) :
     ∃ ρ : RationalFunctions X, rfRes X V ρ = σ :=
-  ⟨fun Z => σ ⟨Z, (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸
+  ⟨fun Z => σ ⟨Z, (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸
     genericPoint_mem_of_nonempty'' hV⟩, by funext Z; rfl⟩
 
 private theorem rfRes_injective {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
@@ -86,7 +86,7 @@ private theorem rfRes_injective {X : Scheme.{u}} [IsIntegral X] {V : X.Opens}
   intro a b h
   funext Z
   have hZ : componentGenericPoint X Z ∈ V :=
-    (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸
+    (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸
       genericPoint_mem_of_nonempty'' hV
   exact congrFun h ⟨Z, hZ⟩
 
@@ -119,7 +119,7 @@ private theorem toRat_eq_rfRes {X : Scheme.{u}} [IsIntegral X] (V : X.Opens)
       rfRes X V ((rationalFunctionsEquivFunctionField X).symm
         (X.presheaf.germ V (genericPoint X) hη a)) := by
   funext ⟨Z, hZ⟩
-  exact (Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact (MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     V a hη Z hZ).symm
 
 private theorem rfRes_rfPb_of_toRat_eq {W T : Scheme.{u}} [IsIntegral W] [IsIntegral T]
@@ -143,7 +143,7 @@ private theorem rfRes_rfPb_of_toRat_eq {W T : Scheme.{u}} [IsIntegral W] [IsInte
             (functionFieldMap f (rationalFunctionsEquivFunctionField T ψ)))) := rfl
     rw [e, hψ, RingEquiv.apply_symm_apply, functionFieldMap_germ'' f V hη a hηW]
     funext ⟨Z, hZ⟩
-    exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
       (f ⁻¹ᵁ V) (f.app V a) hηW Z hZ
   · exact eq_of_not_nonempty' f hV _ _
 
@@ -163,7 +163,7 @@ private theorem rfPb_apply_germ {W T : Scheme.{u}} [IsIntegral W] [IsIntegral T]
     simp only [rfPb, RingHom.comp_apply, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom]
     rw [hρ, functionFieldMap_germ'' f U₀ hx a₀ hηW]
   rw [this]
-  exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (f ⁻¹ᵁ U₀) (f.app U₀ a₀) hηW Z hZ
 
 private theorem germ_app_congr {W T : Scheme.{u}} {f₁ f₂ : W ⟶ T} (h : f₁ = f₂) (U : T.Opens)
@@ -189,9 +189,9 @@ private theorem rfPb_stalkMap {W T : Scheme.{u}} [IsIntegral W] [IsIntegral T] (
     rw [map_genericPoint_of_isDominant f]
     exact hx
   have hZ : componentGenericPoint W Z ∈ f ⁻¹ᵁ U₀ :=
-    (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z) ▸ hηW
+    (MMP.NonPositiveSections.componentGenericPoint_eq Z) ▸ hηW
   have hZ' : componentGenericPoint W Z' ∈ f ⁻¹ᵁ U₀ :=
-    (Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z') ▸ hηW
+    (MMP.NonPositiveSections.componentGenericPoint_eq Z') ▸ hηW
   have hZ'' : ĝ (componentGenericPoint W Z') ∈ f ⁻¹ᵁ U₀ := e ▸ hZ
   rw [rfPb_apply_germ f U₀ hx a₀ ρ hρ.symm Z hZ, rfPb_apply_germ f U₀ hx a₀ ρ hρ.symm Z' hZ',
     TopCat.Presheaf.germ_stalkSpecializes_apply]
@@ -456,8 +456,8 @@ private theorem twisted_core {W T : Scheme.{u}} [IsIntegral W] [IsLocallyNoether
     · obtain ⟨V, hVU, htV, -, h2⟩ := loc (f (componentGenericPoint W Z')) hZ'
       have hZ'V : componentGenericPoint W Z' ∈ f ⁻¹ᵁ V := htV
       have hZV : componentGenericPoint W Z ∈ f ⁻¹ᵁ V := by
-        rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z,
-          ← Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z']
+        rw [MMP.NonPositiveSections.componentGenericPoint_eq Z,
+          ← MMP.NonPositiveSections.componentGenericPoint_eq Z']
         exact hZ'V
       exact h2 i Z' Z hZ'V hZV e
 

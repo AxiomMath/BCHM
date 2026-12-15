@@ -315,7 +315,7 @@ private theorem isBirationalContractionOver_inverse_lift {Z Z' U : Scheme.{0}}
       Q.genericPoint = ν Q'.genericPoint) :
     IsBirationalContractionOver πZ (ν ≫ πZ) (Mori.RationalMap.IsBirational.inverse hν) := by
   haveI : IsSeparated (Z ↘ ⊤_ Scheme) :=
-    Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hZn
+    MMP.KltCompactificationExistence.isSeparated_terminal_of' hZn
   have hover : Flips.RationalMap.IsOver πZ (ν ≫ πZ) (Mori.RationalMap.IsBirational.inverse hν) := by
     unfold Flips.RationalMap.IsOver
     rw [compHom_comp_lift, Mori.RationalMap.IsInverse.compHom_eq_id hν.isInverse_inverse,
@@ -366,7 +366,7 @@ private theorem isNonPositive_comp_inverse_lift
       (ψ.comp (Mori.RationalMap.IsBirational.inverse hν)) (Divisor.toRDivisor K + Δ) := by
   classical
   haveI : IsSeparated (Z ↘ ⊤_ Scheme) :=
-    Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hZn
+    MMP.KltCompactificationExistence.isSeparated_terminal_of' hZn
   refine (isNonPositive_iff_forall_isExceptional_isLogDiscrepancy_le sU hXq hZ'q hπs
     (by rw [Category.assoc, hπZs]) hbc'' hK hΔ hnef θ' hθ').2 ?_
   intro F _ a b ha hb
@@ -435,7 +435,7 @@ private theorem isWeakLogCanonicalModel_of_compHom_lift
   subst hψ'eq
   haveI : IsDominant ν := hν.isDominant
   haveI : IsSeparated (Z ↘ ⊤_ Scheme) :=
-    Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hZn
+    MMP.KltCompactificationExistence.isSeparated_terminal_of' hZn
   have hνQ' : ∀ Q' : Mori.PrimeDivisor Z', ∃ Q : Mori.PrimeDivisor Z,
       Q.genericPoint = ν Q'.genericPoint := fun Q' => by
     obtain ⟨Q, hQ⟩ := hνQ Q'

@@ -8,10 +8,10 @@ public import StacksFrontier.AlgebraicGeometry.FormalFunctions.CompletionStalkLi
 In a local setting `(Y, Θ, T, π)`, if the fibre of `π` over `y` has dimension at most two,
 then `H²(F_y, 𝒪_{F_y}) = 0`.
 
-Chain fold of: `lem_oai4_local_scheme_fibre_vanishing`.
+The main result is `IsLocalSetting.subsingleton_H_two_pointSettingFibre`.
 -/
 
-/-! ### `lem_oai4_local_scheme_fibre_vanishing` -/
+/-! ### `IsLocalSetting.subsingleton_H_two_pointSettingFibre` -/
 
 @[expose] public section
 

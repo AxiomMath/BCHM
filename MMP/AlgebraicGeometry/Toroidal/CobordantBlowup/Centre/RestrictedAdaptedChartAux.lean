@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Submanifold.ChartAux
 
 /-!
-Helpers of card `lem_tzn1_cb_restricted_adapted_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_restricted_adapted_chart` is a card.
+Spans of restricted images, used to build adapted charts of a centre restricted to a submanifold
+(`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/Centre/RestrictedAdaptedChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_restricted_adapted_chart
+namespace MMP.RestrictedAdaptedChart
 
 universe u
 
@@ -117,4 +117,4 @@ theorem span_image_restrict_eq {U Y S T : Scheme.{u}} (ι : Y ⟶ U) {m n l : �
         rw [map_pow, hcomp, ← h3]
     · exact Ideal.subset_span ⟨_, Or.inr ⟨j, rfl⟩, hmon j⟩
 
-end Helpers_lem_tzn1_cb_restricted_adapted_chart
+end MMP.RestrictedAdaptedChart

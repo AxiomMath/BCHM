@@ -310,7 +310,7 @@ private theorem step_prelude
   have hover : φ.compHom sY = sX.toRationalMap := by
     calc φ.compHom sY = φ.compHom ((fY ≫ πZ) ≫ sU) := by rw [hπYs]
       _ = (φ.compHom (fY ≫ πZ)).compHom sU :=
-        (Helpers_lem_bsl_nef_not_contracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
+        (MMP.NefDivisorNotContracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
       _ = π.toRationalMap.compHom sU := by rw [hbc.isOver]
       _ = (π ≫ sU).toRationalMap := by
         rw [← Scheme.RationalMap.compHom_toRationalMap]
@@ -371,7 +371,7 @@ private theorem step_lemma
     (haveI := h.isNormalVariety_and_isProjectiveVariety.2; inferInstance) hdivY
   obtain ⟨-, D, hD⟩ := id hcen
   obtain ⟨b₁, hb₁⟩ :=
-    Helpers_lem_bcv_lc_combination_non_klt_centres.exists_isLogDiscrepancy_of_canonical hYn hKc
+    MMP.SegmentNonKltCentres.exists_isLogDiscrepancy_of_canonical hYn hKc
       (hQ.isCartierCombination _) D
   rw [hD] at hb₁
   exact ⟨b₁, h.le_of_isLogDiscrepancy_add_smul hΔ hμ hG ht₀ htμ θ hθ hb hb₁, hb₁⟩
@@ -564,7 +564,7 @@ private theorem isLogDiscrepancy_of_canonical {n : ℕ} {K K' : Divisor X'}
     IsLogDiscrepancy sX' n K' D F b := by
   obtain ⟨a, ⟨-, -, ⟨-, E, hE⟩, -⟩, -⟩ := id h
   obtain ⟨b', hb'⟩ :=
-    Helpers_lem_bcv_lc_combination_non_klt_centres.exists_isLogDiscrepancy_of_canonical
+    MMP.SegmentNonKltCentres.exists_isLogDiscrepancy_of_canonical
       hX hK' hK'D E
   rw [hE] at hb'
   rw [isLogDiscrepancy_eq_of_canonical h hb']

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_branches_units_fixed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_branches_units_fixed` is a card.
+Base chart maps and spans fixed under comap, used to show that automorphisms fixing monomials up to
+units fix the branches.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_branches_units_fixed
+namespace MMP.UnitsFixBranches
 
 universe u v₁ v₂
 
@@ -95,4 +95,4 @@ theorem map_eq_self_of_comap_span_uf {R R' : Type*} [CommRing R] [CommRing R']
     rw [this]
     exact Ideal.mul_mem_left _ _ (Ideal.subset_span ⟨y, hy, rfl⟩)
 
-end Helpers_lem_tzn1_cb_branches_units_fixed
+end MMP.UnitsFixBranches

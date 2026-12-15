@@ -120,7 +120,7 @@ public theorem IsNonPositive.isKawamataLogTerminal [PerfectField k]
     have hFeq : D₃.valuation.comap θ = E.valuation := by
       rw [hD₃v]
       ext y
-      have hy := Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q h'
+      have hy := MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q h'
         hinv hq θ hθ y
       change D₂.valuation (functionFieldMap p (θ y)) = E.valuation y
       rw [hy, hD₂, ← hD₁]

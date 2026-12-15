@@ -226,8 +226,8 @@ private theorem exists_sub_eq_sum_of_iso {X F F' : Scheme.{u}}
         Q.ord (ε u) = Q'.ord u := by
     intro Q Q' hQ u
     haveI : IsIso (e.hom.stalkMap Q.genericPoint) := inferInstance
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q']
     have := MMP.Positivity.ord_functionFieldMap_of_isIso e.hom Q Q' hQ
       (rationalFunctionsEquivFunctionField F' u)
     simpa [ε] using this

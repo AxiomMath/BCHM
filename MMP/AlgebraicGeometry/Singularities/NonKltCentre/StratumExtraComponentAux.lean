@@ -14,13 +14,13 @@ public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 public import MMP.AlgebraicGeometry.SpreadingOut.CartesianFibres
 
 /-!
-Helpers of card `lem_bcv_stratum_extra_component`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_stratum_extra_component` is a card.
+Orders of vanishing of units times powers, used to show that no extra boundary component
+passes through an snc stratum of an lc pair (`StratumExtraComponent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_stratum_extra_component
+namespace MMP.SncStratumExtraComponent
 
 universe u
 
@@ -104,4 +104,4 @@ section Stratum
 
 end Stratum
 
-end Helpers_lem_bcv_stratum_extra_component
+end MMP.SncStratumExtraComponent

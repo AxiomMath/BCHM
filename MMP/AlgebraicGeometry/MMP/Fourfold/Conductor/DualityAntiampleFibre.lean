@@ -106,7 +106,7 @@ Kollár's `π`-antiample divisor (Lemma 2.9) by a multiple of the divisor of the
 * The resolutions `f₀` and `f` are `MMP.Intersection.IsResolution`; "`f₀` is an isomorphism over
   `U ∖ {x}`" is `U ∖ {x} ⊆ MMP.Mori.biregularLocus f₀`, and `Sing(S)` is `MMP.Mori.singularLocus`.
   "`-D` is ample over `U`" is `MMP.Mori.Divisor.IsAmpleOver`.
-* The auxiliary lemmas live in the namespaces `Proof_<tag>` of the two cards.
+* The auxiliary lemmas live in the `Proof_…` namespaces of the two main results.
 
 ## References
 

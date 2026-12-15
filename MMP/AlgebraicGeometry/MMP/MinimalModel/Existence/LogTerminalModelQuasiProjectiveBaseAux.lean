@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAu
 public import MMP.AlgebraicGeometry.MMP.Compactification.KltCompactificationExistsAux
 
 /-!
-Helpers of card `lem_bmn_qp_ltm`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bmn_qp_ltm` is a card.
+`ℝ`-Cartier pull-backs along isomorphic coefficients, used for the existence of log terminal models
+over a normal quasi-projective base.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bmn_qp_ltm
+namespace MMP.LogTerminalModelQuasiProjBase
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -47,4 +47,4 @@ theorem isRCartierPullback_of_coeff_iso
 
 end IsoHelpers
 
-end Helpers_lem_bmn_qp_ltm
+end MMP.LogTerminalModelQuasiProjBase

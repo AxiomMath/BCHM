@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.Algebra.Homology.FiniteResolutionDerivedVanishingAux
 
 /-!
-Helpers of card `lem_wpos_chase_surjective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_wpos_chase_surjective` is a card.
+Auxiliary lemmas on kernels and right derived functors along a resolution, used for surjectivity of
+direct images (`MMP/Algebra/Homology/ResolutionDirectImageSurjective.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_wpos_chase_surjective
+namespace MMP.ResolutionDirectImageSurjective
 
 universe u
 
@@ -43,7 +43,7 @@ variable [HasInjectiveResolutions C]
 
 theorem isZero_rightDerived_of_isZero (G : C ⥤ D) [G.Additive] (p : ℕ) {Z : C}
     (h : IsZero Z) : IsZero ((G.rightDerived p).obj Z) := by
-  haveI := Helpers_lem_wpos_chase_vanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
+  haveI := MMP.FiniteResolutionDerivedVanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
   letI := HasDerivedCategory.standard C
   letI := HasDerivedCategory.standard D
   exact Functor.map_isZero
@@ -72,7 +72,7 @@ theorem isZero_rightDerived_ker (G : C ⥤ D) [G.Additive] {ℓ : ℕ} (K : Chai
       (K.d_comp_d _ _ _))).g (hT j).epi_g hz
   | succ k ih =>
     intro j hj
-    exact Helpers_lem_wpos_chase_vanishing.isZero_rightDerived_X₃_of_shortExact G (hT j) (j + 2)
+    exact MMP.FiniteResolutionDerivedVanishing.isZero_rightDerived_X₃_of_shortExact G (hT j) (j + 2)
       (hX j) (ih (j + 1) (by omega))
 
 /-- The generic form of the surjectivity statement, for a left exact additive functor. -/
@@ -85,13 +85,13 @@ theorem epi_map_of_resolution (G : C ⥤ D) [G.Additive] [PreservesFiniteLimits 
   have hZ := isZero_rightDerived_ker G K hzero hexact hvan ℓ 0 (by omega)
   have hT := kerSC_shortExact hex
   have h1 : IsZero ((G.rightDerived 1).obj (kernel ε)) := by
-    refine Helpers_lem_wpos_chase_vanishing.isZero_rightDerived_X₃_of_shortExact G hT 1 ?_ hZ
+    refine MMP.FiniteResolutionDerivedVanishing.isZero_rightDerived_X₃_of_shortExact G hT 1 ?_ hZ
     by_cases h : 1 ≤ ℓ
     · exact hvan 1 le_rfl h
     · exact isZero_rightDerived_of_isZero G _ (hzero 1 (by omega))
   have hT2 : (ShortComplex.mk (kernel.ι ε) ε (kernel.condition ε)).ShortExact :=
     ShortComplex.ShortExact.mk' (ShortComplex.exact_kernel ε) inferInstance inferInstance
-  haveI := Helpers_lem_wpos_chase_vanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
+  haveI := MMP.FiniteResolutionDerivedVanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
   letI := HasDerivedCategory.standard C
   letI := HasDerivedCategory.standard D
   have h := (Stacks.DerivedIndexing.rightDerivedDeltaFunctorOfEnoughInjectives G).exact_δ₁ hT2 0
@@ -101,4 +101,4 @@ theorem epi_map_of_resolution (G : C ⥤ D) [G.Additive] [PreservesFiniteLimits 
 
 end Generic
 
-end Helpers_lem_wpos_chase_surjective
+end MMP.ResolutionDirectImageSurjective

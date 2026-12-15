@@ -53,7 +53,7 @@ namespace MMP
 
 namespace AffLocAux
 
-open TensorProduct Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open TensorProduct MMP.DerivativeIdealCoherence
 
 variable {W B : Scheme.{u}}
 
@@ -269,15 +269,15 @@ private lemma FD.eq_of_affine {f : W ⟶ B} {W₀ : W.Opens} (D₁ D₂ : FD f W
     (hV : IsAffineOpen V) (hUV : U ≤ V) (hUW : U ≤ W₀)
     (h : ∀ a : Γ(W, V), D₁.d U hUW (rs hUV a) = D₂.d U hUW (rs hUV a)) (X : W.Opens)
     (hX : X ≤ U) (a : Γ(W, X)) : D₁.d X (hX.trans hUW) a = D₂.d X (hX.trans hUW) a := by
-  apply Helpers_lem_tzn1_etale_derivations.ext_of_local
+  apply MMP.EtaleDerivationIdeal.ext_of_local
   intro x hx
-  obtain ⟨X₀, hX₀, hxX₀, hX₀X⟩ := Helpers_lem_tzn1_etale_derivations.exists_affine_nhd W hx
+  obtain ⟨X₀, hX₀, hxX₀, hX₀X⟩ := MMP.EtaleDerivationIdeal.exists_affine_nhd W hx
   refine ⟨X₀, hX₀X, hxX₀, ?_⟩
   have hX₀U := hX₀X.trans hX
   have hX₀V := hX₀U.trans hUV
-  have hres := Helpers_lem_tzn1_etale_derivations.etale_res hV hX₀ hX₀V
+  have hres := MMP.EtaleDerivationIdeal.etale_res hV hX₀ hX₀V
   have key : D₁.d X₀ (hX₀U.trans hUW) = D₂.d X₀ (hX₀U.trans hUW) :=
-    Helpers_lem_tzn1_etale_derivations.eq_of_etale (rs hX₀V) (RingHom.id Γ(W, X₀)) hres
+    MMP.EtaleDerivationIdeal.eq_of_etale (rs hX₀V) (RingHom.id Γ(W, X₀)) hres
       (D₁.d X₀ (hX₀U.trans hUW)) (D₂.d X₀ (hX₀U.trans hUW))
       (fun x y => D₁.leib X₀ _ x y)
       (fun x y => D₂.leib X₀ _ x y)
@@ -302,7 +302,7 @@ private abbrev GlueRel {f : W ⟶ B} {ι : Type*} (A : ι → W.Opens) (D : ∀ 
 private lemma FD.glueRel_unique {f : W ⟶ B} {ι : Type*} (A : ι → W.Opens) (D : ∀ i, FD f (A i))
     {W₀ : W.Opens} (hW₀ : W₀ ≤ ⨆ i, A i) {X : W.Opens} (hX : X ≤ W₀) {s t t' : Γ(W, X)}
     (h : GlueRel A D X s t) (h' : GlueRel A D X s t') : t = t' := by
-  apply Helpers_lem_tzn1_etale_derivations.ext_of_local
+  apply MMP.EtaleDerivationIdeal.ext_of_local
   intro x hx
   obtain ⟨i, hi⟩ := TopologicalSpace.Opens.mem_iSup.1 (hW₀ (hX hx))
   exact ⟨X ⊓ A i, inf_le_left, ⟨hx, hi⟩, by
@@ -339,7 +339,7 @@ private lemma FD.exists_glueRel {f : W ⟶ B} {ι : Type*} (A : ι → W.Opens) 
       exact ⟨i, hy, hi⟩)) sf hcomp
   refine ⟨t, ?_⟩
   intro i' Y hY hYi'
-  apply Helpers_lem_tzn1_etale_derivations.ext_of_local
+  apply MMP.EtaleDerivationIdeal.ext_of_local
   intro y hy
   obtain ⟨i, hi⟩ := TopologicalSpace.Opens.mem_iSup.1 (hW₀ (hX (hY hy)))
   refine ⟨Y ⊓ A i, inf_le_left, ⟨hy, hi⟩, ?_⟩
@@ -394,7 +394,7 @@ private lemma FD.exists_glue {f : W ⟶ B} {ι : Type*} (A : ι → W.Opens) (D 
     refine uniq X hX (f.appLE Y X hY b) _ _ (hT X hX _) ?_
     intro i Y' hY' hYi
     have : rs hY' (f.appLE Y X hY b) = f.appLE Y Y' (hY'.trans hY) b :=
-      Helpers_lem_tzn1_etale_derivations.resMap_appLE f hY hY' b
+      MMP.EtaleDerivationIdeal.resMap_appLE f hY hY' b
     rw [this, (D i).kill, map_zero]
   refine ⟨⟨fun X hX => AddMonoidHom.mk' (T X hX) (Tadd X hX), Tmul, fun {X X'} hX h s =>
     Tres X X' hX h s, Tkill⟩, ?_⟩
@@ -557,9 +557,9 @@ private theorem local_dep {k : Type u} [Field k] {sB : B ⟶ Spec (.of k)}
     let dε : logSpan DW f A.1 := ⟨derOf ε A.1 le_rfl, derOf_mem_logSpan hε⟩
     have h1 : e' (1 ⊗ₜ dε) = 0 := by
       apply Subtype.ext
-      refine Helpers_lem_tzn1_etale_derivations.derivation_eq_of_etale
+      refine MMP.EtaleDerivationIdeal.derivation_eq_of_etale
         (rs (W.basicOpen_le h))
-        (Helpers_lem_tzn1_etale_derivations.etale_res A.2 (A.2.basicOpen h) (W.basicOpen_le h))
+        (MMP.EtaleDerivationIdeal.etale_res A.2 (A.2.basicOpen h) (W.basicOpen_le h))
         _ _ (fun a => ?_)
       refine (he' 1 dε a).trans ?_
       rw [one_mul]
@@ -709,7 +709,7 @@ private theorem exists_FD_pow {k : Type u} [Field k] {sB : B ⟶ Spec (.of k)}
   refine ⟨N + M, E, hElog, ?_⟩
   intro X hXh a
   have hXV : X ≤ V := hXh.trans (W.basicOpen_le h)
-  apply Helpers_lem_tzn1_etale_derivations.ext_of_local
+  apply MMP.EtaleDerivationIdeal.ext_of_local
   intro x hx
   obtain ⟨i, hi⟩ := TopologicalSpace.Opens.mem_iSup.1 (hcover (hXV hx))
   refine ⟨X ⊓ A i, inf_le_left, ⟨hx, hi⟩, ?_⟩
@@ -725,7 +725,7 @@ private theorem exists_FD_pow {k : Type u} [Field k] {sB : B ⟶ Spec (.of k)}
 
 end AffLocAux
 
-open AffLocAux Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open AffLocAux MMP.DerivativeIdealCoherence
 
 /-- **Sections of the logarithmic derivation sheaf over a basic open come from the affine open
 after multiplying by a power of `h`.** Let `(W, D_W, f)` be a log smooth `B`-scheme, `V ⊆ W` an

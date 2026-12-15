@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_blowup_base_change_identification`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_blowup_base_change_identification` is a card.
+Irreducible components and generic points, used to identify Rees-algebra charts over a normalized
+base change.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_blowup_base_change_identification
+namespace MMP.ReesChartIdentification
 
 universe u
 
@@ -85,4 +85,4 @@ theorem isPullback_toNormalization_of_isOpenImmersion {A Z : Scheme.{u}} (j : A 
 
 
 
-end Helpers_lem_tzn1_cb_blowup_base_change_identification
+end MMP.ReesChartIdentification

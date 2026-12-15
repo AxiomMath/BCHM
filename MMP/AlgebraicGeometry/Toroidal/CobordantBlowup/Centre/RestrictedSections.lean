@@ -58,7 +58,7 @@ private theorem comap_sum_mul_pow {U Y T : Scheme.{u}} (ι' : Y ⟶ U) (ρ : U �
     (∑ j ∈ Finset.range (e + 1), (N j).comap ρ * Z ^ (e - j)).comap ι' =
       ∑ j ∈ Finset.range (e + 1), (N j).comap ρH * ZH ^ (e - j) := by
   have hm : ∀ I : U.IdealSheafData, I.comap ι' =
-      Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom ι' I := fun _ => rfl
+      MMP.SncChartMonomialIdeal.comapHom ι' I := fun _ => rfl
   rw [hm, map_sum]
   refine Finset.sum_congr rfl fun j _ => ?_
   rw [map_mul, map_pow]
@@ -129,12 +129,12 @@ public theorem IsToroidalCentre.weightedSectionIdeal_comap_subschemeι {k : Type
           I.subschemeι.appTop
             (c.ψ.appTop (AffineSpace.coord _ ⟨Fin.castLE (hl.trans hn) i⟩)) = 0 := by
         rintro I rfl
-        exact Helpers_lem_tzn1_submanifold_chart.appTop_subschemeι_ofIdealTop_eq_zero _ ⟨i, rfl⟩
+        exact MMP.SubmanifoldToroidalChart.appTop_subschemeι_ofIdealTop_eq_zero _ ⟨i, rfl⟩
       exact key _ hideal
     show Scheme.IdealSheafData.comap _ _ = _
-    rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image']
+    rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image']
     refine congrArg Scheme.IdealSheafData.ofIdealTop ?_
-    have := Helpers_lem_tzn1_cb_restricted_adapted_chart.span_image_restrict_eq
+    have := MMP.RestrictedAdaptedChart.span_image_restrict_eq
       (T := Spec (CommRingCat.of (AddMonoidAlgebra k c.Q)))
       (H.comap c.φ).subschemeι hl hn c.ψ ψH (pullback.snd _ _) (κ := PEmpty.{1})
       PEmpty.elim (d := 1) one_pos hvan h2 h3

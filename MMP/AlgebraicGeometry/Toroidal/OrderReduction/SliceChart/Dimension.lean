@@ -124,7 +124,7 @@ private theorem exists_chart_radical {W : Scheme.{u}} {f : W ⟶ B} {D : W.Ideal
   have h := c.comap_eq
   rw [← Scheme.IdealSheafData.comap_comp] at h
   rw [← Scheme.IdealSheafData.comap_comp]
-  exact Helpers_lem_tzn1_strict_smooth_chart.radical_comap_eq_of_comap_eq D
+  exact MMP.StrictSmoothChart.radical_comap_eq_of_comap_eq D
     ⟨closure (Set.range (Spec.map (CommRingCat.ofHom (AddMonoidAlgebra.mapDomainRingHom k
       (Algebra.GrothendieckAddGroup.of (M := c.Q))))).base)ᶜ, isClosed_closure⟩ c.φ _ h
 
@@ -284,7 +284,7 @@ private theorem exists_chart_prod {Y Y' : Scheme.{u}} {f : Y ⟶ B} {D : Y.Ideal
     AffineSpace.homOfVector_over _ _
   haveI : Etale g₀ := etale_pullback_homOfVector c.φ p1
     (p2.appTop ((Scheme.ΓSpecIso (.of k[T;T⁻¹])).inv (T 1)))
-  obtain ⟨e, he, hov, hel, her⟩ := Helpers_lem_tzn1_strict_smooth_chart.etaleAffineSpacePullback
+  obtain ⟨e, he, hov, hel, her⟩ := MMP.StrictSmoothChart.etaleAffineSpacePullback
     c.m 1 _ c.ψ rfl g₀
   rw [← Category.assoc g₀, hg₀U] at hov
   refine ⟨@ToroidalChartOverBase.mk _ _ _ _ sB DB (p1 ≫ f) (D.comap p1) y' c.V c.r c.u

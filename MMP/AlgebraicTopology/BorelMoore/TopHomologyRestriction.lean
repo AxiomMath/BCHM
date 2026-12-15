@@ -11,8 +11,8 @@ Let `X` be a complex scheme of dimension `n`, `Z ⊆ X` a Zariski closed subset 
 (Fulton, Lemma 19.1.1, exact sequence (6)).
 
 In the exact sequence `H_{2n} Z → H_{2n} X → H_{2n} U → H_{2n-1} Z`
-(`lem_ext_c19_bm_long_exact_sequence`) both outer groups vanish, since `2n - 1 > 2 (n - 1)`
-(`lem_c19_homology_vanishes_above_twice_dimension`).
+(the Borel–Moore long exact sequence) both outer groups vanish, since `2n - 1 > 2 (n - 1)`
+(Borel–Moore homology vanishes above twice the dimension).
 
 The dimension hypothesis is written `dim Z < n`, which for `n = 0` says `Z = ∅`. The statement
 holds for every closed subscheme `Z ⟶ X` over `ℂ` (no hypothesis on `dim X` is needed); the

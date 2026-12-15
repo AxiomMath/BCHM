@@ -614,11 +614,11 @@ private theorem comap_prod_higherDerivativeIdeal {k : Type u} [Field k] {Y X W :
     (I : Y.IdealSheafData) (J : X.IdealSheafData) (hIJ : I.comap g = J.comap h) (d : ℕ) :
     (∏ j ∈ Finset.Icc 1 d, higherDerivativeIdeal sY I j).comap g =
       (∏ j ∈ Finset.Icc 1 d, higherDerivativeIdeal sX J j).comap h := by
-  have e1 := map_prod (Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom g)
+  have e1 := map_prod (MMP.SncChartMonomialIdeal.comapHom g)
     (fun j => higherDerivativeIdeal sY I j) (Finset.Icc 1 d)
-  have e2 := map_prod (Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom h)
+  have e2 := map_prod (MMP.SncChartMonomialIdeal.comapHom h)
     (fun j => higherDerivativeIdeal sX J j) (Finset.Icc 1 d)
-  simp only [Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom_apply] at e1 e2
+  simp only [MMP.SncChartMonomialIdeal.comapHom_apply] at e1 e2
   rw [e1, e2]
   refine Finset.prod_congr rfl fun j _ => ?_
   rw [← higherDerivativeIdeal_comap' sY (g ≫ sY) g rfl hdimY I j, hIJ,
@@ -643,7 +643,7 @@ private theorem toricMorphism_comp_structure {R : Type*} {N N' : Type*} {M M' : 
       Spec.map (CommRingCat.ofHom
         (algebraMap k (supportedSubalgebra k (toricMonoid A p σ)))) := by
   unfold toricMorphism
-  exact Helpers_lem_tsr_smooth_chart.spec_map_algHom_comp_structure k _ _ _
+  exact MMP.ExistsSmoothToroidalChart.spec_map_algHom_comp_structure k _ _ _
 
 /-- Through a morphism `c` to a fibre product `X_σ ×_A V`, the two structure morphisms to
 `Spec k` agree. -/
@@ -681,9 +681,9 @@ private noncomputable def supportedEquiv (k : Type*) [CommSemiring k] {M₁ M₂
       have := (h (e.symm m)).2
       simp only [AddEquiv.apply_symm_apply] at this
       exact (h _).2 (by simpa using hm)))
-    (AlgHom.ext fun x => Subtype.ext (Helpers_lem_tsr_smooth_chart.mapDomain_equiv_symm e _))
+    (AlgHom.ext fun x => Subtype.ext (MMP.ExistsSmoothToroidalChart.mapDomain_equiv_symm e _))
     (AlgHom.ext fun x => Subtype.ext
-      (Helpers_lem_tsr_smooth_chart.mapDomain_equiv_symm e.symm (x : AddMonoidAlgebra k M₁)))
+      (MMP.ExistsSmoothToroidalChart.mapDomain_equiv_symm e.symm (x : AddMonoidAlgebra k M₁)))
 
 /-- **Smooth cones give smooth affine toric varieties**, for the lattice `Hom(N, ℤ)` in the
 smallest universe: it is compared with the lattice `ULift (Hom(N, ℤ))` in the universe of `k`. -/
@@ -881,9 +881,9 @@ private theorem comap_prod_higherDerivativeIdeal_eq_top {k : Type u} [Field k] {
     (hdimW : 1 ≤ d → ∀ Z ∈ irreducibleComponents W, 0 < topologicalKrullDim Z)
     (I : Y.IdealSheafData) (hI : I.comap g = ⊤) :
     (∏ j ∈ Finset.Icc 1 d, Resolution.higherDerivativeIdeal sY I j).comap g = ⊤ := by
-  have e1 := map_prod (Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom g)
+  have e1 := map_prod (MMP.SncChartMonomialIdeal.comapHom g)
     (fun j => Resolution.higherDerivativeIdeal sY I j) (Finset.Icc 1 d)
-  simp only [Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom_apply] at e1
+  simp only [MMP.SncChartMonomialIdeal.comapHom_apply] at e1
   rw [e1, ← Scheme.IdealSheafData.one_eq_top]
   refine Finset.prod_eq_one fun j hj => ?_
   have hd : 1 ≤ d := (Finset.mem_Icc.mp hj).1.trans (Finset.mem_Icc.mp hj).2

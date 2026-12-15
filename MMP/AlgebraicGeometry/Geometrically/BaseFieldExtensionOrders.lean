@@ -77,8 +77,8 @@ public theorem ord_map_pullback_fst_genericPoint {k L : Type u} [Field k] [Perfe
   have key := Scheme.Hom.ord_functionFieldMap_of_isReduced _ Q P hP
     (isReduced_quotient_stalkMap_pullback_fst f Q.genericPoint)
     (rationalFunctionsEquivFunctionField Z φ)
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
   simpa using key
 
 end MMP.Mori.PrimeDivisor

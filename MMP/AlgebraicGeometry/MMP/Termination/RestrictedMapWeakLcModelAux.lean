@@ -12,13 +12,13 @@ public import MMP.AlgebraicGeometry.Positivity.NumericallyTrivialNef
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bsl_terminal_negative_c`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_terminal_negative_c` is a card.
+Cartier combinations and ℝ-Cartier pullbacks, used to show the restricted map is a weak lc model.
+Used in `MMP/AlgebraicGeometry/MMP/Termination/RestrictedMapWeakLcModel.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_terminal_negative_c
+namespace MMP.RestrictedMapWeakLcModel
 
 universe u
 
@@ -84,4 +84,4 @@ theorem toRDivisor_injective_c {X' : Scheme.{0}} {D D' : Divisor X'}
 
 
 
-end Helpers_lem_bsl_terminal_negative_c
+end MMP.RestrictedMapWeakLcModel

@@ -425,7 +425,7 @@ private lemma card_le_of_generators {W U : Scheme.{u}} (φ : U ⟶ W) (I : W.Ide
     rw [hI, stalk_ofIdealTop_span, ← Set.range_comp]; rfl
   have hst2 : IdealSheafData.stalk (I.comap φ) x =
       Ideal.span (Set.range fun i => (φ.stalkMap x).hom (g i)) := by
-    rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux, ← hg, Ideal.map_span,
+    rw [MMP.MonomialBranches.stalk_comap_aux, ← hg, Ideal.map_span,
       ← Set.range_comp]; rfl
   have hspan : Ideal.span (Set.range fun i => U.presheaf.germ ⊤ x trivial (b i)) =
       Ideal.span (Set.range fun i => (φ.stalkMap x).hom (g i)) := hst.symm.trans hst2

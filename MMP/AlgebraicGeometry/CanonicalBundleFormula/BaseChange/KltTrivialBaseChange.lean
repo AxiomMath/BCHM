@@ -1527,7 +1527,7 @@ private theorem isLogDiscrepancy_forward {k : Type u} [Field k] [CharZero k]
       (Algebra.trdeg k W''.functionField).toNat = n) :=
     toNat_trdeg_functionField_of_topologicalKrullDim_eq hn''
   have hΩ' : pullbackRationalPluriForms (h ≫ sW) p (pullbackRationalPluriForms sW h Ω) ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero p hbij hd'' hΩ''
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero p hbij hd'' hΩ''
   have hC1 := pullbackRationalPluriForms_comp_of_dim_eq (sX := sW) h p hn hn'' hbij Ω
   have hKeq : divisorOfForm (pullbackRationalPluriForms (h ≫ sW) p
       (pullbackRationalPluriForms sW h Ω)) =
@@ -1666,7 +1666,7 @@ private theorem core_comparison {k : Type u} [Field k] [CharZero k]
       simpa only [map_add, QDivisor.toRDivisor_toQDivisor] using this
     obtain ⟨Dv, hDv, hvD⟩ := id hv
     obtain ⟨b₀, hb₀⟩ :=
-      Helpers_lem_bcv_lc_combination_non_klt_centres.exists_isLogDiscrepancy_of_canonical
+      MMP.SegmentNonKltCentres.exists_isLogDiscrepancy_of_canonical
         hW hK hKD (⟨Dv, hDv⟩ : ProperDivisorOver k sW)
     have hb₀' : IsLogDiscrepancy sW n (divisorOfForm Ω) (QDivisor.toRDivisor D) v b₀ := by
       rw [hvD]

@@ -159,7 +159,7 @@ private theorem fmr_mem_divisorialSubmodule_spec (D : Divisor (Spec (.of ℂ)))
     x ∈ D.divisorialSubmodule ⊤ := by
   haveI := fmr_isNormal_spec
   set g := rationalFunctionsEquivFunctionField _ (rationalFunctionsPresheafTopEquiv _ x) with hg
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' D ⊤ g
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' D ⊤ g
   have hid : ∀ y, (rationalFunctionsPresheaf (Spec (.of ℂ))).map
       (homOfLE le_top : (⊤ : (Spec (.of ℂ)).Opens) ⟶ ⊤).op y = y := fun y => by
     have : (homOfLE le_top : (⊤ : (Spec (.of ℂ)).Opens) ⟶ ⊤) = 𝟙 _ := rfl
@@ -190,7 +190,7 @@ private theorem fmr_rationalFunctionsEquivFunctionField_algebraMap {X : Scheme.{
   apply (rationalFunctionsEquivFunctionField X).symm.injective
   rw [RingEquiv.symm_apply_apply]
   funext Z
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) ⊤ s (by simp) Z trivial
   exact this.symm
 

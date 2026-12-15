@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Singularities.PltTerminalRestriction
 public import MMP.AlgebraicGeometry.Singularities.RealPltAdjunction
 
 /-!
-Helpers of card `lem_bsl_plt_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_plt_model` is a card.
+Exceptional divisors over a variety and separatedness of a structure morphism, used to show
+that a weak log canonical model of a plt pair is plt (`WeakLcModelOfPlt.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_plt_model
+namespace MMP.WeakLcModelOfPlt
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -51,4 +51,4 @@ theorem isSeparated_of_isSeparated_structure {Y : Scheme.{0}} (sY : Y ⟶ Spec (
 
 end Aux
 
-end Helpers_lem_bsl_plt_model
+end MMP.WeakLcModelOfPlt

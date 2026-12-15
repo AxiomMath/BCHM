@@ -196,7 +196,7 @@ variable {Y Y' : Scheme.{0}} [IsIntegral Y] [CompactSpace Y] [IsLocallyNoetheria
 that is, there is an isomorphism `e : Y ≅ Y'` over `ℂ`, and only the boundary is changed. In a
 terminal bridge this is the move `(Y_i, Θ_i) ⇝ (Y_i, Θ_i')`; that its coefficients do decrease,
 `Θ_i' ≤ Θ_i`, amounts to `a_i(s) ≤ a_{i+1}(s)`, a separate lemma of the source
-(`lem_oai4_graph`), and is not part of the definition of the move. -/
+(`MMP.Fourfold.IsGraphDivisor.exists_sub_eq_coeff_pullback`), and is not part of the definition. -/
 @[mmp "def_oai4_terminal_bridge"]
 def IsCoefficientDecrease (sY : Y ⟶ Spec (.of ℂ)) (_Θ : QDivisor Y) (sY' : Y' ⟶ Spec (.of ℂ))
     (_Θ' : QDivisor Y') : Prop :=

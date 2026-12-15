@@ -799,7 +799,7 @@ private theorem clsHom_theta {Q : Type*} [AddCommMonoid Q] {κ : Type*}
   refine (cls_eq_iff _ _ _).2 ⟨1, one_ne_zero, ?_⟩
   rw [one_smul, map_zero, sub_zero]
   exact ⟨Algebra.GrothendieckAddGroup.of p,
-    Helpers_lem_tzn1_or_face_splitting.lift_of' _ p⟩
+    MMP.ToricFaceGroupSplitting.lift_of' _ p⟩
 
 private theorem clsHom_nil {Q : Type*} [AddCommMonoid Q] {κ : Type*}
     (θ : (κ →₀ ℕ) →+ Q)

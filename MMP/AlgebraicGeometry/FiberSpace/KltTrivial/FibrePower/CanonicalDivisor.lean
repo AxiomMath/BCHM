@@ -334,11 +334,11 @@ private theorem zero_case {k : Type u} [Field k] [IsAlgClosed k] [CharZero k]
     change (divisorOfForm (ω.toPluriForms (e ≫ sT))).coeff Q =
       ((divisorOfForm ωT).pullback hωT
         (map_componentGenericPoint_notMem_supp_of_isDominant e _)).coeff Q
-    rw [Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' e hpb hψ Q hU,
+    rw [MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' e hpb hψ Q hU,
       coeff_divisorOfForm, hω, h1,
       MMP.Positivity.ord_functionFieldMap_of_isIso e Q P heq,
       ← coeff_divisorOfForm, h2,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
   have hrel : fibrePowerRelativeCanonicalDivisor sX Ω ωT hωT p h 0 = 0 := by
     unfold fibrePowerRelativeCanonicalDivisor
     simp

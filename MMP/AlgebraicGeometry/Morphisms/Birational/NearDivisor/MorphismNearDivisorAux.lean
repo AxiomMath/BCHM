@@ -11,13 +11,13 @@ public import MMP.AlgebraicGeometry.Divisor.Canonical.DivisorOfForm
 public import MMP.AlgebraicGeometry.MMP.Flip.FlippedCurveDiscrepancy
 
 /-!
-Helpers of card `lem_bsl_morphism_near_divisor`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_morphism_near_divisor` is a card.
+Function field maps and maps of top forms, used to write small birational maps near a divisor.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/MorphismNearDivisor.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_morphism_near_divisor
+namespace MMP.MorphismNearDivisor
 
 universe u
 
@@ -89,4 +89,4 @@ theorem toPluriForms_ne_zero_aux {k : Type u} [Field k] {X : Scheme.{u}} [IsInte
   rwa [PiTensorProduct.subsingletonEquiv_apply_tprod, map_zero] at h''
 
 
-end Helpers_lem_bsl_morphism_near_divisor
+end MMP.MorphismNearDivisor

@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.Basic
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafIso
 
 /-!
-Helpers of card `lem_bsl_morphism_near_divisor_image`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_morphism_near_divisor_image` is a card.
+Inclusions of dense opens are dominant, used to show a map near a divisor maps it onto its image.
+Used in `MMP/AlgebraicGeometry/Morphisms/Birational/NearDivisor/MorphismNearDivisorImage.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_morphism_near_divisor_image
+namespace MMP.MorphismNearDivisorImage
 
 universe u
 
@@ -28,4 +28,4 @@ lemma isDominant_homOfLE {X : Scheme.{u}} {B V : X.Opens} (hV : Dense (V : Set X
     (h : V ≤ B) : IsDominant (X.homOfLE h) :=
   Opens.isDominant_homOfLE hV h
 
-end Helpers_lem_bsl_morphism_near_divisor_image
+end MMP.MorphismNearDivisorImage

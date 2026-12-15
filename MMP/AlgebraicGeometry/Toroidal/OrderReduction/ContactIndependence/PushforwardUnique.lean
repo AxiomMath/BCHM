@@ -79,9 +79,9 @@ private theorem comap_boundary {Y Y' Y₁ Y₁' : Scheme.{u}} (φ : Y' ⟶ Y) (�
     (DY : Y.IdealSheafData) (hc : φ₁ ≫ σ = σ' ≫ φ) (hs : φ₁.appTop s = s') :
     (DY.comap σ ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {s})).radical.comap φ₁ =
       ((DY.comap φ).comap σ' ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {s'})).radical := by
-  rw [comap_radical_of_isIso, Helpers_lem_tzn1_qt_model_torific_reduction.comap_inf_of_isIso,
+  rw [comap_radical_of_isIso, MMP.TorifiedDirectSumReduction.comap_inf_of_isIso,
     ← Scheme.IdealSheafData.comap_comp, hc, Scheme.IdealSheafData.comap_comp,
-    Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+    MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
     Set.image_singleton, hs]
 
 /-- Two pushforwards of the same sequence along `H` are identified by an isomorphism of last

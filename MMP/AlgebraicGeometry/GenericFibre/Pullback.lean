@@ -54,7 +54,7 @@ open MMP.Mori
 
 section Aux
 
-open Helpers_lem_voc_sections_non_positive
+open MMP.NonPositiveSections
 
 /-- The order, along a prime divisor `F` of `X`, of the pull-back of a local equation along a
 dominant morphism of integral schemes: the order of vanishing of the image of the local equation
@@ -362,17 +362,17 @@ public theorem IsRCartierPullback.restrictAlong_geometricGenericFibre
           (f ≫ π).geometricGenericFibre ι' ⟶ (f ≫ π).fiber (genericPoint U))).comp
         (functionFieldMap ((f ≫ π).fiberι (genericPoint U)))) (functionFieldMap f a) := by
     intro a
-    have h1 := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply fY
+    have h1 := MMP.EtaleHenselization.functionFieldMap_comp_apply fY
       (pullback.fst _ _ ≫ π.fiberι (genericPoint U)) a
-    have h2 := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply
+    have h2 := MMP.EtaleHenselization.functionFieldMap_comp_apply
       (pullback.fst _ _ : π.geometricGenericFibre ι ⟶ π.fiber (genericPoint U))
       (π.fiberι (genericPoint U)) a
-    have h3 := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply
+    have h3 := MMP.EtaleHenselization.functionFieldMap_comp_apply
       (pullback.fst _ _ : (f ≫ π).geometricGenericFibre ι' ⟶ (f ≫ π).fiber (genericPoint U))
       ((f ≫ π).fiberι (genericPoint U) ≫ f) a
-    have h4 := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply
+    have h4 := MMP.EtaleHenselization.functionFieldMap_comp_apply
       ((f ≫ π).fiberι (genericPoint U)) f a
-    have h5 := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_congr hfY a
+    have h5 := MMP.EtaleHenselization.functionFieldMap_congr hfY a
     simp only [RingHom.comp_apply]
     rw [← h2, ← h4, ← h1, ← h3]
     exact h5

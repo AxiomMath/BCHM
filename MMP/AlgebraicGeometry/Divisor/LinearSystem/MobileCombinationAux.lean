@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.Principal
 public import MMP.AlgebraicGeometry.ProjectiveBundle.VectorBundles
 
 /-!
-Helpers of card `lem_bpr_one`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_one` is a card.
+Clearing denominators of reals by a positive integer, used to write effective `ℝ`-divisors as
+combinations of mobile divisors (`LinearSystem/MobileCombination.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_one
+namespace MMP.MobileCombination
 
 universe u
 
@@ -55,4 +55,4 @@ lemma exists_pos_nat_mul_int {ι : Type*} (s : Finset ι) (q : ι → ℚ) :
 
 end Arithmetic
 
-end Helpers_lem_bpr_one
+end MMP.MobileCombination

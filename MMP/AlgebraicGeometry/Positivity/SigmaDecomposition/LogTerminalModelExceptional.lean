@@ -192,7 +192,7 @@ private theorem isExceptionalPrimeDivisor_comp_aux {W' W Y : Scheme.{0}}
   haveI : IsIntegral W' := hW'.1.toIsIntegral
   haveI : IsProper (r ≫ q) := inferInstance
   have hrqb : IsBirationalMorphism (r ≫ q) := MMP.Mori.IsPair.isBirationalMorphism_comp hrb hqb
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hY hW''
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hY hW''
     hrqb]
   by_contra hlt
   push Not at hlt
@@ -224,7 +224,7 @@ private theorem isExceptionalPrimeDivisor_comp_aux {W' W Y : Scheme.{0}}
     Γ.genericPoint
   have hcoef : E'.coeff Γ = E.coeff G := coeff_eq_of_isRCartierPullback_aux Γ G hGw hEE
   have hexG := hexc G (hcoef ▸ hΓ)
-  have := (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hY
+  have := (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hY
     hW hqb G).mp hexG
   have h5 : 2 ≤ Order.coheight (q (r Γ.genericPoint)) := by rw [hGw]; exact this
   exact absurd hlt' (not_lt.mpr h5)
@@ -244,7 +244,7 @@ private theorem transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor_aux {
     Mori.RationalMap.transformPrimeDivisor (X := W) q.toRationalMap Q = none := by
   rcases hq : Mori.RationalMap.transformPrimeDivisor (X := W) q.toRationalMap Q with _ | F
   · rfl
-  · exact (Helpers_lem_voc_sections_non_positive.false_of_isExceptionalPrimeDivisor sY
+  · exact (MMP.NonPositiveSections.false_of_isExceptionalPrimeDivisor sY
       ((MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff q Q F).1 hq) h).elim
 
 /-- Every representative `g` of an inverse of a birational morphism `p` satisfies

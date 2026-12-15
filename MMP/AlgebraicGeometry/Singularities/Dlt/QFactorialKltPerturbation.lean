@@ -165,7 +165,7 @@ public theorem IsDivisoriallyLogTerminal.isKawamataLogTerminal_sub_smul_roundDow
       field_simp
     obtain ⟨μ, hμ⟩ := exists_isMultiplicityAlong_of_eq_sum (r := fun _ : Fin 1 => ε / M)
       (L := fun _ => (M : ℤ) • DivisorWithCoeffs.roundDown Δ) (fun _ => hMC) hpres hXn
-      (Helpers_lem_bcv_model_dlt_lc.hasNonemptyCenter_valuation E) (E := E) rfl
+      (MMP.DltLogCanonical.hasNonemptyCenter_valuation E) (E := E) rfl
     have h1 := IsDiscrepancy.sub_of_isMultiplicityAlong ha' hμ
     have hG : 0 ≤ Δ - (Δ - ε • Divisor.toRDivisor (DivisorWithCoeffs.roundDown Δ)) := by
       rw [sub_sub_cancel]
@@ -195,7 +195,7 @@ public theorem IsDivisoriallyLogTerminal.isKawamataLogTerminal_sub_smul_roundDow
     haveI : CompactSpace (Z.compl : X.Opens) := by
       haveI : AlgebraicGeometry.IsVariety k (Scheme.Opens.ι (Z.compl : X.Opens) ≫ sX) := hUv.1
       exact QuasiCompact.compactSpace_of_compactSpace (Scheme.Opens.ι (Z.compl : X.Opens) ≫ sX)
-    obtain ⟨E', hE'⟩ := Helpers_lem_bcv_model_dlt_lc.exists_isDiscrepancy_restrictOpen hXn
+    obtain ⟨E', hE'⟩ := MMP.DltLogCanonical.exists_isDiscrepancy_restrictOpen hXn
       (Z.compl : X.Opens) hK E hEU hωK hw
     by_contra hneg
     have hneg' : 1 + a ≤ 0 := not_lt.1 hneg

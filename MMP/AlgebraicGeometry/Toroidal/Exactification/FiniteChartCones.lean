@@ -539,7 +539,7 @@ public theorem IsLogSmoothOver.exists_finite_chartCones {k : Type u} [Field k]
       exact ⟨t, htT, hw⟩
     haveI := (ch t).etale_φ
     obtain ⟨O, hxO, hO⟩ :=
-      Helpers_lem_tzn1_al_submanifold_base_change_codim.exists_open_fibre_eq (ch t).φ x₀
+      MMP.SubmanifoldBaseChange.exists_open_fibre_eq (ch t).φ x₀
     subst hx₀
     refine ⟨FlattenConesAux.shrinkChart (ch t) O x₀ hxO, ⟨x₀, hxO⟩, ?_, ?_, ?_⟩
     · intro y

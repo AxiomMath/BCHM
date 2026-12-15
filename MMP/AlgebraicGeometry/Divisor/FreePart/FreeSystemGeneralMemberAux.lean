@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.MMP.Abundance.ComplementedNefThreefold
 public import MMP.AlgebraicGeometry.Singularities.Bertini.GeneralMemberSNC
 
 /-!
-Helpers of card `lem_bsl_free_part_general_member`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_free_part_general_member` is a card.
+Non-vanishing opens and global generation under pull-back, used for general members of a
+relatively free linear system (`FreePart/FreeSystemGeneralMember.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_free_part_general_member
+namespace MMP.FreeSystemGeneralMember
 
 universe u
 
@@ -96,4 +96,4 @@ theorem exists_nonvanishingOpen_of_isRelativelyFree
 
 end Helpers
 
-end Helpers_lem_bsl_free_part_general_member
+end MMP.FreeSystemGeneralMember

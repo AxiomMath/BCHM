@@ -23,12 +23,12 @@ import MMP.AlgebraicGeometry.Chow.CapDegreeDivisorGysinComponent
 import MMP.AlgebraicGeometry.RegularImmersion.OfSmooth
 
 /-!
-# thm mmp conductor isolated point algebraic kernel
+# The algebraic kernel of an isolated exceptional fibre
 
-Chain fold of: `thm_mmp_conductor_isolated_point_algebraic_kernel`.
+Proves `MMP.Fourfold.algebraicKernel_eq_orientedSurfaceClasses_of_finite_image`.
 -/
 
-/-! ### `thm_mmp_conductor_isolated_point_algebraic_kernel` -/
+/-! ### The algebraic kernel of an isolated exceptional fibre -/
 
 open AlgebraicGeometry CategoryTheory MMP
 open scoped MMP.SubschemeOver

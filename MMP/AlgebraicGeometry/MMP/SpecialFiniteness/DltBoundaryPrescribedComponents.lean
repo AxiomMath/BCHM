@@ -64,9 +64,9 @@ private theorem exists_valuation_eq_of_not_isExceptional (hX : IsNormalVariety k
     (F : ProperDivisorOver k sX) (hF : ¬ F.IsExceptional) :
     ∃ P : Mori.PrimeDivisor X, F.valuation = P.divisorialValuation ∧
       F.f F.E.genericPoint = P.genericPoint := by
-  obtain ⟨m, hm⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sX
+  obtain ⟨m, hm⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sX
   have hF' : ¬ F.toDivisorOver.IsExceptional := fun h =>
-    hF ((Helpers_lem_bqp_exceptional_contracted.isExceptional_iff_two_le_coheight' hm F).mpr
+    hF ((MMP.ExceptionalTransform.isExceptional_iff_two_le_coheight' hm F).mpr
       ((MMP.Mori.DivisorOver.isExceptional_iff_two_le_coheight hX _).mp h))
   obtain ⟨P, hP⟩ :=
     DivisorOver.exists_valuation_eq_divisorialValuation_of_not_isExceptional hX _ hF'
@@ -115,7 +115,7 @@ private theorem exists_isNonKltCentre_of_coeff_eq_one [PerfectField k] {n : ℕ}
   have hX := hΔ.1.isNormalVariety
   let DP : ProperDivisorOver k sX :=
     ⟨DivisorOver.ofPrimeDivisor k hX P, (inferInstance : IsProper (𝟙 X))⟩
-  obtain ⟨a, ha⟩ := Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+  obtain ⟨a, ha⟩ := MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
     hX hΔ.2.1 hΔ.2.2.1 DP
   have hval : DP.valuation = P.divisorialValuation := DivisorOver.valuation_ofPrimeDivisor hX P
   have ha' : a = -1 := by
@@ -242,8 +242,8 @@ public theorem exists_isDivisoriallyLogTerminal_roundDown_eq_single
       rw [E.center_eq_toDivisorOver_center, E.toDivisorOver.center_eq_closure_genericPoint]
       rfl
     have heq : P.genericPoint = E.f E.E.genericPoint := hgen.eq hgen'
-    obtain ⟨m', hm'⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sX
-    have h2 := (Helpers_lem_bqp_exceptional_contracted.isExceptional_iff_two_le_coheight' hm' E).mp
+    obtain ⟨m', hm'⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sX
+    have h2 := (MMP.ExceptionalTransform.isExceptional_iff_two_le_coheight' hm' E).mp
       hE
     rw [← heq, P.coheight_genericPoint] at h2
     norm_num at h2

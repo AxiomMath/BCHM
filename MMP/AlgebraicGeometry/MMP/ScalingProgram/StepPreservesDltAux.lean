@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAu
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.WeakLcModelComparison
 
 /-!
-Helpers of card `lem_bcv_scaling_one_step_dlt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_one_step_dlt` is a card.
+Simple normal crossings along open immersions, to show that a step of the program preserves dlt.
+Used in `MMP/AlgebraicGeometry/MMP/ScalingProgram/StepPreservesDlt.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_one_step_dlt
+namespace MMP.StepPreservesDlt
 
 open CategoryTheory AlgebraicGeometry
 open scoped WithZero
@@ -108,4 +108,4 @@ theorem isSNCDivisor_comap_of_forall_mem {V X : Scheme.{0}}
 
 end LogSmoothTransport
 
-end Helpers_lem_bcv_scaling_one_step_dlt
+end MMP.StepPreservesDlt

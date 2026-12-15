@@ -7,23 +7,23 @@ public import MMP.AlgebraicGeometry.Toric.SplitFreeCoordinateAux
 public import MMP.AlgebraicGeometry.Toric.BoundaryComponentsAux
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_strict_types`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_strict_types` is a card.
+Faces cut out by a free coordinate and orders of principal primes, used for boundary components
+meeting the biregular locus (`BiregularBoundaryComponents.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_strict_types
+namespace MMP.BiregularBoundaryComponents
 
 universe u
 
 open AlgebraicGeometry CategoryTheory TopologicalSpace
-open Helpers_lem_tzn1_qt_toric_valuations Helpers_lem_tzn1_qt_monoid_split
+open MMP.ToricBoundaryValuations MMP.SplitFreeCoordinate
 
 
 
 
-  Helpers_lem_tzn1_qt_boundary_components
+  MMP.ToricBoundaryComponents
 
 
 
@@ -57,4 +57,4 @@ lemma ord_eq_one_of_eq_span {R : Type*} [CommRing R] (P : Ideal R) [P.IsPrime] (
   exact (Ideal.isMaximal_def).1 inferInstance
 
 
-end Helpers_lem_tzn1_qt_model_torific_strict_types
+end MMP.BiregularBoundaryComponents

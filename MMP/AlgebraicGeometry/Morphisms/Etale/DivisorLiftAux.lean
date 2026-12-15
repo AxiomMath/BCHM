@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.MMP.Abundance.Basic
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 
 /-!
-Helpers of card `lem_tsr_etale_divisor_lift`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_etale_divisor_lift` is a card.
+Biregular opens, function field maps and orders of fractions, to lift divisors along étale maps.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/DivisorLift.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_etale_divisor_lift
+namespace MMP.EtaleHenselization
 
 universe u
 
@@ -214,4 +214,4 @@ theorem isBirationalMorphism_pullback_snd {W X Z : Scheme.{u}} [IrreducibleSpace
 
 end Helpers
 
-end Helpers_lem_tsr_etale_divisor_lift
+end MMP.EtaleHenselization

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_toric_valuations`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_toric_valuations` is a card.
+Additivity of the monomial embedding, used to compute the boundary valuations of a toric monoid
+(`MMP/AlgebraicGeometry/Toric/BoundaryValuations.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_toric_valuations
+namespace MMP.ToricBoundaryValuations
 
 universe u
 
@@ -31,4 +31,4 @@ lemma of'_ne_zero {k : Type u} [Field k] {Q : Type u} [AddCommMonoid Q] (q : Q) 
 
 
 
-end Helpers_lem_tzn1_qt_toric_valuations
+end MMP.ToricBoundaryValuations

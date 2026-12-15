@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.Henselian.ArtinApproximation
 
 /-!
-Helpers of card `lem_tzn1_cb_henselization_normal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_henselization_normal` is a card.
+A henselization inside a separable closure, used to study the henselization of a noetherian normal
+local domain (`HenselizationNormalDomain.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_henselization_normal
+namespace MMP.HenselizationNormalDomain
 
 universe u v
 
@@ -31,4 +31,4 @@ theorem exists_isHenselization_of_sepClosure (A : Type u) [CommRing A] [IsLocalR
     IsLocalRing.exists_strictHenselization A Rh hind hbij.2 κ
   exact ⟨Rsh, _, _, _, IsHenselization.of_ind_etale.{u, u, u} hhen hind' ⟨e, he⟩⟩
 
-end Helpers_lem_tzn1_cb_henselization_normal
+end MMP.HenselizationNormalDomain

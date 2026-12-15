@@ -12,13 +12,13 @@ public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 public import MMP.AlgebraicGeometry.Singularities.CrepantBoundary
 
 /-!
-Helpers of card `lem_bnv_ltm_exceptional_n_sigma`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_ltm_exceptional_n_sigma` is a card.
+Cartier combinations from `ℝ`-Cartier pull-backs, used for exceptional divisors of
+a negative birational contraction and their numerical orders (`LogTerminalModelExceptional.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_ltm_exceptional_n_sigma
+namespace MMP.ExceptionalNumericalOrder
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -54,4 +54,4 @@ theorem isCartierCombination_of_isRCartierPullback_right_aux {X Y : Scheme.{0}}
 
 end Helpers
 
-end Helpers_lem_bnv_ltm_exceptional_n_sigma
+end MMP.ExceptionalNumericalOrder

@@ -102,7 +102,7 @@ public theorem normalCrossingIdeal_comap_compl_supp {k : Type u} [Field k] {Y : 
   have hmap : (normalCrossingIdeal sY D d).comap (Scheme.Opens.ι D.supp.compl) =
       ∏ j ∈ Finset.Icc 1 d, (MMP.Resolution.higherDerivativeIdeal sY D.suppIdeal j).comap
         (Scheme.Opens.ι D.supp.compl) :=
-    map_prod (Helpers_lem_tsr_snc_monomial_ideal_chart.comapHom (Scheme.Opens.ι D.supp.compl))
+    map_prod (MMP.SncChartMonomialIdeal.comapHom (Scheme.Opens.ι D.supp.compl))
       _ _
   rw [hmap, ← Scheme.IdealSheafData.one_eq_top]
   refine Finset.prod_eq_one fun j hj => ?_

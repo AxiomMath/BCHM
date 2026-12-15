@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_ak_smooth_pullback_uniformizer`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_smooth_pullback_uniformizer` is a card.
+Maximal ideals of localisations and comaps of points, for components of a smooth pullback.
+Used in `MMP/AlgebraicGeometry/Morphisms/Smooth/PullbackGenericPointMaximalIdeal.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_smooth_pullback_uniformizer
+namespace MMP.NormalizedBlowupActionLift
 
 universe u
 
@@ -71,4 +71,4 @@ theorem comap_eq_and_minimal {X Y : Scheme.{u}} (h : X ⟶ Y) {ζ : X}
     · rw [fromSpec_comap_eq h hU hV e, hPp, hp]
 
 
-end Helpers_lem_tsr_ak_smooth_pullback_uniformizer
+end MMP.NormalizedBlowupActionLift

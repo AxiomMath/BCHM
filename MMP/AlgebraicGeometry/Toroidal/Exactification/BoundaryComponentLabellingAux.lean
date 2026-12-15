@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Resolution.OneBlowupTotalTransform
 public import MMP.AlgebraicGeometry.Divisor.PullbackExistence
 
 /-!
-Helpers of card `lem_tzn1_or_flatten_labelling`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_flatten_labelling` is a card.
+Stalk ideals of prime divisors and spans of smooth coordinates, used to show that base charts label
+the boundary components through a point (`BoundaryComponentLabelling.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_flatten_labelling
+namespace MMP.BoundaryComponentLabelling
 
 universe u
 
@@ -82,7 +82,7 @@ theorem prime_span_of_smooth_aux {k : Type u} [Field k] {ι S A : Type u} [Finit
   have hτ : τ.Smooth := by
     refine RingHom.Smooth.comp
       (RingHom.Smooth.of_bijective (MvPolynomial.pUnitAlgEquiv k).symm.bijective) ?_
-    exact Helpers_lem_tzn1_or_sharp_chart_base_chart.aux_smooth_rename (R := k) _
+    exact MMP.BaseChartRestriction.aux_smooth_rename (R := k) _
       (fun _ _ _ => Subsingleton.elim _ _)
   have hτX : τ Polynomial.X = X i := by
     simp [τ]
@@ -100,7 +100,7 @@ theorem prime_span_of_smooth_aux {k : Type u} [Field k] {ι S A : Type u} [Finit
     show ψ₁ Polynomial.X ∈ 𝔮
     simpa [ψ₁, hτX] using hi
   obtain ⟨hd, -⟩ :=
-    Helpers_lem_tzn1_cb_branches_monomial.isDomain_isIntegrallyClosed_quotient_localization_aux
+    MMP.MonomialBranches.isDomain_isIntegrallyClosed_quotient_localization_aux
       (R := Polynomial k) (S := S) (A := A) 𝔮 (Ideal.span {(Polynomial.X : Polynomial k)}) hP
   have : Ideal.map (algebraMap (Polynomial k) A) (Ideal.span {(Polynomial.X : Polynomial k)}) =
       Ideal.span {algebraMap S A (ψ (X i))} := by
@@ -226,4 +226,4 @@ theorem eq_of_stalkIdeal_le_aux {X : Scheme.{u}} (E E' : PrimeDivisor X) {x : X}
 end StalkAux
 
 
-end Helpers_lem_tzn1_or_flatten_labelling
+end MMP.BoundaryComponentLabelling

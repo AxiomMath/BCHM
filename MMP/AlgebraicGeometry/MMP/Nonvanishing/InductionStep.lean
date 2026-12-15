@@ -69,7 +69,7 @@ public theorem nonvanishing {n : ℕ} (hB : SpecialFiniteness n)
   haveI : IsNormal (π.fiber (genericPoint U)) := MMP.Scheme.Hom.isNormal_fiber_genericPoint π
   haveI : IsNoetherian (π.fiber (genericPoint U)) := MMP.Mori.isNoetherian_fiber π (genericPoint U)
   haveI : IsDominant (π.fiberι (genericPoint U)) :=
-    Helpers_lem_bfd_geometric_generic_fibre_klt.isDominant_of_map_genericPoint_eq _
+    MMP.GeometricGenericFibreKlt.isDominant_of_map_genericPoint_eq _
       (MMP.Scheme.Hom.fiberι_genericPoint_eq_and_isIso_stalkMap π).1
   haveI : TopologicalSpace.NoetherianSpace (π.fiber (genericPoint U)) := inferInstance
   haveI : IrreducibleSpace (π.fiber (genericPoint U)) := inferInstance

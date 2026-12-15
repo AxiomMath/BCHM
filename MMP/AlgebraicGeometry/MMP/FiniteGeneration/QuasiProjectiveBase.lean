@@ -158,7 +158,7 @@ private theorem isRCartierPullback_and_isNonPositive_of_isIso {X Z U : Scheme.{0
   have hqb : IsBirationalMorphism e := isBirationalMorphism_of_isIso e
   obtain ⟨G, hG, -⟩ := existsUnique_isRCartierPullback (inv e) hc
   have hGc : IsCartierCombination G :=
-    Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback hG
+    MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback hG
   obtain ⟨G', hG', -⟩ := existsUnique_isRCartierPullback e hGc
   have h1 := IsRCartierPullback.comp hG hG'
   rw [IsIso.hom_inv_id] at h1
@@ -207,7 +207,7 @@ private theorem isRCartierPullback_and_isNonPositive_of_isIso {X Z U : Scheme.{0
 /-- The inclusion of a nonempty open subscheme of an integral scheme is birational. -/
 private theorem isBirationalMorphism_ι_aux {Y : Scheme.{0}} [IsIntegral Y] (W : Y.Opens)
     [Nonempty W] : IsBirationalMorphism W.ι := by
-  haveI : IsDominant W.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty W
+  haveI : IsDominant W.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty W
   have hU : Dense ((⊤ : W.toScheme.Opens) : Set W.toScheme) := dense_univ
   have hd : Dense ((((⊤ : W.toScheme.Opens)).ι ≫ W.ι).opensRange : Set Y) := by
     rw [Scheme.Hom.coe_opensRange, Scheme.Hom.comp_base, TopCat.coe_comp, Set.range_comp,
@@ -306,7 +306,7 @@ private theorem isKawamataLogTerminal_of_isCanonicalDivisor_aux {X : Scheme.{0}}
         abel
       simpa only [toRDivisor_eq_mapCoeffs] using this
   exact ⟨h.1, hK', hc, fun F hF b hb => h.2.2.2 F hF b
-    (Helpers_lem_bcv_non_klt_centres_strata.isLogDiscrepancy_of_canonical_aux hK h.2.2.1 hb)⟩
+    (MMP.NonKltCentresStrata.isLogDiscrepancy_of_canonical_aux hK h.2.2.1 hb)⟩
 
 private theorem mapPrimeDivisors_apply_eq_zero_aux {X Y : Scheme.{0}} {R : Type*}
     [AddCommMonoid R]

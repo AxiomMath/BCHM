@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.MonomialIdealSNC
 
 /-!
-Helpers of card `lem_tsr_snc_monomial_ideal_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_snc_monomial_ideal_chart` is a card.
+Pull-back of ideal sheaves as a multiplicative map and spans of finite sums, used for
+monomial ideals in an snc chart (`MonomialIdealSheafChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_snc_monomial_ideal_chart
+namespace MMP.SncChartMonomialIdeal
 
 universe u
 
@@ -54,4 +54,4 @@ theorem sum_span_singleton_eq_span_image {R ι : Type*} [CommSemiring R] [Decida
     rw [Finset.sum_insert ha, ih, Finset.coe_insert, Set.image_insert_eq, Ideal.span_insert,
       Ideal.add_eq_sup]
 
-end Helpers_lem_tsr_snc_monomial_ideal_chart
+end MMP.SncChartMonomialIdeal

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_monomial_base_change`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_monomial_base_change` is a card.
+Spans of images under multiplication by units, used to show that monomial ideals are preserved by
+base change (`MMP/AlgebraicGeometry/Toroidal/MonomialIdeal/BaseChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_monomial_base_change
+namespace MMP.MonomialIdealBaseChange
 
 universe u
 
@@ -37,4 +37,4 @@ theorem span_image_eq_of_unit {R : Type*} [CommRing R] {ι₁ ι₂ : Type*} (S 
     rw [this]
     exact Ideal.mul_mem_left _ _ (Ideal.subset_span ⟨q, hq, rfl⟩)
 
-end Helpers_lem_tzn1_or_monomial_base_change
+end MMP.MonomialIdealBaseChange

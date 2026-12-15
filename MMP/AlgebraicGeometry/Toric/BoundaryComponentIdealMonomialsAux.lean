@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_valuation_ideal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_valuation_ideal` is a card.
+Order of vanishing along a boundary component, used to describe its ideal by monomials
+(`MMP/AlgebraicGeometry/Toric/BoundaryComponentIdealMonomials.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_valuation_ideal
+namespace MMP.BoundaryComponentIdealMonomials
 
 universe u
 
@@ -26,4 +26,4 @@ theorem one_le_ord_iff {R : Type*} [CommRing R] (x : R) :
     not_subsingleton_iff_nontrivial, Ideal.Quotient.nontrivial_iff, Ne,
     Ideal.span_singleton_eq_top]
 
-end Helpers_lem_tzn1_qt_valuation_ideal
+end MMP.BoundaryComponentIdealMonomials

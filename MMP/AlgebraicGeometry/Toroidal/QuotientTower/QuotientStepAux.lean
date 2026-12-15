@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_tower_quotient_step`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_tower_quotient_step` is a card.
+Monoid schemes and the product and unit algebras, used to describe the good quotient of a cobordant
+blow-up as a relative `Proj` (`QuotientStep.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_tower_quotient_step
+namespace MMP.CobordantQuotientStep
 
 universe u
 
@@ -92,4 +92,4 @@ noncomputable def monUliftIso :
 end Torus
 
 
-end Helpers_lem_tzn1_qt_tower_quotient_step
+end MMP.CobordantQuotientStep

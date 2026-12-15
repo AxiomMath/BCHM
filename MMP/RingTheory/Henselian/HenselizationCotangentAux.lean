@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.Henselian.ArtinApproximation
 
 /-!
-Helpers of card `lem_tzn1_qt_henselization_cotangent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_henselization_cotangent` is a card.
+Approximation modulo powers of the maximal ideal in a henselization, used to show that a local ring
+and its henselization have the same infinitesimal neighbourhoods (`HenselizationCotangent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_henselization_cotangent
+namespace MMP.HenselizationCotangent
 
 open IsLocalRing
 
@@ -74,4 +74,4 @@ theorem exists_sub_mem_maximalIdeal_pow_henselization {R : Type*} [CommRing R]
     convert hs using 1
     simp; ring
 
-end Helpers_lem_tzn1_qt_henselization_cotangent
+end MMP.HenselizationCotangent

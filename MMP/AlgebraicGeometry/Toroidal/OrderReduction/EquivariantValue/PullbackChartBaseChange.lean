@@ -152,7 +152,7 @@ private theorem comap_vanishingIdeal_preimage {X Y : Scheme.{u}} (h : X ⟶ Y) [
     (T : TopologicalSpace.Closeds Y) :
     (Scheme.IdealSheafData.vanishingIdeal T).comap h =
       Scheme.IdealSheafData.vanishingIdeal (T.preimage h.continuous) :=
-  Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h T _ rfl
+  MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h T _ rfl
 
 private theorem exists_chart_aux {Z B'' : Scheme.{u}} (G : Over Z) [GrpObj G]
     {Y X S0 S1 P : Over Z} [ModObj G Y] [ModObj G X] (φ : Y ⟶ X)
@@ -301,13 +301,13 @@ public theorem SliceChart.exists_comap_of_isNormalizedBaseChange {k : Type u} [F
   have hP' := bc_transport hB hPL.isoPullback (ρ.DS.comap (snd G (Over.mk (ρ.fS ≫ sB))).left)
     (g₂ := q.left) (f₂ := pQ.left ≫ f'') (by simp) (by simp)
   haveI hsm : Smooth (snd G (Over.mk (fS'' ≫ sB''))).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
   haveI hsm0 : Smooth (snd G (Over.mk (ρ.fS ≫ sB))).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+    MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
   have hA := hS.pullback_of_smooth (snd G (Over.mk (ρ.fS ≫ sB))).left
   have hpbS : IsPullback (G ◁ γ₁).left (snd G (Over.mk (fS'' ≫ sB''))).left
       (snd G (Over.mk (ρ.fS ≫ sB))).left g₁ :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux G γ₁
+    MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux G γ₁
   have hA' := bc_transport hA hpbS.isoPullback (ρ.DS.comap (snd G (Over.mk (ρ.fS ≫ sB))).left)
     (g₂ := (G ◁ γ₁).left) (f₂ := (snd G (Over.mk (fS'' ≫ sB''))).left ≫ fS'')
     hpbS.isoPullback_hom_fst (by rw [← Category.assoc, hpbS.isoPullback_hom_snd])

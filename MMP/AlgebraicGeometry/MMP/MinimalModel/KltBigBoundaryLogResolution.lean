@@ -113,7 +113,7 @@ private theorem exists_map_eq_of_not_isExceptional {X Z : Scheme.{0}} {sX : X �
     (hQ : ¬ IsExceptionalPrimeDivisor sX f Q) :
     ∃ P : Mori.PrimeDivisor X, f Q.genericPoint = P.genericPoint := by
   var_inst hX sX
-  obtain ⟨n, hn⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sX
+  obtain ⟨n, hn⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sX
   obtain ⟨P, hP, -⟩ := exists_primeDivisor_of_not_isExceptionalPrimeDivisor hX hn f hZ hf hQ
   exact ⟨P, hP⟩
 
@@ -123,7 +123,7 @@ private theorem not_isExceptional_of_map_eq {X Z : Scheme.{0}} {sX : X ⟶ Spec 
     (hf : IsBirationalMorphism f) {Q : Mori.PrimeDivisor Z} {P : Mori.PrimeDivisor X}
     (h : f Q.genericPoint = P.genericPoint) : ¬ IsExceptionalPrimeDivisor sX f Q := by
   var_inst hX sX
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hZ
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hZ
     hf Q, h, P.coheight_genericPoint]
   norm_num
 

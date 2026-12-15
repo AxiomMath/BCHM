@@ -129,8 +129,8 @@ private theorem bdry_step {Y₀ Y₁ X₀ X₁ Z₀ Z₁ : Scheme.{u}}
     ((DX₀.comap σH ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {sH})).radical).comap e' =
       ((DY₀.comap σ ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {t})).radical.comap
         ι'').radical := by
-  rw [Helpers_lem_tzn1_al_centre_descends_torus_reduction.comap_rad_of_isIso,
-    Helpers_lem_tzn1_al_centre_descends_torus_reduction.rad_comap_rad,
+  rw [MMP.ToroidalCentreReassociation.comap_rad_of_isIso,
+    MMP.ToroidalCentreReassociation.rad_comap_rad,
     ← Scheme.IdealSheafData.vanishingIdeal_support,
     ← Scheme.IdealSheafData.vanishingIdeal_support
       (I := (DY₀.comap σ ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {t})).comap ι'')]
@@ -139,8 +139,8 @@ private theorem bdry_step {Y₀ Y₁ X₀ X₁ Z₀ Z₁ : Scheme.{u}}
   rw [SetLike.mem_coe, SetLike.mem_coe]
   have hE : (Scheme.IdealSheafData.ofIdealTop (Ideal.span {sH})).comap e' =
       (Scheme.IdealSheafData.ofIdealTop (Ideal.span {t})).comap ι'' := by
-    rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+    rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
       Set.image_singleton, Set.image_singleton, hs]
   have key : ∀ y : Z₀, e₀ y ∈ DX₀.support ↔ ι₀ y ∈ DY₀.support := fun y => by
     rw [← mem_support_comap_iff, hbd, Scheme.IdealSheafData.support_radical,
@@ -175,8 +175,8 @@ private theorem cct_restrict {Y₀ Y₁ X₀ X₁ Z₀ Z₁ : Scheme.{u}}
   have h1 := DerivTransformAux.comap_eq_pow_mul σ t ht G e hGle
   have h2 := DerivTransformAux.comap_eq_pow_mul σH sH hs T e hTle
   have hE : (Scheme.IdealSheafData.ofIdealTop (Ideal.span {t})).comap ι'' = EH.comap e'.hom := by
-    rw [hEH, Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+    rw [hEH, MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
       Set.image_singleton, Set.image_singleton, hst]
   have key : (EH.comap e'.hom) ^ e * (cobordantControlledTransform σ t G e).comap ι'' =
       (EH.comap e'.hom) ^ e * (cobordantControlledTransform σH sH T e).comap e'.hom := by
@@ -273,29 +273,29 @@ private def LocalData {Y : Scheme.{u}} (fY : Y ⟶ B) (DY H' : Y.IdealSheafData)
 private theorem le_of_forall_exists_comap_le {Y : Scheme.{u}} {I J : Y.IdealSheafData}
     (h : ∀ y : Y, ∃ U : Y.Opens, y ∈ U ∧ I.comap U.ι ≤ J.comap U.ι) : I ≤ J := by
   refine Scheme.IdealSheafData.le_def.2 fun V g hg => ?_
-  refine Helpers_lem_tzn1_mk_derivative_ideal_coherent.mem_of_local V _ g fun y hy => ?_
+  refine MMP.DerivativeIdealCoherence.mem_of_local V _ g fun y hy => ?_
   obtain ⟨U, hyU, hle⟩ := h y
   obtain ⟨yh, rfl⟩ : y ∈ Set.range U.ι := by
     rw [Scheme.Opens.range_ι]; exact hyU
   obtain ⟨Vh, hVh, hyh, hsub⟩ := exists_isAffineOpen_mem_and_subset (X := U.toScheme) (x := yh)
     (U := U.ι ⁻¹ᵁ V.1) hy
-  have hle' : (Helpers_lem_tzn1_mk_derivative_ideal_coherent.imgAff U ⟨Vh, hVh⟩).1 ≤ V.1 := by
+  have hle' : (MMP.DerivativeIdealCoherence.imgAff U ⟨Vh, hVh⟩).1 ≤ V.1 := by
     rintro _ ⟨z, hz, rfl⟩
     exact hsub hz
-  refine ⟨Helpers_lem_tzn1_mk_derivative_ideal_coherent.imgAff U ⟨Vh, hVh⟩, hle',
+  refine ⟨MMP.DerivativeIdealCoherence.imgAff U ⟨Vh, hVh⟩, hle',
     ⟨yh, hyh, rfl⟩, ?_⟩
-  rw [show Ideal.map (Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs hle') (J.ideal V) =
-    J.ideal (Helpers_lem_tzn1_mk_derivative_ideal_coherent.imgAff U ⟨Vh, hVh⟩) from
+  rw [show Ideal.map (MMP.DerivativeIdealCoherence.rs hle') (J.ideal V) =
+    J.ideal (MMP.DerivativeIdealCoherence.imgAff U ⟨Vh, hVh⟩) from
     J.map_ideal hle']
-  have h1 : Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs hle' g ∈
-      I.ideal (Helpers_lem_tzn1_mk_derivative_ideal_coherent.imgAff U ⟨Vh, hVh⟩) := by
+  have h1 : MMP.DerivativeIdealCoherence.rs hle' g ∈
+      I.ideal (MMP.DerivativeIdealCoherence.imgAff U ⟨Vh, hVh⟩) := by
     rw [← I.map_ideal hle']; exact Ideal.mem_map_of_mem _ hg
-  have h2 : (U.ι.appIso Vh).hom (Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs hle' g) ∈
+  have h2 : (U.ι.appIso Vh).hom (MMP.DerivativeIdealCoherence.rs hle' g) ∈
       (I.comap U.ι).ideal ⟨Vh, hVh⟩ := by
-    rw [Helpers_lem_tzn1_mk_derivative_ideal_coherent.mem_comap_iff, Iso.hom_inv_id_apply]
+    rw [MMP.DerivativeIdealCoherence.mem_comap_iff, Iso.hom_inv_id_apply]
     exact h1
   have h3 := Scheme.IdealSheafData.le_def.1 hle ⟨Vh, hVh⟩ h2
-  rw [Helpers_lem_tzn1_mk_derivative_ideal_coherent.mem_comap_iff, Iso.hom_inv_id_apply] at h3
+  rw [MMP.DerivativeIdealCoherence.mem_comap_iff, Iso.hom_inv_id_apply] at h3
   exact h3
 
 private theorem foldr_replicate_eq_iterate {α R : Type*} (φ : α → R → R) (a : α) (i : ℕ) (g : R) :
@@ -516,13 +516,13 @@ private theorem strict_gen {W W' : Scheme.{u}} (σ : W' ⟶ W) (t : Γ(W', ⊤))
   simp only [Stacks.IdealSheaf.comap_mul, comap_pow_sheaf, pow_one] at hE1
   have hc1 : (Scheme.IdealSheafData.ofIdealTop (Ideal.span {t})).comap U₁.ι =
       Scheme.IdealSheafData.ofIdealTop (Ideal.span {U₁.ι.appTop t}) := by
-    rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+    rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
       Set.image_singleton]
   have hc2 : (H.comap σ).comap U₁.ι =
       Scheme.IdealSheafData.ofIdealTop (Ideal.span {(σ ∣_ U₀).appTop h}) := by
     rw [← Scheme.IdealSheafData.comap_comp, ← morphismRestrict_ι,
       Scheme.IdealSheafData.comap_comp, hh,
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
       Set.image_singleton]
   rw [hc1, hc2] at hE1
   have hnzd' : ∀ O : U₁.toScheme.Opens, (U₁.toScheme.presheaf.map (homOfLE (le_top : O ≤ ⊤)).op).hom
@@ -629,7 +629,7 @@ private theorem comap_eq_ofIdealTop_of_span {W : Scheme.{u}} (H : W.IdealSheafDa
     (U : W.affineOpens) (s : Γ(W, U.1)) (hHU : H.ideal U = Ideal.span {s})
     (U₂ : W.Opens) (hle : U₂ ≤ U.1) :
     H.comap U₂.ι = Scheme.IdealSheafData.ofIdealTop
-      (Ideal.span {U₂.topIso.inv (Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs hle s)}) := by
+      (Ideal.span {U₂.topIso.inv (MMP.DerivativeIdealCoherence.rs hle s)}) := by
   refine Scheme.IdealSheafData.ext (funext fun V => ?_)
   have e : V.1 ≤ U₂.ι ⁻¹ᵁ U.1 := fun z _ => hle z.2
   have e₂ : V.1 ≤ U₂.ι ⁻¹ᵁ U₂ := fun z _ => z.2
@@ -643,7 +643,7 @@ private theorem comap_eq_ofIdealTop_of_span {W : Scheme.{u}} (H : W.IdealSheafDa
   have h3 := Scheme.Hom.appLE_map U₂.ι (U := U₂) (V := ⊤) (V' := V.1) (by exact fun z _ => z.2)
     (homOfLE le_top).op
   have h4 := congrArg (fun m => (ConcreteCategory.hom m)
-    (Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs hle s)) h3
+    (MMP.DerivativeIdealCoherence.rs hle s)) h3
   simp only [CommRingCat.comp_apply] at h4
   rw [MaxContactAux.appLE_top_eq U₂ _ (fun z _ => z.2)] at h4
   exact h2.symm.trans h4.symm
@@ -657,17 +657,17 @@ private theorem exists_normalized_derivation {Y B : Scheme.{u}} {g : Y ⟶ B}
     ∃ D' : (PresheafOfModulesOfCommRing.unit Y.presheaf).Derivation g.c,
       IsLogDerivation DY D' ∧ D'.d (X := op ⊤) h = (1 : Γ(Y, ⊤)) := by
   obtain ⟨v, rfl⟩ := hu
-  refine ⟨Helpers_lem_tzn1_al_centre_descends_euler.lincomb g
+  refine ⟨MMP.TorusFactorEulerDerivation.lincomb g
     (fun _ : Unit => ((v⁻¹ : Units _) : Γ(Y, ⊤))) (fun _ => D), ?_, ?_⟩
   · intro V a ha
-    rw [Helpers_lem_tzn1_al_centre_descends_euler.lincomb_d]
+    rw [MMP.TorusFactorEulerDerivation.lincomb_d]
     simp only [Finset.univ_unique, Finset.sum_singleton]
     have h1 := Ideal.mul_mem_left (DY.ideal V)
       (Y.presheaf.map (homOfLE le_top : V.1 ⟶ ⊤).op ((v⁻¹ : Units _) : Γ(Y, ⊤))) (hD V a ha)
     exact h1
-  · rw [Helpers_lem_tzn1_al_centre_descends_euler.lincomb_d]
+  · rw [MMP.TorusFactorEulerDerivation.lincomb_d]
     simp only [Finset.univ_unique, Finset.sum_singleton, hDh,
-      Helpers_lem_tzn1_al_centre_descends_euler.res_top]
+      MMP.TorusFactorEulerDerivation.res_top]
     exact v.inv_mul
 
 /-- At stage `0`: a `B`-submanifold of codimension `1` is locally generated by a section `h` with a
@@ -718,7 +718,7 @@ private theorem localData_zero {k : Type u} [Field k] [CharZero k] {B W : Scheme
     exact hV₂U hv
   have hxU₂ : x ∈ U₂ := ⟨⟨x, hw⟩, hxV₂, rfl⟩
   obtain ⟨D', hD'log, hD'act⟩ := MaxContactAux.exists_restrict_der f hU₂W₀ δ DW hδ
-  set a : Γ(W, U₂) := Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs hU₂U (s 0) with ha
+  set a : Γ(W, U₂) := MMP.DerivativeIdealCoherence.rs hU₂U (s 0) with ha
   set h : Γ(U₂.toScheme, ⊤) := U₂.topIso.inv a with hh
   have hhh : H.comap U₂.ι = Scheme.IdealSheafData.ofIdealTop (Ideal.span {h}) :=
     comap_eq_ofIdealTop_of_span H U (s 0) hHU' U₂ hU₂U
@@ -982,7 +982,7 @@ private theorem final {𝔞 : MarkedIdeal W} (ha : 1 ≤ 𝔞.m) {H : W.IdealShe
     rw [hG i hi] at h5
     have h6 := hXτ.logOrder_comap_of_smooth e.hom
       (τ.transform ((logDerivativeIdeal f DW i 𝔞.I).comap H.subschemeι) (𝔞.m - i)) p
-    rw [hR.fst_eq, hR.bdry, Helpers_lem_tzn1_al_centre_descends_torus_reduction.rad_rad] at h6
+    rw [hR.fst_eq, hR.bdry, MMP.ToroidalCentreReassociation.rad_rad] at h6
     show ((𝔞.m - i : ℕ) : ℕ∞) ≤ logOrder fX DX
       (τ.transform ((logDerivativeIdeal f DW i 𝔞.I).comap H.subschemeι) (𝔞.m - i)) (e.hom p)
     exact h1.trans (h3.trans (h5.trans (le_of_eq h6)))

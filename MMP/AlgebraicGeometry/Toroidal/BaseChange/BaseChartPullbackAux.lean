@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_chart_base_units`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_chart_base_units` is a card.
+Unit maps, basic opens and radical spans, used to pull back base charts along a base modification
+(`MMP/AlgebraicGeometry/Toroidal/BaseChange/BaseChartPullback.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_chart_base_units
+namespace MMP.BaseChartPullback
 
 universe u
 
@@ -156,4 +156,4 @@ theorem isIrreducible_of_isOpen_of_nonempty {X : Type*} [TopologicalSpace X]
     (hU.inter hu) (hU.inter hv) ⟨x, trivial, hxs, hxu⟩ ⟨y, trivial, hys, hyv⟩
   exact ⟨z, hzU, hzu, hzv⟩
 
-end Helpers_lem_tzn1_base_change_chart_base_units
+end MMP.BaseChartPullback

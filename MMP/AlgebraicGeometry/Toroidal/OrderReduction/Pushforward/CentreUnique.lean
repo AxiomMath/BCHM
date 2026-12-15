@@ -119,7 +119,7 @@ public theorem IsCentrePushforward.mem_comap_weightedSectionIdeal_iff {k : Type 
           ⟨(H.subschemeι ∣_ U) ⁻¹ᵁ V.1, V.2.preimage _⟩ := by
   have hd := hP.isToroidalCentre.pos
   have hrad : (DW.comap U.ι).radical = DW.comap U.ι :=
-    Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hW.isReduced U.ι
   have hW' := hW.comp_of_smooth U.ι
   have hH' := hH.comap_of_smooth U.ι

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_strict`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_strict` is a card.
+Integral closures and normalization isomorphisms, used for the base change of a strict smooth
+scheme along a base modification (`MMP/AlgebraicGeometry/Toroidal/BaseChange/StrictSmooth.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_strict
+namespace MMP.StrictSmoothBaseChange
 
 universe u
 
@@ -72,4 +72,4 @@ lemma isIso_fromNormalization_of_iso {Y₁ Y₂ X : Scheme.{u}} (j₁ : Y₁ ⟶
   infer_instance
 
 
-end Helpers_lem_tzn1_base_change_strict
+end MMP.StrictSmoothBaseChange

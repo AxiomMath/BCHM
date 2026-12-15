@@ -246,7 +246,7 @@ public theorem exists_unboundedDatum_of_not_bddAbove_h0 {n : ℕ} (hn : 1 ≤ n)
   have hcartX : ∀ D : Divisor X, D.IsCartier :=
     MMP.Fourfold.isCartier_of_isSmoothScheme hΔ.isSmoothScheme
   have hCC : ∀ G : RDivisor X, IsCartierCombination G :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartX
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartX
   obtain ⟨m, hm1, hmh⟩ := exists_one_le_lt_of_not_bddAbove_range hunbdd ((k * n + n).choose n)
   obtain ⟨x, hxc, hxA, hxσ⟩ := exists_point hpsef A
   obtain ⟨H, hH0, hHlin, hHmult⟩ := exists_nonneg_rLinearlyEquivalent_lt_multiplicityAt sX hn' hxc
@@ -282,7 +282,7 @@ public theorem exists_unboundedDatum_of_not_bddAbove_h0 {n : ℕ} (hn : 1 ≤ n)
   subst hσK
   have hK' : (divisorOfForm (σ.toPluriForms sX)).IsCanonicalDivisor sX n := hK
   obtain ⟨hKYc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hXn hσω0 hK' π hYn hbir
   have hm0 : (m : ℝ) ≠ 0 := by positivity
   have hΘex : ∀ t : ℝ, ∃ Θt : RDivisor Y, IsCrepantBoundaryWith sX π σ

@@ -212,7 +212,7 @@ In the namespace `MMP.Duality`:
 
 universe u
 
-/-! ### `lem_mmp_relative_snc_ample_gap_vanishing` -/
+/-! ### `isZero_rightDerived_pushforward_divisorialSheaf_of_hasRelativelyAmpleMultiple` -/
 
 section
 
@@ -1533,7 +1533,7 @@ end MMP.Mori
 
 end
 
-/-! ### `lem_mmp_projective_snc_nef_big_vanishing` -/
+/-! ### Relative vanishing for nef and big divisors on a projective snc model -/
 
 section
 
@@ -2969,7 +2969,7 @@ end MMP.Mori
 
 end
 
-/-! ### `lem_mmp_proper_snc_nef_big_vanishing` -/
+/-! ### Relative vanishing for nef and big divisors on a proper snc model -/
 
 section
 
@@ -3750,7 +3750,7 @@ end MMP.Mori
 
 end
 
-/-! ### `lem_mmp_projective_split_unit_rationality` -/
+/-! ### `isIso_unit_of_isSplitMono` -/
 
 section
 
@@ -4366,7 +4366,7 @@ end MMP.Duality
 
 end
 
-/-! ### `thm_mmp_projective_klt_log_resolution_vanishing` -/
+/-! ### `isIso_unit_of_isKltPair_of_isLogResolution` -/
 
 section
 

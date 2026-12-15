@@ -82,10 +82,10 @@ public theorem IsRCartierPullback.isExceptional_or_mem_support_inverseTransformD
     have hxy : x ≤ g F.genericPoint := specializes_iff_mem_closure.mpr hx
     exact h2.trans (Order.coheight_anti hxy)
   have hnex : ¬ IsExceptionalPrimeDivisor sX g F := fun h =>
-    hc ((Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight
+    hc ((MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight
       hX hW hg F).mp h)
   obtain ⟨E, hEF, -, htr⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+    MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
       hX g hW hg F hnex
   have hgP := transformDivisor_of_isRCartierPullback hX hW hg hP
   have h1 : P.coeff F =

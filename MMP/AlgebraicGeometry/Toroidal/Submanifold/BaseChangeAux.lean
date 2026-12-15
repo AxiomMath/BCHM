@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_submanifold_base_change_codim`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_submanifold_base_change_codim` is a card.
+Étale morphisms are locally quasi-finite and have open neighbourhoods isolating a fibre point, used
+for base change of a `B`-submanifold (`BaseChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_submanifold_base_change_codim
+namespace MMP.SubmanifoldBaseChange
 
 universe u
 
@@ -49,4 +49,4 @@ theorem exists_open_fibre_eq {X Y : Scheme.{u}} (f : X ⟶ Y) [Etale f] (x : X) 
     exact congrArg Subtype.val this
 
 
-end Helpers_lem_tzn1_al_submanifold_base_change_codim
+end MMP.SubmanifoldBaseChange

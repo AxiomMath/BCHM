@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bcv_conv_positive_multiples`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_conv_positive_multiples` is a card.
+Distance of integer multiples of a non-integer to the integers, used to prove Kronecker's theorem
+with positive multiples (`KroneckerPositiveMultiples.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_conv_positive_multiples
+namespace MMP.KroneckerPositiveMultiples
 
 
 lemma exists_pos_forall_int_le_abs_add {x : ℝ} (hx : ∀ k : ℤ, x ≠ k) :
@@ -37,4 +37,4 @@ lemma exists_pos_forall_int_le_abs_add {x : ℝ} (hx : ∀ k : ℤ, x ≠ k) :
     rw [abs_of_neg (by linarith)]
     exact (min_le_right _ _).trans (by linarith)
 
-end Helpers_lem_bcv_conv_positive_multiples
+end MMP.KroneckerPositiveMultiples

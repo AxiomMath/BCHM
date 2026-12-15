@@ -7,13 +7,13 @@ public import MMP.Combinatorics.WeightedGraph.ChainDeterminant
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!
-Helpers of card `lem_nak_principal_numerically_trivial`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_nak_principal_numerically_trivial` is a card.
+Intersection numbers of sums of principal divisors, used to show that `ℝ`-linearly equivalent
+divisors are numerically equivalent.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_nak_principal_numerically_trivial
+namespace MMP.RLinearEquivNumericallyTrivial
 
 universe u
 
@@ -66,4 +66,4 @@ theorem isRIntersectionNumber_principal_sum {k : Type u} [Field k]
     rw [h0] at h3
     exact ⟨_, _, _, h3⟩
 
-end Helpers_lem_nak_principal_numerically_trivial
+end MMP.RLinearEquivNumericallyTrivial

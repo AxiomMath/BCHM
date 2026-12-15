@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Singularities.MultiplierIdeal.PushforwardCom
 public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalCurveNegativity
 
 /-!
-Helpers of card `lem_bpr_invertible_divisor_avoiding_points`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_invertible_divisor_avoiding_points` is a card.
+An effective Cartier divisor of an invertible sheaf whose support avoids finitely many points.
+Used in `MMP/AlgebraicGeometry/Positivity/Ample/InvertibleCartierAvoidingPoints.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_invertible_divisor_avoiding_points
+namespace MMP.PullbackAmpleMinusExceptional
 
 universe u
 
@@ -93,4 +93,4 @@ theorem exists_isEffective_nonempty_sheaf_iso_sub_disjoint' {k : Type u} [Field 
   · exact Set.disjoint_left.mpr fun x hx => hAs x (hs₁ x (Set.mem_insert_of_mem _ hx))
   · exact Set.disjoint_left.mpr fun x hx => hBs x (hs₂ x (Set.mem_insert_of_mem _ hx))
 
-end Helpers_lem_bpr_invertible_divisor_avoiding_points
+end MMP.PullbackAmpleMinusExceptional

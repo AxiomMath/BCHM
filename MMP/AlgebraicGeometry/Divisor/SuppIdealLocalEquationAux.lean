@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.Principal
 public import MMP.AlgebraicGeometry.Singularities.Snc.LocalEquations
 
 /-!
-Helpers of card `lem_tsr_res2_boundary_cartier`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_boundary_cartier` is a card.
+Generic points of components and stalks of the support ideal, used to show that local generators
+of the boundary ideal are local equations (`Divisor/SuppIdealLocalEquation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_boundary_cartier
+namespace MMP.SuppIdealLocalEquation
 
 universe u
 
@@ -69,4 +69,4 @@ theorem stalk_suppIdeal_eq_span {D : Divisor Y} {U : Y.Opens} {φ : Γ(Y, U)}
 
 end Aux
 
-end Helpers_lem_tsr_res2_boundary_cartier
+end MMP.SuppIdealLocalEquation

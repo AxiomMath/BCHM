@@ -76,7 +76,7 @@ private theorem appLE_homogeneous_restrict {A₁ A₂ X B B₁ : Scheme.{u}} (a�
     a₁.appLE V (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) inf_le_left s =
       fs₁.appLE ⊤ (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) le_top c₁ *
         pr₁.appLE V (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) inf_le_right s := by
-  have key := Helpers_lem_tzn1_qt_torific_quotient_iso.appLE_homogeneous_aux''
+  have key := MMP.TorificQuotientIsoOffCentre.appLE_homogeneous_aux''
     a₁ pr₁ a₂ pr₂ (fs₁ ≫ ρ) fs₂ (𝟙 X) g
     (by rw [Category.comp_id]; exact e1) (by rw [Category.comp_id]; exact e2) e3 c V V le_rfl s hs
   have hcomp := Scheme.Hom.comp_appLE fs₁ ρ ⊤ (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) (le_top.trans (by simp))

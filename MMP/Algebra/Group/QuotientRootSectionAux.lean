@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_centred_chart_root_section`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_centred_chart_root_section` is a card.
+Auxiliary lemmas on root subgroups `(1/N) K` of `G ⊗ ℚ` and extending homomorphisms by multiples,
+used for the root section of a quotient (`MMP/Algebra/Group/QuotientRootSection.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_centred_chart_root_section
+namespace MMP.QuotientRootSection
 
 open TensorProduct
 
@@ -321,4 +321,4 @@ theorem root_section_aux {G : Type*} [AddCommGroup G] (K : AddSubgroup G)
           rootIota G (φ p) + t
         abel
 
-end Helpers_lem_tzn1_centred_chart_root_section
+end MMP.QuotientRootSection

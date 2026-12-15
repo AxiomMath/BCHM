@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_nud_ci_dimension`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_nud_ci_dimension` is a card.
+Auxiliary lemmas on the dimension of closed subschemes and smooth morphisms, used for the dimension
+of a complete intersection (`MMP/AlgebraicGeometry/CompleteIntersection/Dimension.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_nud_ci_dimension
+namespace MMP.CompleteIntersectionDimension
 
 universe u
 
@@ -65,4 +65,4 @@ theorem support_comap_eq_range_inclusion {X : Scheme.{u}} (W Z : X.IdealSheafDat
     rw [this]; exact h3.2
 
 
-end Helpers_lem_nud_ci_dimension
+end MMP.CompleteIntersectionDimension

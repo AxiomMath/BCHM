@@ -56,8 +56,8 @@ universe u
 
 section aux
 
-open Helpers_lem_tzn1_qt_toric_valuations Helpers_lem_tzn1_qt_monoid_split
-  Helpers_lem_tzn1_qt_boundary_components
+open MMP.ToricBoundaryValuations MMP.SplitFreeCoordinate
+  MMP.ToricBoundaryComponents
 
 /-- The toric boundary is the zero locus of the monomial of the sum of a finite generating set. -/
 private lemma exists_finset_mem_support_iff' (k : Type u) [Field k] (Q : Type u)
@@ -105,14 +105,14 @@ private lemma of'_notMem_of_notMem_support' (k : Type u) [Field k] (Q : Type u)
         rw [this]; exact hP.ne_top ∘ (Ideal.eq_top_iff_one _).2
       add_mem' := by
         intro p q hp hq h
-        rw [Set.mem_setOf_eq, Helpers_lem_tzn1_qt_toric_valuations.of'_add] at *
+        rw [Set.mem_setOf_eq, MMP.ToricBoundaryValuations.of'_add] at *
         rcases hP.mem_or_mem h with h | h
         exacts [hp h, hq h] }
   have hsF : (s : Set Q) ⊆ F := by
     intro g hg hgy
     apply hy0
     rw [← Finset.add_sum_erase s _ (Finset.mem_coe.1 hg),
-      Helpers_lem_tzn1_qt_toric_valuations.of'_add]
+      MMP.ToricBoundaryValuations.of'_add]
     exact y.asIdeal.mul_mem_right _ hgy
   have hF : F = ⊤ := by
     rw [eq_top_iff, ← hs]
@@ -180,7 +180,7 @@ private lemma exists_maximal_of_mem_support' (k : Type u) [Field k] (Q : Type u)
       have h4 := eq_bot_of_lt_of_height_eq_one hlt h1
       obtain ⟨q, hq⟩ := (mem_support_iff_exists k Q w).1 (hW hwW)
       rw [h4, Ideal.mem_bot] at hq
-      exact Helpers_lem_tzn1_qt_toric_valuations.of'_ne_zero _ hq
+      exact MMP.ToricBoundaryValuations.of'_ne_zero _ hq
     show (W : Set (Spec (.of (AddMonoidAlgebra k Q)))) ⊆ closure {p}
     rw [← hw.def, hwp_eq]
   · exact (PrimeSpectrum.vanishingIdeal_singleton (R := AddMonoidAlgebra k Q) p).symm.trans
@@ -257,7 +257,7 @@ private lemma exists_addMonoidHom_ord (k : Type u) [Field k] (Q : Type u)
       (AddMonoidAlgebra.of' k Q b) ≠ 0 := fun b =>
     (map_ne_zero_iff _ (IsLocalization.injective (Localization.AtPrime p.asIdeal)
       p.asIdeal.primeCompl_le_nonZeroDivisors)).2
-        (Helpers_lem_tzn1_qt_toric_valuations.of'_ne_zero b)
+        (MMP.ToricBoundaryValuations.of'_ne_zero b)
   refine ⟨{ toFun := fun q => Ring.ord (Localization.AtPrime p.asIdeal)
               (algebraMap (AddMonoidAlgebra k Q) (Localization.AtPrime p.asIdeal)
                 (AddMonoidAlgebra.of' k Q q)),
@@ -274,7 +274,7 @@ private lemma exists_addMonoidHom_ord (k : Type u) [Field k] (Q : Type u)
     show Ring.ord (Localization.AtPrime p.asIdeal)
       (algebraMap (AddMonoidAlgebra k Q) (Localization.AtPrime p.asIdeal)
         (AddMonoidAlgebra.of' k Q (a + b))) = _
-    rw [Helpers_lem_tzn1_qt_toric_valuations.of'_add, map_mul,
+    rw [MMP.ToricBoundaryValuations.of'_add, map_mul,
       Ring.ord_mul _ (mem_nonZeroDivisors_of_ne_zero (hne b))]
 
 /-- Only finitely many height-one primes of a Noetherian domain that are pairwise distinct
@@ -300,7 +300,7 @@ private lemma finite_setOf_of'_mem (k : Type u) [Field k] (Q : Type u)
   have hJq : AddMonoidAlgebra.of' k Q q ∈ J := hqJ (Ideal.subset_span rfl)
   have h4 := eq_bot_of_lt_of_height_eq_one hlt (hp1 i)
   rw [h4, Ideal.mem_bot] at hJq
-  exact Helpers_lem_tzn1_qt_toric_valuations.of'_ne_zero _ hJq
+  exact MMP.ToricBoundaryValuations.of'_ne_zero _ hJq
 
 private lemma ENat_eq_zero_of_add_coe_eq {a : ℕ∞} {n : ℕ} (h : a + n = n) : a = 0 := by
   induction a using ENat.recTopCoe with
@@ -339,7 +339,7 @@ private lemma exists_maximal_of_of'_mem (k : Type u) [Field k] (P : Type u)
     rw [Ideal.height_eq_zero_iff, IsDomain.minimalPrimes_eq_singleton_bot] at h0
     have h1 : z0 = ⊥ := h0
     rw [h1, Ideal.mem_bot] at hgz
-    exact Helpers_lem_tzn1_qt_toric_valuations.of'_ne_zero _ hgz
+    exact MMP.ToricBoundaryValuations.of'_ne_zero _ hgz
   have h1 : z0.height = 1 := le_antisymm hle (ENat.one_le_iff_ne_zero.2 hne)
   let z : PrimeSpectrum (AddMonoidAlgebra k P) := ⟨z0, hz0p⟩
   have hzB : (z : Spec (.of (AddMonoidAlgebra k P))) ∈
@@ -401,7 +401,7 @@ private lemma exists_add_sum_nsmul_eq (k : Type u) [Field k] (P : Type u)
         (AddMonoidAlgebra.of' k P q) ≠ 0 :=
       (map_ne_zero_iff _ (IsLocalization.injective (Localization.AtPrime (p i).asIdeal)
         (p i).asIdeal.primeCompl_le_nonZeroDivisors)).2
-          (Helpers_lem_tzn1_qt_toric_valuations.of'_ne_zero q)
+          (MMP.ToricBoundaryValuations.of'_ne_zero q)
     haveI : IsDiscreteValuationRing (Localization.AtPrime (p i).asIdeal) :=
       MMP.IsLocalization.AtPrime.isDiscreteValuationRing_of_isNoetherianRing_of_height_eq_one
         (p i).asIdeal (hp1 i) _
@@ -413,7 +413,7 @@ private lemma exists_add_sum_nsmul_eq (k : Type u) [Field k] (P : Type u)
     show AddMonoidAlgebra.of' k P q ∈ (p i).asIdeal
     by_contra hnm
     apply hi
-    have h0 := (Helpers_lem_tzn1_qt_monoid_split.ord_algebraMap_eq_zero_iff (p i).asIdeal _).2
+    have h0 := (MMP.SplitFreeCoordinate.ord_algebraMap_eq_zero_iff (p i).asIdeal _).2
       hnm
     rw [← hv] at h0
     simp [h0])
@@ -505,7 +505,7 @@ public theorem bijective_add_sum_nsmul_of_ord_eq_one (k : Type u) [Field k] (P :
   choose v hv using fun i => exists_addMonoidHom_ord k P (p i) (hp1 i)
   have hGv : ∀ q : P, q ∈ G ↔ ∀ i, AddMonoidAlgebra.of' k P q ∉ (p i).asIdeal := fun q =>
     (hG q).trans (forall_congr' fun i =>
-      Helpers_lem_tzn1_qt_monoid_split.ord_algebraMap_eq_zero_iff (p i).asIdeal _)
+      MMP.SplitFreeCoordinate.ord_algebraMap_eq_zero_iff (p i).asIdeal _)
   have hvG : ∀ (g : G) i, v i g = 0 := fun g i => by rw [hv]; exact (hG g).1 g.2 i
   have hvf : ∀ i j, v i (f j) = if i = j then 1 else 0 := by
     intro i j
@@ -584,7 +584,7 @@ public theorem bijective_add_sum_nsmul_of_ord_eq_one (k : Type u) [Field k] (P :
   simp only [Set.mem_iUnion]
   constructor
   · rintro ⟨Z', hZ', hne, hy⟩
-    obtain ⟨z, hzcl, hzv⟩ := Helpers_lem_tzn1_qt_monoid_split.exists_generic k P Z'
+    obtain ⟨z, hzcl, hzv⟩ := MMP.SplitFreeCoordinate.exists_generic k P Z'
     haveI : z.asIdeal.IsPrime := z.isPrime
     obtain ⟨w, hw⟩ := exists_addMonoidHom_ord k P z (height_eq_one_of_maximal k P Z' hZ' z hzv)
     have hzZ' : (z : Spec (.of (AddMonoidAlgebra k P))) ∈
@@ -592,9 +592,9 @@ public theorem bijective_add_sum_nsmul_of_ord_eq_one (k : Type u) [Field k] (P :
       rw [← hzcl]; exact subset_closure rfl
     obtain ⟨q, hq⟩ := (mem_support_iff_exists k P z).1 (hZ'.1 hzZ')
     obtain ⟨g, n, rfl⟩ := hsurj q
-    rw [Helpers_lem_tzn1_qt_toric_valuations.of'_add] at hq
+    rw [MMP.ToricBoundaryValuations.of'_add] at hq
     have hm : AddMonoidAlgebra.of' k P (n.sum fun j m => m • f j) ∉ z.asIdeal :=
-      (Helpers_lem_tzn1_qt_monoid_split.ord_algebraMap_eq_zero_iff _ _).1 (by
+      (MMP.SplitFreeCoordinate.ord_algebraMap_eq_zero_iff _ _).1 (by
         rw [← hw]
         exact hsum0 w (fun j => by rw [hw]; exact hf Z' hZ' hne z hzv j) n)
     have hgz : AddMonoidAlgebra.of' k P (g : P) ∈ z.asIdeal :=

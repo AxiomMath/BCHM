@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bcv_rational_affine_intersection`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_rational_affine_intersection` is a card.
+Rational bases of kernels of rational matrices, used to show that intersections of rational affine
+subspaces are rational (`RationalAffineIntersection.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_rational_affine_intersection
+namespace MMP.RationalAffineIntersection
 
 open Matrix
 variable {ι : Type*}
@@ -101,4 +101,4 @@ lemma eval_affine {p : ℕ} (d₀ : ι → ℚ) (d : Fin p → ι → ℚ) (t : 
       = (d₀ k : ℝ) + ∑ i, t i * (d i k : ℝ) := by
   simp [Finset.sum_apply]
 
-end Helpers_lem_bcv_rational_affine_intersection
+end MMP.RationalAffineIntersection

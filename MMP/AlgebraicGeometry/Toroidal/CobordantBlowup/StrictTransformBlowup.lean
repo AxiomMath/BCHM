@@ -145,7 +145,7 @@ private theorem comap_strict_eq_of_equivariant {W W' Z : Scheme.{u}} (σ : W' �
     exact mul_colon_eq_of_isEffectiveCartierDivisor _ _ hE hle
   refine StrictTransformAux.strict_comap_eq σ s H hE hle a hEa' _ ?_
   rw [hinv, hEa, Scheme.IdealSheafData.comap_comp, ← hmul,
-    Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux]
+    MMP.SncChartMonomialIdeal.comap_mul_aux]
 
 private theorem exists_fin_sum_of_mem_map {R S : Type*} [CommRing R] [CommRing S] [Algebra R S]
     (I : Ideal R) {x : S} (hx : x ∈ I.map (algebraMap R S)) :
@@ -665,9 +665,9 @@ private theorem exists_chart_inf_le {k : Type u} [Field k] [CharZero k] {B W : S
       (Scheme.ΓSpecIso (CommRingCat.of (MvPolynomial (Fin n) (AddMonoidAlgebra k c.Q)))).inv
         (MvPolynomial.X (Fin.castLE (hl) i))))) = H₁ at hH' hmod
   haveI : Smooth ρ := hρ
-  rw [comap_inf_flat c.φ, Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux,
+  rw [comap_inf_flat c.φ, MMP.SncChartMonomialIdeal.comap_mul_aux,
     h2' ((e : ℤ) + 1), h2' (e : ℤ), hH', ← comap_inf_flat ρ,
-    ← Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux]
+    ← MMP.SncChartMonomialIdeal.comap_mul_aux]
   exact Scheme.IdealSheafData.comap_mono ρ hmod
 
 /-- **The ideal of sections of a centre meets a submanifold in `H · J_{e-1}`.** If the ideal
@@ -693,7 +693,7 @@ private theorem weightedSectionIdeal_inf_le_mul {k : Type u} [Field k] [CharZero
       have h1 := comap_open_eq_top H Y hY
       have hle : (weightedSectionIdeal K d (e + 1) ⊓ H).comap Y.ι ≤
           (H * weightedSectionIdeal K d e).comap Y.ι := by
-        rw [comap_inf_flat, Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux, h1,
+        rw [comap_inf_flat, MMP.SncChartMonomialIdeal.comap_mul_aux, h1,
           sheaf_top_mul]
         exact inf_le_left.trans (Scheme.IdealSheafData.comap_mono _
           ((weightedSectionIdeal_mul_le_and_antitone K d).2 (by omega)))
@@ -706,7 +706,7 @@ private theorem weightedSectionIdeal_inf_le_mul {k : Type u} [Field k] [CharZero
     have h1 := comap_open_eq_top _ Y hY
     have hle : (weightedSectionIdeal K d (e + 1) ⊓ H).comap Y.ι ≤
         (H * weightedSectionIdeal K d e).comap Y.ι := by
-      rw [comap_inf_flat, Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux, h1, sheaf_mul_top]
+      rw [comap_inf_flat, MMP.SncChartMonomialIdeal.comap_mul_aux, h1, sheaf_mul_top]
       exact inf_le_right
     exact CbSecDerivAux.stalk_le_of_comap_le Y.ι (⟨x, hxK⟩ : Y) hle
 
@@ -1075,7 +1075,7 @@ private theorem comap_strict_eq_comap_idl {W W' : Scheme.{u}} (σ : W' ⟶ W) (s
     obtain ⟨x, hx, hxs⟩ := hj.exists_s
     obtain rfl : x = ⟨T 1, hA.T_mem⟩ := Subtype.ext hx
     exact congrArg (fun z => Scheme.IdealSheafData.ofIdealTop (Ideal.span {z})) hxs
-  rw [h1, idl_mul, Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux, hEY', mul_comm]
+  rw [h1, idl_mul, MMP.SncChartMonomialIdeal.comap_mul_aux, hEY', mul_comm]
 
 /-- **The chart of `σ_H` over `ι_H⁻¹(U)`.** -/
 private theorem exists_isReesChart_closed {W W' X₁ V₁ : Scheme.{u}} (σ : W' ⟶ W)

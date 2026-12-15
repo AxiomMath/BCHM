@@ -57,7 +57,7 @@ public theorem sigma_eq_asymptoticOrder_of_isBigOver {X : Scheme.{0}}
   have hcart : ∀ D : Divisor X, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
   have hCC : ∀ D : RDivisor X, Flips.IsCartierCombination D := fun D => by
-    have := Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart
+    have := MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart
     exact this D
   apply le_antisymm
   · refine iSup₂_le fun A hA => ?_

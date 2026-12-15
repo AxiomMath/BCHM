@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_affine_toric_normal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_affine_toric_normal` is a card.
+Filtrations of a group algebra by an integer functional and integral equations, used to prove
+normality of affine toric varieties (`ToricNormal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_affine_toric_normal
+namespace MMP.AffineToricNormal
 
 
 section Filtration
@@ -354,4 +354,4 @@ lemma isIntegrallyClosed_of_injective_hom {R S : Type*} [CommRing R] [IsDomain R
   refine ⟨r, L.injective ?_⟩
   rw [hLc, hr, hs]
 
-end Helpers_lem_tzn1_affine_toric_normal
+end MMP.AffineToricNormal

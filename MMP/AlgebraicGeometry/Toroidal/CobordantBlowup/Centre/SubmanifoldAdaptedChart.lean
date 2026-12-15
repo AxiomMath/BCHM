@@ -526,7 +526,7 @@ private theorem AdaptedAt.restrict {c : ToroidalChartOverBase sB DB f DW w} {K :
   show weightedSectionIdeal (K.comap (V.ι ≫ c.φ)) d e = _
   rw [Scheme.IdealSheafData.comap_comp, weightedSectionIdeal_comap_of_smooth V.ι _ hd e, hc e,
     ← weightedSectionIdeal_comap_of_smooth V.ι _ hd e]
-  rw [Helpers_lem_tzn1_al_local_desingularization_parameters.comap_ofIdealTop_span_openImmersion]
+  rw [MMP.ClosedSubschemeRelativeParameters.comap_ofIdealTop_span_openImmersion]
   refine congrArg (fun K => weightedSectionIdeal K d e)
     (congrArg Scheme.IdealSheafData.ofIdealTop (congrArg Ideal.span ?_))
   refine (image_union_gens _ _ _ _).trans ?_

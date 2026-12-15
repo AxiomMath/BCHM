@@ -332,7 +332,7 @@ private theorem isOver_comp_aux' {X Y U S : Scheme.{0}} [IsIntegral X] {χ : X.R
   apply Scheme.RationalMap.eq_of_fromFunctionField_eq
   have h := congrArg Scheme.RationalMap.fromFunctionField hχ
   rw [MMP.Flips.RationalMap.fromFunctionField_compHom,
-    Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at h ⊢
+    MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at h ⊢
   rw [← Category.assoc, h, Category.assoc]
 
 /-- The map induced on `P₂` by the inverse `ψ` of `χ` is the inverse of the isomorphism induced

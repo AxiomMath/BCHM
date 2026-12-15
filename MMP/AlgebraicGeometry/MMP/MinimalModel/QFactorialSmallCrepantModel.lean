@@ -125,7 +125,7 @@ private theorem exists_map_eq_of_not_isExceptional {X Z : Scheme.{0}} {sX : X �
     (hQ : ¬ IsExceptionalPrimeDivisor sX f Q) :
     ∃ P : Mori.PrimeDivisor X, f Q.genericPoint = P.genericPoint := by
   var_inst hX sX
-  obtain ⟨n, hn⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sX
+  obtain ⟨n, hn⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sX
   obtain ⟨P, hP, -⟩ := exists_primeDivisor_of_not_isExceptionalPrimeDivisor hX hn f hZ hf hQ
   exact ⟨P, hP⟩
 
@@ -135,7 +135,7 @@ private theorem not_isExceptional_of_map_eq {X Z : Scheme.{0}} {sX : X ⟶ Spec 
     (hf : IsBirationalMorphism f) {Q : Mori.PrimeDivisor Z} {P : Mori.PrimeDivisor X}
     (h : f Q.genericPoint = P.genericPoint) : ¬ IsExceptionalPrimeDivisor sX f Q := by
   var_inst hX sX
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hZ
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hZ
     hf Q, h, P.coheight_genericPoint]
   norm_num
 
@@ -308,9 +308,9 @@ private theorem isExceptionalPrimeDivisor_restrict_iff {Xb Y0 : Scheme.{0}}
   var_inst hY (g ≫ sX)
   var_inst hU (U.ι ≫ sX)
   var_inst hV ((g ∣_ U) ≫ U.ι ≫ sX)
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hU hV
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hU hV
     (isBirationalMorphism_morphismRestrict hgb U) E,
-    Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY hgb]
+    MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY hgb]
   have hpt : g (Mori.PrimeDivisor.genericPoint
       (OpenWeilRestriction.primeDivisorMap (g ⁻¹ᵁ U).ι E)) =
       U.ι ((g ∣_ U) E.genericPoint) := by
@@ -318,7 +318,7 @@ private theorem isExceptionalPrimeDivisor_restrict_iff {Xb Y0 : Scheme.{0}}
         (g ⁻¹ᵁ U).ι E.genericPoint := OpenWeilRestriction.genericPoint_primeDivisorMap _ E
     refine (congrArg g h1).trans ?_
     rw [← Scheme.Hom.comp_apply, ← morphismRestrict_ι, Scheme.Hom.comp_apply]
-  rw [hpt, Helpers_lem_bqp_exceptional_contracted.coheight_openι U]
+  rw [hpt, MMP.ExceptionalTransform.coheight_openι U]
 
 /-- **The crepant boundary of a klt pair along a proper birational morphism.** The boundary
 `Δ_Z` with `K_Z + Δ_Z = f^*(K + Δ)` has coefficients `< 1`, and along a prime divisor `E` lying
@@ -693,7 +693,7 @@ private theorem exists_resolution_data {n : ℕ}
   have hKω : divisorOfForm ω = K := Finsupp.ext hω
   have hKc : (divisorOfForm ω).IsCanonicalDivisor sXbar n := hKω ▸ hK
   obtain ⟨hKYc, hKYpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hXn hω0 hKc g hY0 hgb
   set KY0 : Divisor Y0 := divisorOfForm (pullbackRationalPluriForms sXbar g ω) with hKY0def
   have hKY0 : Mori.RationalMap.transformDivisor g.toRationalMap KY0 = K := hKYpush.trans hKω

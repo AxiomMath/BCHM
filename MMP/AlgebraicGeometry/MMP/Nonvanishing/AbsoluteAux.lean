@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Variety.SmoothTopForms
 
 /-!
-Helpers of card `prop_bnv_absolute`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `prop_bnv_absolute` is a card.
+A scheme of Krull dimension zero has no prime divisors, used for absolute non-vanishing
+(`MMP/AlgebraicGeometry/MMP/Nonvanishing/Absolute.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_prop_bnv_absolute
+namespace MMP.AbsoluteNonvanishingFromModels
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori
@@ -38,4 +38,4 @@ theorem isEmpty_primeDivisor_of_topologicalKrullDim_eq_zero {X : Scheme.{0}}
   rw [h] at h2
   exact absurd h2 (by decide)
 
-end Helpers_prop_bnv_absolute
+end MMP.AbsoluteNonvanishingFromModels

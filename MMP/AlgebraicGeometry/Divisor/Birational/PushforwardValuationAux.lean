@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Valuation
 public import MMP.AlgebraicGeometry.Singularities.DivisorOver
 
 /-!
-Helpers of card `lem_bcv_scaling_pushforward_valuation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_pushforward_valuation` is a card.
+Equality of valuations under equivalent data, used to compare the valuation of a prime divisor and
+of its push-forward (`Birational/PushforwardValuation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_pushforward_valuation
+namespace MMP.PushforwardValuation
 
 universe u
 
@@ -71,4 +71,4 @@ theorem apply_eq_of_equiv {X Z : Scheme.{u}} [Z.IsSeparated] {g g' : X.PartialMa
 
 
 
-end Helpers_lem_bcv_scaling_pushforward_valuation
+end MMP.PushforwardValuation

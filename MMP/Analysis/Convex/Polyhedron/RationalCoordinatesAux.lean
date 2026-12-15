@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bcv_poly_rational_coordinates`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_poly_rational_coordinates` is a card.
+Bases adapted to a rational subspace and their coordinates, used to give rational coordinates on a
+rational affine subspace (`RationalCoordinates.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_poly_rational_coordinates
+namespace MMP.RationalAffineCoordinates
 
 variable {ι : Type*} [Fintype ι]
 
@@ -97,4 +97,4 @@ lemma exists_adapted_basis (U : Submodule ℚ (ι → ℚ)) :
         simp [map_sum, Finsupp.single_apply]
       exact key ⟨u, hu⟩
 
-end Helpers_lem_bcv_poly_rational_coordinates
+end MMP.RationalAffineCoordinates

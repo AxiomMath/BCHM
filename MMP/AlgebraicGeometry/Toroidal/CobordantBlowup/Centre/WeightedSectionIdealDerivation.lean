@@ -393,7 +393,7 @@ private theorem radical_comap_eq' {X Y : Scheme.{u}} {DW : Y.IdealSheafData}
   obtain ⟨T, e⟩ : ∃ T, DW = Scheme.IdealSheafData.vanishingIdeal T :=
     ⟨_, Scheme.IdealSheafData.eq_vanishingIdeal_of_isReduced_subscheme DW _ rfl⟩
   subst e
-  rw [Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth g T
+  rw [MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth g T
     ⟨g.base ⁻¹' (T : Set Y), T.isClosed.preimage g.continuous⟩ rfl]
   exact Scheme.IdealSheafData.eq_vanishingIdeal_of_isReduced_subscheme _ _ rfl
 

@@ -71,9 +71,9 @@ private theorem comap_boundary_of_isIso {Y Y' Y₁ Y₁' : Scheme.{u}} (φ : Y' 
     (DY : Y.IdealSheafData) (hc : φ₁ ≫ σ = σ' ≫ φ) (hs : φ₁.appTop s = s') :
     (DY.comap σ ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {s})).radical.comap φ₁ =
       ((DY.comap φ).comap σ' ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {s'})).radical := by
-  rw [comap_radical_of_isIso, Helpers_lem_tzn1_qt_model_torific_reduction.comap_inf_of_isIso,
+  rw [comap_radical_of_isIso, MMP.TorifiedDirectSumReduction.comap_inf_of_isIso,
     ← Scheme.IdealSheafData.comap_comp, hc, Scheme.IdealSheafData.comap_comp,
-    Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+    MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
     Set.image_singleton, hs]
 
 /-- If `(S₂, l₂)` is equal to `(S₁, l₁)` through `φ` (the lengths not assumed equal), then `φ` is

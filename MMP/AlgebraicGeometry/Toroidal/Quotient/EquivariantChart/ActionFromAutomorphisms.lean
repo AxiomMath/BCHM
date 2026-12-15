@@ -167,15 +167,15 @@ variable {k : Type u} [Field k] {N : Type u} [AddCommGroup N]
 /-- The `k`-algebra homomorphism `k[N] → k` of a `k`-point of `Spec k[N]`. -/
 private noncomputable def ptAlg (s : Pts k N) : AddMonoidAlgebra k N →ₐ[k] k :=
   ((Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k)).symm
-    (Helpers_lem_tzn1_qt_kernel_characters.precompEquiv s)).ofConv
+    (MMP.FiniteKernelCharacters.precompEquiv s)).ofConv
 
 private lemma left_eq_ptAlg (s : Pts k N) :
     s.left = Spec.map (CommRingCat.ofHom (ptAlg s).toRingHom) := by
   obtain ⟨g, hg⟩ := (Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k)).surjective
-    (Helpers_lem_tzn1_qt_kernel_characters.precompEquiv s)
-  have h1 : s = Helpers_lem_tzn1_qt_kernel_characters.precompEquiv.symm
+    (MMP.FiniteKernelCharacters.precompEquiv s)
+  have h1 : s = MMP.FiniteKernelCharacters.precompEquiv.symm
       (Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k) g) := by
-    rw [hg]; exact (Helpers_lem_tzn1_qt_kernel_characters.precompEquiv.symm_apply_apply s).symm
+    rw [hg]; exact (MMP.FiniteKernelCharacters.precompEquiv.symm_apply_apply s).symm
   have h2 : ptAlg s = g.ofConv := by
     unfold ptAlg; rw [← hg]; simp
   rw [h2]
@@ -186,7 +186,7 @@ private lemma ptAlg_bijective : Function.Bijective (ptAlg (k := k) (N := N)) := 
   have h1 : Function.Bijective
       (fun f : WithConv (AddMonoidAlgebra k N →ₐ[k] k) => f.ofConv) := (WithConv.equiv _).bijective
   exact h1.comp ((Spec.mapMulEquiv (R := k) (S := AddMonoidAlgebra k N) (T := k)).symm.bijective.comp
-    Helpers_lem_tzn1_qt_kernel_characters.precompEquiv.bijective)
+    MMP.FiniteKernelCharacters.precompEquiv.bijective)
 
 private lemma bijective_evalAlg [Finite N] [HasEnoughRootsOfUnity k (AddMonoid.exponent N)] :
     Function.Bijective (Pi.algHom k (fun _ : Pts k N => k) ptAlg) := by
@@ -268,7 +268,7 @@ public theorem exists_modObj_of_monoidHom_aut {k : Type u} [Field k] [IsAlgClose
           (τ h).asIso.hom := by
   haveI : NeZero (AddMonoid.exponent N) := ⟨AddMonoid.exponent_ne_zero_of_finite⟩
   haveI : HasEnoughRootsOfUnity k (AddMonoid.exponent N) :=
-    Helpers_lem_tzn1_qt_kernel_characters.hasEnoughRoots _
+    MMP.FiniteKernelCharacters.hasEnoughRoots _
   haveI := ActionFromAut.finite_pts (k := k) (N := N)
   obtain ⟨hG⟩ := ActionFromAut.isColimit_points (k := k) (N := N)
   exact ActionFromAut.exists_modObj_of_isColimit _ X

@@ -71,11 +71,11 @@ private theorem isSmoothScheme_restrictOpen_iff (V : X.Opens) :
 private theorem isLogPair_restrictOpen' {Δ : RDivisor X} (hΔ : IsLogPair sX Δ) (U : X.Opens)
     [Nonempty U] : IsLogPair (U.ι ≫ sX) (DivisorWithCoeffs.restrictOpen U Δ) := by
   have hX := hΔ.isNormalVariety
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
   obtain ⟨n, K, hK, m, r, L, hLc, hsum⟩ := hΔ.exists_isCanonicalDivisor
   refine ⟨hX.restrictOpen U, fun P => ?_, n, K.restrictOpen U, hK.restrictOpen hX U, m, r,
     fun j => (L j).restrictOpen U,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc j) U, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hLc j) U, ?_⟩
   · rw [DivisorWithCoeffs.coeff_restrictOpen]
     exact hΔ.isEffective _
   · ext P
@@ -216,7 +216,7 @@ private theorem coe_center_restrict (D : ProperDivisorOver k sX) (U : X.Opens)
     have : U.ι ((D.f ∣_ U) E'.genericPoint) = D.f ((D.f ⁻¹ᵁ U).ι E'.genericPoint) :=
       congrArg (fun g : (D.f ⁻¹ᵁ U).toScheme ⟶ X => g E'.genericPoint)
         (morphismRestrict_ι D.f U)
-    rw [this, Helpers_lem_bcv_model_dlt_lc.ι_genericPoint_eq D.toDivisorOver U E' hE']
+    rw [this, MMP.DltLogCanonical.ι_genericPoint_eq D.toDivisorOver U E' hE']
   rw [h2, h1, U.ι.isOpenEmbedding.isInducing.closure_eq_preimage_closure_image,
     Set.image_singleton, h3]
 

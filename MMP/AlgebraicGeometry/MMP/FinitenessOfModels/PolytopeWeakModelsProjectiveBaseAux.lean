@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Birational.BiregularLocusCancel
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompHomIso
 
 /-!
-Helpers of card `lem_bfm_polyope_e_base`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_polyope_e_base` is a card.
+Lifts of morphisms, radicals of kernels and equality of rational maps, used for the finiteness of
+weak log canonical models on a polytope over a projective base.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_polyope_e_base
+namespace MMP.PolytopeWeakModelsProjectiveBase
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -133,4 +133,4 @@ theorem rationalMap_eq_of_compHom_eq_of_isBirationalMorphism
 
 
 
-end Helpers_lem_bfm_polyope_e_base
+end MMP.PolytopeWeakModelsProjectiveBase

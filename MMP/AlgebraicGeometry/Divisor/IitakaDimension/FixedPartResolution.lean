@@ -211,7 +211,7 @@ private theorem stalk_comap_baseIdeal_eq_span [CompactSpace X] {X' : Scheme.{u}}
       Ideal.span {z | ∃ (g : Γ(X, U)) (σ : _), σ ∈ D.divisorialSubmodule ⊤ ∧
         (toRationalFunctionsPresheaf X).app (op U) g = resTop U σ * resTop U (unitTop φ) ∧
         z = (μ.stalkMap x').hom (X.presheaf.germ U (μ x') hy g)} := by
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux,
+  rw [MMP.MonomialBranches.stalk_comap_aux,
     IdealSheafData.stalk_eq_map_germ _ (μ x') ⟨U, hU⟩ hy]
   change Ideal.map _ (Ideal.map _ (baseIdealAux D U)) = _
   rw [baseIdealAux_eq_span D hφ, Ideal.map_span, Ideal.map_span]
@@ -299,8 +299,8 @@ private theorem algebraMap_germ_eq_mul {U : X.Opens} {y : X} (hy : y ∈ U) (g :
   rw [RingEquiv.symm_apply_apply]
   funext Z
   have hZ : componentGenericPoint X Z ∈ U := by
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z]; exact hη
-  have h1 := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq Z]; exact hη
+  have h1 := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     U g hη Z hZ
   change (rationalFunctionsEquivFunctionField X).symm
       (X.presheaf.germ U (genericPoint X) hη g) Z = _
@@ -386,7 +386,7 @@ private theorem exists_min_ord [CompactSpace X] {D : Divisor X} (hD : D.IsCartie
       rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure] at hP
       exact (μ.base.hom.map_specializes (specializes_iff_mem_closure.mpr hP)).mem_open U.isOpen hyU
     rw [hζ, Scheme.ord_mul ((map_ne_zero _).mpr hτ) hffφ,
-      ← Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ hL' hφU P hμη]
+      ← MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ hL' hφU P hμη]
   have hsK₀ : sK D ⟨σ₀, hσ₀⟩ ≠ 0 := by
     intro h0
     have h1 := himg g₀ σ₀ hg₀
@@ -509,7 +509,7 @@ private theorem mem_range_sections_iff (M : Divisor Y) (g : Y.functionField) :
     g ∈ Set.range (fun ψ : M.divisorialSubmodule ⊤ =>
       rationalFunctionsEquivFunctionField Y (sectionToRationalFunctions ψ)) ↔
       ∀ E : PrimeDivisor Y, g = 0 ∨ -M.coeff E ≤ Y.ord g E.genericPoint := by
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' M ⊤ g
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' M ⊤ g
   constructor
   · rintro ⟨ψ, rfl⟩ E
     have h1 : (rationalFunctionsPresheaf Y).map (homOfLE (le_top : (⊤ : Y.Opens) ≤ ⊤)).op
@@ -540,7 +540,7 @@ private noncomputable def unitOfNeZero (g : Y.functionField) (hg : g ≠ 0) :
 /-- The order of `unitOfNeZero g` along `P` is that of `g`. -/
 private theorem ord_unitOfNeZero (g : Y.functionField) (hg : g ≠ 0) (P : PrimeDivisor Y) :
     P.ord (unitOfNeZero g hg) = Y.ord g P.genericPoint := by
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
   simp [unitOfNeZero]
 
 /-- A divisor on a normal integral scheme which is, near each point `y`, `-div u` for a unit

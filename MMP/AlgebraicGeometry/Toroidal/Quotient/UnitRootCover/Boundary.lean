@@ -533,9 +533,9 @@ public theorem IsToricAddMonoid.comap_monoidToricBoundary_eq_of_bijOn
     congr 1
     exact TopologicalSpace.Closeds.ext hRPo.isClosed_compl.closure_eq
   rw [eP, ePo,
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth ρ _
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth ρ _
       ⟨ρ.base ⁻¹' RPᶜ, hRP.isClosed_compl.preimage ρ.continuous⟩ rfl,
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth σ _
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth σ _
       ⟨σ.base ⁻¹' RPoᶜ, hRPo.isClosed_compl.preimage σ.continuous⟩ rfl]
   congr 1
   refine TopologicalSpace.Closeds.ext ?_

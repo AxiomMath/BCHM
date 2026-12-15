@@ -205,7 +205,7 @@ ample perturbation avoiding base loci, and finally the lifting of sections of
 
 universe u
 
-/-! ### `thm_fourfold_adjoint_restriction_vanishing` -/
+/-! ### `isReducedAdjointIdealOn_restriction_vanishing` -/
 
 section
 
@@ -7642,7 +7642,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_mmp_adjoint_small_multiplicity_unit` -/
+/-! ### Adjoint ideals at points of multiplicity less than one -/
 
 section
 
@@ -10548,7 +10548,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_asymptotic_adjoint_extension` -/
+/-! ### `exists_isRestrictionAlong_of_linearlyEquivalent_add` -/
 
 section
 
@@ -15644,7 +15644,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_remove_extension_twist` -/
+/-! ### `exists_isRestrictionAlong_of_exists_isRestrictionAlong_twist` -/
 
 section
 
@@ -17500,7 +17500,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_asymptotic_ideal_generation` -/
+/-! ### `IsAsymptoticAdjointIdeal.generated_twist_canonical_add_ample_add_veryAmple` -/
 
 section
 
@@ -20578,7 +20578,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `lem_fourfold_zero_multiplicity_ample_perturbation` -/
+/-! ### `exists_notMem_baseLocusIn_of_forall_multiplicityAt_lt` -/
 
 section
 
@@ -23872,7 +23872,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `thm_fourfold_asymptotic_extension_twist` -/
+/-! ### `asymptoticAdjointIdeal_subset_and_exists_isRestrictionAlong` -/
 
 section
 
@@ -29961,7 +29961,7 @@ end MMP.Fourfold
 
 end
 
-/-! ### `thm_fourfold_asymptotic_section_lifting` -/
+/-! ### `exists_isRestrictionAlong_of_le_restrictedAsymptoticFixedPart` -/
 
 section
 

@@ -64,7 +64,7 @@ public theorem finite_integralClosure_of_finiteType {k D K L : Type*} [Field k] 
   haveI : Algebra.IsAlgebraic (FractionRing A) K :=
     isAlgebraic_of_isFractionRing A D (FractionRing A) K
   haveI : Module.Finite (FractionRing A) K :=
-    Helpers_prop_c01_pushforward_div_norm.finite_fractionRing_of_finiteType_of_isAlgebraic'
+    MMP.PushforwardDivCycleNorm.finite_fractionRing_of_finiteType_of_isAlgebraic'
       (A := A) (B := D) (K := FractionRing A) (L := K)
   haveI : Module.Finite (FractionRing A) L := Module.Finite.trans K L
   haveI : CharZero (FractionRing A) := inferInstance

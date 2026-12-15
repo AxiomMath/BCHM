@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_voc_rational_solutions`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_voc_rational_solutions` is a card.
+Approximating real linear maps on a finite-dimensional rational subspace of the reals, used for
+rational approximation of real solutions of rational linear systems (`RationalApproximation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_voc_rational_solutions
+namespace MMP.RationalLinearApproximation
 
 
 /-- Given a finite-dimensional `ℚ`-subspace `M` of `ℝ` containing `1` (as `w`) and finitely many
@@ -71,4 +71,4 @@ lemma exists_linearMap_approx (M : Submodule ℚ ℝ) [FiniteDimensional ℚ M]
           rw [← mul_div_assoc, div_lt_iff₀ (by positivity)]
           nlinarith
 
-end Helpers_lem_voc_rational_solutions
+end MMP.RationalLinearApproximation

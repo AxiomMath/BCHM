@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Positivity.RelativeBigDecomposition
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 
 /-!
-Helpers of card `lem_bqp_zero_big_over_birational`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_zero_big_over_birational` is a card.
+Nonvanishing rank over a zero-dimensional fibre, used to show that the zero divisor is
+relatively big for a birational morphism (`ZeroBigOverBirational.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_zero_big_over_birational
+namespace MMP.ZeroBigOverBirational
 
 open AlgebraicGeometry CategoryTheory
 
@@ -56,4 +56,4 @@ theorem finrank_ne_zero_of_dim_zero_aux {κ : Type} [Field κ] {Z : Scheme.{0}}
   exact (Module.finrank_pos (R := κ) (M := cohomologyOverField κ g P 0)).ne'
 
 
-end Helpers_lem_bqp_zero_big_over_birational
+end MMP.ZeroBigOverBirational

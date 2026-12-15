@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 
 /-!
-Helpers of card `lem_bmn_proj_fg`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bmn_proj_fg` is a card.
+Round-down of a natural multiple of a `ℚ`-divisor as an `ℝ`-divisor, used for finite generation over
+a projective base (`MMP/AlgebraicGeometry/MMP/FiniteGeneration/ProjectiveBase.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bmn_proj_fg
+namespace MMP.FiniteGenerationProjectiveBase
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -42,4 +42,4 @@ theorem roundDown_nsmul_toRDivisor {Y : Scheme.{0}} (M : QDivisor Y) (m : ℕ) :
 
 end Aux
 
-end Helpers_lem_bmn_proj_fg
+end MMP.FiniteGenerationProjectiveBase

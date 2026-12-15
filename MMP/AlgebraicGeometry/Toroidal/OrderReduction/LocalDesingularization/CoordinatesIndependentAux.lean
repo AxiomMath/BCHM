@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_local_desingularization_coordinates_independent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_local_desingularization_coordinates_independent` is a card.
+Extensions of derivations, formal étaleness of ring maps and coordinate ring equivalences, used to
+show that pulled-back coordinates are independent in the cotangent space.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_local_desingularization_coordinates_independent
+namespace MMP.PulledBackCoordinatesIndependent
 
 universe u
 
@@ -249,4 +249,4 @@ theorem exists_derivations_stalk {ι : Type u} {S U : Scheme.{u}}
   rw [← hgerm]
   exact hd j k
 
-end Helpers_lem_tzn1_al_local_desingularization_coordinates_independent
+end MMP.PulledBackCoordinatesIndependent

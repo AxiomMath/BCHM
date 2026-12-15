@@ -5,12 +5,12 @@ import MMP.AlgebraicGeometry.MMP.Fourfold.Conductor.CurvePuncturedRestrictionSur
 import MMP.AlgebraicGeometry.MMP.Fourfold.LocalSetting.FiniteMonodromy
 
 /-!
-# lem mmp conductor curve punctured restriction split
+# Splitting of the restriction to a punctured curve
 
-Chain fold of: `lem_mmp_conductor_curve_punctured_restriction_split`.
+The restriction of a local system to a punctured curve splits (`isSplitEpi_localSystemRestriction`).
 -/
 
-/-! ### `lem_mmp_conductor_curve_punctured_restriction_split` -/
+/-! ### Splitting of the restriction to the punctured curve -/
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
 

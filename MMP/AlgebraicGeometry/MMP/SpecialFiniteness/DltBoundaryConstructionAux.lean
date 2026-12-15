@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Resolution.SncPreservingLogResolution
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.LcModelNoExtractedDivisor
 
 /-!
-Helpers of card `lem_bsl_bad_plt_construction`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_bad_plt_construction` is a card.
+Intersection numbers, snc preimages and coefficient bounds, used to construct dlt boundaries.
+Used in `MMP/AlgebraicGeometry/MMP/SpecialFiniteness/DltBoundaryConstruction.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_bad_plt_construction
+namespace MMP.DltBoundaryConstruction
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -274,4 +274,4 @@ section Aux
 
 end Aux
 
-end Helpers_lem_bsl_bad_plt_construction
+end MMP.DltBoundaryConstruction

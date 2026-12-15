@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 public import MMP.AlgebraicGeometry.Divisor.OrderOverIsoLocus
 
 /-!
-Helpers of card `lem_cbf_vertical_minimum_zero`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_cbf_vertical_minimum_zero` is a card.
+A unit criterion from vanishing order zero, used for the coefficients of a divisor minus
+its vertical minimum (`MMP/AlgebraicGeometry/CanonicalBundleFormula/VerticalMinimumCoeffZero.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_cbf_vertical_minimum_zero
+namespace MMP.VerticalMinimumCoeffZero
 
 universe u
 
@@ -40,4 +40,4 @@ theorem isUnit_of_ord_eq_zero {R : Type*} [CommRing R] {x : R} (hx : Ring.ord R 
 
 
 
-end Helpers_lem_cbf_vertical_minimum_zero
+end MMP.VerticalMinimumCoeffZero

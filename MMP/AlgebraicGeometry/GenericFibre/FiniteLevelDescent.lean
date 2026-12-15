@@ -154,8 +154,8 @@ private theorem tower_ord [PerfectField E] [Algebra E E'] [Algebra.IsAlgebraic E
           (rationalFunctionsEquivFunctionField (YE f ιE)).toRingHom)).toMonoidHom φ) = P.ord φ := by
   have key := (tower f ιE ιE' _ hj).ord_functionFieldMap_of_isReduced Q P hP
     (tower_isReduced f ιE ιE' hj Q.genericPoint) (rationalFunctionsEquivFunctionField (YE f ιE) φ)
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
   simpa using key
 
 end Orders

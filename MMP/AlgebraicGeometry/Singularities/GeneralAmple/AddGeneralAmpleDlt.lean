@@ -128,11 +128,11 @@ variable {k : Type u} [Field k] {X U : Scheme.{u}} {sX : X ⟶ Spec (.of k)}
 private theorem isLogPair_restrictOpen {Δ : RDivisor X} (hΔ : IsLogPair sX Δ) (V : X.Opens)
     [Nonempty V] : IsLogPair (V.ι ≫ sX) (DivisorWithCoeffs.restrictOpen V Δ) := by
   have hX := hΔ.isNormalVariety
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty V
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty V
   obtain ⟨n, K, hK, m, r, L, hLc, hsum⟩ := hΔ.exists_isCanonicalDivisor
   refine ⟨hX.restrictOpen V, fun P => ?_, n, K.restrictOpen V, hK.restrictOpen hX V, m, r,
     fun j => (L j).restrictOpen V,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc j) V, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hLc j) V, ?_⟩
   · rw [DivisorWithCoeffs.coeff_restrictOpen]
     exact hΔ.isEffective _
   · ext P

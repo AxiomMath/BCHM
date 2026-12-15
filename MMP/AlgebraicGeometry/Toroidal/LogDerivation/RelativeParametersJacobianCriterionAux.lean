@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularizati
 public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.LocalDesingularization.CoordinatesIndependentAux
 
 /-!
-Helpers of card `lem_tzn1_parameters_criterion_several`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_parameters_criterion_several` is a card.
+Formal étaleness from derivation matrices and nonvanishing minors, used for the Jacobian criterion
+for relative parameters (`RelativeParametersJacobianCriterion.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_parameters_criterion_several
+namespace MMP.RelativeParametersJacobian
 
 universe u
 
@@ -122,7 +122,7 @@ theorem dd_mul {X S : Scheme.{u}} {g : X ⟶ S}
   D.d_mul (X := op U) a b
 
 
-open Helpers_lem_tzn1_log_derivations_chart_uniqueness in
+open MMP.ChartDerivationExt in
 theorem kill_M0 {K A0 AQ : CommRingCat.{u}} (β : A0 ⟶ AQ) {Vs B : Scheme.{u}}
     (a : Vs ⟶ Spec A0) (e : Vs ⟶ B) [IsOpenImmersion e] (sB : B ⟶ Spec K) (κ : K ⟶ AQ)
     (hk : prQ β a PEmpty.{u+1} ≫ Spec.map κ = prV β a PEmpty.{u+1} ≫ e ≫ sB)
@@ -403,7 +403,7 @@ theorem exists_affine_chart_data {U S : Scheme.{u}} {m : ℕ}
 
 
 
-open Helpers_lem_tzn1_log_derivations_chart_uniqueness in
+open MMP.ChartDerivationExt in
 
 theorem finite_addMonoidHom {k G : Type*} [Field k] [AddCommGroup G] [AddGroup.FG G] :
     Module.Finite k (G →+ k) := by
@@ -426,4 +426,4 @@ theorem finite_addMonoidHom {k G : Type*} [Field k] [AddCommGroup G] [AddGroup.F
   exact Module.Finite.of_injective L hinj
 
 
-end Helpers_lem_tzn1_parameters_criterion_several
+end MMP.RelativeParametersJacobian

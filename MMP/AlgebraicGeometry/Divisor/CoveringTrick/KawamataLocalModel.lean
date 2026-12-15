@@ -282,7 +282,7 @@ public theorem IsSNCChart.exists_etale_pullback_pow_to_fromNormalizationIn
         Scheme.fromNormalizationIn B L ≫ sB) := by
       rw [hcomp]
       exact mem_smoothLocus_iff.2 ⟨⊤, trivial, inferInstance⟩
-    have := Helpers_lem_tsr_smooth_chart.smoothLocus_base_of_mem_comp
+    have := MMP.ExistsSmoothToroidalChart.smoothLocus_base_of_mem_comp
       (Scheme.fromNormalizationIn B L ≫ sB)
       (ψ ≫ pullback.fst (Scheme.fromNormalizationIn B L) (e ≫ q)) y hy
     rwa [hqYb] at this

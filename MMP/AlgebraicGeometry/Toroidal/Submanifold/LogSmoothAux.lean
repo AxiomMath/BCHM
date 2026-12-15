@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_submanifold_log_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_submanifold_log_smooth` is a card.
+Pulling back sections with prescribed germs to opens, used to show that submanifolds of log smooth
+schemes are log smooth (`LogSmooth.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_submanifold_log_smooth
+namespace MMP.SubmanifoldLogSmooth
 
 universe u
 
@@ -57,4 +57,4 @@ lemma appLE_top_top_apply {X Y : Scheme.{u}} (f : X ⟶ Y) (b : Γ(Y, ⊤))
   rfl
 
 
-end Helpers_lem_tzn1_submanifold_log_smooth
+end MMP.SubmanifoldLogSmooth

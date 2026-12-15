@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
 public import MMP.AlgebraicGeometry.Toroidal.SncBase.BaseChartExistsAux
 
 /-!
-Helpers of card `lem_tzn1_log_smooth_toroidal_snc_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_smooth_toroidal_snc_chart` is a card.
+The stalk ideal of an snc chart, used to show that a base chart vanishing at a point is an snc chart
+(`BaseChartSncChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_smooth_toroidal_snc_chart
+namespace MMP.BaseChartSncChart
 
 universe u
 
@@ -28,4 +28,4 @@ theorem snc_chart_stalk_eq_stalkIdeal {X : Scheme.{u}} (I : X.IdealSheafData) (x
     (iSup_le fun U => le_iSup_of_le U.1 (le_iSup_of_le U.2 le_rfl))
 
 
-end Helpers_lem_tzn1_log_smooth_toroidal_snc_chart
+end MMP.BaseChartSncChart

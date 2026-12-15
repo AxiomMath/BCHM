@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_semi_invariant_unit`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_semi_invariant_unit` is a card.
+Orbit maps, character algebra maps and finite-index kernels, used for semi-invariant functions not
+vanishing at a point with closed orbit (`SemiInvariantUnit.lean` in the same folder).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_semi_invariant_unit
+namespace MMP.SemiInvariantUnit
 
 universe u
 
@@ -321,4 +321,4 @@ lemma isDomain_Γ_unit' : IsDomain Γ((𝟙_ (Over (Spec (.of k)))).left, ⊤) :
 
 end assembly
 
-end Helpers_lem_tzn1_qt_semi_invariant_unit
+end MMP.SemiInvariantUnit

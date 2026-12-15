@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.MMP.Flip.RelativeNumericalFlopsLemmas
 public import MMP.Topology.KrullDimensionProperClosed
 
 /-!
-Helpers of card `lem_tzn1_qt_orbits_closed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_orbits_closed` is a card.
+Orbit maps, constructible sets and dimension of orbit closures, used to show that finite
+stabilizers give closed orbits (`DiagonalizableAction/ClosedOrbits.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_orbits_closed
+namespace MMP.FiniteStabilizerClosedOrbits
 
 universe u
 
@@ -590,4 +590,4 @@ lemma ptOf_kpt [IsAlgClosed k] {Y : Over (Spec (.of k))} [LocallyOfFiniteType Y.
 
 end Points
 
-end Helpers_lem_tzn1_qt_orbits_closed
+end MMP.FiniteStabilizerClosedOrbits

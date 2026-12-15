@@ -229,7 +229,7 @@ private theorem rootCover_gen [IsAddTorsionFree G] [Module.Finite ℤ G]
       Function.Surjective (PrimeSpectrum.comap (AddMonoidAlgebra.mapDomainRingHom k (rcB K N))) := by
     intro hcase
     by_cases hk : Subsingleton k
-    · have hh := Helpers_lem_tsr_ak_isogeny_etale.finite_and_etale_mapDomain (k := k) (rcB K N) N
+    · have hh := MMP.TorusIsogenyEtale.finite_and_etale_mapDomain (k := k) (rcB K N) N
         hN hdB (Or.inr hk)
       haveI : Subsingleton (AddMonoidAlgebra k K) := Module.subsingleton k _
       refine ⟨hh.1, hh.2, fun p => ?_⟩
@@ -265,13 +265,13 @@ private theorem rootCover_gen [IsAddTorsionFree G] [Module.Finite ℤ G]
           refine ⟨N, Nat.pos_of_ne_zero hN0, ?_⟩
           rw [← QuotientAddGroup.mk_nsmul, QuotientAddGroup.eq_zero_iff]
           exact hdB t
-      have hh := Helpers_lem_tsr_ak_isogeny_etale.finite_and_etale_mapDomain (k := k) (rcB K N) N
+      have hh := MMP.TorusIsogenyEtale.finite_and_etale_mapDomain (k := k) (rcB K N) N
         hN hdB (Or.inl ⟨hbinj, hfinq⟩)
       refine ⟨hh.1, hh.2, ?_⟩
       letI : Algebra (AddMonoidAlgebra k K) (AddMonoidAlgebra k (KNsub K N)) :=
         (AddMonoidAlgebra.mapDomainAlgHom k k (rcB K N) :
           AddMonoidAlgebra k K →ₐ[k] AddMonoidAlgebra k (KNsub K N)).toRingHom.toAlgebra
-      obtain ⟨T⟩ := Helpers_lem_tsr_ak_isogeny_etale.nonempty_linearEquiv_mapDomain (k := k)
+      obtain ⟨T⟩ := MMP.TorusIsogenyEtale.nonempty_linearEquiv_mapDomain (k := k)
         (rcB K N) hbinj
       haveI : Module.Free (AddMonoidAlgebra k K) (AddMonoidAlgebra k (KNsub K N)) :=
         Module.Free.of_equiv T
@@ -548,7 +548,7 @@ private theorem isBaseChart_restrict {k : Type u} [Field k] {B : Scheme.{u}} {sB
   have hWsm : Smooth (AffineSpace.homOfVector (W.ι ≫ sB)
       (fun a : ULift.{u} (Fin r') => W.topIso.inv.hom
         (B.presheaf.map (homOfLE hWV).op (u (e a.down).1.down)))) := by
-    refine Helpers_lem_tsr_snc_chart_exists.smooth_homOfVector_restrict sB V W hWV ⊤
+    refine MMP.SncChartExistence.smooth_homOfVector_restrict sB V W hWV ⊤
       (fun _ => trivial) (σ := ULift.{u} (Fin r')) (fun a => u (e a.down).1.down) ?_
     infer_instance
   have hWsm' := MMP.smooth_toSpecΓ_comp_eval₂ (W.ι ≫ sB) _ hWsm
@@ -749,7 +749,7 @@ private theorem comap_boundary_of_smooth {M : Type u} [AddCommMonoid M] {X : Sch
     (monoidToricBoundary k M).comap g = Scheme.IdealSheafData.vanishingIdeal T' := by
   unfold monoidToricBoundary at hT ⊢
   rw [Scheme.IdealSheafData.coe_support_vanishingIdeal] at hT
-  exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth g _ T' hT
+  exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth g _ T' hT
 
 /-- Two smooth morphisms to toric varieties pull the boundaries back to the same ideal sheaf
 once their non-vanishing loci of monomials agree. -/
@@ -1496,7 +1496,7 @@ private theorem uMorD_restrict {V V' : B.Opens} (hV'V : V' ≤ V) {n n' : ℕ}
     have e : (Finsupp.embDomain.addMonoidHom σ) (Finsupp.single i (1 : ℕ)) =
         Finsupp.single (σ i) (1 : ℕ) := Finsupp.embDomain_single σ i 1
     rw [Mθ_of'', e, ringOf_uMorD_X, ringOf_uMorD_X,
-      Helpers_lem_tsr_snc_chart_exists.appTop_homOfLE_topIso_inv V V' hV'V, hv' i.down]
+      MMP.SncChartExistence.appTop_homOfLE_topIso_inv V V' hV'V, hv' i.down]
 
 end UMor
 

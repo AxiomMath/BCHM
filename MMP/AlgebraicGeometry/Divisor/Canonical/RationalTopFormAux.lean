@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
-Helpers of card `lem_iit_canonical_divisor_form`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_iit_canonical_divisor_form` is a card.
+Orders of the unit and irreducible components of integral schemes, used to show that canonical
+divisors are divisors of rational top forms (`Canonical/RationalTopForm.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_iit_canonical_divisor_form
+namespace MMP.CanonicalDivisorRationalTopForm
 
 universe u
 
@@ -76,4 +76,4 @@ variable {k : Type u} [Field k] {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoethe
 
 end Key
 
-end Helpers_lem_iit_canonical_divisor_form
+end MMP.CanonicalDivisorRationalTopForm

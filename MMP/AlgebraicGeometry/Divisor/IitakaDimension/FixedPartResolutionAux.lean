@@ -15,13 +15,13 @@ public import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 public import MMP.AlgebraicGeometry.Positivity.SemiampleDescent
 
 /-!
-Helpers of card `lem_iit_fixed_part_resolution`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_iit_fixed_part_resolution` is a card.
+Minima of finitely supported functions and generators of stalks, used to principalize the base ideal
+of a complete linear system (`IitakaDimension/FixedPartResolution.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_iit_fixed_part_resolution
+namespace MMP.FixedPartResolution
 
 universe u v
 
@@ -201,4 +201,4 @@ end Support
 
 end Local
 
-end Helpers_lem_iit_fixed_part_resolution
+end MMP.FixedPartResolution

@@ -460,7 +460,7 @@ private theorem exists_unit_algebraMap_eq {Y : Scheme.{u}} [IsIntegral Y] [IsLoc
       (rationalFunctionsEquivFunctionField Y).symm w := rfl
   obtain ⟨a, ha⟩ := exists_unit_stalk_of_forall_ord_eq_zero (mem_pointComponent y) φ
     (fun E hE => by
-      rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' E φ,
+      rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' E φ,
         hφ, RingEquiv.apply_symm_apply]
       exact h E hE)
   refine ⟨a, ?_⟩
@@ -471,7 +471,7 @@ private theorem exists_unit_algebraMap_eq {Y : Scheme.{u}} [IsIntegral Y] [IsLoc
   have e1 : (Y.presheaf.stalkSpecializes hsp).hom a.val =
       ((φ : (RationalFunctions Y)ˣ) : RationalFunctions Y) (pointComponent y) := ha
   rw [e1, hφ]
-  exact Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+  exact MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
     (pointComponent y) w
 
 /-- The order of a rational top form along a prime divisor, from a generator of the local ring. -/
@@ -574,7 +574,7 @@ private theorem coeff_pullback_eq_ord {k : Type u} [Field k] {T V : Scheme.{u}}
   have hpb := Divisor.isPullback_pullback hωT
     (map_componentGenericPoint_notMem_supp_of_isDominant h (divisorOfForm (ωT.toPluriForms sT)))
   obtain ⟨U, hU, ψ, hψ⟩ := hωT (h Q.genericPoint)
-  rw [Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' h hpb hψ Q hU]
+  rw [MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' h hpb hψ Q hU]
   have hψK0 : rationalFunctionsEquivFunctionField T (ψ : RationalFunctions T) ≠ 0 :=
     (ψ.isUnit.map (rationalFunctionsEquivFunctionField T)).ne_zero
   have hg0 : g ≠ 0 := by
@@ -592,7 +592,7 @@ private theorem coeff_pullback_eq_ord {k : Type u} [Field k] {T V : Scheme.{u}}
       have h1 := hψ E ⟨_, hE, hU⟩
       rw [coeff_divisorOfForm,
         ordForm_eq_ord_of_stalk_generator E hspec ωT hωT0 β hβ g hg,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'] at h1
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'] at h1
       have h2 := Scheme.ord_mul (x := E.genericPoint) hw0 hg0
       rw [div_mul_cancel₀ _ hg0] at h2
       omega)

@@ -78,7 +78,7 @@ private theorem klt_coeff_lt_one_aux {n : ℕ} {K : Divisor X} {Δ : RDivisor X}
   let DP : ProperDivisorOver ℂ sX :=
     ⟨DivisorOver.ofPrimeDivisor ℂ hX P, (inferInstance : IsProper (𝟙 X))⟩
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX h.2.1 h.2.2.1 DP
   have hval : DP.valuation = P.divisorialValuation :=
     Valuation.ext fun φ => by

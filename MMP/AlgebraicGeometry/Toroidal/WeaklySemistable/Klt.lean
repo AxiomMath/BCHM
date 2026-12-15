@@ -262,7 +262,7 @@ private theorem rationalFunctionsEquiv_toRationalFunctionsPresheaf {X : Scheme.{
       X.germToFunctionField ⊤ s := by
   refine ((Mori.rationalFunctionsEquivFunctionField X).symm_apply_eq.1 ?_).symm
   funext Z
-  exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) (⊤ : X.Opens) s trivial Z trivial
 
 /-- The unit of `𝒦_Y(Y)` attached to a nonzero element of the function field. -/
@@ -430,7 +430,7 @@ private theorem toric_side [IsIntegral TV] [IsLocallyNoetherian TV] [IsNormal TV
   · have hh : ∀ Γ : Mori.PrimeDivisor TV, (Γ.support ∩ (⊤ : (TV).Opens)).Nonempty →
         DT.coeff Γ = (TV).ord (charFF χ) Γ.genericPoint := fun Γ _ => by
       rw [hDT, Mori.coeff_principalDivisor,
-        Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField',
+        MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField',
         rationalFunctionsEquivFunctionField_unitOfNeZero]
     set t : ℝ := ((1 - ε : ℚ) : ℝ) with ht
     have hiff := MMP.Intersection.isLogDiscrepancy_smul_iff (n := n') hDTc hh D trivial t

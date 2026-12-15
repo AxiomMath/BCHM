@@ -172,7 +172,7 @@ private theorem exists_forms_of_isCommonResolution_aux' {U W : Scheme.{u}} {sY :
   have hKω : divisorOfForm ω = K := Finsupp.ext hω
   rw [← hKω] at hK
   obtain ⟨hKWc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω0 hK p hWp hpq.isBirationalMorphism_fst
   have hKWq : (divisorOfForm (pullbackRationalPluriForms sX' p ω)).IsCanonicalDivisor
       (q ≫ sY) n := by rwa [hss]
@@ -281,19 +281,19 @@ private theorem fromFunctionField_comp_partialMap {X Y Z : Scheme.{0}} [IsIntegr
       f.fromFunctionField) :
     (f.comp g).fromFunctionField = Spec.map (CommRingCat.ofHom θ) ≫ g.fromFunctionField := by
   have hB : genericPoint Y ∈ g.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense g.dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense g.dense_domain
   have hD : genericPoint X ∈ (f.domain.ι ''ᵁ f.hom ⁻¹ᵁ g.domain) :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense (f.comp g).dense_domain
+    MMP.NonPositiveSections.genericPoint_mem_of_dense (f.comp g).dense_domain
   have hA : genericPoint X ∈ f.domain :=
-    Helpers_lem_voc_sections_non_positive.genericPoint_mem_of_dense f.dense_domain
-  rw [Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' (f.comp g) hD,
-    Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' g hB]
+    MMP.NonPositiveSections.genericPoint_mem_of_dense f.dense_domain
+  rw [MMP.NonPositiveSections.partialMap_fromFunctionField_eq' (f.comp g) hD,
+    MMP.NonPositiveSections.partialMap_fromFunctionField_eq' g hB]
   have key : (f.domain.ι ''ᵁ f.hom ⁻¹ᵁ g.domain).fromSpecStalkOfMem (genericPoint X) hD ≫
       (f.domain.ι.isoImage (f.hom ⁻¹ᵁ g.domain)).inv ≫ f.hom ∣_ g.domain =
       Spec.map (CommRingCat.ofHom θ) ≫ g.domain.fromSpecStalkOfMem (genericPoint Y) hB := by
     rw [← cancel_mono g.domain.ι]
     simp only [Category.assoc, morphismRestrict_ι, Scheme.Opens.fromSpecStalkOfMem_ι]
-    rw [hθ, Helpers_lem_voc_sections_non_positive.partialMap_fromFunctionField_eq' f hA]
+    rw [hθ, MMP.NonPositiveSections.partialMap_fromFunctionField_eq' f hA]
     have e1 := Scheme.Hom.isoImage_inv_ι f.domain.ι (f.hom ⁻¹ᵁ g.domain)
     have hAB : (f.domain.ι ''ᵁ f.hom ⁻¹ᵁ g.domain).fromSpecStalkOfMem (genericPoint X) hD ≫
         (Scheme.Hom.isoImage f.domain.ι (f.hom ⁻¹ᵁ g.domain)).inv ≫ (f.hom ⁻¹ᵁ g.domain).ι =
@@ -324,7 +324,7 @@ private theorem fromFunctionField_id {X : Scheme.{0}} [IsIntegral X] :
     (Scheme.RationalMap.id X).fromFunctionField = X.fromSpecStalk (genericPoint X) := by
   have h1 := MMP.Flips.RationalMap.fromFunctionField_compHom (Scheme.RationalMap.id X) (𝟙 X)
   rw [Scheme.RationalMap.id_compHom,
-    Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at h1
+    MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at h1
   simpa using h1.symm
 
 variable {X U : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)} {sU : U ⟶ Spec (.of ℂ)}
@@ -445,7 +445,7 @@ private theorem step_core (h : IsMMPStep sX sU sZ sY π n K Δ R f πZ fY φ)
     intro D₁ v hDν
     have hDθ : D₁.valuation.comap (functionFieldMap q) = v.comap θ := by
       ext y
-      have hy := Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q hh
+      have hy := MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q hh
         hinv hq θ hθ y
       rw [← hDν]
       change D₁.valuation (functionFieldMap q y) = D₁.valuation (functionFieldMap p (θ y))
@@ -560,7 +560,7 @@ private theorem exists_theta (h : IsMMPStep sX sU sZ sY π n K Δ R f πZ fY φ)
   exact exists_ringHom_of_specMap' φ.fromFunctionField p q
     hpq.isBirationalMorphism_fst.functionFieldMap_bijective
     hpq.isBirationalMorphism_snd.functionFieldMap_bijective
-    (Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    (MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       φ p q hh hinv hq)
 
 /-- The push-forward of a canonical divisor along a step is canonical. -/
@@ -600,7 +600,7 @@ private theorem step_over (h : IsMMPStep sX sU sZ sY π n K Δ R f πZ fY φ) :
   have hover : φ.compHom sY = sX.toRationalMap :=
     calc φ.compHom sY = φ.compHom ((fY ≫ πZ) ≫ sU) := by rw [hπYs]
       _ = (φ.compHom (fY ≫ πZ)).compHom sU :=
-        (Helpers_lem_bsl_nef_not_contracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
+        (MMP.NefDivisorNotContracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
       _ = π.toRationalMap.compHom sU := by rw [hbc.isOver]
       _ = (π ≫ sU).toRationalMap := by
         rw [← Scheme.RationalMap.compHom_toRationalMap]
@@ -608,7 +608,7 @@ private theorem step_over (h : IsMMPStep sX sU sZ sY π n K Δ R f πZ fY φ) :
       _ = sX.toRationalMap := by rw [hπs]
   have h1 := congrArg Scheme.RationalMap.fromFunctionField hover
   rw [MMP.Flips.RationalMap.fromFunctionField_compHom,
-    Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at h1
+    MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at h1
   exact h1
 
 end Step

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.SmallAffineMovingDivisors
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 
 /-!
-Helpers of card `lem_bcv_cartier_locus_rational`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_cartier_locus_rational` is a card.
+Finite sums of single coefficients and parametrized ranges, used to show that the `ℝ`-Cartier locus
+of an adjoint family is rational.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_cartier_locus_rational
+namespace MMP.RCartierLocusRational
 
 universe u
 
@@ -75,4 +75,4 @@ lemma sum_single_apply_of_not_mem {α R : Type*} [AddCommMonoid R] (S : Finset �
 
 end Coefficients
 
-end Helpers_lem_bcv_cartier_locus_rational
+end MMP.RCartierLocusRational

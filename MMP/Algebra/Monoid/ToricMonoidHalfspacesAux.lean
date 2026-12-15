@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_toric_monoid_halfspaces`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_toric_monoid_halfspaces` is a card.
+Auxiliary lemmas on conical hulls and saturated submonoids, used to cut out toric monoids by
+half-spaces (`MMP/Algebra/Monoid/ToricMonoidHalfspaces.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_toric_monoid_halfspaces
+namespace MMP.ToricMonoidHalfspaces
 
 open Module
 
@@ -224,4 +224,4 @@ lemma exists_finset_eq_setOf_nonneg_of_saturated {G : Type*} [AddCommGroup G]
   rw [e, h]
   exact (mul_nonneg_iff_of_pos_left (by exact_mod_cast hNpos f)).symm
 
-end Helpers_lem_tzn1_toric_monoid_halfspaces
+end MMP.ToricMonoidHalfspaces

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.IdealSheafFlat
 
 /-!
-Helpers of card `lem_tzn1_base_change_derivations`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_derivations` is a card.
+Étale covers and open ranges, used to compare derivative ideals under base change
+(`MMP/AlgebraicGeometry/Toroidal/BaseChange/DerivativeIdeal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_derivations
+namespace MMP.BaseChangeDerivativeIdeal
 
 universe u
 
@@ -83,4 +83,4 @@ theorem ext_of_etale_cover {X : Scheme.{u}} (I J : X.IdealSheafData)
     exact Ideal.comap_injective_of_surjective _
       (ConcreteCategory.bijective_of_isIso ((O x).ι.appIso u).inv).2 h1
 
-end Helpers_lem_tzn1_base_change_derivations
+end MMP.BaseChangeDerivativeIdeal

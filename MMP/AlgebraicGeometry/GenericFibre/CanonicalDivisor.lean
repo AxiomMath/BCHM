@@ -728,8 +728,8 @@ private theorem ord_functionFieldMap_fst {k L : Type u} [Field k] [PerfectField 
     Units.map (MMP.Mori.rationalFunctionsEquivFunctionField Z).symm.toRingHom.toMonoidHom
       (Units.mk0 c hc)
   have h := MMP.Mori.PrimeDivisor.ord_map_pullback_fst_genericPoint f Q P hP φ
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P] at h
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P] at h
   simpa [φ] using h
 
 end Geometry

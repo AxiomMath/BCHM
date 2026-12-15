@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.BoundaryIdealAux
 
 /-!
-Helpers of card `lem_tzn1_cb_monomial_center_derivations_chart_generators`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_monomial_center_derivations_chart_generators` is a card.
+Radicals, section restrictions and a term identity, used for generators of derivative ideals in a
+toroidal chart.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators
+namespace MMP.DerivativeIdealChartGenerators
 
 universe u
 
@@ -29,7 +29,7 @@ theorem radical_comap_eq {W W' : Scheme.{u}} {DW : W.IdealSheafData}
   obtain ⟨T, e⟩ : ∃ T, DW = Scheme.IdealSheafData.vanishingIdeal T :=
     ⟨_, Scheme.IdealSheafData.eq_vanishingIdeal_of_isReduced_subscheme DW _ rfl⟩
   subst e
-  rw [Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth g T
+  rw [MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth g T
     ⟨g.base ⁻¹' (T : Set W), T.isClosed.preimage g.continuous⟩ rfl]
   exact Scheme.IdealSheafData.eq_vanishingIdeal_of_isReduced_subscheme _ _ rfl
 
@@ -78,4 +78,4 @@ theorem term_identity {U S : Scheme.{u}} (W₁ U₁ : U.Opens) (g : U ⟶ S)
   · rw [ht]
     exact (Iso.hom_inv_id_apply (U₁.ι.appIso V₀) _).symm
 
-end Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators
+end MMP.DerivativeIdealChartGenerators

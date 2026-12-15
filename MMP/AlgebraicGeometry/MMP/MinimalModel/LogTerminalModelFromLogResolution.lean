@@ -161,11 +161,11 @@ private theorem isEffective_sub_of_isRelativelyNef {X V W U : Scheme.{0}}
   have hV' : IsNormalVariety ℂ (s ≫ sW) := by rw [hs]; exact hV
   have hMnef : IsRelativelyNef ℂ (s ≫ sW) g qD :=
     MMP.Fourfold.isRelativelyNef_of_isRCartierPullback πX πW g s hcomm hM hqD
-  have hqcc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hqcc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hqD).2
-  have hgcc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hgcc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hgD).2
-  have hBcc := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_sub' hgcc hqcc
+  have hBcc := MMP.ExceptionalTransform.isCartierCombination_sub' hgcc hqcc
   refine isEffective_of_isNumericallyEquivalentOver_pullback ℂ sX (s ≫ sW) hX hV' g hs.symm hgb
     hD hgD hqcc hMnef hBcc hBG ?_
   rw [show qD + (gD - qD) = gD by abel]
@@ -189,14 +189,14 @@ private theorem exists_isRCartierPullback_comp_add {X Z V : Scheme.{0}}
   have : IsDominant r := hrb.isDominant
   have : IsDominant f := hfb.isDominant
   have : IsDominant (r ≫ f) := (isBirationalMorphism_comp hrb hfb).isDominant
-  have hfDcc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hfDcc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hfD).2
-  have hDZcc := (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hDZcc := (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hpD).1
   have hExcc : IsCartierCombination Ex := by
     have : Ex = DZ - fD := by rw [hDZ]; abel
     rw [this]
-    exact Helpers_lem_bqp_exceptional_contracted.isCartierCombination_sub' hDZcc hfDcc
+    exact MMP.ExceptionalTransform.isCartierCombination_sub' hDZcc hfDcc
   obtain ⟨gD, hgD', -⟩ := existsUnique_isRCartierPullback r hfDcc
   obtain ⟨e', he', -⟩ := existsUnique_isRCartierPullback r hExcc
   refine ⟨gD, e', (IsRCartierPullback.comp_iff hfD).2 hgD', he',
@@ -235,7 +235,7 @@ private theorem coeff_sub_nonneg_of_not_isExceptional {X Z V : Scheme.{0}}
   have : IsDominant (r ≫ f) := (isBirationalMorphism_comp hrb hfb).isDominant
   have hV' : IsNormalVariety ℂ ((r ≫ f) ≫ sX) := by rw [Category.assoc]; exact hV
   obtain ⟨P, hGP, -, -⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+    MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
       hX (r ≫ f) hV' (isBirationalMorphism_comp hrb hfb) G hG
   have hsome := (MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff (r ≫ f) G P).2 hGP
   obtain ⟨Gz, hrG, hfGz⟩ := exists_strictTransform_comp hX hZ hfb hV hrb hsome
@@ -368,7 +368,7 @@ private theorem resolution_step {X Z V W U : Scheme.{0}} {sX : X ⟶ Spec (.of �
     intro Gz P h
     by_contra hne
     have hexc := (hExiff Gz).1 hne
-    have := Helpers_lem_bqp_exceptional_contracted.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
+    have := MMP.ExceptionalTransform.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
       sX hX f hexc
     rw [h] at this
     exact absurd this (by simp)
@@ -467,7 +467,7 @@ private theorem transformDivisor_eq_zero_of_exceptional {X Z : Scheme.{0}}
   rw [Finsupp.sum, map_sum]
   refine Finset.sum_eq_zero fun G hG => ?_
   refine Mori.RationalMap.transformDivisor_single_of_eq_none ?_ _
-  refine Helpers_lem_bqp_exceptional_contracted.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
+  refine MMP.ExceptionalTransform.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
     sX hX f (hD G ?_)
   simpa [DivisorWithCoeffs.coeff_apply] using hG
 
@@ -516,7 +516,7 @@ private theorem transformPrimeDivisor_eq_none_of_exists_exceptional {Z W V U : S
     Mori.RationalMap.transformPrimeDivisor φ Gz = none := by
   obtain ⟨G, hrG, hsG⟩ := hstep
   have hs0 :=
-    Helpers_lem_bqp_exceptional_contracted.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
+    MMP.ExceptionalTransform.transformPrimeDivisor_eq_none_of_isExceptionalPrimeDivisor'
       sW hW s hsG
   have h := Mori.IsCommonResolution.transformDivisor_snd_eq hZ hW hcontr hres
     (Finsupp.single G (1 : ℝ))
@@ -560,7 +560,7 @@ private theorem isBirationalContractionOver_of_comp {X Z W U V : Scheme.{0}}
     rw [hnone Gz h] at hGz
     simp at hGz
   obtain ⟨P, hGP, -, -⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+    MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
       hX f hZ hfb Gz hne
   have := (transformPrimeDivisor_comp_eq hGP (hdef P)).1
   exact hQ P (by rw [← this]; exact hGz)

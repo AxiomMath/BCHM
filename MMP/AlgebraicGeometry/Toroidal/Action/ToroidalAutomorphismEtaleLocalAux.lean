@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
-Helpers of card `lem_tzn1_qt_toroidal_etale`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_toroidal_etale` is a card.
+Local homomorphisms, minimal primes and branches under stalk isomorphisms, used to show that
+toroidality of automorphisms is étale local.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_toroidal_etale
+namespace MMP.ToroidalAutomorphismEtaleLocal
 
 universe u
 
@@ -192,4 +192,4 @@ theorem stalkMap_compat {X X' : Scheme} (g : X' ⟶ X) (h : X ⟶ X) (h' : X' �
 
 end Aux
 
-end Helpers_lem_tzn1_qt_toroidal_etale
+end MMP.ToroidalAutomorphismEtaleLocal

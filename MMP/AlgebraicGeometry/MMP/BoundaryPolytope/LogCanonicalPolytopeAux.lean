@@ -13,13 +13,13 @@ public import MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bcv_polytopal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_polytopal` is a card.
+Polytopality of half-spaces cut out by rational affine forms, used to show that the log canonical
+boundaries in a rational affine subspace form a rational polytope.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_polytopal
+namespace MMP.LogCanonicalRationalPolytope
 
 universe u
 
@@ -99,4 +99,4 @@ variable {k : Type u} [Field k] [CharZero k] {X : Scheme.{u}} (sX : X ⟶ Spec (
 
 end Main
 
-end Helpers_lem_bcv_polytopal
+end MMP.LogCanonicalRationalPolytope

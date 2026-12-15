@@ -50,7 +50,7 @@ hence it is the coefficientwise derivation `∂/∂t_j` of `Â[[t]]`.
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry IsLocalRing Opposite
 
-open Helpers_lem_tzn1_log_derivations_chart_uniqueness
+open MMP.ChartDerivationExt
 
 universe u
 

@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Divisor.LocalSectionDivisor
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bsl_free_part`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_free_part` is a card.
+Divisor charts and restriction of sections to the function field, used for free parts of mobile
+divisors on a log resolution (`FreePart/MobileFreePart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_free_part
+namespace MMP.MobileFreePart
 
 open CategoryTheory AlgebraicGeometry Opposite
 open MMP.Mori MMP.Flips
@@ -96,4 +96,4 @@ theorem exists_divisor_charts (J : Y.IdealSheafData)
 end Charts'
 
 
-end Helpers_lem_bsl_free_part
+end MMP.MobileFreePart

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.Morphisms.Birational.CompResolution
 
 /-!
-Helpers of card `lem_bnv_semiample_effective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_semiample_effective` is a card.
+Irreducibility of the source of a dominant morphism, used to show that semiample `ℝ`-divisors have
+effective representatives (`LinearEquivalence/SemiampleEffectiveRepresentative.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_semiample_effective
+namespace MMP.SemiampleEffectiveRepresentative
 
 universe u
 
@@ -33,4 +33,4 @@ theorem irreducibleSpace_of_isDominant' {X Y : Scheme.{u}} [IrreducibleSpace X]
   exact (irreducibleSpace_def Y).2 h2
 
 
-end Helpers_lem_bnv_semiample_effective
+end MMP.SemiampleEffectiveRepresentative

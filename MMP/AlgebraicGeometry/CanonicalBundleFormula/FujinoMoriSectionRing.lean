@@ -202,7 +202,7 @@ private theorem coeff_pullback_eq' {D : QDivisor T} (hDq : D.IsQCartier)
   obtain ⟨m, hm, C, hCq, hCc⟩ := hDq.exists_pos
   obtain ⟨C', hC'q, hCp⟩ := hD' m hm C hCq hCc
   obtain ⟨U, hU, ψ, hψ⟩ := hCc (h Q.genericPoint)
-  have hcoef := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' h hCp hψ Q hU
+  have hcoef := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' h hCp hψ Q hU
   have hmq : (m : ℚ) ≠ 0 := by exact_mod_cast hm.ne'
   have hC'Q := coeff_intCast_eq' hC'q Q
   have ht : rationalFunctionsEquivFunctionField T ψ ≠ 0 :=
@@ -216,7 +216,7 @@ private theorem coeff_pullback_eq' {D : QDivisor T} (hDq : D.IsQCartier)
     exact (mul_eq_zero.mp hC'Q.symm).resolve_left hmq
   · have hCP := coeff_intCast_eq' hCq P
     have hψP : C.coeff P = P.ord ψ := hψ P ((P.genericPoint_mem_iff U).mp (hQP ▸ hU))
-    have hordP := Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'
+    have hordP := MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'
       P ψ
     have hR := ord_functionFieldMap_eq_mul' h hQP ht (epsilon_ord_eq_one'' P)
     rw [formalSumPullback_apply_of_eq'' h _ Q P hQP, zsmul_eq_mul]
@@ -323,7 +323,7 @@ private theorem bijOn_part {k : Type u} [Field k]
       X'.ord ψ' Q.genericPoint + ((b : ℚ) • K').coeff Q := fun Q => by
     rw [hG']
     simp only [DivisorWithCoeffs.coeff_add, Divisor.coeff_toQDivisor, coeff_principalDivisor]
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q φ']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q φ']
   have hDq := MMP.Fourfold.isQCartier_of_isSmoothScheme hsm (verticalMinimum f' G')
   have hDs := fun Z => map_componentGenericPoint_notMem_qSupp' f' (verticalMinimum f' G') Z
   have hD' := QDivisor.isPullback_pullback hDq hDs
@@ -438,7 +438,7 @@ private theorem mem_roundDown_divisorialSubmodule_top_iff {X : Scheme.{u}} [IsIn
           0 ≤ (X.ord (rationalFunctionsEquivFunctionField X
             (rationalFunctionsPresheafTopEquiv X x)) P.genericPoint : ℚ) + N.coeff P) := by
   set g := rationalFunctionsEquivFunctionField X (rationalFunctionsPresheafTopEquiv X x) with hg
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff'
     (DivisorWithCoeffs.roundDown N) ⊤ g
   have hid : ∀ y, (rationalFunctionsPresheaf X).map (homOfLE le_top : (⊤ : X.Opens) ⟶ ⊤).op y
       = y := fun y => by
@@ -483,7 +483,7 @@ private theorem rationalFunctionsEquivFunctionField_algebraMap {X : Scheme.{u}} 
   apply (rationalFunctionsEquivFunctionField X).symm.injective
   rw [RingEquiv.symm_apply_apply]
   funext Z
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) ⊤ s (by simp) Z trivial
   exact this.symm
 

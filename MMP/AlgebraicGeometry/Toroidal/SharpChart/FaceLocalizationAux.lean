@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_sharp_chart_face_localization`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_sharp_chart_face_localization` is a card.
+Localizations of monoid algebras at a monomial as monoid algebras of a larger monoid, used for the
+open set where a face is invertible (`FaceLocalization.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_sharp_chart_face_localization
+namespace MMP.ToricFaceLocalization
 
 universe u
 
@@ -333,4 +333,4 @@ theorem map_map_radical_span_eq {k A B : Type*} [CommRing k] [CommRing A] [CommR
 
 end FaceLocalizationAux
 
-end Helpers_lem_tzn1_or_sharp_chart_face_localization
+end MMP.ToricFaceLocalization

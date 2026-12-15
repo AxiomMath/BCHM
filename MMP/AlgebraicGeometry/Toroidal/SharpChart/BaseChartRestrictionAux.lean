@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.Snc.SncChartExistsAux
 
 /-!
-Helpers of card `lem_tzn1_or_sharp_chart_base_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_sharp_chart_base_chart` is a card.
+Coordinate projections and renamings of affine spaces are smooth, used to restrict a base chart to
+its vanishing coordinates (`BaseChartRestriction.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_sharp_chart_base_chart
+namespace MMP.BaseChartRestriction
 
 universe u
 
@@ -111,6 +111,6 @@ theorem aux_mem_zeroLocus_prod_ulift {Y : Scheme.{u}} {m : ℕ}
     Fintype.prod_equiv Equiv.ulift _ _ (fun _ => rfl)
   rw [this, Scheme.mem_zeroLocus_iff]
   simp only [Set.mem_singleton_iff, forall_eq]
-  rw [Helpers_lem_tsr_snc_chart_exists.mem_basicOpen_prod]
+  rw [MMP.SncChartExistence.mem_basicOpen_prod]
 
-end Helpers_lem_tzn1_or_sharp_chart_base_chart
+end MMP.BaseChartRestriction

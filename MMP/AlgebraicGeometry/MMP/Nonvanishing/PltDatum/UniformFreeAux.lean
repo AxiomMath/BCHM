@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Singularities.GenericSurfacePlaces
 public import MMP.AlgebraicGeometry.FiberSpace.VerticalFibreDivisor
 
 /-!
-Helpers of card `lem_bnv_plt_uniform_free`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_plt_uniform_free` is a card.
+Vertex weights on a cube and coefficients of divisors, for uniform freeness of adjoint divisors.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltDatum/UniformFree.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_plt_uniform_free
+namespace MMP.PltDatumUniformFree
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips MMP.Fourfold
@@ -104,4 +104,4 @@ theorem exists_vertex_weights_aux {d : ℕ} {c : Fin d → ℝ}
 
 end Aux
 
-end Helpers_lem_bnv_plt_uniform_free
+end MMP.PltDatumUniformFree

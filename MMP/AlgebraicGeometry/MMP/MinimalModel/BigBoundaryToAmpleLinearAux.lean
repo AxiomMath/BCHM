@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogR
 public import MMP.AlgebraicGeometry.Singularities.MultiplicityLinearForm
 
 /-!
-Helpers of card `lem_bcv_linear_ample`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_linear_ample` is a card.
+Discrepancy formulas, convex combinations and ample Cartier combinations, used to replace a big
+boundary by an ample one (`MMP/AlgebraicGeometry/MMP/MinimalModel/BigBoundaryToAmpleLinear.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_linear_ample
+namespace MMP.BigBoundaryToAmpleLinear
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -135,7 +135,7 @@ theorem exists_discrepancy_formula {n : ℕ} {K : Divisor X} (hX : IsNormalVarie
           b = ∑ i, w i * a i - t * μ := by
   classical
   obtain ⟨i₀⟩ := ‹Nonempty ι›
-  have hFc := Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' F
+  have hFc := MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' F
   obtain ⟨ℓ, hℓ⟩ :=
     MMP.Flips.exists_linearMap_isMultiplicityAlong hX hFc
       (E := F) rfl
@@ -258,4 +258,4 @@ theorem isCartierCombination_of_isRelativelyAmple {π : X ⟶ U} {C : QDivisor X
 end LinearEquivalence
 
 
-end Helpers_lem_bcv_linear_ample
+end MMP.BigBoundaryToAmpleLinear

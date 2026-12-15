@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.IdealSheafComap
 
 /-!
-Helpers of card `lem_tzn1_cb_monomial_center_derivations_etale_descent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_monomial_center_derivations_etale_descent` is a card.
+Equality of ideals descends along flat local maps, used for flat descent of ideal sheaves.
+Used in `MMP/AlgebraicGeometry/Morphisms/IdealSheafFlatDescent.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_monomial_center_derivations_etale_descent
+namespace MMP.SmoothPullbackCartierOrder
 
 universe u
 
@@ -29,4 +29,4 @@ theorem eq_of_map_eq_of_flat {R S : Type*} [CommRing R] [CommRing S] [IsLocalRin
   rw [← h1, ← h2]
   exact congrArg _ h
 
-end Helpers_lem_tzn1_cb_monomial_center_derivations_etale_descent
+end MMP.SmoothPullbackCartierOrder

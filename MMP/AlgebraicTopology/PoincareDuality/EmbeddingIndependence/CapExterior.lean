@@ -7,7 +7,7 @@ public import MMP.AlgebraicTopology.CapProduct.ExteriorProduct
 
 `pr^*(c) ∩ (a × b) = a × (c ∩ b)` for `pr : X × Y → Y`, `c ∈ H^j(Y, Y - B)` of ANY degree `j`.
 This is `pushforward_prodPreimage_exteriorProduct_capProductSupport`
-(`CapProduct/ExteriorProduct.lean`, `lem_ext_c19_cap_exterior_product`) without its hypothesis
+(`CapProduct/ExteriorProduct.lean`) without its hypothesis
 `Even j`: with Fulton's back-face cap convention the chain-level
 identity `homologyMap_crossHomQ_capHomQNbhd` carries no sign, and the proof there never uses
 `Even j`. The proofs below are that file's, with the hypothesis removed.

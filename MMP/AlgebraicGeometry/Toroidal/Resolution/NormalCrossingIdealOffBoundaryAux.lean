@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Resolution.MaximalContact.DerivativeIdealTra
 public import MMP.AlgebraicGeometry.Singularities.Snc.MonomialIdealSheafChartAux
 
 /-!
-Helpers of card `lem_tsr_res2_snc_ideal_off_boundary`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_snc_ideal_off_boundary` is a card.
+Higher derivative ideals under smooth pullback and positive-dimensional components, used to show
+that the normal crossing ideal is trivial off the boundary (`NormalCrossingIdealOffBoundary.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_snc_ideal_off_boundary
+namespace MMP.NormalCrossingIdealOffBoundary
 
 universe u
 
@@ -72,4 +72,4 @@ theorem higherDerivativeIdeal_comap {k : Type u} [Field k] {X Y : Scheme.{u}}
     rw [MMP.Resolution.higherDerivativeIdeal_succ, MMP.Resolution.higherDerivativeIdeal_succ, ih,
       MMP.Resolution.derivativeIdeal_comap_of_smooth sX sY f hf hdim]
 
-end Helpers_lem_tsr_res2_snc_ideal_off_boundary
+end MMP.NormalCrossingIdealOffBoundary

@@ -38,7 +38,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Flips
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.NonPositiveSections
 
 /-- A stalk isomorphism preserves irreducible elements. -/
 private theorem irreducible_stalkMap_stalkSpecializes_aux {X' X : Scheme.{u}} (μ : X' ⟶ X)

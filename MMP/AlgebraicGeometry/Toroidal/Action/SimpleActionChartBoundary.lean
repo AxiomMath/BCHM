@@ -125,7 +125,7 @@ private lemma comap_monoidToricBoundary_eq_of_forall_mem_support_iff {k : Type u
   have e : ∀ (g : X ⟶ Spec (.of (AddMonoidAlgebra k Q))) [Smooth g],
       (monoidToricBoundary k Q).comap g = Scheme.IdealSheafData.vanishingIdeal
         ⟨g.base ⁻¹' (Z : Set _), Z.isClosed.preimage g.continuous⟩ := fun g _ =>
-    Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth g Z _ rfl
+    MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth g Z _ rfl
   rw [e g, e g₀]
   congr 2
   ext x

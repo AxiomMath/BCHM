@@ -247,9 +247,9 @@ theorem isEffective_of_isRelativelyNef_neg_of_isEffective_transformDivisor_of_is
 
 end MMP.Flips
 
-namespace Helpers_lem_bsl_nef_not_contracted
+namespace MMP.NefDivisorNotContracted
 
 @[deprecated AlgebraicGeometry.Scheme.RationalMap.compHom_compHom (since := "2026-11-28")]
 alias compHom_comp_eq := AlgebraicGeometry.Scheme.RationalMap.compHom_compHom
 
-end Helpers_lem_bsl_nef_not_contracted
+end MMP.NefDivisorNotContracted

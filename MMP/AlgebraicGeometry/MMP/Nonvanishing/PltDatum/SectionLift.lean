@@ -348,7 +348,7 @@ public theorem divisorialSubmodule_roundDown_smul_ne_bot_of_isLogTerminalModel
   have hB'Bα : DivisorWithCoeffs.supNorm (B' - B) < D.α :=
     lt_of_lt_of_le hB'B (by nlinarith)
   have hHamp : IsRelativelyAmple sX ((t : ℝ) • D.H.toRDivisor) :=
-    Helpers_lem_bqp_pl_flip_from_rational.isRelativelyAmple_smul' D.isRelativelyAmple_H ht0
+    MMP.PlFlipOfPlFlippingContraction.isRelativelyAmple_smul' D.isRelativelyAmple_H ht0
   have hP0 : IsRelativelyAmple sX (B' - B' + ((t : ℝ) - 0) • D.H.toRDivisor) := by
     simpa using hHamp
   have hneg := isNegative_of_isLogTerminalModel D hψ (B'' := B') (t'' := 0) hP0

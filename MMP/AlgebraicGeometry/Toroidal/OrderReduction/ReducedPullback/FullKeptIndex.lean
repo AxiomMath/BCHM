@@ -394,7 +394,7 @@ private lemma comap_eq_vanishingIdeal_support_keep {X Y : Scheme.{u}} (f : X ⟶
     (hI : I = Scheme.IdealSheafData.vanishingIdeal T) :
     I.comap f = Scheme.IdealSheafData.vanishingIdeal (I.comap f).support := by
   subst hI
-  exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth f T _
+  exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth f T _
     (by rw [Scheme.IdealSheafData.support_comap]; rfl)
 
 /-- The boundary condition (C4) at the next stage, from the one at the previous stage. -/

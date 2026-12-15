@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_lift_point`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_lift_point` is a card.
+The monoid obtained by adjoining roots of units and its group completion, used to lift fixed points
+along a root extension of a toric monoid (`LiftFixedPoint.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_lift_point
+namespace MMP.UnitRootFixedPointLift
 
 universe u
 
@@ -111,4 +111,4 @@ lemma liftNCRingHom_comp_mapDomainRingHom {k P Q : Type*} [CommRing k] [AddCommM
     rw [this, ← AddMonoidAlgebra.one_def, map_one, one_mul]
 
 
-end Helpers_lem_tzn1_qt_drop_units_lift_point
+end MMP.UnitRootFixedPointLift

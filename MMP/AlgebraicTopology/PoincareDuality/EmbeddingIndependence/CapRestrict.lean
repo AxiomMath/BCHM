@@ -10,7 +10,7 @@ For an open subset `U` of a Hausdorff space `Y`, an absolute `p`-cocycle `φ` an
 `n`-cycle `z` of `Y` (`p + q = n`), `[φ|_U] ∩ [z|_U] = [(φ ∩ z)|_U]` in `H_q U`: the chain-level
 statement `exists_d_eq_restrictChainMap_capChain_sub` (the two differ by a boundary) read on
 classes. This is the naturality of the duality maps of Bredon's induction with respect to
-restriction (item 4 of the plan for `lem_ext_c19_borel_moore_independent`).
+restriction (step 4 of the proof that Borel–Moore homology is independent of the embedding).
 ## Main results
 
 * `MMP.PoincareAlexander.capHomQ_pullCoc_resCycOpen`.

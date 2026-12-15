@@ -96,9 +96,9 @@ private theorem eq_of_comp_eq_of_isHenselization {R S : Type*} [CommRing R] [IsL
   have hres : Function.Surjective (ResidueField.map (algebraMap R Rh)) :=
     (IsHenselization.residueField_map_bijective (R := R) (Rh := Rh)).2
   haveI hFl : IsLocalHom F :=
-    Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_of_isHenselization_compat (R := R) γ F hF
+    MMP.EtalePluricanonicalOrder.isLocalHom_of_isHenselization_compat (R := R) γ F hF
   haveI hGl : IsLocalHom G :=
-    Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_of_isHenselization_compat (R := R) γ G hG
+    MMP.EtalePluricanonicalOrder.isLocalHom_of_isHenselization_compat (R := R) γ G hG
   have cF : ∀ r : R, F (algebraMap R Rh r) = algebraMap R Sh r :=
     fun r => congrArg (fun φ => φ r) hF
   have cG : ∀ r : R, G (algebraMap R Rh r) = algebraMap R Sh r :=
@@ -124,7 +124,7 @@ private theorem minimalPrimes_map_eq_image {A B : Type*} [CommRing A] [CommRing 
   constructor
   · intro hq
     let e : A ≃+* B := RingEquiv.ofBijective g hg
-    have h1 := Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux
+    have h1 := MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux
       e.symm.toRingHom e.symm.bijective _ hq
     have h2 : Ideal.map e.symm.toRingHom (Ideal.map g E) = E := by
       rw [Ideal.map_map]
@@ -138,7 +138,7 @@ private theorem minimalPrimes_map_eq_image {A B : Type*} [CommRing A] [CommRing 
       ext b; exact e.apply_symm_apply b
     rw [this, Ideal.map_id]
   · rintro ⟨p, hp, rfl⟩
-    exact Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux g hg E hp
+    exact MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux g hg E hp
 
 /-- `γ : 𝒪_{Y,y} → 𝒪_{X,x}` is the stalk map of `φ` at `x`, where `φ x = y`: it is compatible with
 the germ maps. The point `y` is allowed to be only propositionally equal to `φ x`. -/
@@ -214,7 +214,7 @@ private theorem branches_comap_eq_image_of_etale {k : Type u} [Field k] [IsAlgCl
     bijective_henselizationMap_of_etale sX sY φ hφ hx Hy Hx ψ hψ
   refine ⟨hbij, ?_⟩
   unfold IdealSheafData.branches
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux, Ideal.map_map, ← hψ,
+  rw [MMP.MonomialBranches.stalk_comap_aux, Ideal.map_map, ← hψ,
     ← Ideal.map_map, minimalPrimes_map_eq_image ψ hbij]
 
 /-- The comparison of two sets of ideals which are both identified, through bijections, with the
@@ -408,10 +408,10 @@ private theorem locallyOfFiniteType_model {k : Type u} [Field k] {B : Scheme.{u}
           fun i : ULift.{u} (Fin r) ↦ V.topIso.inv (u i.down)) :
           CommRingCat.of (AddMonoidAlgebra k (ULift.{u} (Fin r) →₀ ℕ)) ⟶ Γ(V.toScheme, ⊤)))
       (Spec.map (CommRingCat.ofHom (AddMonoidAlgebra.mapDomainRingHom k θ))) ≫ V.ι ≫ sB) := by
-  haveI : Smooth (Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_aux sB V u) := hV.smooth
+  haveI : Smooth (MMP.MonomialBranches.baseChartMap_aux sB V u) := hV.smooth
   haveI : LocallyOfFiniteType (V.ι ≫ sB) := by
-    rw [← Helpers_lem_tzn1_cb_branches_monomial.baseChartMap_comp_aux sB V u]
-    haveI := Helpers_lem_tzn1_cb_branches_monomial.locallyOfFiniteType_affineSpaceToBase_aux.{u}
+    rw [← MMP.MonomialBranches.baseChartMap_comp_aux sB V u]
+    haveI := MMP.MonomialBranches.locallyOfFiniteType_affineSpaceToBase_aux.{u}
       (k := k) r
     infer_instance
   haveI : AddMonoid.FG Q := inferInstance

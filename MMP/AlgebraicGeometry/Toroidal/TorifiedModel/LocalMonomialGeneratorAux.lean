@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_local_generator`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_local_generator` is a card.
+Divisibility lemmas in local domains, used to show that a principal monomial ideal at a point is
+spanned by a dividing monomial (`LocalMonomialGenerator.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_local_generator
+namespace MMP.LocalMonomialGenerator
 
 universe u
 
@@ -74,4 +74,4 @@ lemma dvd_localization_of_le {A : Type*} [CommRing A] [IsDomain A] {a q : Ideal 
   exact Dvd.intro_left _ rfl
 
 
-end Helpers_lem_tzn1_qt_model_torific_local_generator
+end MMP.LocalMonomialGenerator

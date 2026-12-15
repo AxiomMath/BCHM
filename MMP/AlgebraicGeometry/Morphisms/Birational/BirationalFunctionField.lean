@@ -30,7 +30,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori.RationalMap
 
-open Helpers_lem_voc_sections_non_positive
+open MMP.NonPositiveSections
 
 /-- The identification `θ : k(Y) → k(X)` of function fields induced by a birational map: the
 point `Spec k(X) ⟶ Y` of `φ` at the generic point of `X` is `Spec θ` followed by the canonical

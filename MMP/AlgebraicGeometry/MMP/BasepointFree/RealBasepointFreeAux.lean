@@ -11,13 +11,13 @@ public import MMP.AlgebraicGeometry.MMP.Termination.FlipSequenceStabilizedTail
 public import MMP.AlgebraicGeometry.MMP.Abundance.FiniteRepresentationGeneration
 
 /-!
-Helpers of card `thm_bfd_real_basepoint_free`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_bfd_real_basepoint_free` is a card.
+Comparisons of Cartier divisors, Weil divisors and their sheaves, and ample multiples, used for the
+basepoint-free theorem with real boundaries.
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_bfd_real_basepoint_free
+namespace MMP.RealBasepointFree
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori
@@ -284,4 +284,4 @@ theorem isRelativelyFreeDivisor_of_isBasepointFree_add {Z : Scheme.{0}} (f : X â
 
 end Nef
 
-end Helpers_thm_bfd_real_basepoint_free
+end MMP.RealBasepointFree

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 
 /-!
-Helpers of card `lem_bcv_scaling_q_factorial_r_cartier`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_q_factorial_r_cartier` is a card.
+Closure of Cartier combinations under addition and zero, used to show that divisors on
+`ℚ`-factorial varieties are `ℝ`-Cartier (`Divisor/QFactorialRCartier.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_q_factorial_r_cartier
+namespace MMP.QFactorialRCartier
 
 universe u
 
@@ -34,4 +34,4 @@ lemma isCartierCombination_zero_aux {K : Type*} [DivisionRing K] {X : Scheme.{u}
   ⟨0, fun _ => 0, fun _ => 0, fun j => j.elim0, by simp⟩
 
 
-end Helpers_lem_bcv_scaling_q_factorial_r_cartier
+end MMP.QFactorialRCartier

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_exact_cone`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_exact_cone` is a card.
+Retractions of free monoids into groups, used to describe the cone of an exact homomorphism into a
+toric monoid (`MMP/AlgebraicGeometry/Toroidal/Exactification/ExactHomCone.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_exact_cone
+namespace MMP.ExactHomCone
 
 
 
@@ -52,4 +52,4 @@ lemma exists_retraction (ι : Type*) :
     rw [lift_of_apply]
     simp
 
-end Helpers_lem_tzn1_or_exact_cone
+end MMP.ExactHomCone

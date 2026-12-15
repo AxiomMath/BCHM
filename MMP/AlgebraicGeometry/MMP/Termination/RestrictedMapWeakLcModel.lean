@@ -603,11 +603,11 @@ public theorem isWeakLogCanonicalModel_inducedMap
         R.idealSheaf.subscheme.fromSpecStalk (genericPoint R.idealSheaf.subscheme) ≫ g := by
       have := congrArg Scheme.RationalMap.fromFunctionField hAR.comp_inducedMap
       rwa [Scheme.RationalMap.fromFunctionField_toRationalMap_comp,
-        Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at this
-    have e2 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+        MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at this
+    have e2 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
       hbf.isInverse_inverse (functionFieldMap f)
       ((functionFieldMap_fromSpecStalk f).trans
-        (Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom' f).symm)
+        (MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom' f).symm)
     rw [e1, ← Category.assoc, e2]
   have hpR : IsGrothendieckProjective f := by
     refine IsProjective.of_comp f S.idealSheaf.subschemeι ?_

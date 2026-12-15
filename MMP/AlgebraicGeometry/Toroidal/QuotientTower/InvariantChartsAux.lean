@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_tower_invariant_charts`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_tower_invariant_charts` is a card.
+A homogeneous ideal is the additive span of its homogeneous elements, used to cover the cobordant
+blow-up by invariant charts (`InvariantCharts.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_tower_invariant_charts
+namespace MMP.CobordantBlowupInvariantCharts
 
 universe u
 
@@ -67,4 +67,4 @@ end Torus
 
 end Helpers
 
-end Helpers_lem_tzn1_qt_tower_invariant_charts
+end MMP.CobordantBlowupInvariantCharts

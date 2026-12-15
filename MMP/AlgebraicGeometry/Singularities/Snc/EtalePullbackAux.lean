@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Vanishing.SncTorsionFreeness
 public import MMP.AlgebraicGeometry.Resolution.DisjoiningSequence
 
 /-!
-Helpers of card `lem_tsr_sing_etale_snc`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_sing_etale_snc` is a card.
+Families of components of a closed set and snc at every point, used to show that snc divisors
+pull back to snc divisors along étale morphisms (`EtalePullback.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_sing_etale_snc
+namespace MMP.SncEtalePullback
 
 universe u
 
@@ -201,4 +201,4 @@ theorem isSNC_of_forall_isSNCAt {k : Type u} [Field k] [PerfectField k] {X : Sch
     ⟨⟨_, mem_componentsOf_of_support_subset hScl hpure P (hΔ P hP)⟩,
       MMP.Fourfold.SNCWeight.PrimeDivisorUnion.componentsFamily_eq_idealSheaf _ P rfl⟩
 
-end Helpers_lem_tsr_sing_etale_snc
+end MMP.SncEtalePullback

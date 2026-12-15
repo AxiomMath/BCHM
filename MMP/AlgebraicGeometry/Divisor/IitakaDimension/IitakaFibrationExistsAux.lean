@@ -13,13 +13,13 @@ public import MMP.AlgebraicGeometry.Positivity.BigCartierCriteria
 public import MMP.AlgebraicGeometry.Singularities.RelativeCanonical.FormOrders
 
 /-!
-Helpers of card `lem_iit_iitaka_fibration_exists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_iit_iitaka_fibration_exists` is a card.
+Coordinates and charts of projective space and function-field maps, used for the existence of
+Iitaka fibrations (`IitakaDimension/IitakaFibrationExists.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_iit_iitaka_fibration_exists
+namespace MMP.IitakaFibrationExists
 
 universe u v
 
@@ -440,4 +440,4 @@ variable {X X' : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [IsNormal X]
 
 end Transport
 
-end Helpers_lem_iit_iitaka_fibration_exists
+end MMP.IitakaFibrationExists

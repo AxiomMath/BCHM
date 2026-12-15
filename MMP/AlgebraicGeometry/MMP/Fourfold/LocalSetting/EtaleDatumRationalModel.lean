@@ -85,12 +85,12 @@ import MMP.AlgebraicGeometry.MMP.Fourfold.LocalSetting.ResolutionVanishing
 public import MMP.AlgebraicGeometry.Morphisms.HProjective
 
 /-!
-# lem mmp lc bpf local small model rational unit
+# The structure sheaf of a model of a local étale datum
 
-Chain fold of: `lem_mmp_lc_bpf_local_small_model_rational_unit`.
+For a model `g` of a local étale datum, `𝒪 ⟶ g_* 𝒪` is an isomorphism and `R¹ g_* 𝒪 = 0`.
 -/
 
-/-! ### `lem_mmp_lc_bpf_local_small_model_rational_unit` -/
+/-! ### The structure sheaf of a model of a local étale datum -/
 
 namespace MMP.Fold06.LemMmpLcBpfLocalSmallModelRationalUnit
 

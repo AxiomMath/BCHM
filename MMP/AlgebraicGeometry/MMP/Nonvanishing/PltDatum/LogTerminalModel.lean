@@ -149,7 +149,7 @@ public theorem ExistenceOfLogTerminalModels.exists_isLogTerminalModel_of_isLogSm
       have := (MMP.Threefold.Mori.isCartier_single_of_isSmoothScheme hΔ.isSmoothScheme E).zsmul m
       simpa [Finsupp.smul_single] using this
   have hCC : ∀ D : RDivisor X, IsCartierCombination D :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart
   haveI : IsNormal (Spec (.of ℂ)) := isNormal_spec_of_isIntegrallyClosed ℂ
   have hU : Mori.IsProjectiveVariety ℂ (𝟙 (Spec (.of ℂ))) := by
     rw [Mori.isProjectiveVariety_iff]

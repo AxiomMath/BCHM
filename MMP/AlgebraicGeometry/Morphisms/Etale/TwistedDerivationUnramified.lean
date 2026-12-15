@@ -115,21 +115,21 @@ public theorem twistedDerivation_eq_of_formallyUnramified :
   intro M U U' ψ _ h D₁ D₂ l₁ l₂ n₁ n₂ ag
   funext V
   ext y
-  refine Helpers_lem_tzn1_log_derivations_chart_base_change.ext_of_local ?_
+  refine MMP.DerivationsOfBaseChange.ext_of_local ?_
   intro x' hx'
   obtain ⟨VM, WS, hVM, hWS, hxWS, hWSV, -, hWSle⟩ :=
-    Helpers_lem_tzn1_log_derivations_chart_base_change.exists_affine_pair ψ (O := V) (P := ⊤)
+    MMP.DerivationsOfBaseChange.exists_affine_pair ψ (O := V) (P := ⊤)
       (x := h x') hx' trivial
   obtain ⟨T, hT, hxT, hTle⟩ :=
-    Helpers_lem_tzn1_log_derivations_chart_base_change.exists_affine_nhd U'
+    MMP.DerivationsOfBaseChange.exists_affine_nhd U'
       (O := h ⁻¹ᵁ WS) (x := x') hxWS
   refine ⟨T, hTle.trans (h.preimage_mono hWSV), hxT, ?_⟩
   have hα : (ψ.appLE VM WS hWSle).hom.FormallyUnramified :=
     HasRingHomProperty.appLE @FormallyUnramified ψ inferInstance ⟨VM, hVM⟩ ⟨WS, hWS⟩ hWSle
   have key := twisted_eq_of_formallyUnramified_aux (ψ.appLE VM WS hWSle).hom
     (h.appLE WS T hTle).hom hα
-    ((Helpers_lem_tzn1_log_derivations_chart_base_change.resMap hTle).toAddMonoidHom.comp (D₁ WS))
-    ((Helpers_lem_tzn1_log_derivations_chart_base_change.resMap hTle).toAddMonoidHom.comp (D₂ WS))
+    ((MMP.DerivationsOfBaseChange.resMap hTle).toAddMonoidHom.comp (D₁ WS))
+    ((MMP.DerivationsOfBaseChange.resMap hTle).toAddMonoidHom.comp (D₂ WS))
     (fun a b => by
       simp only [AddMonoidHom.coe_comp, Function.comp_apply, RingHom.toAddMonoidHom_eq_coe,
         AddMonoidHom.coe_coe]
@@ -150,7 +150,7 @@ public theorem twistedDerivation_eq_of_formallyUnramified :
   simp only [AddMonoidHom.coe_comp, Function.comp_apply, RingHom.toAddMonoidHom_eq_coe,
     AddMonoidHom.coe_coe] at this
   rw [n₁ V WS hWSV, n₂ V WS hWSV] at this
-  simpa [Helpers_lem_tzn1_log_derivations_chart_base_change.resMap_comp] using this
+  simpa [MMP.DerivationsOfBaseChange.resMap_comp] using this
 
 end MMP
 

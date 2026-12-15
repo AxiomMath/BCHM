@@ -358,7 +358,7 @@ private theorem coeff_pullback_eq_zero_of_notMem_supp {V T : Scheme.{u}} [IsInte
     rw [Mori.PrimeDivisor.ord_one]
     by_contra hne
     exact hxU (DivisorWithCoeffs.mem_supp_iff.mpr ⟨P, hne, hxP⟩)
-  have := Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' μ hN hφ E hE
+  have := MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' μ hN hφ E hE
   simpa using this
 
 /-- **Regularity of the top form on the smooth locus.** Let `V` be a normal variety of dimension
@@ -422,13 +422,13 @@ private theorem regular_form_aux {k : Type u} [Field k]
       ((rationalFunctionsPresheafTopEquiv V).symm
         ((rationalFunctionsEquivFunctionField V).symm u)) ∈
         (topFormDivisor (p ≫ sX) θ).divisorialSubmodule (sm.ι ''ᵁ U') := by
-    rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+    rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
     intro E hE
     rw [himg] at hE
     have hEU : (E.support ∩ ((h ⁻¹ᵁ U : V.Opens) : Set V)).Nonempty := by
       obtain ⟨x, hxE, hx1⟩ := hE
       exact ⟨x, hxE, hU₁U hx1⟩
-    have hu' := (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' _ _ u).mp hu
+    have hu' := (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' _ _ u).mp hu
       E hEU
     have hEη : E.genericPoint ∈ h ⁻¹ᵁ U₁ := (E.genericPoint_mem_iff _).mpr hE
     have hz := coeff_pullback_eq_zero_of_notMem_supp h

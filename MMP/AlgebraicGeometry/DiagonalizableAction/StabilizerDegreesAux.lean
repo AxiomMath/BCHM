@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_stabilizer_degrees`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_stabilizer_degrees` is a card.
+Character kernels and global sections of a diagonalizable action, used for stabilizers of points
+of an affine scheme (`DiagonalizableAction/StabilizerDegrees.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_stabilizer_degrees
+namespace MMP.StabilizerDegrees
 
 universe u
 
@@ -120,4 +120,4 @@ lemma left_comp_eq {k A : Type u} [Field k] [CommRing A] [Algebra k A]
   simp only [OverClass.asOver_hom, specOverSpec_over] at h1 h2
   exact h1.trans h2.symm
 
-end Helpers_lem_tzn1_qt_stabilizer_degrees
+end MMP.StabilizerDegrees

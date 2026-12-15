@@ -272,7 +272,7 @@ private theorem isRadical_span_coord {k : Type u} [Field k] {V : Scheme.{u}} [Is
     [Smooth zmor] (hz : zmor ≫ (𝔸(ι; Spec (.of k)) ↘ Spec (.of k)) = sV) (j : ι) :
     (Ideal.span {zmor.appTop (AffineSpace.coord (Spec (.of k)) j)}).IsRadical := by
   have hi : Function.Injective (fun _ : PUnit.{u + 1} => j) := fun _ _ _ => rfl
-  haveI := Helpers_lem_tzn1_or_sharp_chart_base_chart.aux_smooth_reindex
+  haveI := MMP.BaseChartRestriction.aux_smooth_reindex
     (fun _ : PUnit.{u + 1} => j) hi (Spec (.of k))
   have := isRadical_span_coord_of_smooth sV
     (zmor ≫ AffineSpace.reindex (fun _ : PUnit.{u + 1} => j) (Spec (.of k)))
@@ -1017,7 +1017,7 @@ private theorem smooth_homOfVector_comp_inj {k : Type u} [Field k] {X : Scheme.{
       rw [AffineSpace.homOfVector_appTop_coord, Scheme.Hom.comp_appTop, CommRingCat.comp_apply,
         AffineSpace.reindex_appTop_coord, AffineSpace.homOfVector_appTop_coord]
   rw [this]
-  haveI := Helpers_lem_tzn1_or_sharp_chart_base_chart.aux_smooth_reindex ι' hι' (Spec (.of k))
+  haveI := MMP.BaseChartRestriction.aux_smooth_reindex ι' hι' (Spec (.of k))
   haveI := hv
   infer_instance
 
@@ -1032,7 +1032,7 @@ private theorem preimage_supp_eq_zeroLocus_prod' {X Y : Scheme.{u}} (q : Y ⟶ X
   have hsupp : (D.supp : Set X) = ⋃ E ∈ D.support, (E.idealSheaf.support : Set X) := by
     rw [DivisorWithCoeffs.supp, TopologicalSpace.Closeds.coe_finset_sup]
     simp [Finset.sup_set_eq_biUnion]
-  rw [Helpers_lem_tsr_snc_chart_exists.zeroLocus_prod_eq_iUnion, hsupp, Set.preimage_iUnion₂]
+  rw [MMP.SncChartExistence.zeroLocus_prod_eq_iUnion, hsupp, Set.preimage_iUnion₂]
   ext p
   simp only [Set.mem_iUnion]
   constructor

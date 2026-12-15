@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.BlowupSequence.FlatPullback
 
 /-!
-Helpers of card `lem_tsr_res2_br_base_change`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_br_base_change` is a card.
+Isomorphisms of pull-back squares, used to show that resolution functors commute with smooth
+base change (`SmoothBaseChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_br_base_change
+namespace MMP.ResolutionSmoothBaseChange
 
 universe u
 
@@ -28,4 +28,4 @@ theorem exists_iso_pullback_comp_of_isPullback {A B C W P : Scheme.{u}} (t : A â
 
 
 
-end Helpers_lem_tsr_res2_br_base_change
+end MMP.ResolutionSmoothBaseChange

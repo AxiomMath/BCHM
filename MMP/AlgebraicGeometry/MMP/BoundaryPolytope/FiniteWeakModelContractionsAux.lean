@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.BirationalPushforwardSections
 public import MMP.AlgebraicGeometry.MMP.Fourfold.TerminalChain.ComparisonLemmas
 
 /-!
-Helpers of card `thm_bcv_polytopal_contractions`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_bcv_polytopal_contractions` is a card.
+Cartier combinations of affine families of divisors, used to show that the weak log canonical models
+of a polytope have finitely many contractions.
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_bcv_polytopal_contractions
+namespace MMP.FiniteWeakModelContractions
 
 open CategoryTheory AlgebraicGeometry
 open scoped Pointwise
@@ -51,4 +51,4 @@ theorem isCartierCombination_add_smul_aux {X : Scheme.{0}} [IsLocallyNoetherian 
 
 end Aux
 
-end Helpers_thm_bcv_polytopal_contractions
+end MMP.FiniteWeakModelContractions

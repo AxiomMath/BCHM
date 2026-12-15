@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.Basic
 public import MMP.AlgebraicGeometry.Divisor.Principal
 
 /-!
-Helpers of card `lem_bfd_field_extension_primes_surjective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfd_field_extension_primes_surjective` is a card.
+Coheight under generalizing maps and specializations along integral morphisms, used to lift prime
+divisors along an algebraic extension of the base field.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfd_field_extension_primes_surjective
+namespace MMP.BaseFieldExtensionPrimeLift
 
 universe u
 
@@ -82,4 +82,4 @@ theorem coheight_eq_of_generalizingMap {X Z : Scheme.{u}} (θ : X ⟶ Z)
   rw [lt_iff_le_not_ge, Scheme.le_iff_specializes, Scheme.le_iff_specializes]
   exact ⟨ha', fun h => haz.2 (h.map θ.continuous)⟩
 
-end Helpers_lem_bfd_field_extension_primes_surjective
+end MMP.BaseFieldExtensionPrimeLift

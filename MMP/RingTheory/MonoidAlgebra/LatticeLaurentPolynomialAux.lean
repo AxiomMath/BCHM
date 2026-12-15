@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_lib_laurent_normal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_lib_laurent_normal` is a card.
+The exponential map of a lattice basis into the group algebra, used to show that group algebras of
+lattices are Laurent polynomial rings (`LatticeLaurentPolynomial.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_lib_laurent_normal
+namespace MMP.LatticeLaurentPolynomial
 
 open MvPolynomial
 
@@ -125,4 +125,4 @@ lemma surj_aux {k M ι : Type*} [Field k] [AddCommGroup M] [Fintype ι]
     rw [aeval_monomial_eq, hd, AddMonoidAlgebra.single_pow]
     simp [AddMonoidAlgebra.single_mul_single]
 
-end Helpers_lem_tsr_lib_laurent_normal
+end MMP.LatticeLaurentPolynomial

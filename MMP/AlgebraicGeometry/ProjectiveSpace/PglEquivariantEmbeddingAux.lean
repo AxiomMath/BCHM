@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.ProjectiveSpace.ProjComparison
 public import MMP.AlgebraicGeometry.ProjectiveSpace.SegrePermutationAux
 
 /-!
-Helpers of card `lem_tzn1_lg_equivariant_embedding`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_lg_equivariant_embedding` is a card.
+Linear substitutions and permutation matrices acting on projective space, used for
+the equivariant graph embedding (`PglEquivariantEmbedding.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_lg_equivariant_embedding
+namespace MMP.PglEquivariantGraphEmbedding
 
 universe u v
 
@@ -160,4 +160,4 @@ variable {k : Type u} [Field k] {Z : Scheme.{u}} {sZ : Z ⟶ Spec (.of k)} {G : 
 
 end Main
 
-end Helpers_lem_tzn1_lg_equivariant_embedding
+end MMP.PglEquivariantGraphEmbedding

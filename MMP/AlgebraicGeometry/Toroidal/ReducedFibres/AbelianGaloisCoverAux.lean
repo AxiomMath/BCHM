@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
 public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 
 /-!
-Helpers of card `prop_tsr_reduced_fibres`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `prop_tsr_reduced_fibres` is a card.
+Finite generating sets of field extensions and finiteness of irreducible components, used for
+reduced fibres after an abelian Galois cover (`AbelianGaloisCover.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_prop_tsr_reduced_fibres
+namespace MMP.ReducedFibresGaloisCover
 
 universe u
 
@@ -66,4 +66,4 @@ theorem finite_irreducibleComponents_of_isLocallyNoetherian {X : Scheme.{u}}
   haveI : TopologicalSpace.NoetherianSpace U := inferInstance
   exact TopologicalSpace.NoetherianSpace.finite_irreducibleComponents
 
-end Helpers_prop_tsr_reduced_fibres
+end MMP.ReducedFibresGaloisCover

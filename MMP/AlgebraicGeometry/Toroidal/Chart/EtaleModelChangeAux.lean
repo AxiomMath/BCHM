@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_centred_chart_model_change`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_centred_chart_model_change` is a card.
+Projections, ranges and preimages, used to change the model of a toroidal chart along an étale
+cover (`MMP/AlgebraicGeometry/Toroidal/Chart/EtaleModelChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_centred_chart_model_change
+namespace MMP.EtaleChartModelChange
 
 universe u
 
@@ -48,4 +48,4 @@ theorem comap_aux {U' U W M₀ M Mt M' : Scheme.{u}} (γ : U' ⟶ U) (φ : U ⟶
     _ = (DM'.comap ν).comap s := by rw [hbd]
     _ = DM'.comap (s ≫ ν) := (Scheme.IdealSheafData.comap_comp _ _ _).symm
 
-end Helpers_lem_tzn1_centred_chart_model_change
+end MMP.EtaleChartModelChange

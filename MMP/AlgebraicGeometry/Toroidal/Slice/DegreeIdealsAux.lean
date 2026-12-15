@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_pullback_degree_ideals`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_pullback_degree_ideals` is a card.
+Homogeneous sections and spans of graded pieces, used for degree ideals along an equivariant
+morphism (`DegreeIdeals.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_pullback_degree_ideals
+namespace MMP.EquivariantDegreeIdeals
 
 universe u
 
@@ -105,4 +105,4 @@ lemma span_eq_map_span_of_graded {A B M : Type*} [CommRing A] [CommRing B]
     rintro _ ⟨b, hb, rfl⟩
     exact Ideal.subset_span (hf _ _ hb)
 
-end Helpers_lem_tzn1_qt_slice_pullback_degree_ideals
+end MMP.EquivariantDegreeIdeals

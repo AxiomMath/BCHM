@@ -160,7 +160,7 @@ private theorem genericPoint_notMem_support {X : Scheme.{0}} {sX : X ⟶ Spec (.
       show (1 : WithTop ℤ) ≤ ((X.ord (algebraMap (X.presheaf.stalk (E.f E.E.genericPoint))
         X.functionField s) (E.f E.E.genericPoint) : ℤ) : WithTop ℤ)
       rw [AlgebraicGeometry.Scheme.ord_algebraMap_stalk hx h0]
-      have h1 := (Helpers_lem_tzn1_qt_valuation_ideal.one_le_ord_iff s).2 (hnonunit s hs)
+      have h1 := (MMP.BoundaryComponentIdealMonomials.one_le_ord_iff s).2 (hnonunit s hs)
       haveI : Ring.KrullDimLE 1 (X.presheaf.stalk (E.f E.E.genericPoint)) :=
         krullDimLE_of_coheight_le hx.le
       have h2 := Ring.ord_ne_top (mem_nonZeroDivisors_of_ne_zero h0)

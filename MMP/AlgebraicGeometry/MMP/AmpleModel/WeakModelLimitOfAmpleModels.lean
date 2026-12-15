@@ -117,7 +117,7 @@ private theorem isSemiampleOver_of_isRelativelyAmple_aux {Y' U' : Scheme.{0}} [I
     {D : RDivisor Y'} (hD : IsRelativelyAmple πY' D) : RDivisor.IsSemiampleOver πY' D := by
   obtain ⟨ma, ra, La, hma, hra, hLa, hHa⟩ := id hD
   have hid : IsRCartierPullback (𝟙 Y') D D :=
-    Helpers_thm_bqp_klt_compactification.isRCartierPullback_id' (fun j => (hLa j).1) hHa
+    MMP.KltCompactificationExistence.isRCartierPullback_id' (fun j => (hLa j).1) hHa
   exact ⟨Y', inferInstance, inferInstance, inferInstance, πY', 𝟙 Y', D, D, inferInstance,
     inferInstance, Category.id_comp _, hD, hid, rLE_refl_aux πY' D⟩
 

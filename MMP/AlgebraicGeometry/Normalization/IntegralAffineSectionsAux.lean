@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.Slc.NormalizationConductorFormula
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_quotient_charts_normalization`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_quotient_charts_normalization` is a card.
+Generic points and residue fields of integral affine opens, for sections of the normalization.
+Used in `MMP/AlgebraicGeometry/Normalization/IntegralAffineSections.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_quotient_charts_normalization
+namespace MMP.NormalizationGenericPoints
 
 universe u
 
@@ -78,4 +78,4 @@ lemma isFractionRing_residueField {X : Scheme.{u}} {U : X.Opens} (hU : IsAffineO
     (primeIdealOf_eq_bot hU η)
   exact h
 
-end Helpers_lem_tzn1_qt_torific_quotient_charts_normalization
+end MMP.NormalizationGenericPoints

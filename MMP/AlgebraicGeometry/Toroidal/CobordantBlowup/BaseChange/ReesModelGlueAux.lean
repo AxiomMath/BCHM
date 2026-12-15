@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_blowup_base_change_rees_model_glue`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_blowup_base_change_rees_model_glue` is a card.
+Gradings, non-zero-divisors and restrictions, used to glue the Rees-algebra model of a base-changed
+cobordant blow-up (`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/BaseChange/ReesModelGlue.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_blowup_base_change_rees_model_glue
+namespace MMP.ReesModelGlue
 
 universe u
 
@@ -528,4 +528,4 @@ theorem exists_cover_index {W W'' : Scheme.{u}} (g : W'' ⟶ W) (U'' : W''.Opens
     fun y hy => (hsub hy).2, hxD⟩
 
 
-end Helpers_lem_tzn1_cb_blowup_base_change_rees_model_glue
+end MMP.ReesModelGlue

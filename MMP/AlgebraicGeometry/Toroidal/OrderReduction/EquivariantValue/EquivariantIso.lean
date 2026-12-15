@@ -848,7 +848,7 @@ private theorem exists_rp_cast [CharZero k] (g : Y ⟶ W) [Smooth g]
 
 private theorem radical_eq_of_isReduced {W : Scheme.{u}} {D : W.IdealSheafData}
     (hred : IsReduced D.subscheme) : D.radical = D := by
-  have := Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hred
+  have := MMP.DerivativeIdealChartGenerators.radical_comap_eq hred
     (𝟙 W)
   simpa using this
 

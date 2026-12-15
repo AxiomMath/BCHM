@@ -8,13 +8,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Birational.Representatives
 public import MMP.AlgebraicGeometry.Morphisms.Birational.RationalMapComp
 
 /-!
-Helpers of card `lem_bnv_agree_divisors`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_agree_divisors` is a card.
+Coheight is preserved by isomorphisms, used to show that agreeing birational contractions transport
+push-forwards of divisors (`MMP/AlgebraicGeometry/MMP/Contraction/AgreesNearPushforward.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_agree_divisors
+namespace MMP.AgreesNearPushforward
 
 universe u
 
@@ -36,4 +36,4 @@ theorem coheight_of_isIso {A B : Scheme.{u}} (f : A ⟶ B) [IsIso f] (x : A) :
   exact_mod_cast h1.symm
 
 
-end Helpers_lem_bnv_agree_divisors
+end MMP.AgreesNearPushforward

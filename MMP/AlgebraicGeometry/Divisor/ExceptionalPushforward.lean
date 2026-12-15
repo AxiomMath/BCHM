@@ -54,7 +54,7 @@ open MMP.Mori
 
 variable {k : Type u} [Field k] {X Y : Scheme.{u}}
 
-open Helpers_lem_bqp_exceptional_contracted in
+open MMP.ExceptionalTransform in
 /-- **Exceptional divisors push forward to zero.** Let `X` be a normal variety over `k` and
 `π : Y ⟶ X` a morphism from a reduced scheme. A divisor `E` on `Y` whose coefficients vanish
 off the prime divisors exceptional over `X` has birational transform `π_* E = 0`. -/

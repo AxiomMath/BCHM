@@ -740,7 +740,7 @@ public theorem IsLogSmoothOver.exists_equivariant_iso_pullback_normalizedBlowUp
         Scheme.isNormal_normalizationScheme _ hXS
       exact isNormal_of_smooth (pullback.snd ξ.left b₀)
     haveI hsndS : Smooth (snd G P₀).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux G P₀
+      MMP.NormalizationAffineSections.smooth_snd_left_aux G P₀
     haveI hWN : IsNormal (G ⊗ P₀).left := isNormal_of_smooth (snd G P₀).left
     haveI hWR : IsReduced (G ⊗ P₀).left := inferInstance
     have hqo : IsOpenMap ((snd G P₀).left ≫ (e₀ ≪≫ ε).hom) := by

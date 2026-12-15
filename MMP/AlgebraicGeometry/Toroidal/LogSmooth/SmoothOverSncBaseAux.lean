@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_smooth_strict_log_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_smooth_strict_log_smooth` is a card.
+Group completions of monoids and the base morphism of a chart, used to show that smooth schemes over
+an SNC base are log smooth (`MMP/AlgebraicGeometry/Toroidal/LogSmooth/SmoothOverSncBase.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_smooth_strict_log_smooth
+namespace MMP.SmoothOverSncBaseLogSmooth
 
 universe u
 
@@ -58,4 +58,4 @@ noncomputable abbrev baseMor {k : Type u} [Field k] {B : Scheme.{u}}
         CommRingCat.of (AddMonoidAlgebra k (ULift.{u} (Fin r) →₀ ℕ)) ⟶ Γ(V.toScheme, ⊤))
 
 
-end Helpers_lem_tzn1_smooth_strict_log_smooth
+end MMP.SmoothOverSncBaseLogSmooth

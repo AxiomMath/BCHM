@@ -77,7 +77,7 @@ private theorem not_isExceptionalPrimeDivisor_of_transform_aux
   haveI : IsSeparated (f ≫ sX) := hY.1.toIsSeparated
   haveI := isSeparated_toTerminal_aux sX
   haveI := isSeparated_toTerminal_aux (f ≫ sX)
-  rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY
+  rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX hY
     hf G, map_genericPoint_eq_of_transformPrimeDivisor_inverse hf hP, P.coheight_genericPoint]
   decide
 

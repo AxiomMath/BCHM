@@ -62,7 +62,7 @@ universe u
 
 namespace MMP.IsWeaklySemistableWithReducedFibres
 
-open MMP.Mori MMP.Flips Helpers_lem_bcv_model_dlt_lc
+open MMP.Mori MMP.Flips MMP.DltLogCanonical
 
 section Aux
 

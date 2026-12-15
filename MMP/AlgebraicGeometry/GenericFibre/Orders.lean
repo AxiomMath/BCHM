@@ -62,8 +62,8 @@ public theorem ord_map_fiberι_genericPoint {X U : Scheme.{u}} [IsIntegral X]
           (rationalFunctionsEquivFunctionField X).toRingHom)).toMonoidHom φ) = P.ord φ := by
   haveI : IsIso ((π.fiberι (_root_.genericPoint U)).stalkMap P'.genericPoint) :=
     Scheme.Hom.isIso_stalkMap_fiberι_genericPoint π _
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P',
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P',
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
   have h := MMP.Positivity.ord_functionFieldMap_of_isIso (π.fiberι (_root_.genericPoint U)) P' P
     hP.symm (rationalFunctionsEquivFunctionField X φ)
   simpa using h

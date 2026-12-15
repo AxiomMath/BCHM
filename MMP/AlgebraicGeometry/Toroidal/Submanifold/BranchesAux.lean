@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBr
 public import MMP.AlgebraicGeometry.Morphisms.Etale.HenselizationBijectiveAux
 
 /-!
-Helpers of card `lem_tzn1_qt_submanifold_branches`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_submanifold_branches` is a card.
+Henselizations, minimal primes and the maps of a base chart, used for the branches along a
+submanifold (`Branches.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_submanifold_branches
+namespace MMP.SubmanifoldBranches
 
 universe u v₁ v₂
 
@@ -42,7 +42,7 @@ theorem exists_hom_of_isHenselization {T : Type*} [CommRing T] [IsLocalRing T]
   refine ⟨g.toRingHom, ?_, ?_⟩
   · ext r
     exact g.commutes r
-  · exact (Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff g).1 hg
+  · exact (MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff g).1 hg
 
 /-- Two local homomorphisms out of a henselization that agree on the base agree. -/
 theorem hom_ext_of_isHenselization {T : Type*} [CommRing T] [IsLocalRing T]
@@ -57,10 +57,10 @@ theorem hom_ext_of_isHenselization {T : Type*} [CommRing T] [IsLocalRing T]
   let G : Rh →ₐ[R] T := { g with commutes' := fun r => RingHom.congr_fun hg r }
   let G' : Rh →ₐ[R] T := { g' with commutes' := fun r => RingHom.congr_fun hg' r }
   have h1 := HenselianLocalRing.indEtaleAlgHom_unique hind hres G
-    ((Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff G).2
+    ((MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff G).2
       (by exact ‹IsLocalHom g›))
   have h2 := HenselianLocalRing.indEtaleAlgHom_unique hind hres G'
-    ((Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_algHom_iff G').2
+    ((MMP.EtalePluricanonicalOrder.isLocalHom_algHom_iff G').2
       (by exact ‹IsLocalHom g'›))
   ext x
   exact congrArg (fun φ : Rh →ₐ[R] T => φ x) (h1.trans h2.symm)
@@ -75,7 +75,7 @@ theorem minimalPrimes_map_of_bijective {A B : Type*} [CommRing A] [CommRing B]
   constructor
   · intro hq
     let e : A ≃+* B := RingEquiv.ofBijective g hg
-    have h1 := Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux
+    have h1 := MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux
       (e.symm : B →+* A) e.symm.bijective _ hq
     have h2 : Ideal.map (e.symm : B →+* A) (Ideal.map g I) = I := by
       rw [Ideal.map_map]
@@ -89,7 +89,7 @@ theorem minimalPrimes_map_of_bijective {A B : Type*} [CommRing A] [CommRing B]
       ext b; exact e.apply_symm_apply b
     rw [this, Ideal.map_id]
   · rintro ⟨p, hp, rfl⟩
-    exact Helpers_lem_tzn1_cb_branches_monomial.map_mem_minimalPrimes_of_bijective_aux g hg I hp
+    exact MMP.MonomialBranches.map_mem_minimalPrimes_of_bijective_aux g hg I hp
 
 
 /-- The morphism `u : V ⟶ 𝔸^r` of a base chart. -/
@@ -218,4 +218,4 @@ theorem exists_comp_eq_of_bijective {A B C : Type*} [CommRing A] [CommRing B] [C
   refine RingHom.ext fun q => ?_
   exact (RingEquiv.ofBijective e he).apply_symm_apply (σ q)
 
-end Helpers_lem_tzn1_qt_submanifold_branches
+end MMP.SubmanifoldBranches

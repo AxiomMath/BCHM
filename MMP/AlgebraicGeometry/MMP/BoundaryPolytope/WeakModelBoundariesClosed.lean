@@ -297,7 +297,7 @@ private theorem exists_linearMap_isDiscrepancy_sub {n : ℕ} {K : Divisor X} {D 
     ∃ q : RDivisor X →ₗ[ℝ] ℝ, ∀ D' : RDivisor X, IsCartierCombination (D' - D) →
       IsDiscrepancy sX n K D' F (a - q (D' - D)) := by
   obtain ⟨-, -, hF, E, ω, m, r, L, hEF, -, hw⟩ := id ha
-  obtain ⟨ℓ, hℓ⟩ := Helpers_lem_bcv_add_divisor_avoiding_centres.exists_linearMap_isMultiplicityAlong
+  obtain ⟨ℓ, hℓ⟩ := MMP.AvoidingCentresLc.exists_linearMap_isMultiplicityAlong
     hw.1 hF hEF
   obtain ⟨q, hq⟩ := LinearMap.exists_extend ℓ
   refine ⟨q, fun D' hD' => ?_⟩
@@ -347,19 +347,19 @@ private theorem exists_linearMap_isRIntersectionNumber (Γ : ProperCurve sY) :
     ∃ q : RDivisor Y →ₗ[ℝ] ℝ, ∀ (D : RDivisor Y) {m : ℕ} (r : Fin m → ℝ) (L : Fin m → Divisor Y)
       (x : ℝ), IsRIntersectionNumber k sY D r L Γ x → x = q D := by
   classical
-  have hex : ∀ D : Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule Y,
+  have hex : ∀ D : MMP.AvoidingCentresLc.cartierSubmodule Y,
       ∃ (m : ℕ) (r : Fin m → ℝ) (L : Fin m → Divisor Y) (x : ℝ),
         IsRIntersectionNumber k sY (D : RDivisor Y) r L Γ x := fun D => by
     obtain ⟨m, r, L, hL, hD⟩ := isCartierCombination_iff_aux.1 D.2
     obtain ⟨x, hx⟩ := exists_isRIntersectionNumber_aux (k := k) (sY := sY) hL hD Γ
     exact ⟨m, r, L, x, hx⟩
   choose m r L x hx using hex
-  have uniq : ∀ (D : Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule Y) {m' : ℕ}
+  have uniq : ∀ (D : MMP.AvoidingCentresLc.cartierSubmodule Y) {m' : ℕ}
       (r' : Fin m' → ℝ) (L' : Fin m' → Divisor Y) (y : ℝ),
       IsRIntersectionNumber k sY (D : RDivisor Y) r' L' Γ y → y = x D :=
     fun D m' r' L' y h =>
       (IsRIntersectionNumber.eq_and_linear k sY Γ).1 _ r' L' (r D) (L D) y (x D) h (hx D)
-  let ℓ : Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule Y →ₗ[ℝ] ℝ :=
+  let ℓ : MMP.AvoidingCentresLc.cartierSubmodule Y →ₗ[ℝ] ℝ :=
     { toFun := x
       map_add' := fun D₁ D₂ => by
         have h := (IsRIntersectionNumber.eq_and_linear k sY Γ).2 _ _ _ _ _ _ _ _ 1 1 (hx D₁)
@@ -488,7 +488,7 @@ public theorem isClosed_preimage_weakLogCanonicalModelBoundaries
     exact ⟨m, r, L, hL, by rw [hg]; simpa only [toRDivisor_eq_mapCoeffs] using hD⟩
   have hgC₀ : IsCartierCombination (g x₀) :=
     hcl _ (isClosed_setOf_mem_submodule g
-      (Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule Y) (hgC x₁ hx₁)) hgC
+      (MMP.AvoidingCentresLc.cartierSubmodule Y) (hgC x₁ hx₁)) hgC
   have hnef₀ : IsRelativelyNef ℂ sY πY
       (Mori.RationalMap.transformDivisor φ (Divisor.toRDivisor K + f x₀)) := by
     obtain ⟨m, r, L, hL, hD⟩ := isCartierCombination_iff_aux.1 hgC₀
@@ -525,7 +525,7 @@ public theorem isClosed_preimage_weakLogCanonicalModelBoundaries
             Mori.RationalMap.transformDivisor φ (f x₀) = g x - g x₀ := by
           rw [hg, hg, map_add, map_add]; abel
         rw [this]
-        exact (Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule Y).sub_mem
+        exact (MMP.AvoidingCentresLc.cartierSubmodule Y).sub_mem
           (hgC x hx) hgC₀
       have hdX : IsDiscrepancy sX n K (f x) F.divisorialValuation (a₀ - qX (f x - f x₀)) :=
         hqX (f x) (hQ _)

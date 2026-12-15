@@ -106,7 +106,7 @@ private theorem isOver_comp_aux {X Y U S : Scheme.{0}} [IsIntegral X] {χ : X.Ra
   apply Scheme.RationalMap.eq_of_fromFunctionField_eq
   have h := congrArg Scheme.RationalMap.fromFunctionField hχ
   rw [MMP.Flips.RationalMap.fromFunctionField_compHom,
-    Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at h ⊢
+    MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at h ⊢
   rw [← Category.assoc, h, Category.assoc]
 
 /-- **The push-forward of the divisor of a form along the inverse of a small map.** Let
@@ -143,7 +143,7 @@ private theorem transformDivisor_inverse_formDivisor
   let θψ : Y₁.functionField →+* Y₂.functionField := e.symm.toRingHom
   have hθψθ : ∀ x, θψ (θ x) = x := fun x => e.symm_apply_apply x
   have hθθψ : ∀ x, θ (θψ x) = x := fun x => e.apply_symm_apply x
-  have h1 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+  have h1 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
     hψ θ hθ
   have hθψ : Spec.map (CommRingCat.ofHom θψ) ≫ Y₁.fromSpecStalk (genericPoint Y₁) =
       ψ.fromFunctionField := by
@@ -267,7 +267,7 @@ public theorem exists_image_support_eq_of_isIso_inducedMap
   obtain ⟨h₀, hinv, hcomp⟩ := hpq.exists_isInverse_compHom
   obtain ⟨θ, hθb, hθ⟩ := exists_bijective_ringHom_of_specMap_eq
     χ.fromFunctionField p q hpbir.functionFieldMap_bijective hqbir.functionFieldMap_bijective
-    (Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    (MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       χ p q h₀ hinv hcomp)
   obtain ⟨hθk, hek, ω, ρ₁, ρ₂, hω0, hρ₁0, hρ₂0, hres₂, hres₁, hρ⟩ :=
     exists_isTopFormResidue_of_isIso_inducedMap hUn hUp hπ₁ hπ₂ hs₁ hs₂ hdim₂' hχ θ hθ hT e he
@@ -278,12 +278,12 @@ public theorem exists_image_support_eq_of_isIso_inducedMap
       R.idealSheaf.subscheme.fromSpecStalk (genericPoint R.idealSheaf.subscheme) ≫ g := by
     have := congrArg Scheme.RationalMap.fromFunctionField hind
     rwa [Scheme.RationalMap.fromFunctionField_toRationalMap_comp,
-      Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at this
+      MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at this
   have hgf : g = f ≫ e.hom := by
     have h2 := e1
-    rw [← he, Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom',
+    rw [← he, MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom',
       ← Category.assoc, functionFieldMap_fromSpecStalk f] at h2
-    haveI := Helpers_lem_voc_sections_non_positive.isDominant_fromSpecStalk_genericPoint'
+    haveI := MMP.NonPositiveSections.isDominant_fromSpecStalk_genericPoint'
       R.idealSheaf.subscheme
     refine (ext_of_isDominant (R.idealSheaf.subscheme.fromSpecStalk
       (genericPoint R.idealSheaf.subscheme)) ?_).symm

@@ -714,12 +714,12 @@ private theorem isToroidalEndomorphismAt_whiskerLeft {k : Type u} [Field k] [IsA
       (L := IsLocalRing.ResidueField ((TT k R ⊗ W).left.presheaf.stalk y))
   haveI hψ₀l : IsLocalHom ((snd (TT k R) W).left.stalkMap y).hom := inferInstance
   obtain ⟨ψ, hψ, hψl⟩ :=
-    Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+    MMP.SubmanifoldBranches.exists_hom_of_isHenselization
       (R := W.left.presheaf.stalk w) (Rh := Hw) (T := Rh)
       ((algebraMap ((TT k R ⊗ W).left.presheaf.stalk y) Rh).comp ((snd (TT k R) W).left.stalkMap y).hom)
   haveI := isLocalHom_stalkEnd h.left w hwx
   obtain ⟨σA, hσA, hσAl⟩ :=
-    Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+    MMP.SubmanifoldBranches.exists_hom_of_isHenselization
       (R := W.left.presheaf.stalk w) (Rh := Hw) (T := Hw)
       ((algebraMap (W.left.presheaf.stalk w) Hw).comp (stalkEnd h.left w hwx))
   haveI := isLocalHom_stalkEnd (TT k R ◁ h).left y hy
@@ -742,7 +742,7 @@ private theorem isToroidalEndomorphismAt_whiskerLeft {k : Type u} [Field k] [IsA
         (snd (TT k R) W).left.stalkMap y (stalkEnd h.left w hwx t) :=
     fun t => stalkEnd_comm (snd (TT k R) W).left h.left (TT k R ◁ h).left hcomm_snd hy hwx t
   have hcomm : σ.comp ψ = ψ.comp σA := by
-    refine Helpers_lem_tzn1_qt_submanifold_branches.hom_ext_of_isHenselization
+    refine MMP.SubmanifoldBranches.hom_ext_of_isHenselization
       (R := W.left.presheaf.stalk w) (Rh := Hw) (T := Rh)
       ((σ.comp ψ).comp (algebraMap (W.left.presheaf.stalk w) Hw))
       (σ.comp ψ) (ψ.comp σA) rfl ?_

@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 public import MMP.AlgebraicGeometry.Divisor.LinearlyTrivialOver
 
 /-!
-Helpers of card `lem_bnv_plt_section_klt_boundary`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_plt_section_klt_boundary` is a card.
+Scaling of ℚ-divisors and ampleness of differences, used to find a klt boundary in the ample class.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltDatum/KltBoundaryAmplePart.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_plt_section_klt_boundary
+namespace MMP.PltDatumKltBoundaryAmplePart
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -66,4 +66,4 @@ theorem isRelativelyAmple_sub_aux {X : Scheme.{0}} [IsLocallyNoetherian X] [IsNo
 
 end Aux
 
-end Helpers_lem_bnv_plt_section_klt_boundary
+end MMP.PltDatumKltBoundaryAmplePart

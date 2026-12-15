@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_unit_absorption`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_unit_absorption` is a card.
+Étale algebras of roots of units, Smith normal forms and connected components, used to adjoin roots
+of units on an étale neighbourhood (`UnitRootAbsorption.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_unit_absorption
+namespace MMP.UnitRootAbsorption
 
 universe u
 
@@ -342,4 +342,4 @@ lemma appLE_spec_fromSpec {X : Scheme.{u}} {W V : X.Opens} (hW : IsAffineOpen W)
   refine (key _ _ _ _).trans ?_
   exact nat _
 
-end Helpers_lem_tzn1_or_unit_absorption
+end MMP.UnitRootAbsorption

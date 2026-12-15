@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bfm_fourier_motzkin`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_fourier_motzkin` is a card.
+Rational affine forms and Fourier–Motzkin elimination, used to show that images of rational
+polyhedra under rational affine maps are rational polyhedra (`RationalAffineImage.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_fourier_motzkin
+namespace MMP.FourierMotzkinElimination
 
 open Matrix
 
@@ -55,4 +55,4 @@ def combForm {n : ℕ} (α β : ℚ) (f g : (Fin n → ℚ) × ℚ) : (Fin n →
 
 
 
-end Helpers_lem_bfm_fourier_motzkin
+end MMP.FourierMotzkinElimination

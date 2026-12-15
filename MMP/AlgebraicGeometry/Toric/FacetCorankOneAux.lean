@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_facet_rank`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_facet_rank` is a card.
+The order of vanishing along a facet, used to show that facets of a toric monoid have corank one
+(`MMP/AlgebraicGeometry/Toric/FacetCorankOne.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_facet_rank
+namespace MMP.FacetCorankOne
 
 universe u
 
@@ -44,4 +44,4 @@ noncomputable abbrev ordAt (k : Type u) [Field k] (Q : Type u) [AddCommMonoid Q]
 
 
 
-end Helpers_lem_tzn1_qt_facet_rank
+end MMP.FacetCorankOne

@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Positivity.RelativelyAmpleSmul
 
 /-!
-Helpers of card `lem_bsl_bad_plt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_bad_plt` is a card.
+An inequality on coefficients, used to show that a bad sequence of models has a plt datum.
+Used in `MMP/AlgebraicGeometry/MMP/SpecialFiniteness/BadSequencePltDatum.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_bad_plt
+namespace MMP.BadSequencePltDatum
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -51,4 +51,4 @@ theorem coeff_bookkeeping_aux {β₀ δ x a t y c : ℝ} (hβ₀ : 0 < β₀) (h
 
 end Aux
 
-end Helpers_lem_bsl_bad_plt
+end MMP.BadSequencePltDatum

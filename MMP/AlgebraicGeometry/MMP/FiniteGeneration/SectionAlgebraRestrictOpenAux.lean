@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Singularities.Basic
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafRestrictOpen
 
 /-!
-Helpers of card `lem_bqp_restrict_fg`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_restrict_fg` is a card.
+Preimages of images, presheaf maps and prime divisors of opens, used to restrict finite generation
+of the section algebra to an open of the base.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_restrict_fg
+namespace MMP.SectionAlgebraRestrictOpen
 
 universe u v
 
@@ -52,4 +52,4 @@ theorem presheaf_map_comp_apply_eq {X : Scheme.{u}} {A B C : X.Opens}
   rw [← CommRingCat.comp_apply, ← X.presheaf.map_comp, Subsingleton.elim (f ≫ g) h]
 
 
-end Helpers_lem_bqp_restrict_fg
+end MMP.SectionAlgebraRestrictOpen

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_derivative_ideal_generators_algebra`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_derivative_ideal_generators_algebra` is a card.
+The closure of a set under derivations, used to study iterated derivatives of elements of a spanned
+ideal (`IteratedSpan.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_derivative_ideal_generators_algebra
+namespace MMP.IteratedDerivationSpan
 
 
 def genSet {R A : Type*} [CommSemiring R] [CommSemiring A] [Algebra R A]
@@ -57,4 +57,4 @@ lemma apply_mem_genSet {R A : Type*} [CommSemiring R] [CommSemiring A] [Algebra 
     intro x hx
     rw [Derivation.smul_apply]; exact Ideal.mul_mem_left _ _ (hD x hx)
 
-end Helpers_lem_tzn1_derivative_ideal_generators_algebra
+end MMP.IteratedDerivationSpan

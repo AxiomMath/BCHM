@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_chart_base_change`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_chart_base_change` is a card.
+Extending derivations along pushouts and étale maps, with local affine data, for base changes.
+Used in `MMP/AlgebraicGeometry/Morphisms/DerivationBaseChange.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_chart_base_change
+namespace MMP.DerivationsOfBaseChange
 
 universe u
 
@@ -517,4 +517,4 @@ end Global
 
 end Scheme
 
-end Helpers_lem_tzn1_log_derivations_chart_base_change
+end MMP.DerivationsOfBaseChange

@@ -13,13 +13,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 
 /-!
-Helpers of card `lem_voc_sections_non_positive`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_voc_sections_non_positive` is a card.
+Generic points, germs of rational functions and divisorial submodules, used for sections under a
+non-positive birational contraction (`SectionAlgebra/NonPositiveSections.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_voc_sections_non_positive
+namespace MMP.NonPositiveSections
 
 universe u
 
@@ -401,4 +401,4 @@ theorem neg_floor_le_iff (z : ℝ) (n : ℤ) : -⌊z⌋ ≤ n ↔ 0 ≤ (n : ℝ
 
 end Core
 
-end Helpers_lem_voc_sections_non_positive
+end MMP.NonPositiveSections

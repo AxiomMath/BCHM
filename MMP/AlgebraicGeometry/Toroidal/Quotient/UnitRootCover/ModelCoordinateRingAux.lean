@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_model_generators`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_model_generators` is a card.
+Global sections of spectra and affine spaces, used to compute the coordinate ring of a toroidal
+model (`ModelCoordinateRing.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_model_generators
+namespace MMP.ToroidalModelCoordinateRing
 
 universe u
 
@@ -166,4 +166,4 @@ lemma closure_eq_top_of_gen {k Q n R A M : Type*} [CommRing k] [AddCommMonoid Q]
     rw [map_mul]
     exact mul_mem hp (hX l)
 
-end Helpers_lem_tzn1_qt_drop_units_model_generators
+end MMP.ToroidalModelCoordinateRing

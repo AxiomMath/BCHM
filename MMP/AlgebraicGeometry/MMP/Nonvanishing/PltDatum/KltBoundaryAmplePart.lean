@@ -428,7 +428,7 @@ public theorem exists_isKawamataLogTerminal_and_qLinearlyEquivalent {X : Scheme.
     rw [hAqR]
     exact isRelativelyAmple_sub_aux hm (t : ℝ) D.isRelativelyAmple_A hA
   have hCCall : ∀ E : RDivisor X, IsCartierCombination E :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier
       (MMP.Fourfold.isCartier_of_isSmoothScheme hsm)
   obtain ⟨c, C', hc2, hC01, hCq, hCS, hCsnc⟩ :=
     exists_C_aux D.isProjectiveVariety hsm D.isLogSmooth.isSNCDivisor hAqamp

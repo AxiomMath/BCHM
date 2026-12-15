@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.Birational
 
 /-!
-Helpers of card `lem_tzn1_qt_tower_untouched`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_tower_untouched` is a card.
+Isomorphisms over affine opens and ideal sheaves trivial off their support, used for the relative
+`Proj` over the untouched locus (`UntouchedLocusProj.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_tower_untouched
+namespace MMP.UntouchedLocusRelativeProj
 
 universe u
 
@@ -82,4 +82,4 @@ theorem ideal_eq_top_of_forall_notMem_support {Z : Scheme.{u}} (K : Z.IdealSheaf
   exact PrimeSpectrum.zeroLocus_empty_iff_eq_top.1 (Set.image_eq_empty.1 h4)
 
 
-end Helpers_lem_tzn1_qt_tower_untouched
+end MMP.UntouchedLocusRelativeProj

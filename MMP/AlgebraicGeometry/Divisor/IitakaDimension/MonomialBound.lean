@@ -178,7 +178,7 @@ private theorem toFunctionField_smul {M : Divisor X} (r : Γ(X, ⊤))
       (rationalFunctionsEquivFunctionField X).symm
         (X.presheaf.germ ⊤ (genericPoint X) trivial r) * Divisor.sectionToRationalFunctions σ := by
     funext Z
-    rw [Pi.mul_apply, Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+    rw [Pi.mul_apply, MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
       ⊤ r trivial Z trivial]
     exact rationalFunctions_smul_apply (U := ⊤) r σ.1 ⟨Z, trivial⟩
   simp only [toFunctionField, key, map_mul, RingEquiv.apply_symm_apply]

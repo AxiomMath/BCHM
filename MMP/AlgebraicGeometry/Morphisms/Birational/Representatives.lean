@@ -300,7 +300,7 @@ end MMP.Flips
 /-! The names under which these results were first stated, kept for the files that still use
 them. -/
 
-namespace Helpers_lem_bcv_poly_pushforward_prime
+namespace MMP.PushforwardPrimeDivisor
 
 @[deprecated AlgebraicGeometry.Scheme.Opens.isDominant_ι_of_nonempty (since := "2026-11-28")]
 alias isDominant_opens_ι' := AlgebraicGeometry.Scheme.Opens.isDominant_ι_of_nonempty
@@ -312,4 +312,4 @@ alias genericPoint_mem_domain := AlgebraicGeometry.Scheme.PartialMap.genericPoin
   (since := "2026-11-28")]
 alias rep_open := MMP.Mori.RationalMap.IsBirational.exists_isOpenImmersion_homOfLE_comp
 
-end Helpers_lem_bcv_poly_pushforward_prime
+end MMP.PushforwardPrimeDivisor

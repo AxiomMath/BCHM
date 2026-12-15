@@ -246,7 +246,7 @@ public theorem IsLogSmoothOver.nonempty_equivariantChartNeighborhood {k : Type u
   haveI := c₁.isBaseChart.smooth
   obtain ⟨-, hN, -⟩ := isDomain_isNoetherianRing_isIntegrallyClosed_addMonoidAlgebra k c.Q
   haveI : IsLocallyNoetherian (Spec (.of (AddMonoidAlgebra k c.Q))) := inferInstance
-  haveI := @Helpers_lem_tzn1_log_smooth_boundary_codim_one.isLocallyNoetherian_affineSpace_pullback
+  haveI := @MMP.LogSmoothBoundaryCodimOne.isLocallyNoetherian_affineSpace_pullback
     _ _ _ _ c₁.isBaseChart.smooth
     (Spec.map (CommRingCat.ofHom (AddMonoidAlgebra.mapDomainRingHom k c.θ))) _
     (ULift.{u} (Fin c.m)) _

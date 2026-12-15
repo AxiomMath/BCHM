@@ -192,7 +192,7 @@ public theorem exists_isTopFormResidue_of_isIso_inducedMap
   obtain ⟨h₀, hinv, hcomp⟩ := hpq.exists_isInverse_compHom
   obtain ⟨θ', hθb, hθ', hθ'spec⟩ := MMP.Mori.exists_functionField_ringHom_of_spec_comp_eq
     χ.fromFunctionField p q hpbir.functionFieldMap_bijective hqbir.functionFieldMap_bijective
-    (Helpers_lem_voc_sections_non_positive.specMap_functionFieldMap_fromFunctionField_of_isInverse'
+    (MMP.NonPositiveSections.specMap_functionFieldMap_fromFunctionField_of_isInverse'
       χ p q h₀ hinv hcomp)
   have hθθ' : θ = θ' := by
     have h : Spec.map (CommRingCat.ofHom θ) = Spec.map (CommRingCat.ofHom θ') := by
@@ -242,7 +242,7 @@ public theorem exists_isTopFormResidue_of_isIso_inducedMap
       R.idealSheaf.subscheme.fromSpecStalk (genericPoint R.idealSheaf.subscheme) ≫ g := by
     have := congrArg Scheme.RationalMap.fromFunctionField hind
     rwa [Scheme.RationalMap.fromFunctionField_toRationalMap_comp,
-      Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at this
+      MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at this
   have hcompfg : (functionFieldMap f).comp (functionFieldMap e.hom) = functionFieldMap g := by
     have h : Spec.map (CommRingCat.ofHom (functionFieldMap g)) ≫
         T₂.idealSheaf.subscheme.fromSpecStalk (genericPoint T₂.idealSheaf.subscheme) =
@@ -254,7 +254,7 @@ public theorem exists_isTopFormResidue_of_isIso_inducedMap
         rw [← Spec.map_comp]; rfl
       rw [hsp, Category.assoc, functionFieldMap_fromSpecStalk e.hom, ← Category.assoc,
         functionFieldMap_fromSpecStalk g]
-      rw [← he, Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom'] at e1
+      rw [← he, MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom'] at e1
       rw [← e1, Category.assoc]
     have h' := Spec.map_injective ((cancel_mono _).1 h)
     exact (congrArg (fun r => r.hom) h').symm

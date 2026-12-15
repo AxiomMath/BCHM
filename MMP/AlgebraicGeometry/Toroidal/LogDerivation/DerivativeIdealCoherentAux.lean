@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_mk_derivative_ideal_coherent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_mk_derivative_ideal_coherent` is a card.
+Restriction maps, local generation of ideals and the sheaf of derivations, used to show that
+derivative ideals of coherent ideals are coherent (`DerivativeIdealCoherent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_mk_derivative_ideal_coherent
+namespace MMP.DerivativeIdealCoherence
 
 universe u
 
@@ -557,4 +557,4 @@ lemma BpV_res {W₀ : W.Opens} {n : ℕ} (δ : Fin n → Der f W₀) {V V' : W.a
 
 end Main
 
-end Helpers_lem_tzn1_mk_derivative_ideal_coherent
+end MMP.DerivativeIdealCoherence

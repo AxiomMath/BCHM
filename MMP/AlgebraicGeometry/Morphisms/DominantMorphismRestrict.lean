@@ -47,7 +47,7 @@ end AlgebraicGeometry
 /-- A morphism to an irreducible scheme is dominant iff its restriction over an open of the target
 with nonempty preimage is. -/
 @[deprecated AlgebraicGeometry.isDominant_morphismRestrict_iff (since := "2026-11-28")]
-theorem Helpers_lem_bqp_restrict_big.isDominant_morphismRestrict_iff {X U : Scheme.{u}}
+theorem MMP.EtaleCompletedLocalRing.isDominant_morphismRestrict_iff {X U : Scheme.{u}}
     [IrreducibleSpace U] (π : X ⟶ U) (V : U.Opens) [Nonempty (π ⁻¹ᵁ V)] :
     IsDominant (π ∣_ V) ↔ IsDominant π :=
   AlgebraicGeometry.isDominant_morphismRestrict_iff π <|

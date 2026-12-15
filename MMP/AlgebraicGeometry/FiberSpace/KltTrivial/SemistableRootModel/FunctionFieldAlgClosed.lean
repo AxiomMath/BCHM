@@ -95,7 +95,7 @@ private theorem geometricallyIntegral_fiberToSpecResidueField_normalization_aux
       Φ (functionFieldMap (j.fromNormalization ≫ f) c) =
         algebraMap Y.functionField _ c := by
     intro c
-    rw [Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply, hΦ]
+    rw [MMP.EtaleHenselization.functionFieldMap_comp_apply, hΦ]
     rfl
   exact algebraicClosure_eq_bot_of_ringHom Φ hcomm hex
 

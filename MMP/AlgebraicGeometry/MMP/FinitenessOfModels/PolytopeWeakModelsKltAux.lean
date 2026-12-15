@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.Singularities.Snc.OpenImmersion
 
 /-!
-Helpers of card `lem_bfm_polyope_klt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_polyope_klt` is a card.
+Identity opens and klt implies log canonical, used for the finiteness of weak log canonical models
+of a klt polytope (`MMP/AlgebraicGeometry/MMP/FinitenessOfModels/PolytopeWeakModelsKlt.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_polyope_klt
+namespace MMP.PolytopeWeakModelsKlt
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -88,4 +88,4 @@ section Supported
 
 end Supported
 
-end Helpers_lem_bfm_polyope_klt
+end MMP.PolytopeWeakModelsKlt

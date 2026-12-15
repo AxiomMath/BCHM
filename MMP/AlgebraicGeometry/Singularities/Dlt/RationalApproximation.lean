@@ -281,11 +281,11 @@ section LogSmooth
 private theorem isLogPair_restrictOpen {Δ : RDivisor X} (hΔ : IsLogPair sX Δ) (U : X.Opens)
     [Nonempty U] : IsLogPair (U.ι ≫ sX) (DivisorWithCoeffs.restrictOpen U Δ) := by
   have hX := hΔ.isNormalVariety
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
   obtain ⟨n, K, hK, m, r, L, hLc, hsum⟩ := hΔ.exists_isCanonicalDivisor
   refine ⟨hX.restrictOpen U, fun P => ?_, n, K.restrictOpen U, hK.restrictOpen hX U, m, r,
     fun j => (L j).restrictOpen U,
-    fun j => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc j) U, ?_⟩
+    fun j => MMP.DltLogCanonical.isCartier_restrictOpen (hLc j) U, ?_⟩
   · rw [DivisorWithCoeffs.coeff_restrictOpen]
     exact hΔ.isEffective _
   · ext P
@@ -356,7 +356,7 @@ private theorem isDiscrepancy_mk_neg_coeff [PerfectField k]
       (-(G.coeff E - ((divisorOfForm (pullbackRationalPluriForms sX f ω)).coeff E : ℝ))) := by
   classical
   obtain ⟨hKY, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω hK f hY hb
   set σ := pullbackRationalPluriForms sX f ω with hσ
   set DY : RDivisor Y := G - Divisor.toRDivisor (divisorOfForm σ) with hDYdef

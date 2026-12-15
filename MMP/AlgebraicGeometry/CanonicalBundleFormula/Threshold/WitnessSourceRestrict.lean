@@ -94,7 +94,7 @@ private theorem coeff_eq_of_isPullback_of_isIso [CompactSpace W] (j : W ⟶ V) [
     (hpb.isCartier hC)
   have h1 := Divisor.IsPullback.comp hC hpb hP₂ (notMem_supp_comp_of_isIso j g PU hB)
   have h2 : PU.IsPullback g₁ hB₁ P₂ :=
-    Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom hg h1
+    MMP.DltLogCanonical.isPullback_of_eq_hom hg h1
   rw [h2.eq hC hpb₁ |>.symm]
   exact MMP.Positivity.coeff_eq_of_isPullback Q _
     (OpenWeilRestriction.genericPoint_primeDivisorMap _ _).symm (hpb.isCartier hC) hP₂

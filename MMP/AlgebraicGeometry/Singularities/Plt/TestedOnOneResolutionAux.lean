@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Singularities.DivisorOver
 public import MMP.AlgebraicGeometry.Singularities.DivisorOverRealization
 
 /-!
-Helpers of card `lem_bqp_plt_on_resolution`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_plt_on_resolution` is a card.
+A uniform positive bound over a finite set, used to show that plt singularities are tested
+on one log resolution (`TestedOnOneResolution.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_plt_on_resolution
+namespace MMP.PltOneLogResolution
 
 universe u
 
@@ -49,4 +49,4 @@ theorem exists_pos_le_finset {ι : Type*} (s : Finset ι) (f : ι → ℝ)
     · exact min_le_right _ _
     · exact (min_le_left _ _).trans (hc j hj)
 
-end Helpers_lem_bqp_plt_on_resolution
+end MMP.PltOneLogResolution

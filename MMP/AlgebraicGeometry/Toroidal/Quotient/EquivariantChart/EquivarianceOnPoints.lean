@@ -124,7 +124,7 @@ private lemma pt_open [Finite N] [HasEnoughRootsOfUnity k (AddMonoid.exponent N)
 private lemma finite_addChar [Finite N] [HasEnoughRootsOfUnity k (AddMonoid.exponent N)] :
     Finite (AddChar N k) :=
   Nat.finite_of_card_ne_zero (by
-    rw [Helpers_lem_tzn1_qt_equivariant_neighbourhood_points.card_addChar_eq (k := k) (N := N)]
+    rw [MMP.DiagonalizableGroupPoints.card_addChar_eq (k := k) (N := N)]
     exact Nat.card_pos.ne')
 
 private lemma pt_cov [Finite N] [HasEnoughRootsOfUnity k (AddMonoid.exponent N)]

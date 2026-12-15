@@ -91,7 +91,7 @@ private theorem exists_chart_subscheme_aux' {W U S Z B : Scheme.{u}} (H DW : W.I
       (Scheme.IdealSheafData.comapIso_hom_snd H cφ).symm⟩
   haveI hEφ : Etale φH := by rw [hφH_eq]; infer_instance
   obtain ⟨ψH, h1, h2, hEψ⟩ :=
-    Helpers_lem_tzn1_submanifold_chart.exists_etale_restrict hn ψ0 _ hH
+    MMP.SubmanifoldToroidalChart.exists_etale_restrict hn ψ0 _ hH
   haveI := hEψ
   refine ⟨φH, ψH, hφH, h1, h2, hEφ, ?_, ?_, hEψ, ?_, ?_⟩
   · obtain ⟨y, -, hy⟩ := Scheme.Pullback.exists_preimage_pullback (f := cφ)
@@ -133,7 +133,7 @@ private theorem exists_chart_subscheme_aux' {W U S Z B : Scheme.{u}} (H DW : W.I
             rw [← Scheme.IdealSheafData.comap_comp, ← Scheme.IdealSheafData.comap_comp]
             simp only [Category.assoc]
     haveI hSφ : Smooth φH := inferInstance
-    have hfin := Helpers_lem_tzn1_submanifold_chart.radical_comap_eq_of_comap_eq
+    have hfin := MMP.SubmanifoldToroidalChart.radical_comap_eq_of_comap_eq
       (DW.comap H.subschemeι) Tb φH
       (ψH ≫ (𝔸(ULift.{u} (Fin (m - n)); S) ↘ S) ≫ qS) hJ
     rw [← Scheme.IdealSheafData.comap_comp]

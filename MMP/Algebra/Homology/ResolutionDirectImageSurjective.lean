@@ -73,7 +73,7 @@ variable [HasInjectiveResolutions C]
 
 private theorem isZero_rightDerived_of_isZero (G : C ⥤ D) [G.Additive] (p : ℕ) {Z : C}
     (h : IsZero Z) : IsZero ((G.rightDerived p).obj Z) := by
-  haveI := Helpers_lem_wpos_chase_vanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
+  haveI := MMP.FiniteResolutionDerivedVanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
   letI := HasDerivedCategory.standard C
   letI := HasDerivedCategory.standard D
   exact Functor.map_isZero
@@ -103,7 +103,7 @@ private theorem isZero_rightDerived_ker (G : C ⥤ D) [G.Additive] {ℓ : ℕ} (
       (K.d_comp_d _ _ _))).g (hT j).epi_g hz
   | succ k ih =>
     intro j hj
-    exact Helpers_lem_wpos_chase_vanishing.isZero_rightDerived_X₃_of_shortExact G (hT j) (j + 2)
+    exact MMP.FiniteResolutionDerivedVanishing.isZero_rightDerived_X₃_of_shortExact G (hT j) (j + 2)
       (hX j) (ih (j + 1) (by omega))
 
 /-- Let `G` be a left exact additive functor and `K.X ℓ → ⋯ → K.X 0 → F → 0` an exact sequence with
@@ -117,13 +117,13 @@ private theorem epi_map_of_resolution (G : C ⥤ D) [G.Additive] [PreservesFinit
   have hZ := isZero_rightDerived_ker G K hzero hexact hvan ℓ 0 (by omega)
   have hT := kerSC_shortExact hex
   have h1 : IsZero ((G.rightDerived 1).obj (kernel ε)) := by
-    refine Helpers_lem_wpos_chase_vanishing.isZero_rightDerived_X₃_of_shortExact G hT 1 ?_ hZ
+    refine MMP.FiniteResolutionDerivedVanishing.isZero_rightDerived_X₃_of_shortExact G hT 1 ?_ hZ
     by_cases h : 1 ≤ ℓ
     · exact hvan 1 le_rfl h
     · exact isZero_rightDerived_of_isZero G _ (hzero 1 (by omega))
   have hT2 : (ShortComplex.mk (kernel.ι ε) ε (kernel.condition ε)).ShortExact :=
     ShortComplex.ShortExact.mk' (ShortComplex.exact_kernel ε) inferInstance inferInstance
-  haveI := Helpers_lem_wpos_chase_vanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
+  haveI := MMP.FiniteResolutionDerivedVanishing.enoughInjectives_of_hasInjectiveResolutions (C := C)
   letI := HasDerivedCategory.standard C
   letI := HasDerivedCategory.standard D
   have h := (Stacks.DerivedIndexing.rightDerivedDeltaFunctorOfEnoughInjectives G).exact_δ₁ hT2 0

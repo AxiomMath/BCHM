@@ -164,7 +164,7 @@ private theorem exists_forms_of_isCommonResolution_iii {U W : Scheme.{u}}
   have hKω : divisorOfForm ω = K := Finsupp.ext hω
   rw [← hKω] at hK
   obtain ⟨hKWc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω0 hK p hWp hpq.isBirationalMorphism_fst
   have hKWq : (divisorOfForm (pullbackRationalPluriForms sX' p ω)).IsCanonicalDivisor
       (q ≫ sY) n := by rw [hss]; exact hKWc
@@ -346,9 +346,9 @@ private theorem exists_isLogDiscrepancy_coeff_eq_iii
   haveI : IsDominant p := hpq.isBirationalMorphism_fst.isDominant
   haveI : IsDominant q := hpq.isBirationalMorphism_snd.isDominant
   haveI : IsSeparated (X ↘ ⊤_ Scheme) :=
-    Helpers_thm_bqp_klt_compactification.isSeparated_terminal_of' hX
+    MMP.KltCompactificationExistence.isSeparated_terminal_of' hX
   have hKΔ : IsCartierCombination (Divisor.toRDivisor K + Δ) :=
-    Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback_target hpD
+    MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback_target hpD
   have hbij := hpq.isBirationalMorphism_fst.functionFieldMap_bijective
   obtain ⟨ωX, ωY, hωX0, hωY0, hωXK, hKY, hKYc, hωpq⟩ :=
     exists_forms_of_isCommonResolution_iii hX hY hφ hpq hK
@@ -374,9 +374,9 @@ private theorem exists_isLogDiscrepancy_coeff_eq_iii
     rw [hνG]
     exact valuationOver_eq_of_isIso_iii p G P hη
   have hEc : IsCartierCombination (pD - qD) := by
-    have h1 := Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback
+    have h1 := MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback
       hpD
-    have h2 := Helpers_lem_bcv_scaling_step_resolution.isCartierCombination_of_isRCartierPullback
+    have h2 := MMP.ScalingStepCommonResolution.isCartierCombination_of_isRCartierPullback
       hqD
     have := h1.smul_add_smul h2 1 (-1)
     simpa [sub_eq_add_neg] using this
@@ -384,7 +384,7 @@ private theorem exists_isLogDiscrepancy_coeff_eq_iii
   have hEsum : pD - qD = ∑ j, r j • Divisor.toRDivisor (L j) := by
     simpa only [toRDivisor_eq_mapCoeffs] using hsum
   have hE : IsRCartierPullback (𝟙 W) (pD - qD) (pD - qD) :=
-    Helpers_thm_bqp_klt_compactification.isRCartierPullback_id' hLc hEsum
+    MMP.KltCompactificationExistence.isRCartierPullback_id' hLc hEsum
   obtain ⟨m', r', L', L'', hLc', hD', hpb, hG'⟩ := id hE
   have hμ : IsMultiplicityAlong (p ≫ sX) (pD - qD) r' L' EW.valuation EW
       ((pD - qD).coeff G) := by
@@ -403,7 +403,7 @@ private theorem exists_isLogDiscrepancy_coeff_eq_iii
     rw [← hvalp]
     obtain ⟨h', hinv, hq⟩ := hpq.exists_isInverse_compHom
     ext y
-    have hy := Helpers_lem_voc_sections_non_positive.functionFieldMap_apply_eq_of_ht φ p q h'
+    have hy := MMP.NonPositiveSections.functionFieldMap_apply_eq_of_ht φ p q h'
       hinv hq θ hθ y
     change EW.valuation (functionFieldMap q y) = EW.valuation (functionFieldMap p (θ y))
     rw [hy]

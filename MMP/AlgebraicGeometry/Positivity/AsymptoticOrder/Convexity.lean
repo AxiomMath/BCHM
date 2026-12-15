@@ -48,7 +48,7 @@ namespace MMP.Mori.DivisorOver
 private theorem cc_all {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)}
     [IsSmoothVariety ℂ sX] [IsLocallyNoetherian X] [IsNormal X] (D : RDivisor X) :
     MMP.Flips.IsCartierCombination D :=
-  Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier
+  MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier
     ((Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1) D
 
 private theorem sum_smul_le_aux {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)}

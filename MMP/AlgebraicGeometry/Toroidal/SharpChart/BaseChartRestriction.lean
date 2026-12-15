@@ -149,7 +149,7 @@ private theorem aux_mem_zeroLocus_prod_ulift {Y : Scheme.{u}} {m : ℕ}
     Fintype.prod_equiv Equiv.ulift _ _ (fun _ => rfl)
   rw [this, Scheme.mem_zeroLocus_iff]
   simp only [Set.mem_singleton_iff, forall_eq]
-  rw [Helpers_lem_tsr_snc_chart_exists.mem_basicOpen_prod]
+  rw [MMP.SncChartExistence.mem_basicOpen_prod]
 
 /-- **Restricting a base chart to its vanishing coordinates.** If `(V, u_1, …, u_r)` is a base
 chart of `(B, D)` at `b`, then `V_b = V ∖ ⋃_{u_j(b) ≠ 0} V(u_j)`, with the restrictions of the
@@ -207,7 +207,7 @@ public theorem IsBaseChart.restrict_vanishing {k : Type u} [Field k] {B : Scheme
   have hWsm : Smooth (AffineSpace.homOfVector (W.ι ≫ sB)
       (fun a : ULift.{u} (Fin r') => W.topIso.inv.hom
         (B.presheaf.map (homOfLE hWV).op (u (e a.down).1)))) := by
-    refine Helpers_lem_tsr_snc_chart_exists.smooth_homOfVector_restrict sB V W hWV ⊤
+    refine MMP.SncChartExistence.smooth_homOfVector_restrict sB V W hWV ⊤
       (fun _ => trivial) (σ := ULift.{u} (Fin r')) (fun a => u (e a.down).1) ?_
     infer_instance
   have hWsm' := MMP.smooth_toSpecΓ_comp_eval₂ (W.ι ≫ sB) _ hWsm

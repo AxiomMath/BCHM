@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.Snc.SncPairProdAux
 
 /-!
-Helpers of card `lem_tzn1_al_base_change_surjective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_base_change_surjective` is a card.
+Smooth morphisms are open, used to show that the projection of a base change is surjective
+(`MMP/AlgebraicGeometry/Toroidal/BaseChange/SurjectiveProjection.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_base_change_surjective
+namespace MMP.BaseChangeSurjectiveProjection
 
 universe u
 
@@ -29,4 +29,4 @@ theorem isOpenMap_of_smooth {X Y : Scheme.{u}} (f : X ⟶ Y) [Smooth f] :
   haveI : UniversallyOpen f := UniversallyOpen.of_flat f
   exact f.isOpenMap
 
-end Helpers_lem_tzn1_al_base_change_surjective
+end MMP.BaseChangeSurjectiveProjection

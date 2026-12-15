@@ -376,7 +376,7 @@ private theorem mem_divisorialSubmodule_iff_genericPoint {Y : Scheme.{u}} [IsInt
         ((rationalFunctionsPresheafTopEquiv Y).symm
           ((rationalFunctionsEquivFunctionField Y).symm g)) ∈ D.divisorialSubmodule W ↔
       ∀ E : PrimeDivisor Y, E.genericPoint ∈ W → g = 0 ∨ -D.coeff E ≤ Y.ord g E.genericPoint := by
-  rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+  rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
   exact forall_congr' fun E => by rw [PrimeDivisor.genericPoint_mem_iff]
 
 /-- **The local comparison.** If the divisor of the restriction of `θ` to a nonempty open `V` is

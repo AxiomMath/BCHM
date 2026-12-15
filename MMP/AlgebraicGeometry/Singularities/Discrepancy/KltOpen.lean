@@ -129,7 +129,7 @@ private theorem exists_strictTransform_klt_open (hX : IsNormalVariety k sX) {Y :
     hX hY hf Q
   have hinv := transformPrimeDivisor_inverse_of_map_genericPoint_eq hX f hY.1 hf hE
   refine ⟨E, ?_, fun D => ?_⟩
-  · rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hX
+  · rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hX
       hY hf E, hE, Q.coheight_genericPoint]
     norm_num
   · have : IsIntegral Y := hY.1.toIsIntegral

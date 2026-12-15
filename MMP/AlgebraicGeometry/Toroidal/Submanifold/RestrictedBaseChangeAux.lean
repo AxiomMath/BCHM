@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_submanifold_base_change`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_submanifold_base_change` is a card.
+Relative normalizations of open immersions and their base change, used to show that the base change
+of a `B`-submanifold is the restricted one (`RestrictedBaseChange.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_submanifold_base_change
+namespace MMP.SubmanifoldRestrictedBaseChange
 
 universe u
 
@@ -111,4 +111,4 @@ theorem exists_isPullback_map {B W H B'' : Scheme.{u}} (ι : H ⟶ W) (f : W ⟶
 
 
 
-end Helpers_lem_tzn1_al_submanifold_base_change
+end MMP.SubmanifoldRestrictedBaseChange

@@ -443,14 +443,14 @@ private theorem exists_isDiscrepancy_le_neg_one_sub
   choose M hM using fun j => MMP.Threefold.Bridges.exists_isPullback_of_isDominant ν.f
     (hcart (L j))
   have hμ : IsMultiplicityAlong sY (Θ - D₀) r L ν.valuation ν (∑ j, r j * (M j).coeff ν.E) :=
-    ⟨hY, Helpers_lem_bcv_model_dlt_lc.hasNonemptyCenter_valuation ν, rfl, fun j => hcart _, hsum,
+    ⟨hY, MMP.DltLogCanonical.hasNonemptyCenter_valuation ν, rfl, fun j => hcart _, hsum,
       M, fun j => ⟨_, hM j⟩, rfl⟩
   refine ⟨ν, _, ?_, hdisc.sub_of_isMultiplicityAlong hμ⟩
   -- every coefficient is nonnegative
   have hnn : ∀ j, (0 : ℝ) ≤ ((M j).coeff ν.E : ℤ) := fun j => by
     have h1 : IsMultiplicityAlong sY (Divisor.toRDivisor (L j)) (fun _ : Fin 1 => (1 : ℝ))
         (fun _ => L j) ν.valuation ν (∑ _i : Fin 1, (1 : ℝ) * (M j).coeff ν.E) :=
-      ⟨hY, Helpers_lem_bcv_model_dlt_lc.hasNonemptyCenter_valuation ν, rfl, fun _ => hcart _,
+      ⟨hY, MMP.DltLogCanonical.hasNonemptyCenter_valuation ν, rfl, fun _ => hcart _,
         by simp, fun _ => M j, fun _ => ⟨_, hM j⟩, rfl⟩
     have := h1.nonneg (Finsupp.le_def.2 fun Γ => by
       simp only [Finsupp.coe_zero, Pi.zero_apply]
@@ -515,7 +515,7 @@ private theorem valuation_eq_comap' (D : DivisorOver k sX) (U : X.Opens) [Nonemp
   have := hY.isNormal
   have := hY.isLocallyNoetherian
   have : IsDominant (D.f ∣_ U) := hf.isDominant
-  have := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  have := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -534,7 +534,7 @@ private theorem exists_properDivisorOver_isLogDiscrepancy_of_open
     (U : X.Opens) [Nonempty U] [CompactSpace U] (ν : ProperDivisorOver k (U.ι ≫ sX)) {b : ℝ}
     (hb : IsLogDiscrepancy (U.ι ≫ sX) n (K.restrictOpen U) (Θ.restrictOpen U) ν.valuation b) :
     ∃ E : ProperDivisorOver k sX, IsLogDiscrepancy sX n K Θ E.valuation b := by
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
   have := ν.isIntegral
   have := ν.isNormal
   have := ν.isLocallyNoetherian
@@ -559,7 +559,7 @@ private theorem exists_properDivisorOver_isLogDiscrepancy_of_open
       rw [hEgen]; exact (ν.f ν.E.genericPoint).2⟩
   obtain ⟨hY, hf, hp, E', hE'⟩ := ProperDivisorOver.exists_restrictOpen E U hUc
   have h1 := valuation_eq_comap' E.toDivisorOver U hY hf E' hE'
-  have hbij := Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective U
+  have hbij := MMP.DltLogCanonical.functionFieldMap_ι_bijective U
   have hν' : (ProperDivisorOver.mk ⟨_, E.f ∣_ U, hY, hf, E'⟩ hp).valuation = ν.valuation := by
     ext x
     obtain ⟨y, rfl⟩ := hbij.2 x
@@ -597,7 +597,7 @@ private theorem coeff_eq_zero_of_stratum {n : ℕ} {K : Divisor X} {Θ : RDiviso
   obtain ⟨E, hE⟩ := exists_properDivisorOver_isLogDiscrepancy_of_open hX hK hlc.2.2.1 U ν
     (b := 1 + a) ⟨a, hdisc, rfl⟩
   have h0 := ((isLogCanonical_iff_logDiscrepancy sX n K Θ).1 hlc).2.2.2 _
-    (Helpers_lem_bcv_model_dlt_lc.hasNonemptyCenter_valuation E) _ hE
+    (MMP.DltLogCanonical.hasNonemptyCenter_valuation E) _ hE
   linarith
 
 end Transfer

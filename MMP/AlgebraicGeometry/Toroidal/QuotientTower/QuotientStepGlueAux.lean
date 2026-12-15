@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_tower_quotient_step_glue`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_tower_quotient_step_glue` is a card.
+Gluing and extensionality of morphisms along an open cover, used for the glued quotient morphism to
+the relative `Proj` (`QuotientStepGlue.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_tower_quotient_step_glue
+namespace MMP.CobordantQuotientStepGlue
 
 universe u
 
@@ -75,4 +75,4 @@ theorem preimage_aux {X' R : Scheme.{u}} {J : Type u} (D : J → X'.Opens)
 
 end GlueAux
 
-end Helpers_lem_tzn1_qt_tower_quotient_step_glue
+end MMP.CobordantQuotientStepGlue

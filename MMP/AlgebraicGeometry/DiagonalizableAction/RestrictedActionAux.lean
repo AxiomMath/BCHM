@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Torification.Quotient.IsoOffCentreAux
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_torified_toroidal_restricted_action`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_torified_toroidal_restricted_action` is a card.
+Homogeneous sections under restriction of a diagonalizable action to a subgroup, used in
+`MMP/AlgebraicGeometry/DiagonalizableAction/RestrictedAction.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_torified_toroidal_restricted_action
+namespace MMP.RestrictedDiagonalizableAction
 
 universe u
 
@@ -40,7 +40,7 @@ theorem appLE_homogeneous_restrict {A₁ A₂ X B B₁ : Scheme.{u}} (a₁ pr₁
     a₁.appLE V (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) inf_le_left s =
       fs₁.appLE ⊤ (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) le_top c₁ *
         pr₁.appLE V (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) inf_le_right s := by
-  have key := Helpers_lem_tzn1_qt_torific_quotient_iso.appLE_homogeneous_aux''
+  have key := MMP.TorificQuotientIsoOffCentre.appLE_homogeneous_aux''
     a₁ pr₁ a₂ pr₂ (fs₁ ≫ ρ) fs₂ (𝟙 X) g
     (by rw [Category.comp_id]; exact e1) (by rw [Category.comp_id]; exact e2) e3 c V V le_rfl s hs
   have hcomp := Scheme.Hom.comp_appLE fs₁ ρ ⊤ (a₁ ⁻¹ᵁ V ⊓ pr₁ ⁻¹ᵁ V) (le_top.trans (by simp))
@@ -66,4 +66,4 @@ theorem appTop_chr_mapDomain {k : Type u} [Field k] {N N' : Type u} [AddCommMono
   congr 1
   simp [AddMonoidAlgebra.of'_apply]
 
-end Helpers_lem_tzn1_qt_slice_torified_toroidal_restricted_action
+end MMP.RestrictedDiagonalizableAction

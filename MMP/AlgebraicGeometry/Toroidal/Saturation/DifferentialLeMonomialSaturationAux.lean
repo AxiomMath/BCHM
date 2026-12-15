@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_saturation_inclusion`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_saturation_inclusion` is a card.
+Presheaf derivations kill restricted sections, used to show that the differential saturation lies in
+the monomial saturation (`DifferentialLeMonomialSaturation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_saturation_inclusion
+namespace MMP.DifferentialMonomialSaturation
 
 universe u
 
@@ -33,4 +33,4 @@ theorem presheafDerivation_kills_appLE {X T : Scheme.{u}} (g : X ⟶ T)
 
 
 
-end Helpers_lem_tzn1_or_saturation_inclusion
+end MMP.DifferentialMonomialSaturation

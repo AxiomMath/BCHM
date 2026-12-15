@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Abundance.ComplementedNefThreefold
 
 /-!
-Helpers of card `lem_bsl_free_part_base_ideal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_free_part_base_ideal` is a card.
+Order ideals and restriction to the function field, used to show that the relative base ideal of a
+mobile divisor is trivial in codimension one (`FreePart/BaseIdealCodimOne.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_free_part_base_ideal
+namespace MMP.BaseIdealCodimOne
 
 universe u
 
@@ -92,4 +92,4 @@ theorem resRF_one (W : X.Opens) : resRF W (1 : RationalFunctions X) = 1 := rfl
 
 end Aux
 
-end Helpers_lem_bsl_free_part_base_ideal
+end MMP.BaseIdealCodimOne

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_smooth_toroidal_translation`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_smooth_toroidal_translation` is a card.
+Translation isomorphisms and residue field maps, used to translate the free coordinates of a
+toroidal chart (`MMP/AlgebraicGeometry/Toroidal/Chart/TranslateCoordinates.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_smooth_toroidal_translation
+namespace MMP.ChartTranslateCoordinates
 
 universe u
 
@@ -58,4 +58,4 @@ theorem residueFieldMap_evaluation {X Y : Scheme.{u}} (g : X ⟶ Y) (p : X)
       X.evaluation ⊤ p trivial (g.appTop.hom s) :=
   Scheme.Γevaluation_naturality_apply g p s
 
-end Helpers_lem_tzn1_log_smooth_toroidal_translation
+end MMP.ChartTranslateCoordinates

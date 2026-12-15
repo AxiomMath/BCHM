@@ -132,7 +132,7 @@ private theorem nd_step [IsAlgClosed k] [CharZero k] {n : ℤ}
   haveI := hiso
   have hXτ := gs_isLogSmoothOver Sτ
   have hD' : DXτ.comap φ = DX' := by
-    rw [← hD, Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    rw [← hD, MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hXτ.isReduced φ]
   let α : Over.mk (fX' ≫ sB) ⟶ Over.mk (fXτ ≫ sB) :=
     Over.homMk φ (by

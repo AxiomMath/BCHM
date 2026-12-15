@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.Blowup.SmoothCanonical
 
 /-!
-Helpers of card `lem_tsr_toric_form_injective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_toric_form_injective` is a card.
+Bijectivity and freeness of Kähler differentials under bijective algebra maps, used to embed top
+forms on the smooth locus in rational forms (`SmoothLocusGermInjective.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_toric_form_injective
+namespace MMP.SmoothLocusGermInjective
 
 universe u
 
@@ -80,4 +80,4 @@ variable [IsIntegral X]
 
 end Stalk
 
-end Helpers_lem_tsr_toric_form_injective
+end MMP.SmoothLocusGermInjective

@@ -287,7 +287,7 @@ private theorem UnboundedDatum.exists_split (hK : K.IsCanonicalDivisor sX n) (hA
   have hsmY : IsSmoothScheme (π ≫ sX) := D.isLogResolution.2.2.1
   have hcartY : ∀ E : Divisor Y, E.IsCartier := MMP.Fourfold.isCartier_of_isSmoothScheme hsmY
   have hCC : ∀ G : RDivisor Y, IsCartierCombination G :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartY
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartY
   have hYn : IsNormalVariety ℂ (π ≫ sX) := ⟨inferInstance, inferInstance⟩
   haveI : IsIntegral Y := hYn.1.toIsIntegral
   haveI : IsProper (π ≫ sX) := D.isGrothendieckProjective_comp.isProper
@@ -527,7 +527,7 @@ public theorem exists_plt_reduction_of_not_bddAbove_h0 {n : ℕ} (hn : 1 ≤ n)
   have hsmY : IsSmoothScheme (π ≫ sX) := D.isLogResolution.2.2.1
   have hcartY : ∀ E : Divisor Y, E.IsCartier := MMP.Fourfold.isCartier_of_isSmoothScheme hsmY
   have hCC : ∀ G : RDivisor Y, IsCartierCombination G :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartY
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartY
   have hmpos : (0 : ℝ) < D.m := by exact_mod_cast D.one_le_m
   have hKY : D.KY.IsCanonicalDivisor (π ≫ sX) n := by
     have hσ0 : D.σ ≠ 0 := (D.isCrepantBoundaryWith_Θ 0 ⟨le_rfl, hmpos.le⟩).2.1
@@ -536,7 +536,7 @@ public theorem exists_plt_reduction_of_not_bddAbove_h0 {n : ℕ} (hn : 1 ≤ n)
       rw [D.formDivisor_σ]; exact hK
     have hK' : (divisorOfForm (D.σ.toPluriForms sX)).IsCanonicalDivisor sX n := h1
     obtain ⟨hKYc, -⟩ :=
-      Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+      MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
         hXn hω0 hK' π hYn D.isBirationalMorphism
     rw [D.KY_eq]; exact hKYc
   have hΔ'0 : ∀ P, 0 ≤ DivisorWithCoeffs.coeff (Finsupp.single T (1 : ℝ) + B₀) P := fun P => by

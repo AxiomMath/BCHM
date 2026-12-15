@@ -2018,7 +2018,7 @@ private theorem residue_surj {X : Scheme.{u}} (sX : X ⟶ Spec (.of k)) (y : X)
 
 set_option maxHeartbeats 1000000 in
 set_option synthInstance.maxHeartbeats 200000 in
-/-- The geometric reduction: the statement of the card for an abstract smooth `k[Q]`-scheme. -/
+/-- The geometric reduction: the main statement of the file for an abstract smooth `k[Q]`-scheme. -/
 private theorem geo_main [CharZero k] [IsToricAddMonoid Q] {X : Scheme.{u}}
     (sX : X ⟶ Spec (.of k))
     (h : X ⟶ Spec (CommRingCat.of (AddMonoidAlgebra k Q))) [Smooth h]

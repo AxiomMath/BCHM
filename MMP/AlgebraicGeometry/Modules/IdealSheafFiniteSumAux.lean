@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_ami_noetherian_finite_sum`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_ami_noetherian_finite_sum` is a card.
+A supremum of ideals of a Noetherian ring is a finite supremum, for finite sums of ideal sheaves.
+Used in `MMP/AlgebraicGeometry/Modules/IdealSheafFiniteSum.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_ami_noetherian_finite_sum
+namespace MMP.IdealSheafFiniteSum
 
 
 lemma exists_finset_iSup_ideal_eq {R ι : Type*} [CommRing R] [IsNoetherianRing R]
@@ -18,4 +18,4 @@ lemma exists_finset_iSup_ideal_eq {R ι : Type*} [CommRing R] [IsNoetherianRing 
   obtain ⟨s, hs⟩ := (IsCompactElement.of_wellFoundedGT (⨆ i, J i)).exists_finset_of_le_iSup J le_rfl
   exact ⟨s, le_antisymm (iSup₂_le fun i _ => le_iSup J i) hs⟩
 
-end Helpers_lem_ami_noetherian_finite_sum
+end MMP.IdealSheafFiniteSum

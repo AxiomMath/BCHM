@@ -221,7 +221,7 @@ public theorem IsWeakLogCanonicalModel.image_primeDivisor_and_isRCartierPullback
       rw [hφP'] at this
       exact absurd this (by simp)
     obtain ⟨R, hgR, -, -⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hXv g hgY hgb P' hnotexc
     have hRX : R.genericPoint ∈ X := by rw [← hgR]; exact hmem
     obtain ⟨P, hPR⟩ := MMP.Threefold.Resolution.exists_primeDivisorMap_eq X R hRX
@@ -245,11 +245,11 @@ public theorem IsWeakLogCanonicalModel.image_primeDivisor_and_isRCartierPullback
           hres.isBirationalMorphism_fst hpD]
     have hqW : IsNormalVariety k (q ≫ sYt) := by rw [hqs]; exact hres.isNormalVariety
     have hnotexcE : ¬ IsExceptionalPrimeDivisor sYt q E := by
-      rw [Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hYtv hqW
+      rw [MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hYtv hqW
         hres.isBirationalMorphism_snd E, hqE, Q'.coheight_genericPoint]
       norm_num
     obtain ⟨P1, hP1, -, htr⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hYtv q hqW hres.isBirationalMorphism_snd E hnotexcE
     have hP1Q : P1 = Q' :=
       AlgebraicGeometry.PrimeDivisor.genericPoint_injective (hP1.symm.trans hqE)
@@ -271,7 +271,7 @@ public theorem IsWeakLogCanonicalModel.image_primeDivisor_and_isRCartierPullback
     have hFPX : F.coeff PX = 0 := by
       by_contra hne
       have hexc := (hFsupp PX).mp hne
-      have h2 := (Helpers_lem_bqp_exceptional_contracted.isExceptionalPrimeDivisor_iff_two_le_coheight hUv hVv' 
+      have h2 := (MMP.ExceptionalTransform.isExceptionalPrimeDivisor_iff_two_le_coheight hUv hVv' 
         (isBirationalMorphism_morphismRestrict hgb X) PX).mp hexc
       rw [hgXPX, P.coheight_genericPoint] at h2
       norm_num at h2
@@ -320,7 +320,7 @@ public theorem IsWeakLogCanonicalModel.image_primeDivisor_and_isRCartierPullback
         AlgebraicGeometry.PrimeDivisor.support_eq_closure,
         ← (yt ∣_ X).isClosedMap.closure_image_eq_of_continuous (yt ∣_ X).continuous,
         Set.image_singleton, hgen]
-    · obtain ⟨hLcc, -⟩ := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hG
+    · obtain ⟨hLcc, -⟩ := MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hG
       obtain ⟨T, hT, -⟩ := existsUnique_isRCartierPullback (yt ∣_ X) hLcc
       have hTeq : DivisorWithCoeffs.restrictOpen (yt ⁻¹ᵁ X)
           (Mori.RationalMap.transformDivisor φ (Divisor.toRDivisor KYbar + Γ)) = T := by

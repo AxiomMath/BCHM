@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Intersection.OneCycles
 
 /-!
-Helpers of card `lem_nud_ci_intersection`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_nud_ci_intersection` is a card.
+The family of sections cutting out a complete intersection and Krull dimension of its quotients,
+used for intersection numbers (`CompleteIntersection/IntersectionNumbers.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_nud_ci_intersection
+namespace MMP.CompleteIntersectionNumbers
 
 universe u
 
@@ -87,4 +87,4 @@ theorem ciFamily_zero {X : Scheme.{u}} (L : X.Modules) (d : ℕ) (B : Fin d → 
 
 
 
-end Helpers_lem_nud_ci_intersection
+end MMP.CompleteIntersectionNumbers

@@ -296,16 +296,16 @@ private theorem isRCartierPullback_resLE {X₁ X₂ : Scheme.{u}} [IsIntegral X�
   haveI : CompactSpace V₁ := compactSpace_opens V₁
   haveI : CompactSpace V₂ := compactSpace_opens V₂
   obtain ⟨hc₁, hc₂⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hG
+    MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hG
   have h3 : IsRCartierPullback (V₂.ι ≫ p) G₁ (DivisorWithCoeffs.restrictOpen V₂ G₂) :=
     (IsRCartierPullback.comp_iff hG).mpr
-      (Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen V₂ hc₂)
+      (MMP.ExceptionalTransform.isRCartierPullback_restrictOpen V₂ hc₂)
   have h4 : IsRCartierPullback (p.resLE V₁ V₂ h ≫ V₁.ι) G₁
       (DivisorWithCoeffs.restrictOpen V₂ G₂) := by
     rw [Scheme.Hom.resLE_comp_ι]
     exact h3
   exact (IsRCartierPullback.comp_iff
-    (Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen V₁ hc₁)).mp h4
+    (MMP.ExceptionalTransform.isRCartierPullback_restrictOpen V₁ hc₁)).mp h4
 
 /-- The pull-back of a `ℚ`-Cartier `ℚ`-divisor is its pull-back as an `ℝ`-Cartier divisor. -/
 private theorem isRCartierPullback_of_isPullback' {X Y : Scheme.{u}} [IsLocallyNoetherian X]

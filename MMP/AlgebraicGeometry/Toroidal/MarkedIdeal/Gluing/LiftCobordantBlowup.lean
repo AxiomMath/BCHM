@@ -421,7 +421,7 @@ private noncomputable def ratAlgebra {k : Type u} [Field k] [CharZero k] {W' : S
   (((W'.presheaf.map (homOfLE (le_top : P ≤ ⊤)).op).hom.comp
     (q.appTop.hom.comp (Scheme.ΓSpecIso (.of k)).inv.hom)).comp (algebraMap ℚ k)).toAlgebra
 
-open Helpers_lem_tzn1_etale_derivations in
+open MMP.EtaleDerivationIdeal in
 /-- A derivation of `W'` with the values of `s∂` is logarithmic along the boundary
 `(σ⁻¹(D_W) ∪ V(s))_red` of the blow-up, if `∂` is logarithmic along `D_W` and `W'` is
 a scheme over `ℚ` (locally). -/
@@ -482,7 +482,7 @@ private theorem isLogDerivation_of_values {W B W' : Scheme.{u}} {f : W ⟶ B} {D
 
 section LogGen
 
-open Helpers_lem_tzn1_mk_derivative_ideal_coherent Helpers_lem_tzn1_etale_derivations
+open MMP.DerivativeIdealCoherence MMP.EtaleDerivationIdeal
 
 variable {W B : Scheme.{u}}
 
@@ -733,7 +733,7 @@ end LogGen
 
 section MemLog
 
-open Helpers_lem_tzn1_mk_derivative_ideal_coherent Helpers_lem_tzn1_etale_derivations
+open MMP.DerivativeIdealCoherence MMP.EtaleDerivationIdeal
 
 private theorem appLE_restrict {W W' : Scheme.{u}} (σ : W' ⟶ W) (U : W.Opens) (V : W'.Opens)
     (hV : V ≤ σ ⁻¹ᵁ U) (h : Γ(W, ⊤)) :
@@ -1422,7 +1422,7 @@ private theorem nzd_stalk {X : Scheme.{u}} {V : X.Opens} (hV : IsAffineOpen V) {
   exact nzd_localization (S := X.presheaf.stalk x)
     (hV.primeIdealOf ⟨x, hx⟩).asIdeal.primeCompl ht
 
-open Helpers_lem_tzn1_mk_derivative_ideal_coherent in
+open MMP.DerivativeIdealCoherence in
 private theorem germ_top_nzd {X : Scheme.{u}} {sb : Γ(X, ⊤)}
     (hsb : ∀ V : X.affineOpens, X.presheaf.map (homOfLE (le_top : (V : X.Opens) ≤ ⊤)).op sb ∈
       nonZeroDivisors Γ(X, V)) (x : X) :
@@ -1440,7 +1440,7 @@ private theorem germ_mem_maximalIdeal {X : Scheme.{u}} (T : X.IdealSheafData) {x
   rw [IdealSheafData.stalk_eq_map_germ T x V hxV] at h1
   exact IsLocalRing.le_maximalIdeal h1 (Ideal.mem_map_of_mem _ hr)
 
-open Helpers_lem_tzn1_mk_derivative_ideal_coherent in
+open MMP.DerivativeIdealCoherence in
 /-- The images of an ideal of sections under the two pull-backs generate the same ideal of the
 stalk, if the two pull-backs of the ideal sheaf agree. -/
 private theorem germ_mem_span_of_comap_eq {W Wb : Scheme.{u}} (J : W.IdealSheafData)
@@ -1536,7 +1536,7 @@ private theorem tp_extend {B' : Scheme.{u}} {g' : W' ⟶ B'} {A : Type u} [CommR
       ρc (D₁.d (X := op P) y) := fun y => D₁.d_map (homOfLE hPcP).op y
   have hh : ρc (W'.presheaf.map (homOfLE (le_top : P ≤ ⊤)).op h₁) =
       W'.presheaf.map (homOfLE (le_top : W'.basicOpen (secW P j c) ≤ ⊤)).op h₁ :=
-    Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs_comp (le_top : P ≤ ⊤) hPcP h₁
+    MMP.DerivativeIdealCoherence.rs_comp (le_top : P ≤ ⊤) hPcP h₁
   have hres : ∀ y, TP (⇑(D₁.d (X := op P)))
       (W'.presheaf.map (homOfLE (le_top : P ≤ ⊤)).op h₁)
       (gHom φ₂' P q' hqq₂) (gHom φ₁' P q' hqq₁)
@@ -1584,7 +1584,7 @@ private theorem tp_extend {B' : Scheme.{u}} {g' : W' ⟶ B'} {A : Type u} [CommR
       ρU (D₁.d (X := op U') y) := fun y => D₁.d_map (homOfLE hcU).op y
   have hhU : ρU (W'.presheaf.map (homOfLE (le_top : U' ≤ ⊤)).op h₁) =
       W'.presheaf.map (homOfLE (le_top : W'.basicOpen (secW P j c) ≤ ⊤)).op h₁ :=
-    Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs_comp (le_top : U' ≤ ⊤) hcU h₁
+    MMP.DerivativeIdealCoherence.rs_comp (le_top : U' ≤ ⊤) hcU h₁
   have e1 := tE_map_ring ρU (⇑(D₁.d (X := op U')))
     (⇑(D₁.d (X := op (W'.basicOpen (secW P j c)))))
     (W'.presheaf.map (homOfLE (le_top : U' ≤ ⊤)).op h₁) hθU N g
@@ -1734,7 +1734,7 @@ private theorem taylor_lift_core {k : Type u} [Field k] [CharZero k]
     have h2 : W'.presheaf.map (homOfLE hVP).op
         (W'.presheaf.map (homOfLE (le_top : σ ⁻¹ᵁ U.1 ≤ ⊤)).op h₁) =
         W'.presheaf.map (homOfLE (le_top : V.1 ≤ ⊤)).op h₁ :=
-      Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs_comp (le_top : σ ⁻¹ᵁ U.1 ≤ ⊤) hVP h₁
+      MMP.DerivativeIdealCoherence.rs_comp (le_top : σ ⁻¹ᵁ U.1 ≤ ⊤) hVP h₁
     rw [← gHom_res φ₁' hVP q' hqV, h2, gHom_apply,
       ← Scheme.Hom.germ_stalkMap_apply φ₁' V.1 q' hqV]
     exact stalkMap_mem_maximalIdeal φ₁' q'
@@ -1777,7 +1777,7 @@ private theorem taylor_lift_core {k : Type u} [Field k] [CharZero k]
       secW (σ ⁻¹ᵁ U.1) j a := by
     intro a
     rw [CbDerivExtAux.chartMap_apply]
-    exact Helpers_lem_tzn1_mk_derivative_ideal_coherent.rs_self _ _
+    exact MMP.DerivativeIdealCoherence.rs_self _ _
   have hpoints : φ₂'.base q' = φ₁'.base q' := by
     refine eq_of_forall_mem_basicOpen_W (σ ⁻¹ᵁ U.1) j hqq₂ hqq₁ (fun a => ?_)
     rw [mem_basicOpen_iff_isUnit_gHom φ₂' _ _ q' hqq₂,

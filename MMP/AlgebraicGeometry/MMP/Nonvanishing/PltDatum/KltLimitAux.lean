@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Singularities.PairClasses
 
 /-!
-Helpers of card `lem_bnv_plt_klt_limit`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_plt_klt_limit` is a card.
+Injectivity of integral divisors into ℝ-divisors, used for klt adjunction boundaries of a plt datum.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltDatum/KltLimit.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_plt_klt_limit
+namespace MMP.PltDatumKltLimit
 
 open CategoryTheory AlgebraicGeometry
 attribute [local instance] AlgebraicGeometry.PrimeDivisor.integral
@@ -33,4 +33,4 @@ theorem toRDivisor_injective_aux {X' : Scheme.{0}} {D D' : Divisor X'}
   exact Int.cast_injective h2
 
 
-end Helpers_lem_bnv_plt_klt_limit
+end MMP.PltDatumKltLimit

@@ -104,11 +104,11 @@ public theorem neg_one_lt_of_isDiscrepancy_of_center_subset_compl [IsAlgClosed k
   obtain ⟨E₀, hE₀⟩ := MMP.Threefold.Bridges.exists_properDivisorOver_valuation_eq hX D
   have hflips := ha.isDiscrepancy_toRDivisor E₀ hE₀
   obtain ⟨b, hb⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK hKΓ E₀
   have hle : b ≤ (a : ℝ) := IsDiscrepancy.le_of_le hb hflips hΔle
   have hcen : (E₀.center : Set Y) ⊆ (Z : Set Y) := by
-    rw [Helpers_lem_bcv_add_divisor_avoiding_centres.center_subset_iff_mem Z.isClosed]
+    rw [MMP.AvoidingCentresLc.center_subset_iff_mem Z.isClosed]
     have hv : E₀.toDivisorOver.valuation = D.valuation := hE₀
     rw [MMP.Threefold.Mori.ModelIndependence.center_eq_of_valuation_eq hX hv]
     have := hc (by rw [D.center_eq_closure_genericPoint]; exact subset_closure rfl)

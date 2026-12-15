@@ -77,7 +77,7 @@ private lemma isCartierCombination_of_isSmoothScheme (hsm : IsSmoothScheme sT) (
   have h : G = ∑ R ∈ G.support, G R • (Finsupp.single R (1 : ℝ) : RDivisor T) := by
     conv_lhs => rw [← Finsupp.sum_single G]
     simp [Finsupp.sum]
-  change G ∈ Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T
+  change G ∈ MMP.AvoidingCentresLc.cartierSubmodule T
   rw [h]
   exact Submodule.sum_mem _ fun R _ => Submodule.smul_mem _ _ (isCartierCombination_single hsm R)
 
@@ -99,7 +99,7 @@ private theorem isDiscrepancy_of_mori (hX : IsNormalVariety k sT) (hsm : IsSmoot
       (Divisor.toRDivisor K + QDivisor.toRDivisor Δ) :=
     isCartierCombination_of_isSmoothScheme hsm _
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK hKc E₀
   obtain ⟨E', hE'v, hE'⟩ := MMP.Flips.IsDiscrepancy.exists_isLogDiscrepancy_one_add ha
   have hP : MMP.Mori.IsPair sT Δ :=
@@ -154,10 +154,10 @@ public theorem IsTerminalPair.coeff_add_coeff_lt_one {k : Type u} [Field k] [IsA
   have h0 : MMP.Flips.IsDiscrepancy sT n K (0 : RDivisor T) E₀.valuation 1 := by
     have h := hval 0 (by simp)
     simpa using h
-  obtain ⟨ℓ, hℓ⟩ := Helpers_lem_bcv_add_divisor_avoiding_centres.exists_linearMap_isMultiplicityAlong
-    hX (Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' E₀) (E := E₀) rfl
+  obtain ⟨ℓ, hℓ⟩ := MMP.AvoidingCentresLc.exists_linearMap_isMultiplicityAlong
+    hX (MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' E₀) (E := E₀) rfl
   have hsingle : ∀ R : Mori.PrimeDivisor T, (Finsupp.single R (1 : ℝ) : RDivisor T) ∈
-      Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T := fun R =>
+      MMP.AvoidingCentresLc.cartierSubmodule T := fun R =>
     isCartierCombination_single hT R
   set g : Mori.PrimeDivisor T → ℝ := fun R => ℓ ⟨Finsupp.single R 1, hsingle R⟩ with hg
   have hg0 : ∀ R, 0 ≤ g R := fun R => by
@@ -186,16 +186,16 @@ public theorem IsTerminalPair.coeff_add_coeff_lt_one {k : Type u} [Field k] [IsA
     hPQ.symm])
   have hgQ : g Q = 1 := hg1 Q hQS (by simp [DivisorWithCoeffs.coeff_apply, Finsupp.single_apply,
     hPQ])
-  have hΨC : Ψ ∈ Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T :=
+  have hΨC : Ψ ∈ MMP.AvoidingCentresLc.cartierSubmodule T :=
     isCartierCombination_of_isSmoothScheme hT Ψ
   have hΨdisc : MMP.Flips.IsDiscrepancy sT n K Ψ E₀.valuation (1 - ℓ ⟨Ψ, hΨC⟩) := by
     obtain ⟨m, r, L, h⟩ := hℓ ⟨Ψ, hΨC⟩
     simpa using h0.sub_of_isMultiplicityAlong (D' := Ψ) (by simpa using h)
   have hlog := hΨ.one_lt_logDiscrepancy n K E₀ hE₀ex _ ⟨_, hΨdisc, rfl⟩
   have hsum : ℓ ⟨Ψ, hΨC⟩ = ∑ R ∈ Ψ.support, Ψ R * g R := by
-    have : (⟨Ψ, hΨC⟩ : Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T) =
+    have : (⟨Ψ, hΨC⟩ : MMP.AvoidingCentresLc.cartierSubmodule T) =
         ∑ R ∈ Ψ.support, Ψ R • (⟨Finsupp.single R 1, hsingle R⟩ :
-          Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule T) := by
+          MMP.AvoidingCentresLc.cartierSubmodule T) := by
       apply Subtype.ext
       simp only [Submodule.coe_sum, Submodule.coe_smul]
       conv_lhs => rw [← Finsupp.sum_single Ψ]

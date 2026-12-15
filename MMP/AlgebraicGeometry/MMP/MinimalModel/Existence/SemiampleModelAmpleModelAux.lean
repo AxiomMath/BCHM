@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!
-Helpers of card `lem_bmn_semiample_model_ample`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bmn_semiample_model_ample` is a card.
+Compositions of birational maps, contractions and Cartier combinations, used to obtain the ample
+model from a semiample model.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bmn_semiample_model_ample
+namespace MMP.SemiampleModelAmpleModel
 
 universe u
 
@@ -134,4 +134,4 @@ end Divisor
 
 
 
-end Helpers_lem_bmn_semiample_model_ample
+end MMP.SemiampleModelAmpleModel

@@ -67,8 +67,8 @@ public theorem comap_smul_monomialSaturation_eq_comap_snd {k : Type u} [Field k]
     (monomialSaturation sB f DW L).comap (ModObj.smul (M := G) (X := Over.mk (f ≫ sB))).left =
       (monomialSaturation sB f DW L).comap (snd G (Over.mk (f ≫ sB))).left := by
   haveI hsnd : Smooth (snd G (Over.mk (f ≫ sB))).left :=
-    Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux G _
-  haveI hshear := Helpers_lem_tzn1_qt_normalized_blowup_action.isIso_lift_fst_smul_aux G
+    MMP.NormalizationAffineSections.smooth_snd_left_aux G _
+  haveI hshear := MMP.NormalizationAffineSections.isIso_lift_fst_smul_aux G
     (Over.mk (f ≫ sB))
   haveI hshearL : IsIso (lift (fst G (Over.mk (f ≫ sB)))
       (ModObj.smul (M := G) (X := Over.mk (f ≫ sB)))).left :=

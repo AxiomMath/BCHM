@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.IdealSheafComap
 public import MMP.AlgebraicGeometry.Positivity.RelativeSemiampleGeneration
 
 /-!
-Helpers of card `lem_bsl_free_part_free_base_ideal_stalks`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_free_part_free_base_ideal_stalks` is a card.
+Extension of sections and ratio ideals along a quasi-compact quasi-separated morphism, used for the
+relative base ideal (`FreePart/BaseIdealQcqs.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_free_part_free_base_ideal_stalks
+namespace MMP.RelativeBaseIdealQcqs
 
 universe u
 
@@ -88,4 +88,4 @@ def ratioIdeal (π : X ⟶ U) (N : X.Modules) (V' : U.Opens) {W' : X.Opens}
 
 end Aux
 
-end Helpers_lem_bsl_free_part_free_base_ideal_stalks
+end MMP.RelativeBaseIdealQcqs

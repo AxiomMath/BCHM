@@ -114,7 +114,7 @@ private theorem prime_span_of_smooth_aux {k : Type u} [Field k] {ι S A : Type u
   have hτ : τ.Smooth := by
     refine RingHom.Smooth.comp
       (RingHom.Smooth.of_bijective (MvPolynomial.pUnitAlgEquiv k).symm.bijective) ?_
-    exact Helpers_lem_tzn1_or_sharp_chart_base_chart.aux_smooth_rename (R := k) _
+    exact MMP.BaseChartRestriction.aux_smooth_rename (R := k) _
       (fun _ _ _ => Subsingleton.elim _ _)
   have hτX : τ Polynomial.X = X i := by
     simp [τ]
@@ -132,7 +132,7 @@ private theorem prime_span_of_smooth_aux {k : Type u} [Field k] {ι S A : Type u
     show ψ₁ Polynomial.X ∈ 𝔮
     simpa [ψ₁, hτX] using hi
   obtain ⟨hd, -⟩ :=
-    Helpers_lem_tzn1_cb_branches_monomial.isDomain_isIntegrallyClosed_quotient_localization_aux
+    MMP.MonomialBranches.isDomain_isIntegrallyClosed_quotient_localization_aux
       (R := Polynomial k) (S := S) (A := A) 𝔮 (Ideal.span {(Polynomial.X : Polynomial k)}) hP
   have : Ideal.map (algebraMap (Polynomial k) A) (Ideal.span {(Polynomial.X : Polynomial k)}) =
       Ideal.span {algebraMap S A (ψ (X i))} := by

@@ -442,7 +442,7 @@ private lemma exists_finset_closure_eq_of_addSaturated' {Q : Type*} [AddCommMono
     [IsToricAddMonoid Q] (F : AddSubmonoid Q) (hF : F.AddSaturated) :
     ∃ s : Finset Q, AddSubmonoid.closure (s : Set Q) = F := by
   classical
-  haveI : IsAddFG F := Helpers_lem_tzn1_qt_boundary_components.isAddFG_of_addSaturated F hF
+  haveI : IsAddFG F := MMP.ToricBoundaryComponents.isAddFG_of_addSaturated F hF
   obtain ⟨t, ht⟩ := IsAddFG.out (M := F)
   refine ⟨t.image Subtype.val, le_antisymm ?_ ?_⟩
   · rw [AddSubmonoid.closure_le]
@@ -466,19 +466,19 @@ private lemma mem_range_comap_toSup {k : Type u} [Field k] {Q : Type u} [AddComm
     (p : PrimeSpectrum (AddMonoidAlgebra k Q))
     (hp : ∀ f ∈ F, AddMonoidAlgebra.of' k Q f ∉ p.asIdeal) :
     p ∈ Set.range (PrimeSpectrum.comap (AddMonoidAlgebra.mapDomainRingHom k
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F))) := by
+      (MMP.ToricFaceLocalization.toSup F))) := by
   classical
   obtain ⟨s, hs⟩ := exists_finset_closure_eq_of_addSaturated' F hF
   have hg : AddSubmonoid.closure (Set.range (Subtype.val : s → Q)) = F := by
     rw [Subtype.range_coe]; exact hs
   obtain ⟨φ, hφ⟩ :=
-    Helpers_lem_tzn1_or_sharp_chart_face_localization.exists_algEquiv_localizationAway_addMonoidAlgebra_sup
+    MMP.ToricFaceLocalization.exists_algEquiv_localizationAway_addMonoidAlgebra_sup
       (k := k) F (Subtype.val : s → Q) hg
   letI : Algebra (AddMonoidAlgebra k Q) (AddMonoidAlgebra k
       ↥(AddMonoidHom.mrange (Algebra.GrothendieckAddGroup.of (M := Q)) ⊔
       (AddSubgroup.closure (Algebra.GrothendieckAddGroup.of '' (F : Set Q))).toAddSubmonoid)) :=
     (AddMonoidAlgebra.mapDomainRingHom k
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F)).toAlgebra
+      (MMP.ToricFaceLocalization.toSup F)).toAlgebra
   let ψ : Localization.Away (AddMonoidAlgebra.of' k Q (∑ i : s, (i : Q))) ≃ₐ[AddMonoidAlgebra k Q]
       AddMonoidAlgebra k
       ↥(AddMonoidHom.mrange (Algebra.GrothendieckAddGroup.of (M := Q)) ⊔
@@ -510,9 +510,9 @@ private lemma psi_mem_range_jMap {k : Type u} [Field k] {B W : Scheme.{u}} {sB :
     (c : ToroidalChartOverBase sB DB f DW w) (x : c.U) (F : AddSubmonoid c.Q)
     (hF : F.AddSaturated) (hFx : ∀ q ∈ F, Scheme.evaluation c.U ⊤ x trivial (chiSec c q) ≠ 0) :
     c.ψ.base x ∈ Set.range (jMap sB c.V c.u c.θ
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m).base := by
+      (MMP.ToricFaceLocalization.toSup F) c.m).base := by
   rw [range_fst_of_isPullback_scheme (jMap_isPullback sB c.V c.u c.θ
-    (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m)]
+    (MMP.ToricFaceLocalization.toSup F) c.m)]
   rw [Set.mem_preimage, Spec.map_base]
   refine mem_range_comap_toSup F hF _ ?_
   intro q hq
@@ -760,25 +760,25 @@ public theorem ToroidalChartOverBase.exists_centred_chart {k : Type u} [Field k]
     hNpos s' hs₁ hs₂
   obtain ⟨hVchart, hjopen, Mt, κ, lam, hκfin, hκet, hκsurj, hlamet, hpr, hzz, hχq, hbd⟩ := key
   haveI hκet' : @Etale Mt (modelP sB c.V c.u
-      ((Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F).comp c.θ) c.m) κ := hκet
+      ((MMP.ToricFaceLocalization.toSup F).comp c.θ) c.m) κ := hκet
   haveI hκsurj' : @Surjective Mt (modelP sB c.V c.u
-      ((Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F).comp c.θ) c.m) κ := hκsurj
+      ((MMP.ToricFaceLocalization.toSup F).comp c.θ) c.m) κ := hκsurj
   haveI hlamet' : @Etale Mt (modelP sB V' u' θ' (c.m + Module.finrank ℤ K₁)) lam := hlamet
   haveI hjo : IsOpenImmersion (jMap sB c.V c.u c.θ
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m) := hjopen
+      (MMP.ToricFaceLocalization.toSup F) c.m) := hjopen
   have hlam : lam ≫ (𝔸(ULift.{u} (Fin (c.m + Module.finrank ℤ K₁)); _) ↘ _) ≫
       pullback.fst (uMorP sB V' u') (aQP k θ') ≫ V'.ι =
-      κ ≫ jMap sB c.V c.u c.θ (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m ≫
+      κ ≫ jMap sB c.V c.u c.θ (MMP.ToricFaceLocalization.toSup F) c.m ≫
         (𝔸(ULift.{u} (Fin c.m); _) ↘ _) ≫ pullback.fst (uMorP sB c.V c.u) (aQP k c.θ) ≫
           c.V.ι := by
     have h1 := jMap_prV sB c.V c.u c.θ
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m
+      (MMP.ToricFaceLocalization.toSup F) c.m
     have h2 := congrArg (fun t => κ ≫ t ≫ c.V.ι) h1
     simp only [Category.assoc] at h2 ⊢
     exact hpr.trans h2.symm
   obtain ⟨U', γ, ψt, x', hγet, hγx', hψtet, hψtκ, hφet, hwr, hrg, hψ'et, hpr', hcomap⟩ :=
     modelChange_step c x hx
-      (jMap sB c.V c.u c.θ (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m)
+      (jMap sB c.V c.u c.θ (MMP.ToricFaceLocalization.toSup F) c.m)
       (psi_mem_range_jMap c x F hFsat (fun q hq => (hFmem q).1 hq)) κ V' u' θ'
       (c.m + Module.finrank ℤ K₁) lam hlam hbd
   have hθ'inj : Function.Injective (Algebra.GrothendieckAddGroup.lift
@@ -802,7 +802,7 @@ public theorem ToroidalChartOverBase.exists_centred_chart {k : Type u} [Field k]
   have hφx' : (γ ≫ c.φ).base x' = w := by
     show c.φ.base (γ.base x') = w
     rw [hγx', hx]
-  let ιF := Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F
+  let ιF := MMP.ToricFaceLocalization.toSup F
   let κ₂ : Mt ⟶ modelP sB c.V c.u (ιF.comp c.θ) c.m := κ
   let XF : ↥QF → Γ(Mt, ⊤) := fun q => κ₂.appTop
     (((𝔸(ULift.{u} (Fin c.m); _) ↘ _) ≫ pullback.snd (uMorP sB c.V c.u)
@@ -818,11 +818,11 @@ public theorem ToroidalChartOverBase.exists_centred_chart {k : Type u} [Field k]
     have h2 := congrArg (fun t : U' ⟶ modelP sB c.V c.u c.θ c.m =>
       t.appTop (AffineSpace.coord _ (⟨j⟩ : ULift.{u} (Fin c.m)))) hψtκ
     have e1 := (comp3_appTop ψt κ (jMap sB c.V c.u c.θ
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m)
+      (MMP.ToricFaceLocalization.toSup F) c.m)
       (AffineSpace.coord _ (⟨j⟩ : ULift.{u} (Fin c.m)))).symm.trans
       (h2.trans (comp2_appTop γ c.ψ _))
     have e2 := jMap_coord sB c.V c.u c.θ
-      (Helpers_lem_tzn1_or_sharp_chart_face_localization.toSup F) c.m j
+      (MMP.ToricFaceLocalization.toSup F) c.m j
     exact (comp2_appTop ψt lam _).trans ((congrArg (fun t => ψt.appTop t) (hzz j)).trans
       ((congrArg (fun t => ψt.appTop (κ.appTop t)) e2.symm).trans e1))
   · intro q

@@ -129,7 +129,7 @@ private theorem eq_of_model {k P : Type u} [Field k] [AddCommMonoid P] {W S0 : S
   apply AffineSpace.hom_ext _ h4
   apply pullback.hom_ext
   · simpa using h1
-  · refine Helpers_lem_tzn1_qt_stabilizer_degrees.eq_of_forall_appTop_inv_eq
+  · refine MMP.StabilizerDegrees.eq_of_forall_appTop_inv_eq
       (AddMonoidAlgebra.of' k P) (adjoin_of'_eq_top k P) _ _ ?_ ?_
     · simpa using h2
     · intro q
@@ -428,7 +428,7 @@ end Aux
 
 section Core
 
-open Helpers_lem_tzn1_qt_stabilizer_degrees
+open MMP.StabilizerDegrees
 
 private lemma appTop_smul_eq_of_mem_hom {k : Type u} [Field k] {M : Type u}
     [AddCommMonoid M] (χ : M) (X : Over (Spec (.of k))) [ModObj (Tor k M) X]
@@ -736,7 +736,7 @@ public theorem IsBaseChart.isToroidalActionAt_toroidalModel {k : Type u} [Field 
       exact (AddMonoidAlgebra.mapDomainAlgHom k k θ).commutes t
     have h2 : a ≫ Spec.map (CommRingCat.ofHom
         (algebraMap k (AddMonoidAlgebra k (ULift.{u} (Fin r) →₀ ℕ)))) = V.ι ≫ sB :=
-      Helpers_lem_tzn1_cb_monomial_nonzerodivisor.baseChartMap_comp_aux' sB V u
+      MMP.HenselizationMonomialNeZero.baseChartMap_comp_aux' sB V u
     calc (𝔸(ULift.{u} (Fin m); pullback a c) ↘ pullback a c) ≫ pullback.snd a c ≫
           Spec.map (CommRingCat.ofHom (algebraMap k (AddMonoidAlgebra k P)))
         = (𝔸(ULift.{u} (Fin m); pullback a c) ↘ pullback a c) ≫ pullback.snd a c ≫ c ≫

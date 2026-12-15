@@ -116,7 +116,7 @@ private theorem finite_irreducibleComponents_blowUp_aux {X : Scheme.{u}} [IsLoca
   haveI : IsLocallyNoetherian (blowUp I) :=
     LocallyOfFiniteType.isLocallyNoetherian (blowUpToBase I)
   intro U hU
-  exact Helpers_prop_tsr_reduced_fibres.finite_irreducibleComponents_of_isLocallyNoetherian U hU
+  exact MMP.ReducedFibresGaloisCover.finite_irreducibleComponents_of_isLocallyNoetherian U hU
 
 /-- The fibre product of a smooth scheme over `𝔸_R` with `𝔸_P` for a toric `P` is locally
 noetherian. -/

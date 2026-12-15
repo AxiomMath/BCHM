@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Singularities.NonKltCentre.AddDivisorAvoidin
 public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 
 /-!
-Helpers of card `lem_bcv_poly_weak_local_package`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_poly_weak_local_package` is a card.
+Basis coordinates and Cartier combinations of divisors, used to build a cone decomposition on a weak
+log canonical model near a boundary.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_poly_weak_local_package
+namespace MMP.WeakModelLocalConeDecomposition
 
 open CategoryTheory AlgebraicGeometry
 open scoped Pointwise
@@ -95,4 +95,4 @@ theorem exists_basis_coords {r : ℕ} (P : Set (Fin r → ℝ)) :
 
 end Aux
 
-end Helpers_lem_bcv_poly_weak_local_package
+end MMP.WeakModelLocalConeDecomposition

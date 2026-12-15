@@ -269,7 +269,7 @@ public theorem ToroidalChartOverBase.exists_chart_of_isNormalizedBaseChange_logD
   haveI : AddGroup.FG (Algebra.GrothendieckAddGroup c''.Q) :=
     AddGroup.fg_iff_addMonoid_fg.2 inferInstance
   haveI : Module.Finite k (ChartEqualityAux.GOf c'' →+ k) :=
-    Helpers_lem_tzn1_submanifold_derivations_lift_chart_lift.finite_addMonoidHom k
+    MMP.CoordinateSubschemeDerivationLift.finite_addMonoidHom k
   obtain ⟨ιb, instFin, ⟨b''⟩⟩ : ∃ (ι : Type u) (_ : Fintype ι),
       Nonempty (Module.Basis ι k (ChartEqualityAux.GOf c'' →+ k)) :=
     ⟨Module.Free.ChooseBasisIndex k (ChartEqualityAux.GOf c'' →+ k), inferInstance,

@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Intersection.PairingSeparation
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 
 /-!
-Helpers of card `lem_bpr_pullback_ample_minus_exceptional`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bpr_pullback_ample_minus_exceptional` is a card.
+Divisorial sheaves of sums and multiples of Cartier divisors, for pulled-back ample divisors.
+Used in `MMP/AlgebraicGeometry/Positivity/Ample/PullbackMinusExceptional.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bpr_pullback_ample_minus_exceptional
+namespace MMP.BigOverRestrictOpenBase
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori Filter
@@ -100,4 +100,4 @@ theorem isRelativelyAmple_add_zsmul_of_cartier {Z Y S : Scheme.{0}} [IsNoetheria
     ((Stacks.RelativeVeryAmple.isRelativelyAmple_congr _ _ _ e).mp (hn c hc'))
 
 
-end Helpers_lem_bpr_pullback_ample_minus_exceptional
+end MMP.BigOverRestrictOpenBase

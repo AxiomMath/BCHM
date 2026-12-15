@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_commute`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_commute` is a card.
+Leibniz-rule lemmas for derivations and localized ideal sheaves, used to show that derivative ideals
+commute with invertible monomial factors (`DerivativeIdealInvertibleMonomial.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_commute
+namespace MMP.DerivativeIdealMonomialFactor
 
 universe u
 
@@ -171,4 +171,4 @@ variable {f DW a F}
 end Scheme
 
 
-end Helpers_lem_tzn1_or_commute
+end MMP.DerivativeIdealMonomialFactor

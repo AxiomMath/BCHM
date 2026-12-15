@@ -337,7 +337,7 @@ private theorem main_aux
   subst hσK
   have hK' : (divisorOfForm (σ.toPluriForms sX)).IsCanonicalDivisor sX n := hklt.2.1
   obtain ⟨hKYc, hpush⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hXn hσω0 hK' f hYn hbir
   obtain ⟨ΔY, hΔY⟩ := exists_isCrepantBoundaryWith_aux (sX := sX) f hn' hσ0 hCC
   have hΔYlt : ∀ P, ΔY.coeff P < 1 := fun P =>
@@ -557,13 +557,13 @@ private theorem main_aux
     rw [Finsupp.coe_zero, Pi.zero_apply]; exact hR0 Q
   have hcartY : ∀ D : Divisor Y, D.IsCartier := MMP.Fourfold.isCartier_of_isSmoothScheme hYsm
   have hCCY : ∀ D : RDivisor Y, IsCartierCombination D :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcartY
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcartY
   set KY : Divisor Y := divisorOfForm (pullbackRationalPluriForms sX f (σ.toPluriForms sX))
     with hKYdef
   have hlogsm : IsLogSmooth (f ≫ sX) (QDivisor.toRDivisor A + R) := by
     refine ⟨⟨hYn, DivisorWithCoeffs.isEffective_iff_nonneg.2 (add_nonneg hAR0 hRR0),
       ⟨n, KY, hKYc, hCCY _⟩⟩, hYsm, ?_⟩
-    refine Helpers_lem_bcv_linear_ample.isSNCDivisor_of_support_subset' hCsnc ?_ ?_
+    refine MMP.BigBoundaryToAmpleLinear.isSNCDivisor_of_support_subset' hCsnc ?_ ?_
     · intro P
       rw [coeff_reducedDivisor_eq_aux]
       split_ifs <;> simp

@@ -12,13 +12,13 @@ public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 
 /-!
-Helpers of card `lem_bsl_plt_open`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_plt_open` is a card.
+A uniform positive bound over a finite set, used to show that plt is open in the
+coefficients on a fixed support (`OpenInCoefficients.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_plt_open
+namespace MMP.PltOpenInCoefficients
 
 universe u
 
@@ -58,4 +58,4 @@ end LogRes
 
 end Aux
 
-end Helpers_lem_bsl_plt_open
+end MMP.PltOpenInCoefficients

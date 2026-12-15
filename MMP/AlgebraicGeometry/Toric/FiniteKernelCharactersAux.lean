@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_kernel_characters`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_kernel_characters` is a card.
+Character groups of finite kernels in a torus and their duality
+(`MMP/AlgebraicGeometry/Toric/FiniteKernelCharacters.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_kernel_characters
+namespace MMP.FiniteKernelCharacters
 
 universe u
 
@@ -191,4 +191,4 @@ lemma ev_eq (t : 𝟙_ (Over (Spec (.of k))) ⟶ Tor k M) (χ : M) :
 
 end
 
-end Helpers_lem_tzn1_qt_kernel_characters
+end MMP.FiniteKernelCharacters

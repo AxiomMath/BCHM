@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.LogDiscrepancyCanonicalChoice
 public import MMP.AlgebraicGeometry.MMP.Threefold.CurveNegativity
 
 /-!
-Helpers of card `lem_bfm_polyope_qfactorial`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_polyope_qfactorial` is a card.
+Klt implies log canonical, and supports of smaller divisors, used for the finiteness of weak log
+canonical models on a `ℚ`-factorial variety.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_polyope_qfactorial
+namespace MMP.PolytopeWeakModelsQFactorial
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -62,4 +62,4 @@ theorem support_subset_of_supp_le_aux {p : ℕ} {H : Fin p → Divisor X}
 
 end Aux
 
-end Helpers_lem_bfm_polyope_qfactorial
+end MMP.PolytopeWeakModelsQFactorial

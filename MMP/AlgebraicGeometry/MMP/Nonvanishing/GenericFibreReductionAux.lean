@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.SpreadingOut.GeometricGenericFibre
 
 /-!
-Helpers of card `thm_bfd_generic_fibre_nonvanishing`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_bfd_generic_fibre_nonvanishing` is a card.
+Surjections between finite field extensions, used to reduce non-vanishing to the generic fibre.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/GenericFibreReduction.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_bfd_generic_fibre_nonvanishing
+namespace MMP.GenericFibreNonvanishing
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -36,4 +36,4 @@ theorem alg_of_surj_finite {A B C : Type*} [Field A] [Field B] [Field C]
   exact hpx
 
 
-end Helpers_thm_bfd_generic_fibre_nonvanishing
+end MMP.GenericFibreNonvanishing

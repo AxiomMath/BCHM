@@ -119,7 +119,7 @@ private theorem false_of_pos_aux {X : Scheme.{0}}
   have hcart : ∀ G : Divisor X, G.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
   have hCC : ∀ G : RDivisor X, Flips.IsCartierCombination G := fun G =>
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart G
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart G
   have hfin : ∀ i, (DivisorOver.ofPrimeDivisor ℂ hX (Γ i)).sigma D < ⊤ := fun i =>
     DivisorOver.sigma_ofPrimeDivisor_lt_top hX hD (Γ i)
   set s : ι → ℝ := fun i => ((DivisorOver.ofPrimeDivisor ℂ hX (Γ i)).sigma D).toReal with hs

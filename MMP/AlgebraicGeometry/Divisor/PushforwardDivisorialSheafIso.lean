@@ -43,7 +43,7 @@ open CategoryTheory AlgebraicGeometry
 
 namespace MMP.Mori
 
-open Helpers_lem_voc_fg_non_positive Helpers_lem_voc_section_algebra_non_positive
+open MMP.NonPositiveFiniteType MMP.NonPositiveSectionAlgebra
 
 /-- The restriction to an open `O` of a rational function of an integral scheme `X`, as a section
 of the sheaf of rational functions `𝒦_X` over `O`. -/

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_model_smooth_off_boundary`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_model_smooth_off_boundary` is a card.
+Square-zero ideals, units and formal smoothness of monoid algebras, used to show that the chart
+model is smooth off its boundary.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_model_smooth_off_boundary
+namespace MMP.ChartModelSmoothOffBoundary
 
 universe u
 
@@ -335,4 +335,4 @@ lemma mem_support_comap_iff {M X : Scheme.{u}} (I : X.IdealSheafData) (p : M ⟶
   rfl
 
 
-end Helpers_lem_tzn1_model_smooth_off_boundary
+end MMP.ChartModelSmoothOffBoundary

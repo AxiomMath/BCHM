@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Basic
 public import MMP.AlgebraicGeometry.Singularities.Surface.LogDiscrepancyVector
 
 /-!
-Helpers of card `lem_cbf_divisor_transfer`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_cbf_divisor_transfer` is a card.
+Stalks, valuation subrings and dominated points of proper models, used to transfer divisors along
+proper models (`MMP/AlgebraicGeometry/FunctionField/ProperModelDivisorTransfer.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_cbf_divisor_transfer
+namespace MMP.ProperModelDivisorTransfer
 
 universe u
 
@@ -143,4 +143,4 @@ theorem functionFieldMap_algebraMap_stalkSpecializes' {V W : Scheme.{u}} [IsInte
   rw [TopCat.Presheaf.stalkCongr_hom]
   exact TopCat.Presheaf.stalkSpecializes_comp ..
 
-end Helpers_lem_cbf_divisor_transfer
+end MMP.ProperModelDivisorTransfer

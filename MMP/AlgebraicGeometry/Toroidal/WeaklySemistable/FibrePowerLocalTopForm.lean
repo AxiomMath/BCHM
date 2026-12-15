@@ -1471,7 +1471,7 @@ private theorem tau_of_data {k : Type u} [Field k] [CharZero k] {m d : ℕ}
         have key : ∀ (f : XS ⟶ T) (hf : ppi i ≫ h = f) [IsDominant f],
             functionFieldMap f c = functionFieldMap (ppi i) (functionFieldMap h c) := by
           rintro f rfl _
-          exact Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply (ppi i) h c
+          exact MMP.EtaleHenselization.functionFieldMap_comp_apply (ppi i) h c
         exact key bbs (WidePullback.π_arrow (fun _ : Fin s => h) i)
     haveI : IsScalarTower (V.presheaf.stalk (ppi i x)) V.functionField (XS).functionField :=
       IsScalarTower.of_algebraMap_eq fun b =>

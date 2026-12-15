@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_base_change_chart_unit_character`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_base_change_chart_unit_character` is a card.
+Integer functionals dual, up to a common multiple, to a free family in an abelian group of finite
+type, used to find a character of a monoid through prescribed units (`UnitCharacter.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_base_change_chart_unit_character
+namespace MMP.UnitCharacterThroughUnits
 
 universe u v w
 
@@ -129,4 +129,4 @@ theorem finite_index {Q : Type v} [AddCommMonoid Q] [AddMonoid.FG Q] {ι : Type 
 
 end aux
 
-end Helpers_lem_tzn1_base_change_chart_unit_character
+end MMP.UnitCharacterThroughUnits

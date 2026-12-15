@@ -76,7 +76,7 @@ public theorem tendsto_asymptoticOrder_add_smul_of_isBigOver {X : Scheme.{0}}
   have hcart : ∀ D : Divisor X, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sX).1
   have hCC : ∀ D : RDivisor X, Flips.IsCartierCombination D := fun D => by
-    have := Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart
+    have := MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart
     exact this D
   have hzero : ∀ {A : RDivisor X}, Flips.IsRelativelyAmple sX A → E.asymptoticOrder A = 0 :=
     fun h => asymptoticOrder_eq_zero_of_isRelativelyAmple hX E h

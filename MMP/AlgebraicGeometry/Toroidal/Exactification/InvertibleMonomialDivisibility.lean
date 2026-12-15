@@ -270,7 +270,7 @@ private theorem chart_germ_aux {k : Type u} [Field k] {B : Scheme.{u}} {sB : B �
     exact not_not.mp this
   refine ⟨?_, ?_, ?_⟩
   · rw [hgerm]
-    exact Helpers_lem_tzn1_or_flatten_labelling.prime_span_of_smooth_aux ψ hψ 𝔮 ⟨i⟩ hzl
+    exact MMP.BoundaryComponentLabelling.prime_span_of_smooth_aux ψ hψ 𝔮 ⟨i⟩ hzl
   · letI : Algebra (MvPolynomial (ULift.{u} (Fin r)) k) Γ(B, V') := ψ.toAlgebra
     letI : Algebra (MvPolynomial (ULift.{u} (Fin r)) k) (B.presheaf.stalk b) :=
       ((algebraMap Γ(B, V') (B.presheaf.stalk b)).comp ψ).toAlgebra
@@ -289,7 +289,7 @@ private theorem chart_germ_aux {k : Type u} [Field k] {B : Scheme.{u}} {sB : B �
     exact mem_nonZeroDivisors_of_isSMulRegular _ hreg
   · intro j hji
     rw [hgerm, hgerm]
-    refine Helpers_lem_tzn1_or_flatten_labelling.notMem_span_of_smooth_aux ψ hψ 𝔮 ⟨i⟩ ⟨j⟩ ?_ hzl
+    refine MMP.BoundaryComponentLabelling.notMem_span_of_smooth_aux ψ hψ 𝔮 ⟨i⟩ ⟨j⟩ ?_ hzl
     intro h
     exact hji (congrArg ULift.down h).symm
 
@@ -352,7 +352,7 @@ private theorem stalk_comap_monomialIdealSheaf_aux {X Y : Scheme.{u}} {ι : Type
     simp_rw [hg, Ideal.span_singleton_pow]
     exact Ideal.prod_span_singleton _ _
   simp_rw [h1]
-  rw [Helpers_lem_tsr_snc_monomial_ideal_chart.sum_span_singleton_eq_span_image A
+  rw [MMP.SncChartMonomialIdeal.sum_span_singleton_eq_span_image A
     (fun a : ι → ℕ ↦ ∏ i, g i ^ a i), Ideal.map_span, Set.image_image]
   congr 1
   refine Set.image_congr fun a _ => ?_

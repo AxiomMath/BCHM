@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.DivisorialPullback
 public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Branches.MonomialBranchesAux
 
 /-!
-Helpers of card `lem_bsl_free_part_free_local_generator`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_free_part_free_local_generator` is a card.
+Restriction of sections and generators of principal ideals, used to show that pulled-back sections
+generate the pull-back of the free part locally (`FreePart/PullbackLocalGenerator.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_free_part_free_local_generator
+namespace MMP.PullbackLocalGenerator
 
 universe u
 
@@ -80,4 +80,4 @@ variable {X Y : Scheme.{u}} [IsLocallyNoetherian X] [IsNormal X] [IsLocallyNoeth
 
 end Member
 
-end Helpers_lem_bsl_free_part_free_local_generator
+end MMP.PullbackLocalGenerator

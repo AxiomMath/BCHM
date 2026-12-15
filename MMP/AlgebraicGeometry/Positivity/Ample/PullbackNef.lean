@@ -64,7 +64,7 @@ public theorem IsRCartierPullback.isRelativelyNef_of_isRelativelyAmple {X Y : Sc
       Divisor.IsCartier.isCartier_pullback_and_nonempty_divisorialSheaf_pullback_iso f (hLc j)
     obtain ⟨hL, hamp⟩ := hLamp j
     haveI := hL.isInvertibleModule_divisorialSheaf
-    exact Helpers_thm_bfd_real_basepoint_free.isNef_toQDivisor_of_iso_pullback hf
+    exact MMP.RealBasepointFree.isNef_toQDivisor_of_iso_pullback hf
       (L j).divisorialSheaf
       (Stacks.HProjective.isAmple_of_isAmple_restrictTop _ (hamp ⊤ (isAffineOpen_top _))) hMc e
   have hMc : ∀ j, (M j).IsCartier := fun j =>

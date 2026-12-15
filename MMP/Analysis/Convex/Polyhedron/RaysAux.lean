@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bfm_polytope_star`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_polytope_star` is a card.
+The real linear part of a rational affine form, used to study rays from a point of a rational
+polytope (`Rays.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_polytope_star
+namespace MMP.RationalPolytopeRays
 
 
 
@@ -24,4 +24,4 @@ noncomputable def linPart {r : ℕ} (f : (Fin r → ℚ) × ℚ) : (Fin r → �
 
 
 
-end Helpers_lem_bfm_polytope_star
+end MMP.RationalPolytopeRays

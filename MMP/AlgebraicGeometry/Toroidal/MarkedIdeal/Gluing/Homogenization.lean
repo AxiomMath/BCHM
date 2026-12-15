@@ -811,7 +811,7 @@ private theorem isLocallyNoetherian_jacobson_of_etale {k : Type u} [Field k]
     IsLocallyNoetherian W' ∧ JacobsonSpace W' := by
   haveI := MMP.isLocallyNoetherian_of_isLogSmoothOver_aux hW
   haveI := jacobsonSpace_of_isLogSmoothOver hW
-  exact ⟨Helpers_lem_tzn1_qt_slice_torified_compare.isLocallyNoetherian_of_lft_aux ψ, LocallyOfFiniteType.jacobsonSpace ψ⟩
+  exact ⟨MMP.CompareTorifiedSliceModel.isLocallyNoetherian_of_lft_aux ψ, LocallyOfFiniteType.jacobsonSpace ψ⟩
 
 end Schemes
 

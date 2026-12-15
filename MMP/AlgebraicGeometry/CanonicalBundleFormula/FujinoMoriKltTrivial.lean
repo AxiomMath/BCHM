@@ -479,7 +479,7 @@ public theorem isKltTrivialFibration_of_horizontalSections_eq_span {k : Type u} 
           rfl
         rw [e1]
         change E.E.divisorialValuation (functionFieldMap E.f (functionFieldMap f l)) ≤ 1
-        rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply E.f f l]
+        rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply E.f f l]
         exact divisorialValuation_functionFieldMap_le_one (E.f ≫ f) E.E hE l
       calc E.valuation (l • (1 : X.functionField)) ≤ 1 := hle
         _ = WithZero.exp 0 := WithZero.exp_zero.symm

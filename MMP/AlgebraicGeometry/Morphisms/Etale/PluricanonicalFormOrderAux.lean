@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Threefold.DiscrepancyComparison
 public import MMP.AlgebraicGeometry.Singularities.Discrepancy.Uniqueness
 
 /-!
-Helpers of card `lem_tsr_etale_canonical`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_etale_canonical` is a card.
+Orders of fractions, DVR stalks and Kähler differentials, for orders of pluricanonical forms.
+Used in `MMP/AlgebraicGeometry/Morphisms/Etale/PluricanonicalFormOrder.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_etale_canonical
+namespace MMP.StalkDerivationUnramified
 
 universe u
 
@@ -96,4 +96,4 @@ variable {k : Type*} [CommRing k] {d : ℕ} {m : ℤ} {K K' : Type*} [Field K] [
 
 end Transport
 
-end Helpers_lem_tsr_etale_canonical
+end MMP.StalkDerivationUnramified

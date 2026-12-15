@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_strict_transform_component`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_strict_transform_component` is a card.
+Local ring maps of open immersions, closures and orders of monomials, used to show that the boundary
+components met by an open immersion are strict transforms (`StrictTransformComponent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_strict_transform_component
+namespace MMP.StrictTransformComponent
 
 universe u
 
@@ -176,4 +176,4 @@ lemma bijective_localRingHom_of_isOpenImmersion {R S : CommRingCat.{u}} (φ : R 
   have h6 : IsIso ψ := IsIso.of_isIso_comp_right _ (Spec.stalkIso S p).inv
   exact (ConcreteCategory.isIso_iff_bijective ψ).1 h6
 
-end Helpers_lem_tzn1_qt_strict_transform_component
+end MMP.StrictTransformComponent

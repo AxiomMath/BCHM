@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Resolution.Principalization.SimultaneousLogR
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 
 /-!
-Helpers of card `lem_bfd_rational_perturbation_keeping_ample`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfd_rational_perturbation_keeping_ample` is a card.
+Divisors from coefficient vectors and their continuity in the coefficients, used for rational
+klt perturbations keeping an ample divisor ample (`RationalKltPerturbationAmple.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfd_rational_perturbation_keeping_ample
+namespace MMP.RationalKltPerturbationAmple
 
 open CategoryTheory AlgebraicGeometry Topology Filter
 open MMP.Mori
@@ -140,4 +140,4 @@ theorem bdiv_cvec_sub {X : Scheme.{0}} {ι : Type*} [Fintype ι]
   rw [h s, h s']
   simp [sub_smul, Finset.sum_sub_distrib]
 
-end Helpers_lem_bfd_rational_perturbation_keeping_ample
+end MMP.RationalKltPerturbationAmple

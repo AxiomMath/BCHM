@@ -461,7 +461,7 @@ private theorem ring_step1 (U : Z.Opens)
   haveI : Finite (M ⧸ Λ) := inferInstance
   haveI : NeZero (AddMonoid.exponent (M ⧸ Λ)) := ⟨AddMonoid.exponent_ne_zero_of_finite⟩
   haveI : HasEnoughRootsOfUnity k (AddMonoid.exponent (M ⧸ Λ)) :=
-    Helpers_lem_tzn1_qt_kernel_characters.hasEnoughRoots _
+    MMP.FiniteKernelCharacters.hasEnoughRoots _
   obtain ⟨hGR, -⟩ := exists_gradedRing_homogeneousSections (k := k) (M := M ⧸ Λ)
     (sliceOver (f := f) (sB := sB) U u)
   have hG := graded_image_zero (A := Γ(U.toScheme, ⊤)) (Ā := Γ(S₀.subscheme, ⊤))
@@ -718,7 +718,7 @@ private theorem surjective_of_isHenselization_of_surjective {A B : Type*} [CommR
   haveI : IsLocalHom (algebraMap A Hw) := IsHenselization.isLocalHom (L := ResidueField A)
   haveI : IsLocalHom (algebraMap B Rh) := IsHenselization.isLocalHom (L := ResidueField B)
   haveI hπl : IsLocalHom π' :=
-    Helpers_lem_tzn1_cb_henselization_etale.isLocalHom_of_isHenselization_compat
+    MMP.EtalePluricanonicalOrder.isLocalHom_of_isHenselization_compat
       (R := A) φ π' hπ
   have hJ : RingHom.ker φ ≤ maximalIdeal A := by
     intro x hx
@@ -771,7 +771,7 @@ private theorem surjective_of_isHenselization_of_surjective {A B : Type*} [CommR
     obtain ⟨c, rfl⟩ := hφ b
     rw [hbq] at hb
     exact (isUnit_of_map_unit g0 c hb).map φ⟩
-  obtain ⟨lam, hlam, hlaml⟩ := Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+  obtain ⟨lam, hlam, hlaml⟩ := MMP.SubmanifoldBranches.exists_hom_of_isHenselization
     (R := B) (Rh := Rh) (T := Hw ⧸ I) bq
   have hπI : I ≤ RingHom.ker π' := by
     refine Ideal.map_le_iff_le_comap.2 fun x hx => ?_
@@ -786,7 +786,7 @@ private theorem surjective_of_isHenselization_of_surjective {A B : Type*} [CommR
     rw [hρq] at hy
     exact (isUnit_of_map_unit π' x hy).map _⟩
   have hB : ρ.comp lam = RingHom.id Rh := by
-    refine Helpers_lem_tzn1_qt_submanifold_branches.hom_ext_of_isHenselization
+    refine MMP.SubmanifoldBranches.hom_ext_of_isHenselization
       (R := B) (Rh := Rh) (T := Rh) (algebraMap B Rh) _ _ ?_ ?_
     · refine RingHom.ext fun b => ?_
       obtain ⟨c, rfl⟩ := hφ b
@@ -833,7 +833,7 @@ private theorem isToroidalEndomorphismAt_slice {k : Type u} [Field k] [IsAlgClos
     IsLocalRing.IsHenselization.isLocalHom
       (L := IsLocalRing.ResidueField (U.presheaf.stalk (S₀.subschemeι z)))
   obtain ⟨π', hπ, hπl⟩ :=
-    Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+    MMP.SubmanifoldBranches.exists_hom_of_isHenselization
       (R := U.presheaf.stalk (S₀.subschemeι z)) (Rh := Hw) (T := Rh)
       ((algebraMap (S₀.subscheme.presheaf.stalk z) Rh).comp (S₀.subschemeι.stalkMap z).hom)
   have hbr := hlogU.branches_radical_comap_subschemeι_eq_image_map hS₀ hzc Hw Rh π' hπ
@@ -852,7 +852,7 @@ private theorem isToroidalEndomorphismAt_slice {k : Type u} [Field k] [IsAlgClos
     simp only [CommRingCat.hom_comp]
     infer_instance
   obtain ⟨σ', hσ'1, hσ'l⟩ :=
-    Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+    MMP.SubmanifoldBranches.exists_hom_of_isHenselization
       (R := U.presheaf.stalk (S₀.subschemeι z)) (Rh := Hw) (T := Hw)
       ((algebraMap (U.presheaf.stalk (S₀.subschemeι z)) Hw).comp τ)
   haveI := hσ'l
@@ -871,7 +871,7 @@ private theorem isToroidalEndomorphismAt_slice {k : Type u} [Field k] [IsAlgClos
     by_contra hna
     exact key (Ideal.mem_map_of_mem σ (show a ∈ IsLocalRing.maximalIdeal Rh from hna)) ha
   have hcomm : σ.comp π' = π'.comp σ' := by
-    refine Helpers_lem_tzn1_qt_submanifold_branches.hom_ext_of_isHenselization
+    refine MMP.SubmanifoldBranches.hom_ext_of_isHenselization
       (R := U.presheaf.stalk (S₀.subschemeι z)) (Rh := Hw) (T := Rh)
       ((σ.comp π').comp (algebraMap (U.presheaf.stalk (S₀.subschemeι z)) Hw))
       (σ.comp π') (π'.comp σ') rfl ?_
@@ -881,7 +881,7 @@ private theorem isToroidalEndomorphismAt_slice {k : Type u} [Field k] [IsAlgClos
     have a3 := RingHom.congr_fun hπ (τ t)
     have a4 := RingHom.congr_fun hσ' ((S₀.subschemeι.stalkMap z).hom t)
     have a5 : τZ ((S₀.subschemeι.stalkMap z).hom t) = (S₀.subschemeι.stalkMap z).hom (τ t) :=
-      Helpers_lem_tzn1_qt_submanifold_simple.stalk_comm_sm S₀.subschemeι Ag Au hsqU z hA hA' t
+      MMP.StableSubmanifoldSimple.stalk_comm_sm S₀.subschemeι Ag Au hsqU z hA hA' t
     simp only [RingHom.comp_apply] at a1 a2 a3 a4 ⊢
     rw [a2, a3, a1, a4, a5]
   have hπsurj : Function.Surjective π' :=

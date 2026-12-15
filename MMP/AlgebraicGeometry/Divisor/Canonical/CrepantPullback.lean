@@ -14,13 +14,13 @@ public import MMP.AlgebraicGeometry.SpreadingOut.CanonicalDivisor
 public import MMP.AlgebraicGeometry.Curves.PluricanonicalSectionsSeparatePoints
 
 /-!
-Helpers of card `lem_bcv_add_divisor_avoiding_centres_same`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_add_divisor_avoiding_centres_same` is a card.
+Canonical divisors of pull-backs, Cartier combinations and compactness bounds, used for non-klt
+centres under small Cartier perturbations (`NonKltCentre/NonKltCentresCartierPerturbation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_add_divisor_avoiding_centres_same
+namespace MMP.NonKltCentresCartierPerturbation
 
 universe u
 
@@ -155,4 +155,4 @@ def cartierSubmodule (X : Scheme.{u}) [IsLocallyNoetherian X] [IsNormal X] :
     refine ⟨m, fun j => a * r j, L, hL, ?_⟩
     simp [Finset.smul_sum, smul_smul]
 
-end Helpers_lem_bcv_add_divisor_avoiding_centres_same
+end MMP.NonKltCentresCartierPerturbation

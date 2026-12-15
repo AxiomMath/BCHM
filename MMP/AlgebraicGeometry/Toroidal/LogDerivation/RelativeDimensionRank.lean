@@ -53,20 +53,20 @@ universe u
 
 namespace MMP
 
-open AffLocAux Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open AffLocAux MMP.DerivativeIdealCoherence
 
 private noncomputable def extDer {S T : Type*} [CommRing S] [CommRing T] (α : S →+* T)
     (hα : α.Etale) (d : Derivation ℤ S S) : Derivation ℤ T T :=
-  (Helpers_lem_tzn1_etale_derivations.exists_derivation_of_etale α hα d).choose
+  (MMP.EtaleDerivationIdeal.exists_derivation_of_etale α hα d).choose
 
 private lemma extDer_apply {S T : Type*} [CommRing S] [CommRing T] (α : S →+* T)
     (hα : α.Etale) (d : Derivation ℤ S S) (a : S) : extDer α hα d (α a) = α (d a) :=
-  (Helpers_lem_tzn1_etale_derivations.exists_derivation_of_etale α hα d).choose_spec a
+  (MMP.EtaleDerivationIdeal.exists_derivation_of_etale α hα d).choose_spec a
 
 private lemma extDer_eq {S T : Type*} [CommRing S] [CommRing T] (α : S →+* T)
     (hα : α.Etale) (d : Derivation ℤ S S) (D : Derivation ℤ T T)
     (h : ∀ a, D (α a) = α (d a)) : D = extDer α hα d :=
-  Helpers_lem_tzn1_etale_derivations.derivation_eq_of_etale α hα _ _
+  MMP.EtaleDerivationIdeal.derivation_eq_of_etale α hα _ _
     (fun a => by rw [h, extDer_apply])
 
 private lemma bo_res' {W : Scheme.{u}} {V A : W.Opens} (hle : A ≤ V) (h : Γ(W, V)) :
@@ -100,7 +100,7 @@ private theorem exists_pow_killed {k : Type u} [Field k] {B W : Scheme.{u}}
     rwa [e] at this
   choose m hm using hloc
   refine ⟨Finset.univ.sup m, fun X hX a => ?_⟩
-  apply Helpers_lem_tzn1_etale_derivations.ext_of_local
+  apply MMP.EtaleDerivationIdeal.ext_of_local
   intro x hx
   obtain ⟨i, hi⟩ := TopologicalSpace.Opens.mem_iSup.1 (hcover (hX hx))
   refine ⟨X ⊓ A i, inf_le_left, ⟨hx, hi⟩, ?_⟩
@@ -417,7 +417,7 @@ private theorem exists_isBaseChange_logDerivations_basicOpen {k : Type u}
     IsBaseChange Γ(W, W.basicOpen g) r
   let α : Γ(W, A.1) →+* Γ(W, W.basicOpen g) := rs (W.basicOpen_le g)
   have hα : α.Etale :=
-    Helpers_lem_tzn1_etale_derivations.etale_res A.2 (A.2.basicOpen g) (W.basicOpen_le g)
+    MMP.EtaleDerivationIdeal.etale_res A.2 (A.2.basicOpen g) (W.basicOpen_le g)
   haveI : IsLocalization.Away g Γ(W, W.basicOpen g) := A.2.isLocalization_basicOpen g
   have hmem : ∀ m ∈ logSpan DW f A.1, extDer α hα m ∈ logSpan DW f (W.basicOpen g) := by
     intro m hm

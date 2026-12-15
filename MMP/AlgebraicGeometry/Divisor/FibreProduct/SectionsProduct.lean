@@ -74,7 +74,7 @@ private theorem ord_functionFieldMap_nonneg' {X Y : Scheme.{u}} [IsIntegral X]
     (hpos : ∀ P : MMP.Mori.PrimeDivisor Y, (P.support ∩ W).Nonempty →
       h = 0 ∨ 0 ≤ Y.ord h P.genericPoint) :
     functionFieldMap φ h = 0 ∨ 0 ≤ X.ord (functionFieldMap φ h) F.genericPoint := by
-  have hsec := (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'
+  have hsec := (MMP.NonPositiveSections.mem_divisorialSubmodule_iff'
       (0 : MMP.Mori.Divisor Y) W h).mpr fun P hP => by
     simpa only [DivisorWithCoeffs.coeff_zero, neg_zero] using hpos P hP
   obtain ⟨Z, hyZ⟩ := exists_mem_irreducibleComponents (φ F.genericPoint)
@@ -84,7 +84,7 @@ private theorem ord_functionFieldMap_nonneg' {X Y : Scheme.{u}} [IsIntegral X]
       ((isGenericPoint_componentGenericPoint Y Z).specializes hyZ) r]
     change (Y.presheaf.stalkSpecializes _).hom ((stalkToRationalFunctions Y hyZ).hom r) = h
     rw [hr]
-    exact Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+    exact MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
       Z h
   rw [← hh, functionFieldMap_algebraMap_stalk]
   by_cases h0 : algebraMap (X.presheaf.stalk F.genericPoint) X.functionField
@@ -108,7 +108,7 @@ private theorem neg_coeff_pullback_le_ord {X Y : Scheme.{u}} [IsIntegral X] [Com
   have key := ord_functionFieldMap_nonneg' φ F U hyU (g * ψf) fun P hP => by
     right
     have hψP := hψ P hP
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
       at hψP
     rw [Scheme.ord_mul hg0 hψf, ← hψP]
     have := hg P
@@ -119,7 +119,7 @@ private theorem neg_coeff_pullback_le_ord {X Y : Scheme.{u}} [IsIntegral X] [Com
   rcases key with h0 | hle
   · exact absurd h0 (by rw [map_mul]; exact mul_ne_zero hgm hψm)
   rw [map_mul, Scheme.ord_mul hgm hψm,
-    ← Helpers_lem_voc_sections_non_positive.coeff_eq_ord_of_isPullback' φ
+    ← MMP.NonPositiveSections.coeff_eq_ord_of_isPullback' φ
       (Divisor.isPullback_pullback hBc hB) hψ F hyU] at hle
   omega
 
@@ -190,7 +190,7 @@ private theorem mem_divisorialSubmodule_top_iff' {X : Scheme.{u}} [IsIntegral X]
     x ∈ D.divisorialSubmodule ⊤ ↔
       ∀ E : MMP.Mori.PrimeDivisor X,
         toFF X x = 0 ∨ -D.coeff E ≤ X.ord (toFF X x) E.genericPoint := by
-  have key := Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' D ⊤ (toFF X x)
+  have key := MMP.NonPositiveSections.mem_divisorialSubmodule_iff' D ⊤ (toFF X x)
   have hid : ∀ y, (rationalFunctionsPresheaf X).map (homOfLE le_top : (⊤ : X.Opens) ⟶ ⊤).op y
       = y := fun y => by
     have : (homOfLE le_top : (⊤ : X.Opens) ⟶ ⊤) = 𝟙 _ := rfl
@@ -220,7 +220,7 @@ private theorem toFF_algebraMap {X : Scheme.{u}} [IsIntegral X] (s : Γ(X, ⊤))
   rw [show (rationalFunctionsEquivFunctionField X).symm (toFF X _) = _ from
     RingEquiv.symm_apply_apply _ _]
   funext Z
-  have := Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  have := MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) ⊤ s (by simp) Z trivial
   exact this.symm
 

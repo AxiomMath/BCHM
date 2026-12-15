@@ -55,7 +55,7 @@ universe u v
 
 namespace MMP.Mori
 
-open Helpers_lem_tzn1_lg_equivariant_embedding_projective
+open MMP.PermutationEquivariantEmbedding
 
 /-- **Equivariant embeddings by permutations of coordinates.** Let `Z` be a projective scheme
 over a field `k`, with structure morphism `sZ`, and let a finite group `G` act on `Z` by

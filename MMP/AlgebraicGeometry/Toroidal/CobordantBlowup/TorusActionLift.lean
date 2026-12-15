@@ -1791,7 +1791,7 @@ private theorem comap_boundary_eq {Y W' W : Scheme.{u}} (σ : W' ⟶ W) (s : Γ(
         A.support.isClosed.preimage h.continuous⟩ : TopologicalSpace.Closeds Y) := by
     intro h _
     rw [← Scheme.IdealSheafData.vanishingIdeal_support (I := A)]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h _ _ rfl
   rw [key h₁, key h₂]
   congr 1
   apply TopologicalSpace.Closeds.ext

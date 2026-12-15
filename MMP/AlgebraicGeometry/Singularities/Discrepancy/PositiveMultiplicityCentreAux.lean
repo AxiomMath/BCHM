@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.SncLogDiscrepancyFormula
 public import MMP.AlgebraicGeometry.MMP.Contraction.SmallContractionBasics
 
 /-!
-Helpers of card `lem_bcv_scaling_positive_multiplicity`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_positive_multiplicity` is a card.
+Support of a divisor through germs of local equations, used to show that an effective
+divisor has positive multiplicity along a centre in its support (`PositiveMultiplicityCentre.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_positive_multiplicity
+namespace MMP.PositiveMultiplicityCentre
 
 universe u
 
@@ -76,4 +76,4 @@ variable {k : Type u} [Field k] {Y : Scheme.{u}} {sY : Y ⟶ Spec (.of k)} [IsIn
 
 end
 
-end Helpers_lem_bcv_scaling_positive_multiplicity
+end MMP.PositiveMultiplicityCentre

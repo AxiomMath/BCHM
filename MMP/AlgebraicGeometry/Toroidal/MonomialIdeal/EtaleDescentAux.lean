@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_monomial_etale_descent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_monomial_etale_descent` is a card.
+Étale lifts of étale maps over an open, used to show that monomiality is étale local
+(`MMP/AlgebraicGeometry/Toroidal/MonomialIdeal/EtaleDescent.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_monomial_etale_descent
+namespace MMP.MonomialIdealEtaleDescent
 
 universe u
 
@@ -27,4 +27,4 @@ theorem etale_lift_of_etale {X Y : Scheme.{u}} (U : Y.Opens) (g : X ⟶ Y) [Etal
     rw [IsOpenImmersion.lift_fac]; infer_instance
   exact MorphismProperty.of_postcomp (@Etale) (W' := @Etale) _ U.ι (inferInstance : Etale U.ι) h2
 
-end Helpers_lem_tzn1_or_monomial_etale_descent
+end MMP.MonomialIdealEtaleDescent

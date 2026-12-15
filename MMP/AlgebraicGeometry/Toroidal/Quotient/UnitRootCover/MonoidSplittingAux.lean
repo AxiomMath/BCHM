@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_drop_units_monoid`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_drop_units_monoid` is a card.
+Rationalized group completions of a monoid of finite type and multiples landing in it, used to split
+off the unit directions of a toric monoid (`MonoidSplitting.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_drop_units_monoid
+namespace MMP.ToricMonoidUnitSplitting
 
 open TensorProduct
 
@@ -213,4 +213,4 @@ lemma exists_nsmul_mem_of_isAddFG {P : Type*} [AddCommMonoid P] [IsAddFG P]
   | add x y _ _ hx hy => rw [map_add, smul_add]; exact K.add_mem hx hy
 
 
-end Helpers_lem_tzn1_qt_drop_units_monoid
+end MMP.ToricMonoidUnitSplitting

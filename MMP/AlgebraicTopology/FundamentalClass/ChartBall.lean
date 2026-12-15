@@ -13,7 +13,7 @@ agree with `g` on their domains (for instance the single chart `g`, or restricti
 fundamental class for the orientation of any basis `b` of `V`: the restriction of `μ_{ℝ^N}` to the
 open set `L⁻¹ (g Y)`, pushed forward along `y ↦ g⁻¹ (L y)` (`L : ℝ^N ≅ V` carrying the standard
 basis to `b`). This gives the fundamental class `μ_U` of a chart ball `U ⊆ M` charted by the
-single chart `e'|_U` (step (B1) of `lem_ext_c19_orientation_class_cap_fundamental`).
+single chart `e'|_U` (step (B1) of the proof that the orientation class caps to `μ`).
 
 ## Main results
 

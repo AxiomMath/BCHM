@@ -61,8 +61,8 @@ open MMP.Mori
 
 /-! ### Step diagrams of fourfolds -/
 
-/- Note: `def_oai4_step_diagram` is the fourfold version of
-`IsThreefoldStepDiagram` (`def_mmp_indexc_step_diagram`); the only difference is
+/- Note: `IsFourfoldStepDiagram` is the fourfold version of
+`IsThreefoldStepDiagram` (`MMP/AlgebraicGeometry/MMP/Fourfold/Flip.lean`); the only difference is
 `topologicalKrullDim X^± = 4` instead of `3`, so it is stated anew rather than registered. -/
 
 section StepDiagram
@@ -148,11 +148,11 @@ structure IsProjectiveQFactorialDltPair (K : Divisor X) (Δ : QDivisor X) : Prop
   isCanonicalDivisor : ∃ m : ℕ, K.IsCanonicalDivisor sX m
   isDltPair : MMP.Intersection.IsDltPair sX Δ
 
-/- Note: `IsElementaryDltStep` (`def_mmp_relative_dlt_program`) is
+/- Note: `MMP.Fourfold.IsElementaryDltStep` (a step of `RelativeDltProgram`) is
 the relative step over a quasi-projective base `S`, with rays of `NE̅(X/S)`, `ρ(X/Z) = 1` built
 into the contraction and a divisorial branch requiring `Ex(f)` to be a prime divisor; here the
 step is absolute (rays of `NE̅(U)`, contractions `IsContractionOfRay`, flips `IsFlipOf` of
-`def_oai4_bg_flip`) and the two branches are "`f` small" and "`f` not small", as in the
+`Fourfold/Flip.lean`) and the two branches are "`f` small" and "`f` not small", as in the
 source. -/
 
 variable [CompactSpace X'] [IsLocallyNoetherian X'] [IsNormal X']
@@ -252,7 +252,7 @@ structure ElementaryDltProgram (K : Divisor X) (Δ : QDivisor X) where
 attribute [instance] ElementaryDltProgram.isIntegral ElementaryDltProgram.compactSpace
   ElementaryDltProgram.isLocallyNoetherian ElementaryDltProgram.isNormal
 
-/- Note: `RelativeDltProgram` (`def_mmp_relative_dlt_program`) runs
+/- Note: `MMP.Fourfold.RelativeDltProgram` runs
 rays of the relative cone `NE̅(X/S)`; here the program is the absolute elementary dlt program
 `ElementaryDltProgram` of `NE̅(U_k)` rays, finite, with the contractions factoring through `Z`,
 as in the source. -/

@@ -11,13 +11,13 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.FixedParts
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.NefWeakModelStep
 
 /-!
-Helpers of card `lem_bcv_scaling_step_descent`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_step_descent` is a card.
+Contracted curves, degrees of relative classes and ℝ-Cartier pullbacks, for descent across a step.
+Used in `MMP/AlgebraicGeometry/MMP/ScalingProgram/StepDescent.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_step_descent
+namespace MMP.StepDescent
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -68,4 +68,4 @@ theorem isRCartierPullback_toRDivisor {X Y : Scheme.{0}} [IsLocallyNoetherian X]
 
 end Aux
 
-end Helpers_lem_bcv_scaling_step_descent
+end MMP.StepDescent

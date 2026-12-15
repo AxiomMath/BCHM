@@ -330,9 +330,9 @@ private theorem coeff_neg_of_isExceptionalPrimeDivisor {k : Type u} [Field k] [P
   have hω0 : ρ.toPluriForms sS ≠ 0 := toPluriForms_ne_zero'' hρ
   have hK : (divisorOfForm (ρ.toPluriForms sS)).IsCanonicalDivisor sS n :=
     isCanonicalDivisor_divisorOfForm hn hω0
-  have hKC := Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback'
+  have hKC := MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback'
     hCart
-  have hKY := (Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+  have hKY := (MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
     hS hω0 hK f hR hf).1
   have hσ0 := MMP.Fourfold.SNCWeight.SNCModel.pullbackRationalPluriForms_ne_zero' f
     hf.functionFieldMap_bijective
@@ -551,7 +551,7 @@ public theorem transformPrimeDivisor_ne_none_of_transformPrimeDivisor_ne_none
         Limits.terminal.hom_ext _ _]
       infer_instance
     obtain ⟨P, hηP, -, -⟩ :=
-      Helpers_lem_bqp_exceptional_contracted.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
+      MMP.ExceptionalTransform.exists_transformDivisor_apply_eq_of_not_isExceptionalPrimeDivisor
         hSv f hRf hbf Q hnex
     have := (MMP.Positivity.transformPrimeDivisor_toRationalMap_eq_some_iff f Q P).mpr hηP
     rw [hfn] at this

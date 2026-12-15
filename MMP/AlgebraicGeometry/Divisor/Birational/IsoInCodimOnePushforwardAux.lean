@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Birational.Transform
 public import MMP.AlgebraicGeometry.Morphisms.Birational.TransformBasics
 
 /-!
-Helpers of card `lem_bcv_scaling_iso_codim_one_pushforward`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_iso_codim_one_pushforward` is a card.
+Codimension of closures of points and points of coheight zero, used to invert push-forward along an
+isomorphism in codimension one (`Birational/IsoInCodimOnePushforward.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_iso_codim_one_pushforward
+namespace MMP.IsoInCodimOnePushforward
 
 universe u
 
@@ -52,4 +52,4 @@ lemma codimension_closureSingleton_eq {X : Scheme.{u}} (z : X) :
 
 
 
-end Helpers_lem_bcv_scaling_iso_codim_one_pushforward
+end MMP.IsoInCodimOnePushforward

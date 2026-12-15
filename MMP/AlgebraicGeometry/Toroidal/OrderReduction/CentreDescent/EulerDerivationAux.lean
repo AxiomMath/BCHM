@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Morphisms.DerivationBaseChangeAux
 
 /-!
-Helpers of card `lem_tzn1_al_centre_descends_euler`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_centre_descends_euler` is a card.
+The dual algebra of a Laurent polynomial ring and its Euler derivation, used to build the Euler
+derivation of a trivial torus factor (`EulerDerivation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_centre_descends_euler
+namespace MMP.TorusFactorEulerDerivation
 
 universe u
 
@@ -160,12 +160,12 @@ theorem euler_exists_aux {k : Type u} [Field k] {Y : Scheme.{u}} (g : Y ⟶ Spec
     exact IsPullback.of_hasPullback _ _
   haveI : IsAffine ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).left :=
     inferInstanceAs (IsAffine (Spec (.of k[T;T⁻¹])))
-  have hL := Helpers_lem_tzn1_log_derivations_chart_base_change.localData H
+  have hL := MMP.DerivationsOfBaseChange.localData H
     (eulerDerTop k : Derivation ℤ Γ(((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).left, ⊤)
       Γ(((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).left, ⊤))
     (fun z => eulerDerTop_kill k z)
   obtain ⟨D, hD⟩ :=
-    Helpers_lem_tzn1_log_derivations_chart_base_change.exists_derivation_of_localData hL
+    MMP.DerivationsOfBaseChange.exists_derivation_of_localData hL
   refine ⟨D, ?_⟩
   exact (hD _).trans (congrArg _ (eulerDerTop_T k))
 
@@ -264,4 +264,4 @@ theorem lincomb_top_eval {X S : Scheme.{u}} (g : X ⟶ S) {m : ℕ} {ι : Type*}
   · simp
 
 
-end Helpers_lem_tzn1_al_centre_descends_euler
+end MMP.TorusFactorEulerDerivation

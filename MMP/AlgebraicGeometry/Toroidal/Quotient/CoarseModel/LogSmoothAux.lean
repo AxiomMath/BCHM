@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_coarse_model_log_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_coarse_model_log_smooth` is a card.
+A composition identity for the action on a tensor product, used to show that the log smooth coarse
+model is log smooth (`MMP/AlgebraicGeometry/Toroidal/Quotient/CoarseModel/LogSmooth.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_coarse_model_log_smooth
+namespace MMP.LogSmoothCoarseModel
 
 universe u
 
@@ -40,4 +40,4 @@ theorem smul_comp_tensorHom_cm {k : Type u} [Field k]
 
 end CoarseModelLogSmoothAux
 
-end Helpers_lem_tzn1_qt_coarse_model_log_smooth
+end MMP.LogSmoothCoarseModel

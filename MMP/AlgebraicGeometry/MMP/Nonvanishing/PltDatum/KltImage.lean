@@ -137,9 +137,9 @@ private theorem exists_valuation_eq_of_not_isExceptional_klt {k : Type} [Field k
     [CompactSpace X] [LocallyOfFiniteType sX] (hX : IsNormalVariety k sX)
     (F : ProperDivisorOver k sX) (hF : ¬ F.IsExceptional) :
     ∃ P : Mori.PrimeDivisor X, F.valuation = P.divisorialValuation := by
-  obtain ⟨m, hm⟩ := Helpers_lem_bqp_exceptional_contracted.exists_nat_topologicalKrullDim sX
+  obtain ⟨m, hm⟩ := MMP.ExceptionalTransform.exists_nat_topologicalKrullDim sX
   have hF' : ¬ F.toDivisorOver.IsExceptional := fun h =>
-    hF ((Helpers_lem_bqp_exceptional_contracted.isExceptional_iff_two_le_coheight' hm F).mpr
+    hF ((MMP.ExceptionalTransform.isExceptional_iff_two_le_coheight' hm F).mpr
       ((MMP.Mori.DivisorOver.isExceptional_iff_two_le_coheight hX _).mp h))
   exact DivisorOver.exists_valuation_eq_divisorialValuation_of_not_isExceptional hX _ hF'
 
@@ -280,7 +280,7 @@ public theorem IsLogTerminalModel.isKawamataLogTerminal_transformDivisor_add
   obtain ⟨a', ha', rfl⟩ := hb
   obtain ⟨-, -, -, E, -, -, -, -, hEF, -⟩ := id ha'
   by_cases hE : E.IsExceptional
-  · obtain ⟨a, ha⟩ := Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+  · obtain ⟨a, ha⟩ := MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hYn hKZ hCart2 E
     rw [hEF] at ha
     have h1 := hpltZ.logDiscrepancy_pos n _ E hE (1 + a) (by

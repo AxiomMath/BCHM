@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_equivariant_splitting`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_equivariant_splitting` is a card.
+Action identities for a group object acting on an object, used to split off a torus along an
+equivariant map (`TorusSplitting.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_equivariant_splitting
+namespace MMP.EquivariantTorusSplitting
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MonObj
 
@@ -50,4 +50,4 @@ lemma lift_mul_inv_aux {A : C} (a : A ⟶ G) :
 
 end Aux
 
-end Helpers_lem_tzn1_al_equivariant_splitting
+end MMP.EquivariantTorusSplitting

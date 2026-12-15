@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Divisor.ExceptionalTransform
 
 /-!
-Helpers of card `lem_bnv_plt_dlt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_plt_dlt` is a card.
+Smoothness of a composite through an open immersion and finite presentation over a field, used
+to show that purely log terminal pairs are divisorially log terminal (`PltDlt.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_plt_dlt
+namespace MMP.PltIsDlt
 
 universe u
 
@@ -37,4 +37,4 @@ theorem isSmoothScheme_comp_of_range_subset {X Y Z : Scheme.{u}} (j : X ⟶ Y)
 
 
 
-end Helpers_lem_bnv_plt_dlt
+end MMP.PltIsDlt

@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 public import MMP.AlgebraicGeometry.Normalization.Birational
 
 /-!
-Helpers of card `lem_msp_contraction_algebraically_closed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_msp_contraction_algebraically_closed` is a card.
+Germs in the function field and roots of monic polynomials, used to show that the base of a
+contraction has algebraically closed function field (`ContractionFunctionFieldAlgClosed.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_msp_contraction_algebraically_closed
+namespace MMP.ContractionFunctionFieldAlgClosed
 
 universe u
 
@@ -129,4 +129,4 @@ theorem exists_functionFieldMap_eq_of_monic_aux {X Y : Scheme.{u}}
 
 end Aux
 
-end Helpers_lem_msp_contraction_algebraically_closed
+end MMP.ContractionFunctionFieldAlgClosed

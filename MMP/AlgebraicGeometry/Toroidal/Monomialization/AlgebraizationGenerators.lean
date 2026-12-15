@@ -215,7 +215,7 @@ private theorem stalk_comap_congr {X Y : Scheme.{u}} (K : Y.IdealSheafData) (ρ 
     IdealSheafData.stalk (K.comap ρ) x =
       (IdealSheafData.stalk K y).map ((Y.presheaf.stalkCongr (.of_eq e)).inv ≫ ρ.stalkMap x).hom := by
   subst e
-  rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux]
+  rw [MMP.MonomialBranches.stalk_comap_aux]
   simp [TopCat.Presheaf.stalkCongr]
 
 private theorem isLocalHom_stalkCongr_inv_comp {X Y : Scheme.{u}} (g : X ⟶ Y) (x : X) (y : Y)

@@ -220,7 +220,7 @@ private theorem valuation_eq_comap {k : Type u} [Field k] {X : Scheme.{u}}
     LocallyOfFiniteType.isLocallyNoetherian ((D.f ∣_ U) ≫ U.ι ≫ sX)
   have : IsDominant (D.f ∣_ U) := hf.isDominant
   haveI : Nonempty (D.f ⁻¹ᵁ U) := ⟨E'.genericPoint⟩
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -342,7 +342,7 @@ private theorem isSubLcOver_of_isSNCDivisor {k : Type u} [Field k] [PerfectField
       MMP.Mori.exists_isCanonicalDivisor_of_isNormalVariety (h ≫ sT) hh.isNormalVariety hn
     exact hK₀.of_linearlyEquivalent (by
       simpa using MMP.Positivity.linearlyEquivalent_divisorOfForm_zsmul hh.isNormalVariety hK₀ hΩ)
-  haveI : IsDominant (h ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (h ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   haveI : IsNoetherian V := {}
   haveI : CompactSpace (h ⁻¹ᵁ U) :=
     isCompact_iff_compactSpace.mp (TopologicalSpace.NoetherianSpace.isCompact _)
@@ -364,7 +364,7 @@ private theorem isSubLcOver_of_isSNCDivisor {k : Type u} [Field k] [PerfectField
     Flips.ProperDivisorOver.exists_restrictOpen E (h ⁻¹ᵁ U) hU'
   have hFval : F = (Flips.ProperDivisorOver.mk ⟨_, E.f ∣_ (h ⁻¹ᵁ U), hYE, hfE, E'⟩ hpE).valuation :=
     SmoothLcAux.valuation_eq_of_comap_eq (functionFieldMap (h ⁻¹ᵁ U).ι)
-      (Helpers_lem_bcv_model_dlt_lc.functionFieldMap_ι_bijective _).2
+      (MMP.DltLogCanonical.functionFieldMap_ι_bijective _).2
       (hF.trans (SmoothLcAux.valuation_eq_comap E (h ⁻¹ᵁ U) hYE hfE E' hE'))
   rw [hFval] at hb
   have hBS : ∀ P', (Divisor.toRDivisor (Δ.restrictOpen (h ⁻¹ᵁ U))).coeff P' ≠ 0 →

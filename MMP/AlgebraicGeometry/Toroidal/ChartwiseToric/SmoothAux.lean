@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Chart.ExistsSmoothChartAux
 
 /-!
-Helpers of card `lem_tsr_res2_chartwise_smooth`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_chartwise_smooth` is a card.
+Smooth loci of pullbacks, used to show that chartwise toric morphisms have smooth sources
+(`MMP/AlgebraicGeometry/Toroidal/ChartwiseToric/Smooth.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_chartwise_smooth
+namespace MMP.ChartwiseToricSmooth
 
 universe u
 
@@ -68,7 +68,7 @@ theorem fst_mem_smoothLocus_of_iso_pullback {k : Type u} [Field k]
   have hy : r ∈ smoothLocus (gR ≫ sX) := by
     rw [hgR]
     exact mem_smoothLocus_iff.2 ⟨⊤, trivial, inferInstance⟩
-  have key := Helpers_lem_tsr_smooth_chart.smoothLocus_base_of_mem_comp sX gR r hy
+  have key := MMP.ExistsSmoothToroidalChart.smoothLocus_base_of_mem_comp sX gR r hy
   have : gR.base r = (pullback.fst ρ g).base x := by
     show (pullback.fst ρ g).base (θ.inv.base ((pullback.snd ι (pullback.fst ρ' h)).base r)) = _
     rw [hr2]
@@ -89,4 +89,4 @@ theorem comp_fst_structure {k : Type u} [Field k] {W Xs A V : Scheme.{u}}
 
 end Aux
 
-end Helpers_lem_tsr_res2_chartwise_smooth
+end MMP.ChartwiseToricSmooth

@@ -344,7 +344,7 @@ private theorem valuation_eq_comap' [CompactSpace X] (D : DivisorOver k sX) (U :
   have := hY.isNormal
   have := hY.isLocallyNoetherian
   have : IsDominant (D.f ∣_ U) := hf.isDominant
-  have := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
+  have := MMP.DltLogCanonical.isDominant_ι_of_nonempty (D.f ⁻¹ᵁ U)
   ext g
   change D.E.divisorialValuation (functionFieldMap D.f g) =
     E'.divisorialValuation (functionFieldMap (D.f ∣_ U) (functionFieldMap U.ι g))
@@ -375,10 +375,10 @@ private theorem coeff_le_one_of_isSubLcOver [PerfectField k] [CompactSpace X] {Y
   have hn := hK.topologicalKrullDim_eq
   have hd := toNat_trdeg_functionField_of_topologicalKrullDim_eq (sX := sX) hn
   have hσ0 : pullbackRationalPluriForms sX μ ω ≠ 0 :=
-    Helpers_lem_bcv_model_dlt_lc.pullbackRationalPluriForms_ne_zero μ hμ.functionFieldMap_bijective
+    MMP.DltLogCanonical.pullbackRationalPluriForms_ne_zero μ hμ.functionFieldMap_bijective
       hd hω0
   obtain ⟨hKY, -⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres_same.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
+    MMP.NonKltCentresCartierPerturbation.isCanonicalDivisor_divisorOfForm_pullback_and_transformDivisor_eq
       hX hω0 hK μ hY hμ
   have hKDY : IsCartierCombination
       (Divisor.toRDivisor (divisorOfForm (pullbackRationalPluriForms sX μ ω)) + B') := by
@@ -409,7 +409,7 @@ private theorem coeff_le_one_of_isSubLcOver [PerfectField k] [CompactSpace X] {Y
   have hb := (ProperDivisorOver.isLogDiscrepancy_restrict_iff hX hK hKB EX U hUc hY' hf' E' hE'
     _).2 hlog
   haveI hNe : Nonempty U := ⟨⟨_, hF⟩⟩
-  haveI := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty U
+  haveI := MMP.DltLogCanonical.isDominant_ι_of_nonempty U
   have hval := valuation_eq_comap' EX.toDivisorOver U hY' hf' E' hE'
   unfold IsSubLcOver at hsub
   obtain ⟨-, -, -, hall⟩ := hsub

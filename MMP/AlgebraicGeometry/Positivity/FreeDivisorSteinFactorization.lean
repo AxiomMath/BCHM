@@ -441,7 +441,7 @@ namespace MMP
 
 open IsLocalRing MMP.Mori
 
-/- `lem_mmp_foundation_km_regular_parameter_quotients` is stated by the declaration
+/- The lemma on quotients by regular parameters is stated by the declaration
 `MMP.Flips.ResolutionInputs.isRegularLocalRing_quotient_and_add_eq_iff`, which needs neither
 `dim R = d` as a hypothesis nor `xⱼ ∈ 𝔪`; it is registered on it. -/
 attribute [mmp "lem_mmp_foundation_km_regular_parameter_quotients"]

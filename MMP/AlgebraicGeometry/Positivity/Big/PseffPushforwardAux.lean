@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.Program
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 
 /-!
-Helpers of card `lem_bfm_pseff_pushforward`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_pseff_pushforward` is a card.
+Relative ampleness of sums and multiples and separatedness of a composite, used for the
+push-forward of a pseudo-effective divisor to a `ℚ`-factorial model (`PseffPushforward.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_pseff_pushforward
+namespace MMP.PseffPushforwardQFactorial
 
 universe u
 
@@ -60,4 +60,4 @@ theorem isSeparated_of_isSeparated_aux {k : Type u} [Field k] {X : Scheme.{u}}
 
 end Aux
 
-end Helpers_lem_bfm_pseff_pushforward
+end MMP.PseffPushforwardQFactorial

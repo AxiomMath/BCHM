@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Resolution.Blowup.Charts
 public import MMP.AlgebraicGeometry.Resolution.CurveOnSurface.PointBlowupComposites
 
 /-!
-Helpers of card `lem_tzn1_qt_torific_quotient_charts_blowup_charts`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_torific_quotient_charts_blowup_charts` is a card.
+Chart ring isomorphisms of a blow-up over an affine open, used for
+the affine charts of a blow-up (`AffineOpenCharts.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_torific_quotient_charts_blowup_charts
+namespace MMP.BlowupAffineOpenCharts
 
 universe u
 
@@ -65,4 +65,4 @@ theorem exists_chartRingEquiv {X : Scheme.{u}} (I : X.IdealSheafData) (U : X.aff
   rw [h1]
   exact f.commutes r
 
-end Helpers_lem_tzn1_qt_torific_quotient_charts_blowup_charts
+end MMP.BlowupAffineOpenCharts

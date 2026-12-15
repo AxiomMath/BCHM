@@ -974,9 +974,9 @@ private theorem exists_isLogDiscrepancy_of_canonical' {n : ℕ} {K : Divisor X} 
   obtain ⟨m₂, r₂, L₂, hLc₂, hsum₂⟩ := id hKD
   rw [← hDiv] at hsum₂
   obtain ⟨a₀, ha₀⟩ :=
-    Helpers_lem_bcv_non_klt_centres_strata.exists_isDiscrepancyWith_of_presentation_aux hX hn hω0
+    MMP.NonKltCentresStrata.exists_isDiscrepancyWith_of_presentation_aux hX hn hω0
       hLc₂ hsum₂ E
-  exact ⟨1 + a₀, a₀, ⟨hK, hKD, Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' E,
+  exact ⟨1 + a₀, a₀, ⟨hK, hKD, MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' E,
     E, ω, m₂, r₂, L₂, rfl, hDiv, ha₀⟩, rfl⟩
 
 /-- Log canonicity is preserved by convex combinations (with `ℝ`-Cartier combination). -/
@@ -1014,7 +1014,7 @@ private theorem isLogCanonical_segment {n : ℕ} {K : Divisor X} {Θ₁ Θ₂ : 
     have hbeq : 1 + a = (1 - t) * b₁ + t * b₂ := by
       obtain ⟨a', ha', h'⟩ := hseg
       rw [h', ha.eq ha']
-    have hc := Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' E
+    have hc := MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' E
     have h1 := hpos₁ _ hc b₁ hb₁
     have h2 := hpos₂ _ hc b₂ hb₂
     rw [hbeq]
@@ -1035,7 +1035,7 @@ private theorem exists_pos_isLogCanonical_add_smul_of_isCartierCombination [Char
   have hn : topologicalKrullDim X = n := hK.topologicalKrullDim_eq
   obtain ⟨Z, hZls, hZpos⟩ := hΔ.exists_closeds
   obtain ⟨s₁, hs₁, hs₁'⟩ :=
-    Helpers_lem_bcv_model_dlt_perturbation.exists_pos_forall_isBoundary_add_smul hΔ.isBoundary
+    MMP.DltSmallPerturbationLc.exists_pos_forall_isBoundary_add_smul hΔ.isBoundary
       hsupp
   obtain ⟨Y, f, hres, -, hsnc, hiso⟩ :=
     MMP.Resolution.exists_isLogResolution_isIso_restrict_of_isSNCClosedSubset sX hXn Δ.support
@@ -1070,20 +1070,20 @@ private theorem exists_pos_isLogCanonical_add_smul_of_isCartierCombination [Char
         by_contra hZ
         exact MMP.Intersection.not_isExceptional_of_mem_biregularLocus hn DE (hZV hZ) hEx
       obtain ⟨ε, hε, hε'⟩ :=
-        Helpers_lem_bcv_model_dlt_perturbation.exists_pos_forall_isDiscrepancy_add_smul hXn hBC DE
+        MMP.DltSmallPerturbationLc.exists_pos_forall_isDiscrepancy_add_smul hXn hBC DE
           (fun b hb => hZpos n K DE hcenter b hb)
       exact ⟨ε, hε, fun s hs0 hs1 hY' hb' hp' _ a ha => hε' s hs0 hs1 a ha⟩
     · exact ⟨1, one_pos, fun s _ _ hY hb hp hEx => absurd ⟨hY, hb, hp, hEx⟩ hP⟩
   obtain ⟨-, -, -, -, hb0, G, -, hGiff, -⟩ := hlr 0 le_rfl hs₁.le
   choose ε hε hε' using hP_key
   obtain ⟨ε₂, hε₂, hle₂⟩ :=
-    Helpers_lem_bcv_model_dlt_perturbation.exists_pos_forall_le_real G.support ε
+    MMP.DltSmallPerturbationLc.exists_pos_forall_le_real G.support ε
       (fun P _ => hε P)
   refine ⟨min s₁ ε₂, lt_min hs₁ hε₂, fun s hs0 hs1 => ?_⟩
   have hs1' : s ≤ s₁ := hs1.trans (min_le_left _ _)
   have hs2' : s ≤ ε₂ := hs1.trans (min_le_right _ _)
   have hKD : IsCartierCombination (Divisor.toRDivisor K + (Δ + s • B')) := by
-    have := Helpers_lem_bcv_model_dlt_perturbation.isCartierCombination_smul_add hKΔ hBC 1 s
+    have := MMP.DltSmallPerturbationLc.isCartierCombination_smul_add hKΔ hBC 1 s
     simpa [add_assoc] using this
   exact isLogCanonical_of_isLogResolution sX hK hKD f (hlr s hs0 hs1')
     fun hY hb hp E hE a ha => by
@@ -1180,7 +1180,7 @@ private theorem coe_center_restrict' (D : ProperDivisorOver k sX) (U : X.Opens)
     have : U.ι ((D.f ∣_ U) E'.genericPoint) = D.f ((D.f ⁻¹ᵁ U).ι E'.genericPoint) :=
       congrArg (fun g : (D.f ⁻¹ᵁ U).toScheme ⟶ X => g E'.genericPoint)
         (morphismRestrict_ι D.f U)
-    rw [this, Helpers_lem_bcv_model_dlt_lc.ι_genericPoint_eq D.toDivisorOver U E' hE']
+    rw [this, MMP.DltLogCanonical.ι_genericPoint_eq D.toDivisorOver U E' hE']
   rw [h2, h1, U.ι.isOpenEmbedding.isInducing.closure_eq_preimage_closure_image,
     Set.image_singleton, h3]
 
@@ -1521,15 +1521,15 @@ private theorem openness_aux [CharZero k] {n : ℕ} {K : Divisor X}
   intro b hb hbsupp
   rw [direction_affineSpan] at hb
   have hb_cart : IsCartierCombination b := by
-    have hle : vectorSpan ℝ Q ≤ Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule X :=
+    have hle : vectorSpan ℝ Q ≤ MMP.AvoidingCentresLc.cartierSubmodule X :=
       vectorSpan_le_of_forall fun x hx y hy => by
-        rw [Helpers_lem_bcv_add_divisor_avoiding_centres.mem_cartierSubmodule]
-        have := Helpers_lem_bcv_model_dlt_perturbation.isCartierCombination_smul_add (hQC x hx)
+        rw [MMP.AvoidingCentresLc.mem_cartierSubmodule]
+        have := MMP.DltSmallPerturbationLc.isCartierCombination_smul_add (hQC x hx)
           (hQC y hy) 1 (-1)
         convert this using 1
         simp only [one_smul, neg_smul]
         abel
-    exact Helpers_lem_bcv_add_divisor_avoiding_centres.mem_cartierSubmodule.1 (hle hb)
+    exact MMP.AvoidingCentresLc.mem_cartierSubmodule.1 (hle hb)
   have hb_lvl : ∀ P (c : ℝ), (∀ Θ ∈ Q, Θ P = c) → b P = 0 := by
     intro P c hc
     have hle : vectorSpan ℝ Q ≤ LinearMap.ker (Finsupp.lapply P : RDivisor X →ₗ[ℝ] ℝ) :=
@@ -1569,7 +1569,7 @@ private theorem openness_aux [CharZero k] {n : ℕ} {K : Divisor X}
   obtain ⟨s₀, hs₀, hs₀'⟩ := exists_pos_isLogCanonical_add_smul_of_isCartierCombination hΛdlt hb_cart
     (fun P hP => hsupp P hP) hK hΛl.2.2.1
   obtain ⟨s₁, hs₁, hs₁'⟩ :=
-    Helpers_lem_bcv_model_dlt_perturbation.exists_pos_forall_isBoundary_add_smul hΛdlt.isBoundary
+    MMP.DltSmallPerturbationLc.exists_pos_forall_isBoundary_add_smul hΛdlt.isBoundary
       (fun P hP => hsupp P hP)
   refine ⟨min s₀ s₁, lt_min hs₀ hs₁, ?_⟩
   have hs0 : 0 ≤ min s₀ s₁ := (lt_min hs₀ hs₁).le
@@ -1627,11 +1627,11 @@ private theorem cart_zero : IsCartierCombination (0 : RDivisor X) :=
 
 private theorem cart_add {D D' : RDivisor X} (h : IsCartierCombination D)
     (h' : IsCartierCombination D') : IsCartierCombination (D + D') := by
-  simpa using Helpers_lem_bcv_model_dlt_perturbation.isCartierCombination_smul_add h h' 1 1
+  simpa using MMP.DltSmallPerturbationLc.isCartierCombination_smul_add h h' 1 1
 
 private theorem cart_smul {D : RDivisor X} (h : IsCartierCombination D) (a : ℝ) :
     IsCartierCombination (a • D) := by
-  simpa using Helpers_lem_bcv_model_dlt_perturbation.isCartierCombination_smul_add h cart_zero a 0
+  simpa using MMP.DltSmallPerturbationLc.isCartierCombination_smul_add h cart_zero a 0
 
 private theorem cart_sub {D D' : RDivisor X} (h : IsCartierCombination D)
     (h' : IsCartierCombination D') : IsCartierCombination (D - D') := by
@@ -1923,7 +1923,7 @@ private theorem exists_eta_dlt [CharZero k] {n : ℕ} {K : Divisor X}
         exact cart_sub hlc.2.2.1 hAC
       have hC : IsCartierCombination (Divisor.toRDivisor K + ((1 - (ε : ℝ)) •
           (Δ - QDivisor.toRDivisor A) + (ε : ℝ) • QDivisor.toRDivisor Δr)) := by
-        have := Helpers_lem_bcv_model_dlt_perturbation.isCartierCombination_smul_add hΘC hΔrK
+        have := MMP.DltSmallPerturbationLc.isCartierCombination_smul_add hΘC hΔrK
           (1 - (ε : ℝ)) (ε : ℝ)
         convert this using 1
         module

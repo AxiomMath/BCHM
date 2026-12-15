@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.Analysis.Complex.CauchyTransformRungeMontel
 
 /-!
-Helpers of card `lem_bcv_scaling_one_step_ample_decomposition`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_one_step_ample_decomposition` is a card.
+Supports of sums of ℝ-divisors, used for an ample decomposition across a step of the program.
+Used in `MMP/AlgebraicGeometry/MMP/ScalingProgram/StepAmpleDecomposition.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_one_step_ample_decomposition
+namespace MMP.StepAmpleDecomposition
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori
@@ -44,4 +44,4 @@ theorem notMem_supp_add' {D E : RDivisor X} {ζ : X} (hD : ζ ∉ (D.supp : Set 
 
 end Aux
 
-end Helpers_lem_bcv_scaling_one_step_ample_decomposition
+end MMP.StepAmpleDecomposition

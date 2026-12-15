@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.Divisor.DivisorialSheafIso
 
 /-!
-Helpers of card `lem_bqp_negativity_persists`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_negativity_persists` is a card.
+Coefficients of divisors, positive bounds and Cartier combinations, used to show that negativity
+along contracted divisors persists near a boundary.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_negativity_persists
+namespace MMP.ContractedNegativityPersists
 
 universe u
 
@@ -71,4 +71,4 @@ theorem sum_single_apply {X : Scheme.{u}} (s : Finset (MMP.Mori.PrimeDivisor X))
 
 end Aux
 
-end Helpers_lem_bqp_negativity_persists
+end MMP.ContractedNegativityPersists

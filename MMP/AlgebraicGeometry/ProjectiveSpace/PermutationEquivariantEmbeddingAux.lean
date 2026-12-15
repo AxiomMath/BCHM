@@ -8,19 +8,19 @@ public import MMP.AlgebraicGeometry.ProjectiveSpace.SegreAux
 public import MMP.AlgebraicGeometry.ProjectiveSpace.SegrePermutationAux
 
 /-!
-Helpers of card `lem_tzn1_lg_equivariant_embedding_projective`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_lg_equivariant_embedding_projective` is a card.
+Charts and coordinates of a product of projective spaces and its Segre map, used for
+embeddings equivariant under permutations of coordinates (`PermutationEquivariantEmbedding.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_lg_equivariant_embedding_projective
+namespace MMP.PermutationEquivariantEmbedding
 
 universe u v
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MMP.Intersection
 attribute [local instance] MvPolynomial.gradedAlgebra
-open Helpers_lem_tzn1_lg_equivariant_embedding_segre
+open MMP.SegreMorphismConstruction
 
 
 attribute [local instance] MvPolynomial.gradedAlgebra
@@ -210,7 +210,7 @@ theorem sgU_iSup : ⨆ I : S → ι, sgU k S ι I = ⊤ := by
     exact TopologicalSpace.Opens.mem_iSup.mp hmem
   choose I hI using hz
   refine TopologicalSpace.Opens.mem_iSup.mpr ⟨I, ?_⟩
-  rw [Helpers_lem_tzn1_lg_equivariant_embedding_segre_permutation.mem_iInf_opens]
+  rw [MMP.SegreFactorPermutation.mem_iInf_opens]
   intro γ
   exact hI γ
 
@@ -267,9 +267,9 @@ theorem sg_over (s : sgP k S ι ⟶ ProjSpace k (S → ι))
       one_pos = (sgU k S ι I).ι ≫ s := by
     simp [F, ← Proj.basicOpenIsoSpec_inv_ι _ (MvPolynomial.X I) hi one_pos,
       Scheme.Hom.resLE_comp_ι, e]
-  have cF := Helpers_lem_tzn1_lg_equivariant_embedding_segre_permutation.const_pullback
+  have cF := MMP.SegreFactorPermutation.const_pullback
     (k := k) I (sgU k S ι I) s hi F hF
-  have rF := Helpers_lem_tzn1_lg_equivariant_embedding_segre_permutation.rho_resLE
+  have rF := MMP.SegreFactorPermutation.rho_resLE
     (k := k) I (sgU k S ι I) s hi h₁
   apply ext_to_Spec
   change (Scheme.ΓSpecIso (.of k)).inv ≫ ((sgU k S ι I).ι ≫ s ≫ ProjSpace.toSpec k (S → ι)).appTop
@@ -390,4 +390,4 @@ abbrev permSMul {G S ι : Type*} [Group G] (e : S ≃ G) : MulAction Gᵐᵒᵖ 
       I (e.symm (e (e.symm (e σ * (MulOpposite.unop g)⁻¹)) * (MulOpposite.unop h)⁻¹))
     simp [mul_assoc]
 
-end Helpers_lem_tzn1_lg_equivariant_embedding_projective
+end MMP.PermutationEquivariantEmbedding

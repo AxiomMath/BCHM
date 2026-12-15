@@ -487,7 +487,7 @@ public theorem CobordantSequence.IsReducedPullback.exists_followedThrough_of_kee
     fun e => by rw [weightedSectionIdeal_comap_of_smooth φ₀ K hd e, comap_φ₀ e]
   have hLc : IsToroidalCentre sB DB fX₀ DX₀ (K.comap φ₀) d := by
     have h := hK.comap_of_smooth φ₀
-    rwa [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    rwa [MMP.DerivativeIdealChartGenerators.radical_comap_eq
       (isLogSmoothOver_of_cobordantSequence τ₀).isReduced φ₀, hφ₀D, hφ₀f] at h
   obtain ⟨hLL, hLc', -, -, -⟩ :=
     weightedSectionIdeal_weightedSectionIdeal_and_isCobordantBlowup_iff sB DB fX₀ DX₀
@@ -516,7 +516,7 @@ public theorem CobordantSequence.IsReducedPullback.exists_followedThrough_of_kee
     rw [← hAtop, hA, htop, Scheme.IdealSheafData.comap_top]
   have hKY : IsToroidalCentre sB' DB' fV₀Y DV₀Y (K.comap hτ₀) d := by
     have h := hAc.comap_of_smooth (inv ψ₀)
-    rw [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    rw [MMP.DerivativeIdealChartGenerators.radical_comap_eq
       (isLogSmoothOver_of_cobordantSequence T₀).isReduced (inv ψ₀), ← hψ₀D, ← hψ₀f, hA] at h
     simpa only [← Scheme.IdealSheafData.comap_comp, IsIso.inv_hom_id, IsIso.inv_hom_id_assoc,
       Scheme.IdealSheafData.comap_id] using h

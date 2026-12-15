@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Dimension.LocallyOfFiniteType
 public import MMP.AlgebraicGeometry.MMP.Contraction.BirationalContraction
 
 /-!
-Helpers of card `lem_bnv_log_smooth_plt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_log_smooth_plt` is a card.
+An arithmetic lemma on codimensions in `WithBot ℕ∞`, used to show that log smooth pairs whose
+reduced part is at most one prime divisor are plt (`LogSmoothPlt.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_log_smooth_plt
+namespace MMP.LogSmoothPlt
 
 universe u
 
@@ -49,4 +49,4 @@ theorem two_le_of_add_eq_aux {d : WithBot ℕ∞} {c : ℕ∞} {n : ℕ} (h : d 
         exact_mod_cast (show 2 ≤ c by omega)
 
 
-end Helpers_lem_bnv_log_smooth_plt
+end MMP.LogSmoothPlt

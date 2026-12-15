@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.DiscrepancyComparisonCommonBase
 
 /-!
-Helpers of card `thm_bqp_a_of_c`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_bqp_a_of_c` is a card.
+Relatively ample divisors have relatively ample multiples, used to show that log terminal models in
+dimension `n - 1` give pl-flips in dimension `n`.
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_bqp_a_of_c
+namespace MMP.PlFlipsOfLogTerminalModels
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -52,4 +52,4 @@ theorem hasRelativelyAmpleMultiple_of_isRelativelyAmple_aux {X Y : Scheme.{0}}
 
 end Aux
 
-end Helpers_thm_bqp_a_of_c
+end MMP.PlFlipsOfLogTerminalModels

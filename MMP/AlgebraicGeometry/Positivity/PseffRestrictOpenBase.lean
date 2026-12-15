@@ -57,8 +57,8 @@ private theorem isRelativelyAmpleCartier_restrictOpen {Xbar Ubar : Scheme.{u}}
   obtain ⟨hLc, hamp⟩ := hL
   haveI := hLc.isInvertibleModule_divisorialSheaf
   haveI : IsDominant (πbar ⁻¹ᵁ U).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
-  have hc := Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen hLc (πbar ⁻¹ᵁ U)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty _
+  have hc := MMP.DltLogCanonical.isCartier_restrictOpen hLc (πbar ⁻¹ᵁ U)
   refine ⟨hc, ?_⟩
   haveI := hc.isInvertibleModule_divisorialSheaf
   intro V hV

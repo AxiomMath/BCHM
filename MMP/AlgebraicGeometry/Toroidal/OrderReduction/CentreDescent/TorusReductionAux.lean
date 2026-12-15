@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_al_centre_descends_torus_reduction`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_al_centre_descends_torus_reduction` is a card.
+Radicals of ideal sheaves under pullback and isomorphisms, used for toroidal centres under
+reassociation of a product (`TorusReduction.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_al_centre_descends_torus_reduction
+namespace MMP.ToroidalCentreReassociation
 
 universe u
 
@@ -66,4 +66,4 @@ theorem comap_rad_of_isIso {X Z : Scheme.{u}} (I : Z.IdealSheafData) (a : X ⟶ 
 
 
 
-end Helpers_lem_tzn1_al_centre_descends_torus_reduction
+end MMP.ToroidalCentreReassociation

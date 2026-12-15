@@ -1730,10 +1730,10 @@ private theorem branches_map_eq_of_open {Z : Scheme.{u}} (U : Z.Opens) (DZ : Z.I
     ⟨fun a ha => by
       have := ha.map e
       simpa [e, eE] using this⟩
-  obtain ⟨κ, hκ, hκl⟩ := Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+  obtain ⟨κ, hκ, hκl⟩ := MMP.SubmanifoldBranches.exists_hom_of_isHenselization
     (R := Z.presheaf.stalk (U.ι p)) (Rh := Rh) (T := Hw)
     ((algebraMap (U.toScheme.presheaf.stalk p) Hw).comp e)
-  obtain ⟨κ', hκ', hκ'l⟩ := Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+  obtain ⟨κ', hκ', hκ'l⟩ := MMP.SubmanifoldBranches.exists_hom_of_isHenselization
     (R := U.toScheme.presheaf.stalk p) (Rh := Hw) (T := Rh)
     ((algebraMap (Z.presheaf.stalk (U.ι p)) Rh).comp (eE.symm : _ →+* _))
   have hκa : ∀ r, κ (algebraMap (Z.presheaf.stalk (U.ι p)) Rh r) =
@@ -1741,14 +1741,14 @@ private theorem branches_map_eq_of_open {Z : Scheme.{u}} (U : Z.Opens) (DZ : Z.I
   have hκ'a : ∀ r, κ' (algebraMap (U.toScheme.presheaf.stalk p) Hw r) =
       algebraMap (Z.presheaf.stalk (U.ι p)) Rh (eE.symm r) := fun r => RingHom.congr_fun hκ' r
   have h1 : κ'.comp κ = RingHom.id Rh := by
-    refine Helpers_lem_tzn1_qt_submanifold_branches.hom_ext_of_isHenselization
+    refine MMP.SubmanifoldBranches.hom_ext_of_isHenselization
       (R := Z.presheaf.stalk (U.ι p)) (Rh := Rh) (T := Rh) (algebraMap _ Rh) _ _ ?_ ?_
     · ext r
       simp only [RingHom.comp_apply]
       rw [hκa r, hκ'a (e r), show eE.symm (e r) = r from eE.symm_apply_apply r]
     · rfl
   have h2 : κ.comp κ' = RingHom.id Hw := by
-    refine Helpers_lem_tzn1_qt_submanifold_branches.hom_ext_of_isHenselization
+    refine MMP.SubmanifoldBranches.hom_ext_of_isHenselization
       (R := U.toScheme.presheaf.stalk p) (Rh := Hw) (T := Hw) (algebraMap _ Hw) _ _ ?_ ?_
     · ext r
       simp only [RingHom.comp_apply]
@@ -1757,7 +1757,7 @@ private theorem branches_map_eq_of_open {Z : Scheme.{u}} (U : Z.Opens) (DZ : Z.I
   have hκb : Function.Bijective κ :=
     (RingEquiv.ofRingHom κ κ' h2 h1).bijective
   -- transport the branch
-  have hst := Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux DZ U.ι p
+  have hst := MMP.MonomialBranches.stalk_comap_aux DZ U.ι p
   have hmap : Ideal.map (algebraMap (U.toScheme.presheaf.stalk p) Hw)
       (AlgebraicGeometry.IdealSheafData.stalk (DZ.comap U.ι) p) =
       Ideal.map κ (Ideal.map (algebraMap (Z.presheaf.stalk (U.ι p)) Rh)
@@ -1766,11 +1766,11 @@ private theorem branches_map_eq_of_open {Z : Scheme.{u}} (U : Z.Opens) (DZ : Z.I
   have h𝔮' : 𝔮 ∈ (Ideal.map κ (Ideal.map (algebraMap (Z.presheaf.stalk (U.ι p)) Rh)
         (AlgebraicGeometry.IdealSheafData.stalk DZ (U.ι p)))).minimalPrimes := by
     rw [← hmap]; exact h𝔮
-  rw [Helpers_lem_tzn1_qt_submanifold_branches.minimalPrimes_map_of_bijective κ hκb] at h𝔮'
+  rw [MMP.SubmanifoldBranches.minimalPrimes_map_of_bijective κ hκb] at h𝔮'
   obtain ⟨𝔭, h𝔭, rfl⟩ := h𝔮'
   have hcomm : σ.comp κ = κ.comp (κ'.comp (σ.comp κ)) := by
     rw [← RingHom.comp_assoc, ← RingHom.comp_assoc, h2, RingHom.id_comp]
-  have hτ := Helpers_lem_tzn1_qt_submanifold_simple.stalk_comm_sm U.ι Au Az hsq p hAu hAz
+  have hτ := MMP.StableSubmanifoldSimple.stalk_comm_sm U.ι Au Az hsq p hAu hAz
   have hσ'' : (κ'.comp (σ.comp κ)).comp (algebraMap (Z.presheaf.stalk (U.ι p)) Rh) =
       (algebraMap (Z.presheaf.stalk (U.ι p)) Rh).comp
         ((Z.presheaf.stalkCongr (.of_eq hAz.symm)).hom ≫ Az.stalkMap (U.ι p)).hom := by
@@ -2010,7 +2010,7 @@ private theorem exists_slice_of_stable_open {k : Type u} [Field k]
         IsLocalRing.IsHenselization.isLocalHom
           (L := IsLocalRing.ResidueField (U.toScheme.presheaf.stalk (S₀.subschemeι z)))
       obtain ⟨π', hπ, hπl⟩ :=
-        Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+        MMP.SubmanifoldBranches.exists_hom_of_isHenselization
           (R := U.toScheme.presheaf.stalk (S₀.subschemeι z)) (Rh := Hw) (T := Rh)
           ((algebraMap (S₀.subscheme.presheaf.stalk z) Rh).comp
             (S₀.subschemeι.stalkMap z).hom)
@@ -2065,7 +2065,7 @@ private theorem exists_slice_of_stable_open {k : Type u} [Field k]
         simp only [CommRingCat.hom_comp]
         infer_instance
       obtain ⟨σ', hσ'1, hσ'l⟩ :=
-        Helpers_lem_tzn1_qt_submanifold_branches.exists_hom_of_isHenselization
+        MMP.SubmanifoldBranches.exists_hom_of_isHenselization
           (R := U.toScheme.presheaf.stalk (S₀.subschemeι z)) (Rh := Hw) (T := Hw)
           ((algebraMap (U.toScheme.presheaf.stalk (S₀.subschemeι z)) Hw).comp τ)
       haveI := hσ'l
@@ -2084,7 +2084,7 @@ private theorem exists_slice_of_stable_open {k : Type u} [Field k]
         by_contra hna
         exact key (Ideal.mem_map_of_mem σ (show a ∈ IsLocalRing.maximalIdeal Rh from hna)) ha
       have hcomm : σ.comp π' = π'.comp σ' := by
-        refine Helpers_lem_tzn1_qt_submanifold_branches.hom_ext_of_isHenselization
+        refine MMP.SubmanifoldBranches.hom_ext_of_isHenselization
           (R := U.toScheme.presheaf.stalk (S₀.subschemeι z)) (Rh := Hw) (T := Rh)
           ((σ.comp π').comp (algebraMap (U.toScheme.presheaf.stalk (S₀.subschemeι z)) Hw))
           (σ.comp π') (π'.comp σ') rfl ?_
@@ -2095,7 +2095,7 @@ private theorem exists_slice_of_stable_open {k : Type u} [Field k]
         have a4 := RingHom.congr_fun hσ' ((S₀.subschemeι.stalkMap z).hom t)
         have a5 : τZ ((S₀.subschemeι.stalkMap z).hom t) =
             (S₀.subschemeι.stalkMap z).hom (τ t) :=
-          Helpers_lem_tzn1_qt_submanifold_simple.stalk_comm_sm S₀.subschemeι Ag Au hsqU z hA hA' t
+          MMP.StableSubmanifoldSimple.stalk_comm_sm S₀.subschemeι Ag Au hsqU z hA hA' t
         simp only [RingHom.comp_apply] at a1 a2 a3 a4 ⊢
         rw [a2, a3, a1, a4, a5]
       -- simplicity of the action of `g ≫ ρ` on `Z`

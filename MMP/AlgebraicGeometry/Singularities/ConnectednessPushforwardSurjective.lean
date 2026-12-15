@@ -97,9 +97,9 @@ import MMP.AlgebraicGeometry.Morphisms.FiniteCoverTrace
 import MMP.AlgebraicGeometry.Positivity.RelativeBigDecomposition
 
 /-!
-# lem fa17 connectedness pushforward surjective
+# Surjectivity of the pushforward in the connectedness lemma
 
-Chain fold of: `lem_fa17_connectedness_pushforward_surjective`.
+Proves `MMP.Flips.epi_pushforward_cokernel_π_divisorialSheafInclusion_roundUp_sub_roundDown`.
 
 ## Main results
 
@@ -184,7 +184,7 @@ public theorem _root_.MMP.Mori.DivisorWithCoeffs.IsSNC.isSNCDivisor {k : Type} [
 
 end MMP.Flips
 
-/-! ### `lem_fa17_connectedness_pushforward_surjective` -/
+/-! ### Surjectivity of the pushforward onto the cokernel -/
 
 namespace MMP.Fold06.LemFa17ConnectednessPushforwardSurjective
 

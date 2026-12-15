@@ -98,38 +98,38 @@ private theorem exists_logOrder_comap_eq_of_isPullback {k : Type u} [Field k] [C
   haveI := smooth_tor_hom_lo (k := k) e
   haveI := smooth_tor_hom_lo (k := k) n
   obtain ⟨μ, hμ1, hμ2⟩ : ∃ μ : Over.mk (fZ ≫ sB) ⊗
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X ⟶ Over.mk (fX ≫ sB),
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X ⟶ Over.mk (fX ≫ sB),
       α.hom ≫ q = μ.left ∧ μ = lift (snd (Over.mk (fZ ≫ sB))
-        (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X ≫ δ)
-        (fst (Over.mk (fZ ≫ sB)) (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X ≫
+        (MMP.CobordantSequenceSimpleAction.torusMon k e).X ≫ δ)
+        (fst (Over.mk (fZ ≫ sB)) (MMP.CobordantSequenceSimpleAction.torusMon k e).X ≫
           Over.homMk (U := Over.mk (fZ ≫ sB)) (V := Over.mk (fX ≫ sB)) h (by simp [← hfZ])) ≫
           act.smul := ⟨_, hq, rfl⟩
   haveI : Smooth μ.left := by
     rw [← hμ1]
     infer_instance
   haveI : Smooth (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left := by
     change Smooth (pullback.fst (fZ ≫ sB)
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X.hom)
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X.hom)
     infer_instance
   have hXact := seq_isLogAction_lo S
   have hμf : μ.left ≫ fX = (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left ≫ fZ := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left ≫ fZ := by
     rw [hμ2, Over.comp_left, Category.assoc, hXact.smul_comp, ← Category.assoc,
       ← Over.comp_left, lift_snd, Over.comp_left, Category.assoc]
     simp [hfZ]
   have hμD : (DX.comap μ.left).radical = (DZ.comap (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left).radical := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left).radical := by
     rw [← hμ1, Scheme.IdealSheafData.comap_comp, ← radical_comap_radical_lo (DX.comap q) α.hom,
       hbd]
   have hL' : J.comap μ.left = (J.comap h).comap (fst (Over.mk (fZ ≫ sB))
-      (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left := by
+      (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left := by
     rw [← hμ1, Scheme.IdealSheafData.comap_comp]
     exact hstable J hJ
   refine ⟨(fst (Over.mk (fZ ≫ sB))
-    (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left.base (α.inv.base x), ?_⟩
+    (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left.base (α.inv.base x), ?_⟩
   have key1 := hZs.logOrder_comap_of_smooth (fst (Over.mk (fZ ≫ sB))
-    (Helpers_lem_tzn1_cb_simple_stabilizers.torusMon k e).X).left (J.comap h) (α.inv.base x)
+    (MMP.CobordantSequenceSimpleAction.torusMon k e).X).left (J.comap h) (α.inv.base x)
   have key2 := hXs.logOrder_comap_of_smooth μ.left J (α.inv.base x)
   rw [hμf, hμD, hL'] at key2
   have hx : μ.left.base (α.inv.base x) = q.base x := by

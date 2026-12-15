@@ -63,7 +63,7 @@ public theorem IsSigmaNegativePart.add_of_isRCartierPullback {X Y : Scheme.{0}}
   have hcart : ∀ D : Divisor Y, D.IsCartier :=
     (Divisor.cartier_weil_dictionary_of_isSmoothVariety ℂ sY).1
   have hGC : MMP.Flips.IsCartierCombination G :=
-    Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart G
+    MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart G
   refine ⟨RDivisor.IsPseudoEffectiveOver.add hN.isPseudoEffectiveOver
     (RDivisor.isPseudoEffectiveOver_of_nonneg _ hY hG), add_nonneg hN.nonneg hG, fun Γ => ?_⟩
   have h1 := hN.ofReal_coeff Γ

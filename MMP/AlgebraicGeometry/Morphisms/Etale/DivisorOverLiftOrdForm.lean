@@ -48,7 +48,7 @@ universe u
 
 namespace MMP.Mori.DivisorOver
 
-open Helpers_lem_tsr_etale_divisor_lift
+open MMP.EtaleHenselization
 
 section Helpers
 

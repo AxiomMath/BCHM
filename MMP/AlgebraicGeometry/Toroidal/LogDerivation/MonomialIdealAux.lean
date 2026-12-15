@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_monomial`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_monomial` is a card.
+Derivations built from additive maps of monoids, used to show that logarithmic derivations preserve
+monomial ideals (`MMP/AlgebraicGeometry/Toroidal/LogDerivation/MonomialIdeal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_monomial
+namespace MMP.LogDerivationMonomialIdeal
 
 universe u
 
@@ -55,4 +55,4 @@ theorem exists_addHom {X S : Scheme.{u}} {h : X ⟶ S}
     erw [h3]
     exact map_zero _
 
-end Helpers_lem_tzn1_log_derivations_monomial
+end MMP.LogDerivationMonomialIdeal

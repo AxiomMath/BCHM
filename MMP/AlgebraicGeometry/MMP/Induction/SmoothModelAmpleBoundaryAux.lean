@@ -10,13 +10,13 @@ public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleOperations
 public import MMP.AlgebraicGeometry.Morphisms.Birational.ExceptionalAntiampleDivisor
 
 /-!
-Helpers of card `lem_bsl_b_to_c_smooth_model`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_b_to_c_smooth_model` is a card.
+Log resolutions, reduced divisors and pluricanonical forms, used to build a smooth model with an
+ample divisor inside the boundary.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_b_to_c_smooth_model
+namespace MMP.SmoothModelAmpleBoundary
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -225,4 +225,4 @@ theorem comp_eq_comp_of_eq [PreirreducibleSpace X] [Nonempty Y]
 
 end Birational
 
-end Helpers_lem_bsl_b_to_c_smooth_model
+end MMP.SmoothModelAmpleBoundary

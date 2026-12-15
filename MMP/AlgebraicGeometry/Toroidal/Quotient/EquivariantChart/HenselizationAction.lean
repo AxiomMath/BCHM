@@ -108,7 +108,7 @@ private theorem bijective_of_etale_of_surj {X X' : Scheme.{u}} (g : X' ⟶ X) [E
   letI : Algebra (X.presheaf.stalk (g x)) (X'.presheaf.stalk x) := (g.stalkMap x).hom.toAlgebra
   haveI : IsLocalHom (algebraMap (X.presheaf.stalk (g x)) (X'.presheaf.stalk x)) :=
     inferInstanceAs (IsLocalHom (g.stalkMap x).hom)
-  exact Helpers_lem_tzn1_cb_henselization_etale.bijective_of_isHenselization_of_indEtale
+  exact MMP.EtalePluricanonicalOrder.bijective_of_isHenselization_of_indEtale
     (indEtale_stalkMap_of_etale g x) hres Hy Hx E hE
 
 /-- Toroidality of an endomorphism descends to an étale cover, for points with trivial residue
@@ -140,7 +140,7 @@ private theorem isToroidalEndomorphismAt_of_etale {X X' : Scheme.{u}} (g : X' �
     simpa [CommRingCat.hom_comp, RingHom.comp_assoc] using e
   have hI : (IdealSheafData.stalk (D.comap g) x').radical =
       ((IdealSheafData.stalk D (g x')).map (g.stalkMap x').hom).radical := by
-    rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux]
+    rw [MMP.MonomialBranches.stalk_comap_aux]
   change ToroidalCond ((X.presheaf.stalkCongr (.of_eq hx.symm)).hom ≫ h.stalkMap (g x')).hom
       (IdealSheafData.stalk D (g x')) at H
   change ToroidalCond ((X'.presheaf.stalkCongr (.of_eq hx'.symm)).hom ≫ h'.stalkMap x').hom
@@ -477,8 +477,8 @@ private theorem branches_comap_le_map {k : Type u} [Field k] {U M : Scheme.{u}}
   have hI : (IdealSheafData.stalk (D.comap ψ) (p (IsLocalRing.closedPoint k))).radical =
       ((IdealSheafData.stalk D (ψ (p (IsLocalRing.closedPoint k)))).map
         (ψ.stalkMap (p (IsLocalRing.closedPoint k))).hom).radical := by
-    rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux]
-  have hB := Helpers_lem_tzn1_qt_toroidal_etale.branches_map_equiv
+    rw [MMP.MonomialBranches.stalk_comap_aux]
+  have hB := MMP.ToroidalAutomorphismEtaleLocal.branches_map_equiv
     (ψ.stalkMap (p (IsLocalRing.closedPoint k))).hom (algebraMap _ Rm) (algebraMap _ R) Ee hEe
     (IdealSheafData.stalk D (ψ (p (IsLocalRing.closedPoint k))))
     (IdealSheafData.stalk (D.comap ψ) (p (IsLocalRing.closedPoint k))) hI

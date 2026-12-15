@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_blowup_base_change_boundary`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_blowup_base_change_boundary` is a card.
+Zero loci and supports of ideal intersections, used for the boundary of a cobordant blow-up
+under base change (`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/BaseChange/Boundary.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_blowup_base_change_boundary
+namespace MMP.CobordantBlowupBaseChangeBoundary
 
 universe u
 
@@ -52,4 +52,4 @@ lemma coe_support_ofIdealTop_span {X : Scheme.{u}} (s : Γ(X, ⊤)) :
   ext x
   exact mem_zeroLocus_span_singleton s x
 
-end Helpers_lem_tzn1_cb_blowup_base_change_boundary
+end MMP.CobordantBlowupBaseChangeBoundary

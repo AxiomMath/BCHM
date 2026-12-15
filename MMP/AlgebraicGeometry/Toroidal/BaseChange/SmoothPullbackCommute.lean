@@ -59,7 +59,7 @@ private theorem exists_iso_normalization_pullback_of_isPullback
   let i : X' ≅ pullback j m := hj.isoPullback
   have hi : i.hom ≫ pullback.snd j m = j' := hj.isoPullback_hom_snd
   obtain ⟨e1, he1⟩ :=
-    Helpers_lem_tzn1_base_change_composite.exists_iso_normalization_of_iso i (pullback.snd j m)
+    MMP.BaseChangeComposition.exists_iso_normalization_of_iso i (pullback.snd j m)
       j' hi
   refine ⟨e1 ≪≫ asIso (Scheme.Hom.normalizationPullback j m), ?_⟩
   simp only [Iso.trans_hom, asIso_hom, Category.assoc]

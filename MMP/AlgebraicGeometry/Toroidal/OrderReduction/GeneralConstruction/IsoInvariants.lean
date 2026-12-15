@@ -236,7 +236,7 @@ variable {k : Type u} [Field k] {B W W' : Scheme.{u}} {sB : B ⟶ Spec (.of k)}
 
 private theorem radical_comap_of_isIso (hW : IsLogSmoothOver sB DB f DW) (φ : W' ⟶ W)
     [IsIso φ] : (DW.comap φ).radical = DW.comap φ :=
-  Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hW.isReduced φ
+  MMP.DerivativeIdealChartGenerators.radical_comap_eq hW.isReduced φ
 
 private theorem radical_eq_self (hW : IsLogSmoothOver sB DB f DW) : DW.radical = DW := by
   simpa only [Scheme.IdealSheafData.comap_id] using radical_comap_of_isIso hW (𝟙 W)

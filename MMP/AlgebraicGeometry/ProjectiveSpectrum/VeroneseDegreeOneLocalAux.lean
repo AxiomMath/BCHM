@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.ProjectiveSpectrum.RelativeProjDegreeOne
 public import MMP.AlgebraicGeometry.ProjectiveSpace.NoetherNormalization
 
 /-!
-Helpers of card `lem_tzn1_qt_proj_projective_degree_one_local`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_proj_projective_degree_one_local` is a card.
+Restriction of sections to basic opens and the subring generated in one degree, used to show
+that Veronese generation in degree one is local on the base (`VeroneseDegreeOneLocal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_proj_projective_degree_one_local
+namespace MMP.VeroneseDegreeOneLocal
 
 universe u
 
@@ -370,4 +370,4 @@ theorem mem_genSub_of_cover (d e : ℕ) {ι : Type*} (V : ι → R.base.Opens)
 
 end Helpers
 
-end Helpers_lem_tzn1_qt_proj_projective_degree_one_local
+end MMP.VeroneseDegreeOneLocal

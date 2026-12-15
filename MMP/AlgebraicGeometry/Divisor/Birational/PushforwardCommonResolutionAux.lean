@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.DiscrepancyProperties
 public import MMP.AlgebraicGeometry.MMP.MinimalModel.NefModelEquivalence
 
 /-!
-Helpers of card `lem_bcv_model_pushforward_resolution`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_model_pushforward_resolution` is a card.
+Morphisms preserving generic points and the transforms of prime divisors along them, used for
+push-forward along a common resolution (`Birational/PushforwardCommonResolution.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_model_pushforward_resolution
+namespace MMP.PushforwardCommonResolution
 
 universe u
 
@@ -77,4 +77,4 @@ variable [IsSeparated (X ↘ ⊤_ Scheme)]
 
 end Helpers
 
-end Helpers_lem_bcv_model_pushforward_resolution
+end MMP.PushforwardCommonResolution

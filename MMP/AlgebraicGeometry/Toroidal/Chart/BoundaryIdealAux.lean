@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.MarkedIdeal.ConstructionFunctorial
 
 /-!
-Helpers of card `lem_tsr_res2_chart_boundary_ideal`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_res2_chart_boundary_ideal` is a card.
+Radical monomial ideals and supports of vanishing ideals, used to compute the boundary ideal of a
+smooth toroidal chart (`MMP/AlgebraicGeometry/Toroidal/Chart/BoundaryIdeal.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_res2_chart_boundary_ideal
+namespace MMP.SmoothChartBoundaryIdeal
 
 universe u
 
@@ -105,4 +105,4 @@ lemma comap_suppIdeal_aux {W Y X : Scheme.{u}} [IsAffine X] (g : W ⟶ Y) (h : W
     ← comap_vanishingIdeal_of_smooth h T0 ⟨g.base ⁻¹' (DY : Set Y),
       DY.isClosed.preimage g.continuous⟩ hpre, hB, comap_ofIdealTop_span]
 
-end Helpers_lem_tsr_res2_chart_boundary_ideal
+end MMP.SmoothChartBoundaryIdeal

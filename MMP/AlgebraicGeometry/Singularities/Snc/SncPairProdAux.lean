@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Resolution.SNCPullback
 public import MMP.AlgebraicGeometry.Variety.SmoothVarietyConstructions
 
 /-!
-Helpers of card `lem_tsr_tor_snc_product`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_tor_snc_product` is a card.
+Dimensions, fibres and stalks along pull-back squares of varieties, used for products of snc
+pairs (`SncPairProd.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_tor_snc_product
+namespace MMP.SncPairProduct
 
 universe u
 
@@ -258,4 +258,4 @@ theorem fin_castAdd_ne_natAdd {m n : ℕ} (i : Fin m) (j : Fin n) :
 
 end PullbackVariety
 
-end Helpers_lem_tsr_tor_snc_product
+end MMP.SncPairProduct

@@ -132,9 +132,9 @@ public theorem IsCentrePushforward.existsUnique_isIso_cobordantStrictTransform {
     refine ⟨inferInstance, ?_, ?_⟩
     · rw [← Category.assoc, h1, Category.assoc, hφf, ← Category.assoc, hσH, Category.assoc]
     · rw [comap_radical_of_isIso,
-        Helpers_lem_tzn1_qt_model_torific_reduction.comap_inf_of_isIso,
+        MMP.TorifiedDirectSumReduction.comap_inf_of_isIso,
         ← Scheme.IdealSheafData.comap_comp, h1, Scheme.IdealSheafData.comap_comp, hφD,
-        Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+        MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
         Set.image_singleton, h2, ← hbd]
   · exact hbl.appLE_mem_nonZeroDivisors (𝟙 _) O
 

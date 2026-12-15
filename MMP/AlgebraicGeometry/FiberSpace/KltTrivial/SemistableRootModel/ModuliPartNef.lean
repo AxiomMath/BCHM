@@ -102,7 +102,7 @@ private theorem emb_smul {U : X.Opens} (hU : genericPoint X ∈ U) (r : Γ(X, U)
   have key : ∀ y : X.functionField, emb U y Z = (rationalFunctionsEquivFunctionField X).symm y Z.1 :=
     fun y => rfl
   rw [rationalFunctions_smul_apply, key, key, map_mul, Pi.mul_apply,
-    Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm U r hU
+    MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm U r hU
     Z.1 Z.2]
 
 private theorem emb_mul' (U : X.Opens) (a b : X.functionField) :
@@ -113,7 +113,7 @@ private theorem rf_subsingleton {U : X.Opens} (hU : genericPoint X ∉ U) :
     Subsingleton (ToType ((rationalFunctionsPresheaf X).obj (op U))) := by
   have : IsEmpty {Z : irreducibleComponents X // componentGenericPoint X Z ∈ U} :=
     ⟨fun ⟨Z, hZ⟩ => hU (by
-      rwa [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z] at hZ)⟩
+      rwa [MMP.NonPositiveSections.componentGenericPoint_eq Z] at hZ)⟩
   change Subsingleton (∀ Z : {Z : irreducibleComponents X // componentGenericPoint X Z ∈ U},
     X.presheaf.stalk (componentGenericPoint X Z.1))
   infer_instance
@@ -283,10 +283,10 @@ private theorem mem_G_of_mem {D₁ E : Divisor T}
         T.presheaf.germ U' (genericPoint T) hη' a' :=
       (emb_bijective U' hη').1 (by rw [← e1, hcψ, e2])
     have hmem : emb U' (a * p) ∈ D₁.divisorialSubmodule U' := by
-      rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+      rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
       intro P hP
       have h1 := ha P (hP.mono (Set.inter_subset_inter_right _ hU'))
-      have h2 := (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' (-E) U' p).1
+      have h2 := (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' (-E) U' p).1
         hψ P hP
       rcases h1 with h1 | h1
       · exact Or.inl (by rw [h1, zero_mul])
@@ -342,7 +342,7 @@ private theorem local_data {D₁ E : Divisor T} (hE : E.IsCartier)
   have hloc : ∀ P : MMP.Mori.PrimeDivisor T, (P.support ∩ (U₀ ⊓ U₁ : T.Opens)).Nonempty →
       E.coeff P = T.ord ψx P.genericPoint := fun P hP => by
     rw [hφ P (hP.mono (Set.inter_subset_inter_right _ inf_le_left)), hψx]
-    exact Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField'
+    exact MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField'
       P φ
   obtain ⟨a', hga⟩ : ∃ a' : Γ(T, U₀ ⊓ U₁),
       T.presheaf.germ (U₀ ⊓ U₁) (genericPoint T) hηU a' =
@@ -353,7 +353,7 @@ private theorem local_data {D₁ E : Divisor T} (hE : E.IsCartier)
         T.presheaf.germ U₁ (genericPoint T) (genericPoint_mem_of_mem hxU₁) c :=
     ⟨T.presheaf.map (homOfLE inf_le_right).op c, by rw [TopCat.Presheaf.germ_res_apply]⟩
   have hψmem : emb (U₀ ⊓ U₁) ψx ∈ (-E).divisorialSubmodule (U₀ ⊓ U₁) := by
-    rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+    rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
     intro P hP
     right
     rw [DivisorWithCoeffs.coeff_neg, neg_neg]
@@ -366,7 +366,7 @@ private theorem local_data {D₁ E : Divisor T} (hE : E.IsCartier)
   obtain ⟨uf, rfl⟩ := (emb_bijective _ hηW).2 u
   obtain ⟨α, hα, huf⟩ := exists_of_emb_mem_fam g hg Ψ hbij hηU uf hu
   refine ⟨U₀ ⊓ U₁, hxU, ψx, α, hψ0, hloc, ?_, ?_⟩
-  · exact fun P hP => (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'
+  · exact fun P hP => (MMP.NonPositiveSections.mem_divisorialSubmodule_iff'
       D₁ _ α).1 hα P hP
   · have hr : (rationalFunctionsPresheaf W).map (homOfLE (g.preimage_mono le_top)).op
         (emb (g ⁻¹ᵁ ⊤) w) = emb (g ⁻¹ᵁ (U₀ ⊓ U₁)) w := rfl
@@ -447,7 +447,7 @@ private theorem core_gg {D₁ E : Divisor T} (hE : E.IsCartier)
   have hηU : genericPoint T ∈ U := genericPoint_mem_of_mem hxU
   obtain ⟨a, ha⟩ := (emb_bijective U hηU).2 t.1
   have ha2 : emb U a ∈ (D₁ + E).divisorialSubmodule U := by rw [ha]; exact t.2
-  have haS := (Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' (D₁ + E) U a).1
+  have haS := (MMP.NonPositiveSections.mem_divisorialSubmodule_iff' (D₁ + E) U a).1
     ha2
   have hσ : emb (g ⁻¹ᵁ U) (functionFieldMap g a * psiF Ψ) ∈ G U :=
     mem_G_of_mem g hg Ψ hbij hG haS
@@ -460,7 +460,7 @@ private theorem core_gg {D₁ E : Divisor T} (hE : E.IsCartier)
   choose b hb hwb using fun i => exists_of_mem_G_top g hg Ψ hE hbij hG
     (w := w i) (by rw [hw i]; exact hσ' i)
   refine ⟨U'', hU'', hxU'', m, fun i => ⟨emb ⊤ (b i), ?_⟩, r, ?_⟩
-  · rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+  · rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
     exact fun P _ => hb i P
   · apply Subtype.ext
     have hr1 : (rationalFunctionsPresheaf T).map (homOfLE hU'').op t.1 = emb U'' a := by
@@ -530,13 +530,13 @@ private theorem exists_ample_gg {T : Scheme.{0}} [IsIntegral T] [IsLocallyNoethe
     ∃ (DL : Divisor T) (hDL : DL.IsCartier),
       (haveI := hDL.isInvertibleModule_divisorialSheaf; Stacks.Ample.IsAmple T DL.divisorialSheaf) ∧
       MMP.Intersection.IsGloballyGenerated DL.divisorialSheaf := by
-  obtain ⟨A, hA⟩ := Helpers_thm_bfd_real_basepoint_free.exists_isAmple_cartierSheaf hT
+  obtain ⟨A, hA⟩ := MMP.RealBasepointFree.exists_isAmple_cartierSheaf hT
   have hev := MMP.CartierDivisor.eventually_isGeneratedByGlobalSections_tensorObj_sheaf_zsmul A hA
     (SheafOfModules.unit T.ringCatSheaf)
   obtain ⟨m, hm, hm1⟩ := (hev.and (Filter.eventually_ge_atTop (1 : ℤ))).exists
   lift m to ℕ using (by omega)
   have hm' : 0 < m := by omega
-  obtain ⟨w, hw, ⟨e⟩⟩ := Helpers_thm_bfd_real_basepoint_free.exists_divisor_iso_sheaf (m • A)
+  obtain ⟨w, hw, ⟨e⟩⟩ := MMP.RealBasepointFree.exists_divisor_iso_sheaf (m • A)
   refine ⟨w, hw, ?_, ?_⟩
   · haveI := hw.isInvertibleModule_divisorialSheaf
     exact (Stacks.RelativeVeryAmple.isAmple_congr _ _ e).mpr
@@ -554,8 +554,8 @@ section Assembly
 private theorem mapsGeneric_of_isDominant {S R : Scheme.{0}} [IsIntegral S] [IsIntegral R]
     (p : S ⟶ R) [IsDominant p] : MapsGenericPointsToGenericPoints p := fun Z' =>
   ⟨⟨Set.univ, by rw [irreducibleComponents_eq_singleton]; rfl⟩, by
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq Z',
-      Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq]
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq Z',
+      MMP.NonPositiveSections.componentGenericPoint_eq]
     exact map_genericPoint_of_isDominant p⟩
 
 set_option maxHeartbeats 4000000 in

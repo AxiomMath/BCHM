@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_log_derivations_chart_uniqueness`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_derivations_chart_uniqueness` is a card.
+Projections of a chart, subrings killed by derivations and injectivity of spectrum maps, used to
+show that derivations in a toroidal chart are determined by coordinates and monomials.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_derivations_chart_uniqueness
+namespace MMP.ChartDerivationExt
 
 universe u
 
@@ -367,4 +367,4 @@ theorem algebraMap_comp_mapDomain (k Λ Q : Type u) [Field k] [AddCommMonoid Λ]
 
 end
 
-end Helpers_lem_tzn1_log_derivations_chart_uniqueness
+end MMP.ChartDerivationExt

@@ -67,7 +67,7 @@ namespace MMP
 
 namespace SeqSectionsAux
 
-open Opposite Helpers_lem_tzn1_mk_derivative_ideal_coherent
+open Opposite MMP.DerivativeIdealCoherence
 
 private theorem seq_isLogSmooth {k : Type u} [Field k] {B W : Scheme.{u}} {sB : B ⟶ Spec (.of k)}
     {DB : Mori.Divisor B}

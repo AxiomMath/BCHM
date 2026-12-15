@@ -356,7 +356,7 @@ private theorem ker_specMap_counit (k : Type u) [Field k] :
   set c := CommRingCat.ofHom (Bialgebra.counitAlgHom k k[T;T⁻¹]).toRingHom with hc
   apply le_antisymm
   · apply Scheme.IdealSheafData.le_of_isAffine
-    rw [Helpers_lem_tzn1_base_change_chart_base_units.ofIdealTop_ideal_top, Scheme.Hom.ker_apply]
+    rw [MMP.BaseChartPullback.ofIdealTop_ideal_top, Scheme.Hom.ker_apply]
     intro x hx
     obtain ⟨y, rfl⟩ : ∃ y, x = (Scheme.ΓSpecIso (.of k[T;T⁻¹])).inv y :=
       ⟨(Scheme.ΓSpecIso (.of k[T;T⁻¹])).hom x, by simp⟩
@@ -374,7 +374,7 @@ private theorem ker_specMap_counit (k : Type u) [Field k] :
     rw [Ideal.map_span, Set.image_singleton, map_sub, map_one] at this
     exact this
   · apply Scheme.IdealSheafData.le_of_isAffine
-    rw [Helpers_lem_tzn1_base_change_chart_base_units.ofIdealTop_ideal_top, Scheme.Hom.ker_apply,
+    rw [MMP.BaseChartPullback.ofIdealTop_ideal_top, Scheme.Hom.ker_apply,
       Ideal.span_le]
     intro x hx
     rw [Set.mem_singleton_iff.1 hx]
@@ -416,7 +416,7 @@ private theorem isPullback_slice_left {k : Type u} [Field k] {O : Scheme.{u}}
   set η := Spec.map (CommRingCat.ofHom (Bialgebra.counitAlgHom k k[T;T⁻¹]).toRingHom) with hη
   have hkerfst : (pullback.fst φ η).ker = J := by
     rw [Scheme.IdealSheafData.ker_fst_of_isClosedImmersion, hη, ker_specMap_counit,
-      Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+      MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
       Set.image_singleton, map_sub, map_one, hφ]
   let f : pullback φ η ⟶ J.subscheme :=
     IsClosedImmersion.lift J.subschemeι _ (by rw [Scheme.IdealSheafData.ker_subschemeι, hkerfst])
@@ -510,8 +510,8 @@ private theorem smul_comp_formal {C : Type*} [Category C] [MonoidalCategory C] {
 
 section Boundary
 
-open Helpers_lem_tzn1_al_centre_descends_torus_reduction
-  Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators
+open MMP.ToroidalCentreReassociation
+  MMP.DerivativeIdealChartGenerators
 
 /-- The action map pulls the boundary back to `pr⁻¹(ι⁻¹ D_O)`, and lies over `B`. -/
 private theorem rho_boundary {k : Type u} [Field k] {B O S : Scheme.{u}} {sB : B ⟶ Spec (.of k)}
@@ -590,8 +590,8 @@ public theorem IsLogAction.sliceChart_ofIdealTop_span_sub_one {k : Type u} [Fiel
       ρ.left ≫ fO = (snd G (Over.mk (fS ≫ sB))).left ≫ fS ∧
       DO.comap ρ.left = DS.comap (snd G (Over.mk (fS ≫ sB))).left := by
   intro G ι fS DS ρ
-  open Helpers_lem_tzn1_al_centre_descends_torus_reduction
-    Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators in
+  open MMP.ToroidalCentreReassociation
+    MMP.DerivativeIdealChartGenerators in
   obtain ⟨Φ, hPB⟩ := GradedSliceAux.exists_isPullback_rho sB fO e h hh
   have hPB' := hPB.map (Over.forget _)
   obtain ⟨het, hsur⟩ := GradedSliceAux.powHom_etale_surjective k he
@@ -625,7 +625,7 @@ public theorem IsLogAction.sliceChart_ofIdealTop_span_sub_one {k : Type u} [Fiel
     let ε : G ≅ tG k := tIso k
     haveI : Smooth (tG k).hom := smooth_tG k
     haveI : Smooth (snd (tG k) Z).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux (tG k) Z
+      MMP.NormalizationAffineSections.smooth_snd_left_aux (tG k) Z
     haveI : IsIso (ε.inv ▷ Z).left := inferInstanceAs (IsIso ((Over.forget _).map (ε.inv ▷ Z)))
     have hb := hW.comp_of_smooth (ε.inv ▷ Z).left
     have em : (ε.inv ▷ Z).left ≫ (snd G Z).left = (snd (tG k) Z).left :=

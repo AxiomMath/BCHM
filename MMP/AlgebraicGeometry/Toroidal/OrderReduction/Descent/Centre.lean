@@ -87,7 +87,7 @@ public theorem IsToroidalCentre.of_etale_of_weightedSectionIdeal_comap_eq {k : T
   haveI hetφ : Etale ch.φ := ch.etale_φ
   haveI hsmφ : Smooth ch.φ := inferInstance
   have hrad : (DV.comap c).radical = DV.comap c :=
-    Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+    MMP.DerivativeIdealChartGenerators.radical_comap_eq
       hV.isReduced c
   have hbd : DV.comap (ch.φ ≫ c) = ((DV.comap c).radical).comap ch.φ :=
     (Scheme.IdealSheafData.comap_comp DV ch.φ c).trans

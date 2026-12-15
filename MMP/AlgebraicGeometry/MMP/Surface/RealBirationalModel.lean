@@ -43,12 +43,12 @@ import MMP.AlgebraicGeometry.MMP.Contraction.DivisorialContractionKlt
 public import MMP.AlgebraicGeometry.Chow.FieldSituation
 
 /-!
-# thm mmp surface real birational model
+# Real birational models of surfaces
 
-Chain fold of: `thm_mmp_surface_real_birational_model`.
+The MMP for real klt surface pairs (`exists_surface_divisorial_chain_isRealKltPair`).
 -/
 
-/-! ### `thm_mmp_surface_real_birational_model` -/
+/-! ### Real birational models of surfaces -/
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 

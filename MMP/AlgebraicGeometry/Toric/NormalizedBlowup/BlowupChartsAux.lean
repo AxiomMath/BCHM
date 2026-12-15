@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_blowup_chart`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_blowup_chart` is a card.
+Products of monomials in a monoid algebra, used for the charts of the blow-up of a monomial ideal
+(`MMP/AlgebraicGeometry/Toric/NormalizedBlowup/BlowupCharts.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_blowup_chart
+namespace MMP.MonomialBlowupCharts
 
 universe u v w
 
@@ -27,4 +27,4 @@ theorem of'_mul_of' {k : Type u} [CommRing k] {M : Type v} [AddCommGroup M] (x y
       AddMonoidAlgebra.of' k M (x + y) := by
   simp [AddMonoidAlgebra.of'_apply, AddMonoidAlgebra.single_mul_single]
 
-end Helpers_lem_tsr_blowup_chart
+end MMP.MonomialBlowupCharts

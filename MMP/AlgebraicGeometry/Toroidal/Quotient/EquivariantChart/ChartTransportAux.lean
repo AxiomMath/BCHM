@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_equivariant_neighbourhood_chart_transport`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_equivariant_neighbourhood_chart_transport` is a card.
+Restriction isomorphisms and étale lifts to affine-space pullbacks, used to transport a toroidal
+chart along an étale map and a smaller base chart (`ChartTransport.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_equivariant_neighbourhood_chart_transport
+namespace MMP.ToroidalChartTransport
 
 universe u
 
@@ -121,4 +121,4 @@ theorem exists_etale_lift_affineSpace_pullback {A V' V Q U' : Scheme.{u}} {n : T
   · rw [reassoc_of% hover]; simp [p]
   · intro j; simp [ψ, AffineSpace.homOfVector_appTop_coord]
 
-end Helpers_lem_tzn1_qt_equivariant_neighbourhood_chart_transport
+end MMP.ToroidalChartTransport

@@ -205,12 +205,12 @@ private theorem euler_exists_aux {k : Type u} [Field k] {Y : Scheme.{u}} (g : Y 
     exact IsPullback.of_hasPullback _ _
   haveI : IsAffine ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).left :=
     inferInstanceAs (IsAffine (Spec (.of k[T;T⁻¹])))
-  have hL := Helpers_lem_tzn1_log_derivations_chart_base_change.localData H
+  have hL := MMP.DerivationsOfBaseChange.localData H
     (eulerDerTop k : Derivation ℤ Γ(((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).left, ⊤)
       Γ(((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).left, ⊤))
     (fun z => eulerDerTop_kill k z)
   obtain ⟨D, hD⟩ :=
-    Helpers_lem_tzn1_log_derivations_chart_base_change.exists_derivation_of_localData hL
+    MMP.DerivationsOfBaseChange.exists_derivation_of_localData hL
   exact ⟨D, (hD _).trans (congrArg _ (eulerDerTop_T k))⟩
 
 /-- A derivation preserving an ideal sheaf `J` preserves its radical, when the rings of sections

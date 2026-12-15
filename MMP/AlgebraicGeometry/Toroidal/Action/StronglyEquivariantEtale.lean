@@ -834,7 +834,7 @@ public theorem exists_away_fixedPoints_tensorProduct_ringEquiv {k H A B : Type*}
       (FixedPoints.subalgebra k A H) fun b h => by
         simp [← hequiv, FixedPoints.mem_subalgebra.1 b.2 h]).toAlgebra
   haveI := Fintype.ofFinite H
-  obtain ⟨χ, hχ⟩ := Helpers_lem_tzn1_qt_orbit_closure.exists_algHom_ker_eq (k := k) (A := A) m
+  obtain ⟨χ, hχ⟩ := MMP.ToricOrbitClosure.exists_algHom_ker_eq (k := k) (A := A) m
   subst hχ
   haveI hprime : (RingHom.ker χ).IsPrime := RingHom.ker_isPrime χ
   have hEt := isEtaleAt_fixedPoints_comap (k := k) hequiv (RingHom.ker χ) hm

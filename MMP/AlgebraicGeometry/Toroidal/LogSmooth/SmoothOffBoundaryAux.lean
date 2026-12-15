@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.RingTheory.RegularLocalRing.QuotientRegularIff
 
 /-!
-Helpers of card `lem_tzn1_log_smooth_smooth_off_boundary`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_log_smooth_smooth_off_boundary` is a card.
+Smoothness is local on the source and passes through étale charts, used to show that log smooth
+schemes are smooth off the boundary (`SmoothOffBoundary.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_log_smooth_smooth_off_boundary
+namespace MMP.LogSmoothSmoothOffBoundary
 
 universe u
 
@@ -71,4 +71,4 @@ theorem smooth_restrict_compl_of_chart {U M Vs W B : Scheme.{u}} (φ : U ⟶ W) 
     simpa only [Category.assoc] using this
   infer_instance
 
-end Helpers_lem_tzn1_log_smooth_smooth_off_boundary
+end MMP.LogSmoothSmoothOffBoundary

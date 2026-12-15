@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Divisor.SmoothWeilCartier
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleBasics
 
 /-!
-Helpers of card `lem_nak_order_ample_zero`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_nak_order_ample_zero` is a card.
+Clearing denominators of finitely many rationals, used to show that ample divisors have
+asymptotic order zero (`AmpleZero.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_nak_order_ample_zero
+namespace MMP.AmpleAsymptoticOrderZero
 
 open CategoryTheory AlgebraicGeometry
 
@@ -41,4 +41,4 @@ theorem exists_nat_pos_mul_rat_eq_int {ι : Type*} [Fintype ι] (q : ι → ℚ)
   push_cast
   linear_combination (c : ℚ) * this
 
-end Helpers_lem_nak_order_ample_zero
+end MMP.AmpleAsymptoticOrderZero

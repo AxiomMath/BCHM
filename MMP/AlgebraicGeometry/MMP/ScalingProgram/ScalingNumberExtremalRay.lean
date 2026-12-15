@@ -231,7 +231,7 @@ public theorem IsLogCanonical.exists_isExtremalRay_isRelativelyNef_add_smul
     refine RDivisor.isBigOver_of_rLinearlyEquivalentOver_add hUv π hAbig.1 hA'amp
       (le_refl (0 : RDivisor X)) ?_
     show QDivisor.toRDivisor A' - (QDivisor.toRDivisor A' + 0) ∈
-      Helpers_lem_bcv_linear_ample.relSubOver π
+      MMP.BigBoundaryToAmpleLinear.relSubOver π
     rw [add_zero, sub_self]
     exact Submodule.zero_mem _
   have hnum : IsWeilNumericallyEquivalentOver ℂ sX π

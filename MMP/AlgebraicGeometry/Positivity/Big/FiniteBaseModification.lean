@@ -159,7 +159,7 @@ public theorem isBigOver_comp_iff {X Ũ U : Scheme.{u}} [IsLocallyNoetherian X] 
   have hdim : topologicalKrullDim Ũ = topologicalKrullDim U :=
     topologicalKrullDim_eq_of_isFinite_of_isDominant ν
   haveI : Nonempty (ν ⁻¹ᵁ V) := ⟨⟨y, hy⟩⟩
-  haveI : IsDominant (ν ⁻¹ᵁ V).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (ν ⁻¹ᵁ V).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   have hdom : IsDominant (π ≫ ν) → IsDominant π := by
     intro hd
     haveI : Nonempty (π ⁻¹ᵁ (ν ⁻¹ᵁ V)) := by

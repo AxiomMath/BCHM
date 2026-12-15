@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `prop_c01_pushforward_div_norm`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `prop_c01_pushforward_div_norm` is a card.
+Finiteness of fraction-field extensions for algebraic finite-type algebras, used for push-forwards
+of principal divisors (`MMP/AlgebraicGeometry/Chow/PushforwardDivCycleNorm.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_prop_c01_pushforward_div_norm
+namespace MMP.PushforwardDivCycleNorm
 
 universe u
 
@@ -53,4 +53,4 @@ theorem finite_fractionRing_of_finiteType_of_isAlgebraic' {A B K L : Type*} [Com
   exact IntermediateField.topEquiv.toLinearEquiv.finiteDimensional
 
 
-end Helpers_prop_c01_pushforward_div_norm
+end MMP.PushforwardDivCycleNorm

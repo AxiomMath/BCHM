@@ -607,7 +607,7 @@ private noncomputable def tIso (k : Type u) [Field k] :
 
 private theorem smooth_tG (k : Type u) [Field k] : Smooth (tG k).hom := by
   haveI : Algebra.Smooth k (AddMonoidAlgebra k (ULift.{u} ℤ)) :=
-    Helpers_lem_tzn1_qt_drop_units_boundary.algebraSmooth_addMonoidAlgebra_of_free
+    MMP.UnitRootCoverBoundary.algebraSmooth_addMonoidAlgebra_of_free
   show Smooth (Spec.map (CommRingCat.ofHom (algebraMap k (AddMonoidAlgebra k (ULift.{u} ℤ)))))
   rw [HasRingHomProperty.Spec_iff (P := @Smooth)]
   exact RingHom.smooth_algebraMap.2 inferInstance
@@ -655,10 +655,10 @@ private theorem ofIdealTop_le_iff' {X : Scheme.{u}} [IsAffine X] (J : Ideal Γ(X
   constructor
   · intro h
     have := Scheme.IdealSheafData.le_def.1 h ⟨⊤, isAffineOpen_top X⟩
-    rwa [Helpers_lem_tzn1_base_change_chart_base_units.ofIdealTop_ideal_top] at this
+    rwa [MMP.BaseChartPullback.ofIdealTop_ideal_top] at this
   · intro h
     apply Scheme.IdealSheafData.le_of_isAffine
-    rwa [Helpers_lem_tzn1_base_change_chart_base_units.ofIdealTop_ideal_top]
+    rwa [MMP.BaseChartPullback.ofIdealTop_ideal_top]
 
 variable (k : Type u) [Field k]
 
@@ -706,7 +706,7 @@ private theorem tH_appTop (V : Over (Spec (.of k))) [IsAffine V.left] :
     (tH k V).subschemeι.appTop (tU k V) = 1 := by
   haveI : IsAffine (tG k ⊗ V).left := isAffine_tG_tensor V
   have hmem : tU k V - 1 ∈ (tH k V).ideal ⟨⊤, isAffineOpen_top _⟩ := by
-    rw [Helpers_lem_tzn1_base_change_chart_base_units.ofIdealTop_ideal_top]
+    rw [MMP.BaseChartPullback.ofIdealTop_ideal_top]
     exact Ideal.subset_span ⟨0, rfl⟩
   rw [← Scheme.IdealSheafData.ker_subschemeι_app, RingHom.mem_ker] at hmem
   have h : (tH k V).subschemeι.appTop (tU k V - 1) = 0 := hmem
@@ -767,7 +767,7 @@ private theorem isIso_tH_snd (V : Over (Spec (.of k))) [IsAffine V.left] :
     · simp only [Category.assoc, hsnd, Category.comp_id]
   · rw [← Category.assoc, hs', hsnd]
 
-open Helpers_lem_tzn1_al_centre_descends_torus_reduction in
+open MMP.ToroidalCentreReassociation in
 /-- **Local descent.** If `𝔾ₘ × V`, with boundary the preimage of a reduced boundary `D_V` of the
 affine scheme `V`, is log smooth, then so is `V`. -/
 private theorem isLogSmoothOver_of_tensor_affine [CharZero k] {B : Scheme.{u}}
@@ -844,8 +844,8 @@ private theorem nonempty_chart_of_open {B Y : Scheme.{u}} {sB : B ⟶ Spec (.of 
   · simpa using c.pr_comp_ψ
   · exact (Scheme.IdealSheafData.comap_comp DY c.φ V.ι).trans c.comap_eq
 
-open Helpers_lem_tzn1_qt_normalized_blowup_action
-  Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators in
+open MMP.NormalizationAffineSections
+  MMP.DerivativeIdealChartGenerators in
 /-- **Descent of log smoothness along `𝔾 ×`.** If `𝔾 × Z`, with the preimage of a reduced
 boundary `D_Z` of `Z`, is log smooth over `B`, so is `Z`. -/
 private theorem isLogSmoothOver_of_tensor [CharZero k] {B : Scheme.{u}} {sB : B ⟶ Spec (.of k)}
@@ -892,8 +892,8 @@ private theorem assoc_snd_aux (X A Z : Over (Spec (.of k))) (e : A ≅ tG k) :
     (X ◁ (e.inv ▷ Z)) ≫ (α_ X A Z).inv ≫ snd (X ⊗ A) Z = snd X (tG k ⊗ Z) ≫ snd (tG k) Z := by
   simp
 
-open Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators
-  Helpers_lem_tzn1_qt_normalized_blowup_action in
+open MMP.DerivativeIdealChartGenerators
+  MMP.NormalizationAffineSections in
 /-- **Descent of log smoothness along `𝔾ₘʲ ×`.** If `Q ≅ 𝔾ₘʲ × Z` over `B`, with the boundary of
 `Q` the preimage of the reduced boundary `D_Z`, and `Q` is log smooth, then so is `Z`. -/
 private theorem isLogSmoothOver_of_torusN_tensor [CharZero k] {B : Scheme.{u}}
@@ -986,7 +986,7 @@ end TorusGroup
 
 section SchemeLevel
 
-open Scheme.IdealSheafData Helpers_lem_tzn1_al_centre_descends_torus_reduction in
+open Scheme.IdealSheafData MMP.ToroidalCentreReassociation in
 private theorem radical_comap_of_retract {X Y Z : Scheme.{u}} (I : Z.IdealSheafData)
     (hI : I.radical = I) (a : Y ⟶ Z) [IsIso a] (i : X ⟶ Z) (s : Y ⟶ X) (σ : X ⟶ Y)
     (hσ : σ ≫ s = 𝟙 X) (hcomm : I.comap a = (I.comap i).comap s) :
@@ -1005,7 +1005,7 @@ private theorem radical_comap_of_retract {X Y Z : Scheme.{u}} (I : Z.IdealSheafD
 
 private theorem radical_eq_of_isReduced {W : Scheme.{u}} {DW : W.IdealSheafData}
     (hred : IsReduced DW.subscheme) : DW.radical = DW := by
-  have := Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hred
+  have := MMP.DerivativeIdealChartGenerators.radical_comap_eq hred
     (𝟙 W)
   simpa using this
 

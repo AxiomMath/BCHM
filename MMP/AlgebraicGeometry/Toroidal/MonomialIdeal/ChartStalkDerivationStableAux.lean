@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_or_monomial_chart_form`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_monomial_chart_form` is a card.
+Germs of ideals under specialization and the base chart map of a toroidal chart, used to show that
+derivation-stable ideals in its stalks are monomial (`ChartStalkDerivationStable.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_monomial_chart_form
+namespace MMP.ChartStalkDerivationStable
 
 universe u
 
@@ -215,4 +215,4 @@ end Restricted
 
 
 
-end Helpers_lem_tzn1_or_monomial_chart_form
+end MMP.ChartStalkDerivationStable

@@ -118,7 +118,7 @@ private theorem simpleCond_of_bijective {R R' : Type u} [CommRing R] [IsLocalRin
     simp only [RingHom.comp_apply] at h3 h4
     rw [h3, ← h4]
   have key := H Rh σ hσ
-  have hB := Helpers_lem_tzn1_qt_toroidal_etale.branches_map_equiv ψ (algebraMap R Rh)
+  have hB := MMP.ToroidalAutomorphismEtaleLocal.branches_map_equiv ψ (algebraMap R Rh)
     (algebraMap R' Rh') Ee (RingHom.ext fun r => congrArg (fun φ => φ r) hE) I I' hI
   intro 𝔭' h𝔭'
   rw [hB] at h𝔭'
@@ -170,7 +170,7 @@ private theorem simpleEndoAt_of_etale {X X' : Scheme.{u}} (g : X' ⟶ X) [Etale 
     simpa [CommRingCat.hom_comp, RingHom.comp_assoc] using e
   have hI : (IdealSheafData.stalk (D.comap g) x').radical =
       ((IdealSheafData.stalk D (g x')).map (g.stalkMap x').hom).radical := by
-    rw [Helpers_lem_tzn1_cb_branches_monomial.stalk_comap_aux]
+    rw [MMP.MonomialBranches.stalk_comap_aux]
   change SimpleCond ((X.presheaf.stalkCongr (.of_eq hx.symm)).hom ≫ h.stalkMap (g x')).hom
       (IdealSheafData.stalk D (g x')) at H
   change SimpleCond ((X'.presheaf.stalkCongr (.of_eq hx'.symm)).hom ≫ h'.stalkMap x').hom
@@ -562,7 +562,7 @@ private theorem exists_equivariantChartNeighborhood_good {k : Type u} [Field k] 
   haveI := c.isBaseChart.smooth
   obtain ⟨-, hN, -⟩ := isDomain_isNoetherianRing_isIntegrallyClosed_addMonoidAlgebra k c.Q
   haveI : IsLocallyNoetherian (Spec (.of (AddMonoidAlgebra k c.Q))) := inferInstance
-  haveI := @Helpers_lem_tzn1_log_smooth_boundary_codim_one.isLocallyNoetherian_affineSpace_pullback
+  haveI := @MMP.LogSmoothBoundaryCodimOne.isLocallyNoetherian_affineSpace_pullback
     _ _ _ _ c.isBaseChart.smooth
     (Spec.map (CommRingCat.ofHom (AddMonoidAlgebra.mapDomainRingHom k c.θ))) _
     (ULift.{u} (Fin c.m)) _

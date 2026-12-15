@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Divisor.DivisorialSheaf
 public import MMP.AlgebraicGeometry.Morphisms.Birational.BirationalFunctionField
 
 /-!
-Helpers of card `lem_bnv_plt_section_lift`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bnv_plt_section_lift` is a card.
+Round-downs of divisors and local equations of Cartier divisors, to lift sections from a divisor.
+Used in `MMP/AlgebraicGeometry/MMP/Nonvanishing/PltDatum/SectionLift.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bnv_plt_section_lift
+namespace MMP.PltDatumSectionLift
 
 open CategoryTheory AlgebraicGeometry
 attribute [local instance] AlgebraicGeometry.PrimeDivisor.integral
@@ -95,4 +95,4 @@ theorem toRDivisor_smul_aux {Y : Scheme.{0}} (q : ℚ) (D : QDivisor Y) :
 
 end Aux
 
-end Helpers_lem_bnv_plt_section_lift
+end MMP.PltDatumSectionLift

@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_qt_orbit_closure`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_orbit_closure` is a card.
+Additive characters separating points, used to describe the orbit closure of a point of an
+affine toric variety (`MMP/AlgebraicGeometry/Toric/OrbitClosure.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_orbit_closure
+namespace MMP.ToricOrbitClosure
 
 open AlgebraicGeometry
 
@@ -109,4 +109,4 @@ lemma eq_zero_of_sum_addChar_eq_zero {k : Type*} [Field k] [IsAlgClosed k] {Q : 
   rw [Finset.sum_apply]
   exact h t
 
-end Helpers_lem_tzn1_qt_orbit_closure
+end MMP.ToricOrbitClosure

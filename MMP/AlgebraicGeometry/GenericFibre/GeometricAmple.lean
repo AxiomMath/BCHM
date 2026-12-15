@@ -188,8 +188,8 @@ private theorem ord_map_pullback_fst_genericPoint' {k L : Type u} [Field k] [Cha
     (isReduced_quotient_stalkMap_pullback_fst_of_forall
       (fun _ _ _ => isReduced_tensor_of_charZero) f Q.genericPoint)
     (rationalFunctionsEquivFunctionField Z φ)
-  rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
-    Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
+  rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' Q,
+    MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' P]
   simpa using key
 
 end Orders
@@ -321,7 +321,7 @@ private theorem coeff_restrictAlong_bcFst {k L : Type u} [Field k] [CharZero k] 
         (genericPoint_specializes _)).eq
     rw [DivisorWithCoeffs.restrictAlong, DivisorWithCoeffs.coeff, Finsupp.ofSupportFinite_coe,
       dif_neg hc,
-      Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' E]
+      MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' E]
     have hne : (rationalFunctionsEquivFunctionField Z (φ : RationalFunctions Z)) ≠ 0 :=
       (φ.isUnit.map (rationalFunctionsEquivFunctionField Z)).ne_zero
     have := ord_functionFieldMap_eq_zero_of_map_genericPoint (bcFst L f) E hgen hne

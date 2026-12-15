@@ -109,7 +109,7 @@ private theorem rationalFunctionsEquiv_toRationalFunctionsPresheaf {X : Scheme.{
       X.germToFunctionField ⊤ s := by
   refine ((Mori.rationalFunctionsEquivFunctionField X).symm_apply_eq.1 ?_).symm
   funext Z
-  exact Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := X) (⊤ : X.Opens) s trivial Z trivial
 
 private theorem ΓSpecIso_inv_hom_hom_apply (R : CommRingCat.{0}) (y : R) :
@@ -342,9 +342,9 @@ private theorem exists_ray_ord_character_of_isOpenImmersion
   rw [hab', map_mul, mul_div_assoc, div_self hb'', mul_one, AddMonoidAlgebra.of'_apply,
     monomialValuation_single ℂ p v (one_mem _) m] at hord
   have hord1 : Mori.PrimeDivisor.ord D₀ ψ = Mori.PrimeDivisor.ord D (φ m) := by
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' D₀ ψ,
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' D₀ ψ,
       hψ, MMP.Positivity.ord_functionFieldMap_of_isIso j D₀ D hg _,
-      ← Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' D
+      ← MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' D
         (φ m)]
   rw [← hord1]
   exact_mod_cast hord

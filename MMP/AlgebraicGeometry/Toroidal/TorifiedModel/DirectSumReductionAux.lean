@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Toroidal.OrderReduction.CentreDescent.TorusR
 public import MMP.AlgebraicGeometry.Toroidal.CobordantBlowup.Centre.RestrictedAdaptedChartAux
 
 /-!
-Helpers of card `lem_tzn1_qt_model_torific_reduction`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_model_torific_reduction` is a card.
+Ideal sheaves, regularity and local noetherianity under isomorphisms, used to reduce the torified
+model to the model of a direct sum (`DirectSumReduction.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_model_torific_reduction
+namespace MMP.TorifiedDirectSumReduction
 
 universe u
 
@@ -61,7 +61,7 @@ lemma isLocallyNoetherian_affineSpace_of_smooth {S T : Scheme.{u}} (t : S ⟶ T)
     IsLocallyNoetherian 𝔸(n; S) := by
   haveI : Smooth (𝔸(n; S) ↘ S) := inferInstance
   haveI : LocallyOfFiniteType (𝔸(n; S) ↘ S ≫ t) := inferInstance
-  exact Helpers_lem_tzn1_qt_slice_torified_compare.isLocallyNoetherian_of_lft_aux
+  exact MMP.CompareTorifiedSliceModel.isLocallyNoetherian_of_lft_aux
     (X := 𝔸(n; S)) (Y := T) (𝔸(n; S) ↘ S ≫ t)
 
 
@@ -70,9 +70,9 @@ lemma regular_of_iso {X Y : Scheme.{u}} (β : X ≅ Y) [IsLocallyNoetherian X]
     [IsNormal X] : IsLocallyNoetherian Y ∧ IsNormal Y := by
   refine ⟨?_, ?_⟩
   · haveI : LocallyOfFiniteType β.inv := inferInstance
-    exact Helpers_lem_tzn1_qt_slice_torified_compare.isLocallyNoetherian_of_lft_aux
+    exact MMP.CompareTorifiedSliceModel.isLocallyNoetherian_of_lft_aux
       (X := Y) (Y := X) β.inv
   · haveI : Smooth β.inv := inferInstance
     exact isNormal_of_smooth β.inv
 
-end Helpers_lem_tzn1_qt_model_torific_reduction
+end MMP.TorifiedDirectSumReduction

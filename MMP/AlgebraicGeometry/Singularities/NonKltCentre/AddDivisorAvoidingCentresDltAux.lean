@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Singularities.Snc.RestrictOpen
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyWithRestrictOpen
 
 /-!
-Helpers of card `lem_bcv_add_divisor_avoiding_centres_dlt`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_add_divisor_avoiding_centres_dlt` is a card.
+Restriction of a divisor to an open set missing its support, used to show that adding a
+divisor avoiding the non-klt centres keeps a pair dlt (`AddDivisorAvoidingCentresDlt.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_add_divisor_avoiding_centres_dlt
+namespace MMP.AvoidingCentresDlt
 
 universe u
 
@@ -46,4 +46,4 @@ theorem restrictOpen_eq_zero_of_forall_notMem_supp {H : RDivisor X} (U : X.Opens
 
 end Restriction
 
-end Helpers_lem_bcv_add_divisor_avoiding_centres_dlt
+end MMP.AvoidingCentresDlt

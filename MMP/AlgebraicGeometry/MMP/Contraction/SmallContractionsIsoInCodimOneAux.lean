@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.MMP.Contraction.Defs
 
 /-!
-Helpers of card `lem_bcv_scaling_small_iso_codim_one`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_scaling_small_iso_codim_one` is a card.
+Closures of images of prime divisors and their codimension, used to show that two small contractions
+to one base are isomorphic in codimension one.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_scaling_small_iso_codim_one
+namespace MMP.SmallContractionsIsoCodimOne
 
 universe u
 
@@ -217,4 +217,4 @@ lemma equiv_partialIso_of_comp_eq {Xp : Scheme.{u}} [IrreducibleSpace X]
 
 end Schemes
 
-end Helpers_lem_bcv_scaling_small_iso_codim_one
+end MMP.SmallContractionsIsoCodimOne

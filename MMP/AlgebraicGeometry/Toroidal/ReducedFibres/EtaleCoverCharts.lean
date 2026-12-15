@@ -81,7 +81,7 @@ private lemma isSNCChart_comp_etale {k : Type u} [Field k] {B : Scheme.{u}}
     rfl
   · intro j
     rw [Scheme.IdealSheafData.comap_comp, h.comap_idealSheaf j]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_ofIdealTop_span ε (z j)
+    exact MMP.SmoothChartBoundaryIdeal.comap_ofIdealTop_span ε (z j)
   · have h1 : (ε ≫ q).base ⁻¹' (D.supp : Set B) = ε.base ⁻¹' (q.base ⁻¹' (D.supp : Set B)) := rfl
     rw [h1, h.preimage_supp, hzl, Set.image_singleton, map_prod]
 

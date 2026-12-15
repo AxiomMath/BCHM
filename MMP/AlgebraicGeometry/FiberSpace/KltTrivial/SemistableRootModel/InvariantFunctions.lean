@@ -914,19 +914,19 @@ private theorem mem_range_functionFieldMap_aux {k : Type u} [Field k] {X Y T V X
     intro g x
     calc functionFieldMap (gV g).hom (functionFieldMap ρ x)
         = functionFieldMap ((gV g).hom ≫ ρ) x :=
-          (Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply _ _ x).symm
+          (MMP.EtaleHenselization.functionFieldMap_comp_apply _ _ x).symm
       _ = functionFieldMap (ρ ≫ (rootCoverAut k X b a g).hom) x := by
           rw [functionFieldMap_congr (hgρ g)]
-      _ = _ := Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply _ _ x
+      _ = _ := MMP.EtaleHenselization.functionFieldMap_comp_apply _ _ x
   have hσh : ∀ g y, functionFieldMap (gV g).hom (functionFieldMap h y) = functionFieldMap h y := by
     intro g y
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
       functionFieldMap_congr (hgh g)]
   have hĝπ : ∀ g x, functionFieldMap (rootCoverAut k X b a g).hom
       (functionFieldMap (rootCoverHom b a).fromNormalization x) =
       functionFieldMap (rootCoverHom b a).fromNormalization x := by
     intro g x
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
       functionFieldMap_congr (rootCoverAut_comp_fromNormalization b a g)]
   haveI hcz : CharZero V.functionField :=
     charZero_of_injective_ringHom
@@ -943,12 +943,12 @@ private theorem mem_range_functionFieldMap_aux {k : Type u} [Field k] {X Y T V X
   · refine ⟨functionFieldMap νX x, ?_⟩
     change functionFieldMap ν (functionFieldMap νX x) =
       functionFieldMap ρ (functionFieldMap (rootCoverHom b a).fromNormalization x)
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
-      ← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
+      ← MMP.EtaleHenselization.functionFieldMap_comp_apply,
       functionFieldMap_congr hνX]
   · refine ⟨functionFieldMap fT z, ?_⟩
     change functionFieldMap ν (functionFieldMap fT z) = functionFieldMap h z
-    rw [← Helpers_lem_tsr_etale_divisor_lift.functionFieldMap_comp_apply,
+    rw [← MMP.EtaleHenselization.functionFieldMap_comp_apply,
       functionFieldMap_congr hνfT]
 
 end Geometry

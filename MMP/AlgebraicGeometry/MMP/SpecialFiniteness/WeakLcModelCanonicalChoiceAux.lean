@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.MMP.ExceptionalCodimensionCartier
 public import MMP.AlgebraicGeometry.Singularities.DiscrepancyExistence
 
 /-!
-Helpers of card `lem_bsl_bad_plt_canonical_choice`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bsl_bad_plt_canonical_choice` is a card.
+Principal divisors are relatively nef, used to show weak lc models ignore the canonical divisor.
+Used in `MMP/AlgebraicGeometry/MMP/SpecialFiniteness/WeakLcModelCanonicalChoice.lean`.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bsl_bad_plt_canonical_choice
+namespace MMP.WeakLcModelCanonicalChoice
 
 universe u
 
@@ -45,4 +45,4 @@ theorem isRelativelyNef_principal {k : Type u} [Field k] {Y V : Scheme.{u}}
 
 end Aux
 
-end Helpers_lem_bsl_bad_plt_canonical_choice
+end MMP.WeakLcModelCanonicalChoice

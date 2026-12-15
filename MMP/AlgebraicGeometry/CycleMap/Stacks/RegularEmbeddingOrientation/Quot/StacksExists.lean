@@ -20,7 +20,7 @@ orientation class (Thom class and excision,
 
 * `MMP.Modules.RegularImbeddingOrientationDatum.nonempty_of_isRegularClosedImmersionOfCodim`
 * `MMP.Modules.exists_isRegularImbeddingOrientationClass`: the existence half of
-  `lem_ext_c19_orientation_class_independent`.
+  the statement that the orientation class exists and is independent of choices (Fulton, §19.2).
 -/
 
 @[expose] public noncomputable section

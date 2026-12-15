@@ -5,13 +5,13 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Resolution.Principalization.ResolutionPrincipalization
 
 /-!
-Helpers of card `lem_tzn1_or_resolve_closed`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_or_resolve_closed` is a card.
+Supports of products of divisors and pullbacks of Cartier divisors, used for base modifications
+swallowing a closed subset and principalizing ideals (`BaseModificationPrincipalization.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_or_resolve_closed
+namespace MMP.BaseModificationPrincipalization
 
 universe u v
 
@@ -57,4 +57,4 @@ theorem isEffectiveCartierDivisor_comap_of_mul_prod' {X Y : Scheme.{u}} (g : Y ‚
   rw [‚Üê Finset.mul_prod_erase Finset.univ I (Finset.mem_univ j), mul_left_comm, comap_mul] at h
   exact isEffectiveCartierDivisor_left_of_mul _ _ h
 
-end Helpers_lem_tzn1_or_resolve_closed
+end MMP.BaseModificationPrincipalization

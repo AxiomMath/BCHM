@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_bcv_diophantine`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_diophantine` is a card.
+Clearing denominators and rational functionals, used for Diophantine approximation by rational
+points of a rational polytope (`RationalPolytopeApproximation.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_diophantine
+namespace MMP.RationalPolytopeApproximation
 
 
 /-- A finite family of rationals has a common positive natural denominator. -/
@@ -58,4 +58,4 @@ theorem exists_rat_functional {n m : ℕ} {e : Fin m → Fin n → ℚ}
 
 
 
-end Helpers_lem_bcv_diophantine
+end MMP.RationalPolytopeApproximation

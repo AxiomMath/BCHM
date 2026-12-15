@@ -6,13 +6,13 @@ public import MMP.AlgebraicGeometry.Positivity.RoundDownAlgebraFiniteType
 public import MMP.AlgebraicGeometry.Morphisms.Separated
 
 /-!
-Helpers of card `lem_bfm_e_to_f_1p`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_e_to_f_1p` is a card.
+Round-down of a natural multiple of a `ℚ`-divisor as an `ℝ`-divisor, used to show that the section
+algebra of an F-datum is finitely generated.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_e_to_f_1p
+namespace MMP.DatumSectionAlgebraFiniteType
 
 open CategoryTheory AlgebraicGeometry Opposite
 open MMP.Mori MMP.Flips
@@ -41,4 +41,4 @@ theorem roundDown_nsmul_toRDivisor {Y : Scheme.{0}} (M : QDivisor Y) (m : ℕ) :
 
 end Aux
 
-end Helpers_lem_bfm_e_to_f_1p
+end MMP.DatumSectionAlgebraFiniteType

@@ -58,7 +58,7 @@ public theorem comap_smul_eq_comap_snd_of_comap_flat_surjective {S : Scheme.{u}}
     (hL : (L.comap c.left).comap (ModObj.smul (M := T) (X := X)).left =
       (L.comap c.left).comap (snd T X).left) :
     L.comap (ModObj.smul (M := T) (X := Y)).left = L.comap (snd T Y).left := by
-  have hpb := Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux T c
+  have hpb := MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux T c
   haveI : Flat (T ◁ c).left := MorphismProperty.of_isPullback (P := @Flat) hpb.flip inferInstance
   haveI : Surjective (T ◁ c).left :=
     MorphismProperty.of_isPullback (P := @Surjective) hpb.flip inferInstance

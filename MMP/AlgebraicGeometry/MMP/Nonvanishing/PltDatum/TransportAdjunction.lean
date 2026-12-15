@@ -240,7 +240,7 @@ private theorem isRestriction_transformDivisor_iso {W W' S S' : Scheme.{u}}
       (fun Z => by
         have := hgen' i Z
         rwa [hjj] at this)
-    have h3 := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom hjj.symm
+    have h3 := MMP.DltLogCanonical.isPullback_of_eq_hom hjj.symm
       (hB' := hgen' i) h2
     rw [Divisor.IsPullback.eq (hLc i) h1 h3] at hQ
     exact hQ
@@ -270,7 +270,7 @@ private theorem isRestriction_restrictOpen {Z S : Scheme.{u}} [IsIntegral Z]
     {P_O : Mori.PrimeDivisor O} (hP : OpenWeilRestriction.primeDivisorMap O.ι P_O = P)
     {D : RDivisor Z} {G : RDivisor S} (h : RDivisor.IsRestriction j₀ P D G) :
     RDivisor.IsRestriction j P_O (DivisorWithCoeffs.restrictOpen O D) G := by
-  haveI : IsDominant O.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty O
+  haveI : IsDominant O.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty O
   obtain ⟨m, r, L, L', hLc, hLP, hD, hpb, hG⟩ := h
   choose hB hpbS using hpb
   have hgen : ∀ i, ∀ Z : irreducibleComponents S,
@@ -280,7 +280,7 @@ private theorem isRestriction_restrictOpen {Z S : Scheme.{u}} [IsIntegral Z]
     refine hB i Z ?_
     rwa [← hj]
   refine ⟨m, r, fun i => DivisorWithCoeffs.restrictOpen O (L i), L',
-    fun i => Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc i) O, ?_, ?_, ?_, hG⟩
+    fun i => MMP.DltLogCanonical.isCartier_restrictOpen (hLc i) O, ?_, ?_, ?_, hG⟩
   · intro i
     rw [DivisorWithCoeffs.coeff_restrictOpen, hP]
     exact hLP i
@@ -294,14 +294,14 @@ private theorem isRestriction_restrictOpen {Z S : Scheme.{u}} [IsIntegral Z]
   · intro i
     refine ⟨hgen i, ?_⟩
     obtain ⟨Q, hQ⟩ :=
-      (Helpers_lem_bcv_model_dlt_lc.isCartier_restrictOpen (hLc i) O).exists_isPullback
+      (MMP.DltLogCanonical.isCartier_restrictOpen (hLc i) O).exists_isPullback
         (f := j) (hgen i)
     have h1 := Divisor.IsPullback.comp (hLc i)
-      (Helpers_lem_bcv_model_dlt_lc.isPullback_ι_restrictOpen O (hLc i)) hQ
+      (MMP.DltLogCanonical.isPullback_ι_restrictOpen O (hLc i)) hQ
       (fun Z => by
         have := hB i Z
         rwa [← hj] at this)
-    have h2 := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom hj (hB' := hB i) h1
+    have h2 := MMP.DltLogCanonical.isPullback_of_eq_hom hj (hB' := hB i) h1
     rw [Divisor.IsPullback.eq (hLc i) h2 (hpbS i)] at hQ
     exact hQ
 

@@ -143,7 +143,7 @@ section Centres
 variable {X : Scheme.{0}} {sX : X ⟶ Spec (.of ℂ)} [IsIntegral X] [IsLocallyNoetherian X]
   [IsNormal X] [CompactSpace X] [LocallyOfFiniteType sX]
 
-open Helpers_lem_bcv_add_divisor_avoiding_centres_same in
+open MMP.NonKltCentresCartierPerturbation in
 /-- **Finitely many non-klt centres.** The non-klt centres of finitely many lc pairs `(X, Δ i)`
 form a finite set. -/
 public theorem finite_isNonKltCentre (hX : IsNormalVariety ℂ sX) {n : ℕ} {K : Divisor X}
@@ -353,7 +353,7 @@ private theorem coeff_eq_zero_of_coeff_eq_one {n : ℕ} {K : Divisor X} (hX : Is
   let DP : MMP.Flips.ProperDivisorOver ℂ sX :=
     ⟨DivisorOver.ofPrimeDivisor ℂ hX P, (inferInstance : IsProper (𝟙 X))⟩
   obtain ⟨a, ha⟩ :=
-    Helpers_lem_bcv_add_divisor_avoiding_centres.exists_isDiscrepancy_of_isCartierCombination
+    MMP.AvoidingCentresLc.exists_isDiscrepancy_of_isCartierCombination
       hX hK hKΔ DP
   have hval : DP.valuation = P.divisorialValuation := Valuation.ext fun φ => by
     change P.divisorialValuation (functionFieldMap (𝟙 X) φ) = _
@@ -366,7 +366,7 @@ private theorem coeff_eq_zero_of_coeff_eq_one {n : ℕ} {K : Divisor X} (hX : Is
     ⟨⟨hX, fun Q => (hlv.isBoundary Q).1, n, K, hK, hKΔ⟩, DP, n, K, _, rfl, hlog,
       by rw [ha']; norm_num⟩
   refine hW _ hNK
-    ((Helpers_lem_bcv_add_divisor_avoiding_centres.center_subset_iff_mem D.supp.isClosed DP).mpr ?_)
+    ((MMP.AvoidingCentresLc.center_subset_iff_mem D.supp.isClosed DP).mpr ?_)
   exact DivisorWithCoeffs.support_subset_supp hne (by
     rw [AlgebraicGeometry.PrimeDivisor.support_eq_closure]
     exact subset_closure rfl)
@@ -398,7 +398,7 @@ private theorem exists_pos_forall_isLogCanonical_add_smul_sub (hX : IsNormalVari
   choose a μ ha hμ hform using fun E =>
     (Eo E).exists_isDiscrepancy_sum_smul_add_smul hX hK Δ hKΔ hDA
   have F1 : ∀ E i, -1 ≤ a E i := fun E i =>
-    (hlc i).2.2.2 _ (Helpers_lem_bcv_non_klt_centres_strata.hasNonemptyCenter_valuation_aux' (Eo E))
+    (hlc i).2.2.2 _ (MMP.NonKltCentresStrata.hasNonemptyCenter_valuation_aux' (Eo E))
       _ (ha E i)
   have F2 : ∀ E i, a E i = -1 → μ E ≤ 0 := by
     intro E i h
@@ -407,7 +407,7 @@ private theorem exists_pos_forall_isLogCanonical_add_smul_sub (hX : IsNormalVari
         ⟨a E i, ha E i, rfl⟩, by rw [h]; norm_num⟩
     have hx : (Eo E).f (Eo E).E.genericPoint ∉ (D.supp : Set X) := fun hx =>
       hbad i _ hNK
-        ((Helpers_lem_bcv_add_divisor_avoiding_centres.center_subset_iff_mem D.supp.isClosed
+        ((MMP.AvoidingCentresLc.center_subset_iff_mem D.supp.isClosed
           (Eo E)).mpr hx)
     obtain ⟨m, r, L, hh⟩ := hμ E
     exact multiplicity_sub_nonpos hA hh hx
@@ -479,7 +479,7 @@ private theorem exists_pos_forall_isLogCanonical_add_smul_sub (hX : IsNormalVari
       simp only [smul_add, Finset.sum_add_distrib, ← Finset.sum_smul, hw1, one_smul]
       abel
     rw [e]
-    exact (Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule X).add_mem
+    exact (MMP.AvoidingCentresLc.cartierSubmodule X).add_mem
       (Submodule.sum_mem _ fun i _ => Submodule.smul_mem _ _ (hKΔ i))
       (Submodule.smul_mem _ _ hDA)
   refine isLogCanonical_of_isLogResolution sX hK hKΘ τ.f
@@ -617,8 +617,8 @@ public theorem exists_isGeneralAmpleDivisor_add_mem_logCanonicalBoundaries_and_n
   have hCart : IsCartierCombination (D - A) := by
     have h1 : D - A = -(A - (QDivisor.toRDivisor C₀ + D)) - QDivisor.toRDivisor C₀ := by abel
     rw [h1]
-    exact (Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule X).sub_mem
-      ((Helpers_lem_bcv_add_divisor_avoiding_centres.cartierSubmodule X).neg_mem
+    exact (MMP.AvoidingCentresLc.cartierSubmodule X).sub_mem
+      ((MMP.AvoidingCentresLc.cartierSubmodule X).neg_mem
         hlin.isCartierCombination_sub)
       hC₀a.isCartierCombination
   let S : Finset (Mori.PrimeDivisor X) :=

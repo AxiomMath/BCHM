@@ -167,7 +167,7 @@ private theorem exists_theta' {Q : Type u} [AddCommMonoid Q] (F : AddSubmonoid Q
       Algebra.GrothendieckAddGroup.of (θ' b) → a = b :=
     eq_of_of_θ'_eq e σ θ θ' he' hθ' hθI
   refine ⟨θ', hθ', ?_, ?_⟩
-  · refine Helpers_lem_tzn1_qt_boundary_components.lift_injective_aux _ ?_
+  · refine MMP.ToricBoundaryComponents.lift_injective_aux _ ?_
     intro a b h
     exact hinj a b h
   · intro j hj
@@ -278,7 +278,7 @@ private theorem uMap_restrict_ring {k : Type u} [Field k] {B : Scheme.{u}}
       (AddMonoidAlgebra.mapDomainRingHom k (Finsupp.embDomain.addMonoidHom σ) (MvPolynomial.X j))) =
       MvPolynomial.eval₂ _ _ (MvPolynomial.X j)
     rw [hX, MvPolynomial.eval₂_X, MvPolynomial.eval₂_X, hu' j]
-    exact Helpers_lem_tsr_snc_chart_exists.appTop_homOfLE_topIso_inv V Vb hVb (u (σ j).down)
+    exact MMP.SncChartExistence.appTop_homOfLE_topIso_inv V Vb hVb (u (σ j).down)
 
 /-- `θ : ℕ^ι → Q` as a morphism `𝔸_Q ⟶ 𝔸^ι`. -/
 private noncomputable abbrev thetaSpec (k : Type u) [Field k] {ι : Type u} {Q : Type u}

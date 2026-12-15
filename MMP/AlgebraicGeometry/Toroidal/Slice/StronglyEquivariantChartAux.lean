@@ -5,18 +5,18 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ActionFromAutomorphismsAux
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_pullback`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_pullback` is a card.
+Localization maps, pushouts and subrings of graded algebras, used to shrink an equivariant
+combinatorial chart to a strongly equivariant one (`StronglyEquivariantChart.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_pullback
+namespace MMP.StronglyEquivariantShrinking
 
 universe u
 
 open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+open MMP.DiagonalizableActionFromAut
 open scoped MonObj Pointwise
 open scoped TensorProduct
 open scoped TensorProduct
@@ -354,4 +354,4 @@ theorem map_prod_ideal {R S T : Type*} [CommRing R] [CommRing S] (f : R →+* S)
 
 end Assembly
 
-end Helpers_lem_tzn1_qt_slice_pullback
+end MMP.StronglyEquivariantShrinking

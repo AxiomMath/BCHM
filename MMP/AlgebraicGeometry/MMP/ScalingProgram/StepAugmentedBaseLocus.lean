@@ -191,7 +191,7 @@ public theorem IsMMPStep.not_subset_augmentedBaseLocusOver {π : X ⟶ U} {n : �
   have hover : φ.compHom sY = sX.toRationalMap := by
     calc φ.compHom sY = φ.compHom ((fY ≫ πZ) ≫ sU) := by rw [hπYs]
       _ = (φ.compHom (fY ≫ πZ)).compHom sU :=
-        (Helpers_lem_bsl_nef_not_contracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
+        (MMP.NefDivisorNotContracted.compHom_comp_eq φ (fY ≫ πZ) sU).symm
       _ = π.toRationalMap.compHom sU := by rw [hbc.isOver]
       _ = (π ≫ sU).toRationalMap := by
         rw [← Scheme.RationalMap.compHom_toRationalMap]
@@ -264,7 +264,7 @@ public theorem IsMMPStep.not_subset_augmentedBaseLocusOver {π : X ⟶ U} {n : �
   let θ' : X.functionField →+* Y.functionField := (e.symm : X.functionField →+* Y.functionField)
   have hθ' : Spec.map (CommRingCat.ofHom θ') ≫ X.fromSpecStalk (genericPoint X) =
       ψ.fromFunctionField := by
-    have h1 := Helpers_lem_voc_sections_non_positive.specMap_comp_fromFunctionField_of_isInverse'
+    have h1 := MMP.NonPositiveSections.specMap_comp_fromFunctionField_of_isInverse'
       hψ θ hθ
     have h2 : Spec.map (CommRingCat.ofHom θ') ≫ Spec.map (CommRingCat.ofHom θ) = 𝟙 _ := by
       rw [← Spec.map_comp]

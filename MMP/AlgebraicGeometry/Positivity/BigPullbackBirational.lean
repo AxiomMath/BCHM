@@ -61,7 +61,7 @@ namespace MMP.Mori.RDivisor
 
 section Aux
 
-open MMP.Mori Helpers_lem_voc_sections_non_positive
+open MMP.Mori MMP.NonPositiveSections
 
 /-- **Effectivity over an open, for a rational function.** Let `r : T ⟶ Z` be a dominant morphism
 of normal varieties, `D'` a pull-back of the `ℝ`-Cartier divisor `D` on `Z`, `g ∈ k(Z)` nonzero and
@@ -174,16 +174,16 @@ private theorem isRCartierPullback_morphismRestrict {W X : Scheme.{u}} [IsIntegr
     {G : RDivisor W} (hG : MMP.Flips.IsRCartierPullback p D G) :
     MMP.Flips.IsRCartierPullback (p ∣_ S) (DivisorWithCoeffs.restrictOpen S D)
       (DivisorWithCoeffs.restrictOpen (p ⁻¹ᵁ S) G) := by
-  haveI : IsDominant S.ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty S
+  haveI : IsDominant S.ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty S
   haveI : IsDominant (p ⁻¹ᵁ S).ι :=
-    Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty (p ⁻¹ᵁ S)
+    MMP.DltLogCanonical.isDominant_ι_of_nonempty (p ⁻¹ᵁ S)
   obtain ⟨hDcc, hGcc⟩ :=
-    Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hG
-  have hres := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen S hDcc
+    MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hG
+  have hres := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen S hDcc
   have hresW :=
-    Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen (p ⁻¹ᵁ S) hGcc
+    MMP.ExceptionalTransform.isRCartierPullback_restrictOpen (p ⁻¹ᵁ S) hGcc
   obtain ⟨Gp, hGp, -⟩ := MMP.Flips.existsUnique_isRCartierPullback (p ∣_ S)
-    (Helpers_lem_bqp_exceptional_contracted.isCartierCombination_of_isRCartierPullback' hres).2
+    (MMP.ExceptionalTransform.isCartierCombination_of_isRCartierPullback' hres).2
   have h1 : MMP.Flips.IsRCartierPullback ((p ∣_ S) ≫ S.ι) D Gp :=
     (MMP.Flips.IsRCartierPullback.comp_iff hres).mpr hGp
   have h2 : MMP.Flips.IsRCartierPullback ((p ⁻¹ᵁ S).ι ≫ p) D

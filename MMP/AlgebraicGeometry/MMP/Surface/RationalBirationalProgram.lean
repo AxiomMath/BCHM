@@ -18,12 +18,12 @@ import MMP.AlgebraicGeometry.Resolution.Surface.ExceptionalLocus
 import MMP.AlgebraicGeometry.Morphisms.SteinFactorization
 
 /-!
-# thm mmp surface rational birational program q2
+# The rational birational program for surfaces
 
-Chain fold of: `thm_mmp_surface_rational_birational_program_q2`.
+The rational birational program for surfaces (`rationalBirationalProgramProperty_two`).
 -/
 
-/-! ### `thm_mmp_surface_rational_birational_program_q2` -/
+/-! ### The rational birational program for surfaces -/
 
 open CategoryTheory AlgebraicGeometry TopologicalSpace
 

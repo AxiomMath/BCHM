@@ -108,7 +108,7 @@ private theorem isMonomialIdeal_of_etale_cover {k : Type u} [Field k] {B W : Sch
     pr_comp_ψ := c.pr_comp_ψ.trans (Category.assoc _ _ _).symm
     comap_eq := (Scheme.IdealSheafData.comap_comp _ _ _).trans
       ((congrArg (fun K : (Y j).IdealSheafData => K.comap c.φ)
-        (Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq
+        (MMP.DerivativeIdealChartGenerators.radical_comap_eq
           hred (g j))).symm.trans c.comap_eq) }, S,
     (Scheme.IdealSheafData.comap_comp N c.φ (g j)).trans hS⟩
 

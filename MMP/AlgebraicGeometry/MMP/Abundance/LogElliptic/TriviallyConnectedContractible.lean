@@ -80,9 +80,9 @@ sequence of such flops is finite.
 ## Implementation notes
 
 Stated over ℂ: its flop inputs
-(lem_fourfold_projective_effective_divisor_flop_exists,
-lem_fourfold_projective_effective_divisor_flops_terminate,
-lem_fourfold_fa15_projective_flop_trivial_connected_preserved) are available over ℂ only.
+(`exists_isHFlop_of_isKltPair`,
+`hFlopSequence_length_lt_top`,
+`IsTriviallyConnected.transform_of_isIsoInCodimOne`) are available over ℂ only.
 
 The termination of `H`-flops on projective klt threefolds is the hypothesis
 `MMP.Flips.HFlopSequencesTerminate`, whose statement is that of

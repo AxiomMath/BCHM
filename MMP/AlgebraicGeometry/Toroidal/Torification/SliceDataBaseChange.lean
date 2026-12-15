@@ -228,7 +228,7 @@ public theorem IsGoodQuotient.exists_isPullback_torificBlowUp_slice {k : Type u}
     (IsGoodQuotient.torificIdeal_comap_slice_eq hπ z hfin hl hV hu hstab hequiv).2.2.2.2
   haveI hae : Etale (T ◁ ι₀ ≫ ModObj.smul (M := T) (X := X)).left := hetale
   have hW0 : IsPullback (snd T S₀tor).left (T ◁ b₀').left b₀ (snd T X₀).left :=
-    (Helpers_lem_tzn1_qt_normalized_blowup_action.isPullback_whiskerLeft_left_aux T b₀').flip
+    (MMP.NormalizationAffineSections.isPullback_whiskerLeft_left_aux T b₀').flip
   obtain ⟨g, hg_et, hg_pb⟩ := exists_isPullback_normalizedBlowUp_of_comap_eq
     (torificIdeal X π l) (T ◁ ι₀ ≫ ModObj.smul (M := T) (X := X)).left J (snd T X₀).left h5 hI hI₀
     _ _ hW0

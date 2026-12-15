@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tzn1_cb_simple_stabilizers`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_cb_simple_stabilizers` is a card.
+Torus group objects, base chart maps and stalks of actions, used to show that cobordant sequences
+carry simple actions (`MMP/AlgebraicGeometry/Toroidal/CobordantBlowup/Sequence/SimpleAction.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_cb_simple_stabilizers
+namespace MMP.CobordantSequenceSimpleAction
 
 universe u
 
@@ -162,4 +162,4 @@ lemma equivariant_act {k : Type u} [Field k] {G Gm Y Wo : Over (Spec (.of k))}
 
 end SimpleStabilizerHelpers
 
-end Helpers_lem_tzn1_cb_simple_stabilizers
+end MMP.CobordantSequenceSimpleAction

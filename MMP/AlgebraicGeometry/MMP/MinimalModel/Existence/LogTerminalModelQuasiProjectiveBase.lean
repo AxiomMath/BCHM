@@ -105,9 +105,9 @@ private theorem isBigOver_of_isIso_of_coeff {B : Scheme.{0}}
   refine RDivisor.IsBigOver.of_isBirational_of_mem_divisorialSubmodule hX hX' hπ'
     (isBirationalMorphism_of_isIso e) hover (functionFieldMap e) ?_ hD ?_
   · exact (functionFieldMap_fromSpecStalk e).trans
-      (Helpers_lem_voc_sections_non_positive.fromFunctionField_toRationalMap_hom' e).symm
+      (MMP.NonPositiveSections.fromFunctionField_toRationalMap_hom' e).symm
   · intro m hm V g hg
-    rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'] at hg ⊢
+    rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff'] at hg ⊢
     intro E' hE'
     obtain ⟨E, rfl⟩ := exists_primeDivisorMap_eq_of_isIso e E'
     have hgp : (OpenWeilRestriction.primeDivisorMap e E).genericPoint = e E.genericPoint :=
@@ -232,7 +232,7 @@ public theorem exists_isLogTerminalModel_of_isBigOver_of_isQuasiProjectiveVariet
   have hK' : K.IsCanonicalDivisor (j ≫ sXbar) n := by rw [hjs]; exact hklt.2.1
   obtain ⟨Kbar, hKbar, hKbc⟩ := exists_isCanonicalDivisor_coeff_primeDivisorMap' hXbNv j hK'
   have hkltbar : IsKawamataLogTerminal sXbar n Kbar (DivisorWithCoeffs.closure j Δ) :=
-    Helpers_thm_bqp_klt_compactification.isKawamataLogTerminal_of_isCanonicalDivisor hXbNv
+    MMP.KltCompactificationExistence.isKawamataLogTerminal_of_isCanonicalDivisor hXbNv
       hkltbar0.2.1 hKbar hkltbar0
   set Δbar : RDivisor Xbar := DivisorWithCoeffs.closure j Δ with hΔbar
   haveI : IsNoetherian Xbar := {}

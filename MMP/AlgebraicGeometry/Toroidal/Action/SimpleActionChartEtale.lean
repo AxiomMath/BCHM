@@ -144,13 +144,13 @@ private theorem exists_defect_germ {k : Type u} [Field k] {U M : Scheme.{u}} (ψ
     (w : Spec (.of k) ⟶ U) (hw : w ≫ sU = 𝟙 _) (g : Γ(M, ⊤)) :
     ∃ d ∈ maximalIdeal (M.presheaf.stalk (ψ (w (closedPoint k)))),
       (ψ.stalkMap (w (closedPoint k))).hom d =
-        Helpers_lem_tzn1_qt_simple_chart_coordinates.germT U (w (closedPoint k))
+        MMP.WeightedStratumCoordinates.germT U (w (closedPoint k))
           (ψ.appTop g - sU.appTop (w.appTop (ψ.appTop g))) := by
-  refine ⟨Helpers_lem_tzn1_qt_simple_chart_coordinates.germT M (ψ (w (closedPoint k)))
+  refine ⟨MMP.WeightedStratumCoordinates.germT M (ψ (w (closedPoint k)))
     (g - sM.appTop ((w ≫ ψ).appTop g)), ?_,
-    Helpers_lem_tzn1_qt_simple_chart_coordinates.stalkMap_germT_defect ψ sM sU hψs w
+    MMP.WeightedStratumCoordinates.stalkMap_germT_defect ψ sM sU hψs w
       (closedPoint k) g⟩
-  refine Helpers_lem_tzn1_qt_simple_chart_coordinates.germ_mem_maximalIdeal_of_appTop_eq_zero
+  refine MMP.WeightedStratumCoordinates.germ_mem_maximalIdeal_of_appTop_eq_zero
     (w ≫ ψ) (closedPoint k) _ ?_
   have h1 : (w ≫ ψ).appTop (sM.appTop ((w ≫ ψ).appTop g)) = (w ≫ ψ).appTop g := by
     have : (w ≫ ψ) ≫ sM = 𝟙 _ := by rw [Category.assoc, hψs, hw]
@@ -194,8 +194,8 @@ private theorem exists_mem_etale_of_cotangent {k : Type u} [Field k] {U M : Sche
       (M.presheaf.stalkCongr (Inseparable.of_eq hxy)).hom.hom)
     infer_instance
   have hFE : φ₀.FormallyEtale := by
-    have h1 := Helpers_lem_tzn1_qt_etale_completions.stalkMap_formallyEtale ψ₀ x
-    exact (Helpers_lem_tzn1_qt_etale_completions.ringHom_formallyEtale_respectsIso.cancel_left_isIso
+    have h1 := MMP.EtaleCotangentCriterion.stalkMap_formallyEtale ψ₀ x
+    exact (MMP.EtaleCotangentCriterion.ringHom_formallyEtale_respectsIso.cancel_left_isIso
       (M.presheaf.stalkCongr (Inseparable.of_eq hxy)).hom (ψ₀.stalkMap x)).2 h1
   have hres : ∀ b : U.presheaf.stalk x, ∃ a : M.presheaf.stalk (ψ x),
       b - φ a ∈ maximalIdeal _ := by
@@ -235,7 +235,7 @@ private theorem exists_mem_etale_of_cotangent {k : Type u} [Field k] {U M : Sche
   have hft : @Algebra.EssFiniteType _ _ _ _ φ.toAlgebra := LocallyOfFiniteType.stalkMap ψ x
   have hFE' : φ.FormallyEtale :=
     formallyEtale_of_perturb φ₀ φ hFE hres hφdiff hcot2 hft
-  exact Helpers_lem_tzn1_qt_etale_completions.exists_etale_of_formallyEtale_stalkMap ψ sM x hFE'
+  exact MMP.EtaleCotangentCriterion.exists_etale_of_formallyEtale_stalkMap ψ sM x hFE'
 
 /-- If the classes of elements of the maximal ideal that lie in an ideal `L` span the cotangent
 space, then `L` contains the maximal ideal. -/
@@ -253,7 +253,7 @@ private theorem maximalIdeal_le_of_span {B : Type*} [CommRing B] [IsLocalRing B]
 
 section Model
 
-open Helpers_lem_tzn1_qt_simple_chart_coordinates
+open MMP.WeightedStratumCoordinates
 
 variable {k : Type u} [Field k] {B : Scheme.{u}} (sB : B ⟶ Spec (.of k)) (V : B.Opens) {r : ℕ}
   (u : Fin r → Γ(B, V)) {Q : Type u} [AddCommMonoid Q]

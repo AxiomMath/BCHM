@@ -108,7 +108,7 @@ private theorem isCentrePushforward_comap {Y : Scheme.{u}} (hred : IsReduced DW.
   have hHc : H.comap (q' ≫ p) = (H.comap p).comap q' := Scheme.IdealSheafData.comap_comp _ _ _
   refine ⟨?_, ?_, fun e => ?_⟩
   · have h1 := hK'.isToroidalCentre.comap_of_smooth q'
-    rw [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hred p,
+    rw [MMP.DerivativeIdealChartGenerators.radical_comap_eq hred p,
       ← Scheme.IdealSheafData.comap_comp, ← Category.assoc] at h1
     exact h1
   · rw [hHc, weightedSectionIdeal_comap_of_smooth q' K' hd 1]
@@ -166,7 +166,7 @@ private theorem comap_fst_weightedSectionIdeal_eq [CharZero k]
 private theorem comap_comp_eq_radical {Y U : Scheme.{u}} (hred : IsReduced DW.subscheme)
     (g : Y ⟶ W) [Smooth g] (φ : U ⟶ Y) :
     DW.comap (φ ≫ g) = (DW.comap g).radical.comap φ := by
-  rw [Helpers_lem_tzn1_cb_monomial_center_derivations_chart_generators.radical_comap_eq hred g,
+  rw [MMP.DerivativeIdealChartGenerators.radical_comap_eq hred g,
     Scheme.IdealSheafData.comap_comp]
 
 /-- A toroidal chart of `Y` over `(B, D_B)` with boundary `g⁻¹(D_W)_red` is a toroidal chart of `W`

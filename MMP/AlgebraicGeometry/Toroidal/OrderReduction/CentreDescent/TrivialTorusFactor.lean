@@ -182,9 +182,9 @@ private theorem smooth_torX (k : Type u) [Field k] (e : ℕ) : Smooth (torX k e)
   | succ e ih =>
     haveI := ih
     haveI : Smooth ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom :=
-      Helpers_lem_tzn1_al_centre_descends_euler.smooth_spec_laurent k
+      MMP.TorusFactorEulerDerivation.smooth_spec_laurent k
     haveI : Smooth (snd (torX k e) ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have h : (torX k e ⊗ (Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom =
         (snd (torX k e) ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k)))).left ≫
           ((Spec (.of k[T;T⁻¹])).asOver (Spec (.of k))).hom := (Over.w (snd _ _)).symm
@@ -209,7 +209,7 @@ private theorem descend_aux {k : Type u} [Field k] [CharZero k] (e : ℕ) :
     have hK' := hr.1 hK
     haveI := smooth_torX k e
     haveI : Smooth (snd (torX k e) (Over.mk (fY ≫ sB))).left :=
-      Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+      MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
     have hY' := hY.comp_of_smooth (snd (torX k e) (Over.mk (fY ≫ sB))).left
     have hfY' : ((snd (torX k e) (Over.mk (fY ≫ sB))).left ≫ fY) ≫ sB =
         (torX k e ⊗ Over.mk (fY ≫ sB)).hom := by

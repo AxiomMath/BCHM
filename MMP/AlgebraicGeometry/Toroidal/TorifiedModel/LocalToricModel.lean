@@ -211,15 +211,15 @@ private lemma surjective_lift_of_comp {M : Type*} [AddCommMonoid M]
   let e : Algebra.GrothendieckAddGroup P' →+ Algebra.GrothendieckAddGroup M :=
     Algebra.GrothendieckAddGroup.lift P'.subtype
   have he : ∀ x : P', e (Algebra.GrothendieckAddGroup.of x) = x :=
-    fun x => Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux _ x
+    fun x => MMP.ToroidalChartRank.lift_of_aux _ x
   have hinj : Function.Injective e :=
-    Helpers_lem_tzn1_log_derivations_chart_rank.lift_injective_aux _ Subtype.val_injective
+    MMP.ToroidalChartRank.lift_injective_aux _ Subtype.val_injective
   let L := Algebra.GrothendieckAddGroup.lift ((Algebra.GrothendieckAddGroup.of (M := P')).comp f)
   have hL : ∀ m, L (Algebra.GrothendieckAddGroup.of m) = Algebra.GrothendieckAddGroup.of (f m) :=
-    fun m => Helpers_lem_tzn1_log_derivations_chart_rank.lift_of_aux _ m
+    fun m => MMP.ToroidalChartRank.lift_of_aux _ m
   have heL : ∀ z, e (L z) = z := by
     intro z
-    obtain ⟨a, b, rfl⟩ := Helpers_lem_tzn1_log_derivations_chart_rank.exists_of_sub_aux z
+    obtain ⟨a, b, rfl⟩ := MMP.ToroidalChartRank.exists_of_sub_aux z
     rw [map_sub, map_sub, hL, hL, he, he, hf, hf]
   exact fun z' => ⟨e z', hinj (by rw [heL])⟩
 

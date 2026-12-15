@@ -77,9 +77,9 @@ private theorem ord_functionFieldMap_of_etale' {X Y : Scheme.{u}} [IsIntegral X]
     Y.ord (functionFieldMap f g) y = X.ord g (f y) := by
   by_cases hg : g = 0
   · simp [hg]
-  have := Helpers_lem_tsr_etale_divisor_lift.isDiscreteValuationRing_stalk_of_coheight hy
-  have := Helpers_lem_tsr_etale_divisor_lift.isDiscreteValuationRing_stalk_of_coheight hfy
-  have h := Helpers_lem_tsr_etale_divisor_lift.ordFrac_map_eq (K := X.functionField)
+  have := MMP.EtaleHenselization.isDiscreteValuationRing_stalk_of_coheight hy
+  have := MMP.EtaleHenselization.isDiscreteValuationRing_stalk_of_coheight hfy
+  have h := MMP.EtaleHenselization.ordFrac_map_eq (K := X.functionField)
     (K' := Y.functionField) (f.stalkMap y).hom
     (MMP.Etale.stalkMap_structure f y).2.2.1 (functionFieldMap f)
     (MMP.Mori.functionFieldMap_algebraMap_stalk f y) g
@@ -96,7 +96,7 @@ private theorem functionFieldMap_germToFunctionField' {X Y : Scheme.{u}} [IsInte
     functionFieldMap g (X.germToFunctionField U a) =
       Y.germToFunctionField (g ⁻¹ᵁ U) (g.app U a) := by
   have hY : genericPoint Y ∈ g ⁻¹ᵁ U :=
-    Helpers_lem_tsr_etale_divisor_lift.genericPoint_mem_of_nonempty (by
+    MMP.EtaleHenselization.genericPoint_mem_of_nonempty (by
       obtain ⟨y⟩ := ‹Nonempty (g ⁻¹ᵁ U)›
       exact ⟨y.1, y.2⟩)
   have hx : g (genericPoint Y) ∈ U := hY
@@ -116,16 +116,16 @@ private theorem equiv_eq_germToFunctionField' {B : Scheme.{u}} [IsIntegral B] {U
     rationalFunctionsEquivFunctionField B (φ : RationalFunctions B) =
       B.germToFunctionField U g := by
   have hξ : genericPoint B ∈ U :=
-    Helpers_lem_tsr_etale_divisor_lift.genericPoint_mem_of_nonempty (by
+    MMP.EtaleHenselization.genericPoint_mem_of_nonempty (by
       obtain ⟨y⟩ := ‹Nonempty U›
       exact ⟨y.1, y.2⟩)
   apply (rationalFunctionsEquivFunctionField B).symm.injective
   rw [RingEquiv.symm_apply_apply]
   funext Z
   have hZ : componentGenericPoint B Z ∈ U := by
-    rw [Helpers_lem_voc_sections_non_positive.componentGenericPoint_eq]; exact hξ
+    rw [MMP.NonPositiveSections.componentGenericPoint_eq]; exact hξ
   rw [hgerm Z hZ]
-  exact (Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact (MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     U g hξ Z hZ).symm
 
 /-- A prime divisor whose generic point lies on another prime divisor is that prime divisor. -/
@@ -193,7 +193,7 @@ private theorem ord_germToFunctionField_top_eq {B V : Scheme.{u}} [IsIntegral B]
         Γ'.genericPoint = 1 := by
       rw [← functionFieldMap_germToFunctionField', ord_functionFieldMap_of_etale' q hcohη hcohq,
         ← hF, ← equiv_eq_germToFunctionField' g φ hgerm,
-        ← Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+        ← MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
       exact hcoeff
     have hassoc : Associated ((V.presheaf.germ ⊤ Γ'.genericPoint trivial).hom z0)
         ((V.presheaf.germ (q ⁻¹ᵁ (U : B.Opens)) Γ'.genericPoint hQU).hom (q.app U g)) :=
@@ -403,12 +403,12 @@ public theorem IsSNCChart.exists_functionFieldMap_eq_mul_zpow_mul_prod
     have hA : V.ord (functionFieldMap q (rationalFunctionsEquivFunctionField B (f t)))
         Γ'.genericPoint = (E t) F - (m t : ℤ) * M F := by
       rw [ord_functionFieldMap_of_etale' q hcohη hcohq, ← hF,
-        ← Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+        ← MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
       have h1 : F.ord (f t) = (principalDivisor (f t)) F := rfl
       rw [h1, hf t, Finsupp.sub_apply, Finsupp.smul_apply, nsmul_eq_mul]
     have hG : V.ord γ Γ'.genericPoint = M F := by
       rw [hγ, ord_functionFieldMap_of_etale' q hcohη hcohq, ← hF,
-        ← Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField']
+        ← MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField']
       have := hμ F ⟨F.genericPoint, hFsupp, hF ▸ hηU⟩
       simpa [DivisorWithCoeffs.coeff_apply] using this.symm
     have hsumord : V.ord (Pr t) Γ'.genericPoint =

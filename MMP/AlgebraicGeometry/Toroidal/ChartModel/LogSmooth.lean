@@ -43,7 +43,7 @@ private lemma isReduced_comap_vanishingIdeal {X Y : Scheme.{u}} (h : X ⟶ Y) [S
     (T : TopologicalSpace.Closeds Y) :
     IsReduced ((Scheme.IdealSheafData.vanishingIdeal T).comap h).subscheme := by
   let T' : TopologicalSpace.Closeds X := ⟨h.base ⁻¹' (T : Set Y), T.isClosed.preimage h.continuous⟩
-  rw [Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth h T T' rfl]
+  rw [MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth h T T' rfl]
   exact Scheme.IdealSheafData.isReduced_subscheme_vanishingIdeal T'
 
 private lemma comp_ι_apply_mem {B X Y : Scheme.{u}} (V : B.Opens) (a : X ⟶ Y)

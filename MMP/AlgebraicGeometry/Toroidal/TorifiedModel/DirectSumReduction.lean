@@ -136,7 +136,7 @@ private lemma isLocallyNoetherian_affineSpace_of_smooth {S T : Scheme.{u}} (t : 
     IsLocallyNoetherian 𝔸(n; S) := by
   haveI : Smooth (𝔸(n; S) ↘ S) := inferInstance
   haveI : LocallyOfFiniteType (𝔸(n; S) ↘ S ≫ t) := inferInstance
-  exact Helpers_lem_tzn1_qt_slice_torified_compare.isLocallyNoetherian_of_lft_aux
+  exact MMP.CompareTorifiedSliceModel.isLocallyNoetherian_of_lft_aux
     (X := 𝔸(n; S)) (Y := T) (𝔸(n; S) ↘ S ≫ t)
 
 private lemma isLocallyNoetherian_affineSpace_pullback {k : Type u} [Field k] {P Q : Type u}
@@ -158,7 +158,7 @@ private lemma regular_of_iso {X Y : Scheme.{u}} (β : X ≅ Y) [IsLocallyNoether
     [IsNormal X] : IsLocallyNoetherian Y ∧ IsNormal Y := by
   refine ⟨?_, ?_⟩
   · haveI : LocallyOfFiniteType β.inv := inferInstance
-    exact Helpers_lem_tzn1_qt_slice_torified_compare.isLocallyNoetherian_of_lft_aux
+    exact MMP.CompareTorifiedSliceModel.isLocallyNoetherian_of_lft_aux
       (X := Y) (Y := X) β.inv
   · haveI : Smooth β.inv := inferInstance
     exact isNormal_of_smooth β.inv
@@ -422,7 +422,7 @@ public theorem IsBaseChart.exists_isIso_isModHom_normalization_blowUp_pullback_p
   haveI : IsLocallyNoetherian Y.left := hLNY
   haveI : IsNormal Y.left := hNY
   haveI hGsm : Smooth G.hom :=
-    Helpers_lem_tzn1_qt_slice_torified_compare.smooth_finite_diagonalizable_aux
+    MMP.CompareTorifiedSliceModel.smooth_finite_diagonalizable_aux
   intro I₁ I₂ E₁ E₂
   obtain ⟨-, hrest2⟩ := hrest hmod
   obtain ⟨-, hI⟩ := hrest2 l
@@ -434,7 +434,7 @@ public theorem IsBaseChart.exists_isIso_isModHom_normalization_blowUp_pullback_p
       (∏ j, Ideal.span (homogeneousSections (l j) Y ⊤ : Set Γ(Y.left, ⊤)))).comap f = _
     generalize (∏ j, Ideal.span (homogeneousSections (l j) Y ⊤ : Set Γ(Y.left, ⊤))) = P
     conv_lhs => rw [← Ideal.span_eq P]
-    rw [Helpers_lem_tzn1_cb_restricted_adapted_chart.comap_ofIdealTop_span_image',
+    rw [MMP.RestrictedAdaptedChart.comap_ofIdealTop_span_image',
       ← Ideal.map_span, Ideal.span_eq]
   have hstab : I₂.comap (ModObj.smul (M := G) (X := Y)).left = I₂.comap (snd G Y).left := by
     rw [hkey, hkey]
@@ -463,7 +463,7 @@ public theorem IsBaseChart.exists_isIso_isModHom_normalization_blowUp_pullback_p
     refine ⟨β', hiso, hβ'mod, hcomm, ?_⟩
     show (E₂.comap b₂ ⊓ I₂.comap b₂).radical.comap β'.left =
       (E₁.comap b₁ ⊓ I₁.comap b₁).radical
-    rw [Helpers_lem_tzn1_al_centre_descends_torus_reduction.comap_rad_of_isIso,
+    rw [MMP.ToroidalCentreReassociation.comap_rad_of_isIso,
       comap_inf_of_isIso, (Scheme.IdealSheafData.comap_comp E₂ β'.left b₂).symm,
       (Scheme.IdealSheafData.comap_comp I₂ β'.left b₂).symm, e1, e2]
 

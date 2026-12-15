@@ -4,13 +4,13 @@ public import Mathlib
 public import MMP.Attr
 
 /-!
-Helpers of card `lem_tsr_ak_kummer_local_generic_algebra`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tsr_ak_kummer_local_generic_algebra` is a card.
+Separability, adjoined roots and filtered products, used to split the generic Kummer algebra
+(`CoveringTrick/GenericKummerAlgebraSplitting.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tsr_ak_kummer_local_generic_algebra
+namespace MMP.GenericKummerAlgebraSplitting
 
 open MvPolynomial TensorProduct
 
@@ -290,4 +290,4 @@ lemma adjoin_includeRight_eq_top {K F L : Type*} [Field K] [Field F] [Field L]
     rw [this]
     exact mul_mem (Subalgebra.algebraMap_mem _ _) hmem
 
-end Helpers_lem_tsr_ak_kummer_local_generic_algebra
+end MMP.GenericKummerAlgebraSplitting

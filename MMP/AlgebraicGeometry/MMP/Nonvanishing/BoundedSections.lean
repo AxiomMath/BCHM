@@ -241,7 +241,7 @@ private theorem isSNCDivisor_reducedDivisor_of_le_bnvb {X : Scheme.{0}} {sX : X 
     (hΔ : IsSNCDivisor sX (MMP.Intersection.reducedDivisor Δ)) :
     IsSNCDivisor sX (MMP.Intersection.reducedDivisor Θ) := by
   classical
-  refine Helpers_lem_bcv_linear_ample.isSNCDivisor_of_support_subset' hΔ ?_ ?_
+  refine MMP.BigBoundaryToAmpleLinear.isSNCDivisor_of_support_subset' hΔ ?_ ?_
   · intro P
     rw [coeff_reducedDivisor_bnvb]
     split_ifs <;> simp
@@ -350,7 +350,7 @@ public theorem exists_nonneg_rLinearlyEquivalent_of_bddAbove_h0 {n : ℕ}
   have hΘlt : ∀ P, Θ.coeff P < 1 := fun P => lt_of_le_of_lt (hΘle P) (hΔlt P)
   have hΘls : IsLogSmooth sX Θ :=
     ⟨⟨hXn, DivisorWithCoeffs.isEffective_iff_nonneg.2 hΘ0, n, K, hK,
-      Helpers_lem_bsl_snc_terminal.isCartierCombination_of_forall_isCartier hcart _⟩,
+      MMP.SncTerminalCriterion.isCartierCombination_of_forall_isCartier hcart _⟩,
       hΔ.isSmoothScheme, isSNCDivisor_reducedDivisor_of_le_bnvb hΘ0 hΘle hΔ.isSNCDivisor⟩
   have hkltΘ : IsKawamataLogTerminal sX n K Θ :=
     hΘls.isKawamataLogTerminal (roundDown_eq_zero_bnvb hΘ0 hΘlt) hK

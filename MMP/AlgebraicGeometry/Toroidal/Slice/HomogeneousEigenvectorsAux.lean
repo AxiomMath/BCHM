@@ -5,19 +5,19 @@ public import MMP.Attr
 public import MMP.AlgebraicGeometry.Toroidal.Quotient.EquivariantChart.ActionFromAutomorphismsAux
 
 /-!
-Helpers of card `lem_tzn1_qt_slice_pullback_eigen`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_tzn1_qt_slice_pullback_eigen` is a card.
+Sections over open covers by open immersions and the eigenvector criterion, used to show that
+homogeneous sections are eigenvectors (`HomogeneousEigenvectors.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_tzn1_qt_slice_pullback_eigen
+namespace MMP.HomogeneousSectionEigenvectors
 
 universe u
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory AlgebraicGeometry
 open Limits Opposite
-open Helpers_lem_tzn1_qt_equivariant_neighbourhood_action_from_automorphisms
+open MMP.DiagonalizableActionFromAut
 
 
 
@@ -144,4 +144,4 @@ variable {k : Type u} [Field k] {N : Type u} [AddCommGroup N]
 
 end Aux
 
-end Helpers_lem_tzn1_qt_slice_pullback_eigen
+end MMP.HomogeneousSectionEigenvectors

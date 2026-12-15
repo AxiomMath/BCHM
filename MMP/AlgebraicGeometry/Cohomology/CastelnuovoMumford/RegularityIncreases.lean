@@ -114,7 +114,7 @@ end TensorPow
 
 section Step
 
-open Stacks.RelativeVeryAmple Helpers_lem_wpos_mumford_step_vanishing
+open Stacks.RelativeVeryAmple MMP.MumfordStepVanishing
 
 variable {X : Scheme.{u}} {ι : Type u} [Fintype ι] [LinearOrder ι]
   (A : X.Modules) [Stacks.Ample.IsInvertibleModule X A]
@@ -196,7 +196,7 @@ end Step
 
 section Chain
 
-open Helpers_lem_wpos_mumford_step_vanishing
+open MMP.MumfordStepVanishing
 
 /-- Dimension shifting along the exact sequence `0 ⟶ G (N + 1) ⟶ G N ⟶ ⋯ ⟶ G 1 ⟶ G 0 ⟶ 0`. -/
 private theorem isZero_rightDerived_of_exact_seq {C D : Type*} [Category C] [Category D]
@@ -242,7 +242,7 @@ end Chain
 
 section Step'
 
-open Stacks.RelativeVeryAmple Helpers_lem_wpos_mumford_step_vanishing
+open Stacks.RelativeVeryAmple MMP.MumfordStepVanishing
 
 /-- **Mumford's step for an additive functor.** Let `A` be an invertible `𝒪_X`-module with an
 epimorphism `u` onto `A` from a free module of finite rank, `F` an `𝒪_X`-module, `Φ` an additive

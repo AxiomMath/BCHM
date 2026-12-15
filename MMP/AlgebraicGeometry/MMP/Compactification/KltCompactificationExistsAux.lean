@@ -14,13 +14,13 @@ public import MMP.AlgebraicGeometry.FiberSpace.VerticalFibreDivisor
 public import MMP.AlgebraicGeometry.Morphisms.Birational.TwoOutOfThree
 
 /-!
-Helpers of card `thm_bqp_klt_compactification`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `thm_bqp_klt_compactification` is a card.
+Birational morphisms, finiteness of closed-point sets and pull-backs of `ℝ`-divisors, used for the
+existence of klt compactifications.
 -/
 
 @[expose] public section
 
-namespace Helpers_thm_bqp_klt_compactification
+namespace MMP.KltCompactificationExistence
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips
@@ -146,7 +146,7 @@ theorem intNum_eq_zero_of_isRCartierPullback_restrict
   have hUv : IsNormalVariety ℂ (U.ι ≫ s0) := h0.restrictOpen U
   var_inst hVv ((y ⁻¹ᵁ U).ι ≫ sY)
   var_inst hUv (U.ι ≫ s0)
-  haveI : IsDominant (y ⁻¹ᵁ U).ι := Helpers_lem_bcv_model_dlt_lc.isDominant_ι_of_nonempty _
+  haveI : IsDominant (y ⁻¹ᵁ U).ι := MMP.DltLogCanonical.isDominant_ι_of_nonempty _
   obtain ⟨CV, hCVpt⟩ := MMP.Threefold.Resolution.exists_properCurve_of_closure_subset ℂ
     (y ⁻¹ᵁ U) C hCV
   have hcomm : (y ∣_ U) ≫ U.ι ≫ s0 = (y ⁻¹ᵁ U).ι ≫ sY := by
@@ -163,7 +163,7 @@ theorem intNum_eq_zero_of_isRCartierPullback_restrict
     exact (hC _ (specializes_iff_mem_closure.mp h2)).trans (by rw [hCVpt])
   have hc := not_isProperCurve_of_isContractedBy' (sY := U.ι ≫ s0) (y ∣_ U) hcomm CV hCVc
   have h1 := hM.hasIntersectionNumber_zero hcomm CV hc
-  have hpb := Helpers_lem_bqp_exceptional_contracted.isRCartierPullback_restrictOpen (y ⁻¹ᵁ U) hD
+  have hpb := MMP.ExceptionalTransform.isRCartierPullback_restrictOpen (y ⁻¹ᵁ U) hD
   have h2 := hpb.hasIntersectionNumber (sW := (y ⁻¹ᵁ U).ι ≫ sY) rfl CV C hCVpt hx
   have h3 := h1.unique h2
   rw [residueFieldDegree_of_isOpenImmersion'] at h3
@@ -425,4 +425,4 @@ theorem surjective_of_isProper_of_isDominant {X Y : Scheme.{0}} (f : X ⟶ Y) [I
       (DenseRange.closure_range (IsDominant.denseRange (f := f)))
   exact Set.range_eq_univ.mp h1
 
-end Helpers_thm_bqp_klt_compactification
+end MMP.KltCompactificationExistence

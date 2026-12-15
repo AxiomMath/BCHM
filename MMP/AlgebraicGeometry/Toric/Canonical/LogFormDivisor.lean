@@ -1038,7 +1038,7 @@ or has nonnegative order along `E`. -/
 private theorem mem_range_algebraMap_localRing_iff (E : Mori.PrimeDivisor X)
     (x : X.functionField) :
     x ∈ Set.range (algebraMap E.localRing X.functionField) ↔ x = 0 ∨ 0 ≤ X.ord x E.genericPoint := by
-  have hx := Helpers_lem_voc_sections_non_positive.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
+  have hx := MMP.NonPositiveSections.stalkSpecializes_rationalFunctionsEquivFunctionField_symm
     E.component x
   have hx' : algebraMap (X.presheaf.stalk (componentGenericPoint X E.component))
       X.functionField ((rationalFunctionsEquivFunctionField X).symm x E.component) = x := hx
@@ -1046,7 +1046,7 @@ private theorem mem_range_algebraMap_localRing_iff (E : Mori.PrimeDivisor X)
     Set.mem_range.trans (E.mem_valuationSubring_iff x).symm
   rw [h1, ← hx', E.algebraMap_mem_valuationSubring_iff]
   rw [hx']
-  exact Helpers_lem_voc_sections_non_positive.ordGE_iff E 0 x
+  exact MMP.NonPositiveSections.ordGE_iff E 0 x
 
 /-- `f ∈ 𝒪_{X,E} · w` iff `f = 0` or `ord_E w ≤ ord_E f`. -/
 private theorem exists_eq_mul_iff (E : Mori.PrimeDivisor X) {w : X.functionField} (hw : w ≠ 0)
@@ -1118,14 +1118,14 @@ private theorem hasDivisor_of_forall {θ : RationalTopForms sX n} (D : Divisor X
   constructor
   · rintro ⟨f, hf, rfl⟩ E hE hEU
     rw [key E hE f]
-    rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff'] at hf
+    rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff'] at hf
     refine hf E ?_
     rw [← PrimeDivisor.genericPoint_mem_iff]
     exact ⟨⟨E.genericPoint, hE⟩, hEU, rfl⟩
   · intro h
     obtain ⟨f, rfl⟩ := hspan σ
     refine ⟨f, ?_, rfl⟩
-    rw [Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff']
+    rw [MMP.NonPositiveSections.mem_divisorialSubmodule_iff']
     intro E hE
     rw [← PrimeDivisor.genericPoint_mem_iff] at hE
     obtain ⟨z, hzU, hz⟩ := hE
@@ -1426,7 +1426,7 @@ private theorem top_rationalFunctions_eq [IsDomain RR] (c : RR) :
           ((Scheme.ΓSpecIso (CommRingCat.of RR)).inv.hom c)) =
       (Mori.rationalFunctionsEquivFunctionField XX).symm (toFF c) := by
   funext Z
-  exact (Helpers_lem_voc_sections_non_positive.germ_eq_rationalFunctionsEquivFunctionField_symm
+  exact (MMP.NonPositiveSections.germ_eq_rationalFunctionsEquivFunctionField_symm
     (X := XX) ⊤ ((Scheme.ΓSpecIso (CommRingCat.of RR)).inv.hom c) trivial Z trivial).symm
 
 /-- **The order of a character along a toric divisor** is its pairing with the primitive
@@ -1465,7 +1465,7 @@ private theorem ord_charK_eq [IsDomain RR] (hσ : PointedCone.IsRationalPolyhedr
   have hord := PointedCone.IsRayOf.ord_eq_monomialValuation (k := k) p hσ hρ hv hρv E hE KK
     (charR (k := k) PP ha0) (charR (k := k) PP hb0) hb hu.unit hφ
   have h2 : E.ord hu.unit = Scheme.ord (charK k (K := KK) (a0 - b0)) E.genericPoint := by
-    rw [Helpers_lem_voc_sections_non_positive.ord_eq_ord_rationalFunctionsEquivFunctionField' E
+    rw [MMP.NonPositiveSections.ord_eq_ord_rationalFunctionsEquivFunctionField' E
       hu.unit]
     simp
   have hdiv : algebraMap (AddMonoidAlgebra k M) KK ((charR (k := k) PP ha0 : RR) :

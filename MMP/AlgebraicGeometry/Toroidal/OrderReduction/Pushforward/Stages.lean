@@ -66,7 +66,7 @@ induction on the stage shows that `i_*τ` is defined at every stage `k ≤ n`.
 @[expose] public section
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory AlgebraicGeometry LaurentPolynomial
-  Helpers_lem_tzn1_cb_simple_stabilizers
+  MMP.CobordantSequenceSimpleAction
 
 universe u
 
@@ -233,7 +233,7 @@ private theorem comap_strict_eq_of_comap_eq {W W' Z : Scheme.{u}} (σ : W' ⟶ W
     exact mul_colon_eq_of_isEffectiveCartierDivisor _ _ hE hle
   refine StrictTransformAux.strict_comap_eq σ s H hE hle a hEa' _ ?_
   rw [hinv, hEa, Scheme.IdealSheafData.comap_comp, ← hmul,
-    Helpers_lem_tsr_snc_monomial_ideal_chart.comap_mul_aux]
+    MMP.SncChartMonomialIdeal.comap_mul_aux]
 
 /-- The support of an intersection of ideal sheaves is the union of the supports. -/
 private theorem mem_support_inf_iff'' {X : Scheme.{u}} (I J : X.IdealSheafData) (x : X) :
@@ -265,7 +265,7 @@ private theorem boundary_comap_strict {Hs X' X Y' Y Hn : Scheme.{u}} (σH : X' �
             e'.hom.continuous⟩ := by
     rw [← Scheme.IdealSheafData.vanishingIdeal_support
       (I := DX.comap σH ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {sH}))]
-    exact Helpers_lem_tsr_res2_chart_boundary_ideal.comap_vanishingIdeal_of_smooth e'.hom _ _ rfl
+    exact MMP.SmoothChartBoundaryIdeal.comap_vanishingIdeal_of_smooth e'.hom _ _ rfl
   rw [hL, ← Scheme.IdealSheafData.vanishingIdeal_support
     (I := (DY.comap σW ⊓ Scheme.IdealSheafData.ofIdealTop (Ideal.span {sW})).radical.comap ι'')]
   congr 1
@@ -465,7 +465,7 @@ private theorem snoc_equivariant {k : Type u} [Field k] {B X Y X' Y' : Scheme.{u
 
 section TorusAux
 
-open Helpers_lem_tzn1_cb_simple_stabilizers
+open MMP.CobordantSequenceSimpleAction
 
 /-- The tori act smoothly. -/
 private theorem smooth_smul_torus {k : Type u} [Field k] (n : ℕ) (Z : Over (Spec (.of k)))

@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.MMP.Fourfold.StableBase
 public import MMP.AlgebraicGeometry.Divisor.SectionAlgebra.NonPositiveSectionsAux
 
 /-!
-Helpers of card `lem_bqp_mmp_f_persistence`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bqp_mmp_f_persistence` is a card.
+Cartier combinations of affine families of divisors, used to show that divisorial stable base primes
+persist over an affine birational base.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bqp_mmp_f_persistence
+namespace MMP.StableBasePrimePersistence
 
 open CategoryTheory AlgebraicGeometry
 open MMP.Mori MMP.Flips MMP.Fourfold
@@ -50,4 +50,4 @@ variable {X Y W : Scheme.{0}}
 
 end Exceptional
 
-end Helpers_lem_bqp_mmp_f_persistence
+end MMP.StableBasePrimePersistence

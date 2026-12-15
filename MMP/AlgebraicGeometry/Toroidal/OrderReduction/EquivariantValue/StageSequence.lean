@@ -521,7 +521,7 @@ private noncomputable abbrev prl (ρ : SliceChart G sB DB fX DX) : (G ⊗ Over.m
   (snd G (Over.mk (ρ.fS ≫ sB))).left
 
 private theorem smooth_prl [Smooth G.hom] (ρ : SliceChart G sB DB fX DX) : Smooth (prl ρ) :=
-  Helpers_lem_tzn1_qt_normalized_blowup_action.smooth_snd_left_aux _ _
+  MMP.NormalizationAffineSections.smooth_snd_left_aux _ _
 
 /-- The boundary of a slice is reduced, so its extension along a smooth morphism is radical. -/
 private theorem rad_comap_chart (ρ : SliceChart G sB DB fX DX) {Y : Scheme.{u}} (h : Y ⟶ ρ.S)

@@ -97,7 +97,7 @@ public theorem mem_stalk_eigensheaf_one_iff_ord_add_coeff_nonneg
         (relativeCanonicalDivisor sX Ω ωT hωT p h).divisorialSubmodule (h ⁻¹ᵁ U) ↔
       ∀ Q : Mori.PrimeDivisor V, (Q.support ∩ (h ⁻¹ᵁ U : Set V)).Nonempty →
         u = 0 ∨ -(relativeCanonicalDivisor sX Ω ωT hωT p h).coeff Q ≤ V.ord u Q.genericPoint :=
-    fun U => Helpers_lem_voc_sections_non_positive.mem_divisorialSubmodule_iff' _ _ u
+    fun U => MMP.NonPositiveSections.mem_divisorialSubmodule_iff' _ _ u
   have hgen : ∀ U : T.Opens, (U : Set T).Nonempty → genericPoint T ∈ U := fun U hU => by
     obtain ⟨v, hv⟩ := hU
     exact ((genericPoint_spec T).mem_open_set_iff U.isOpen).2 ⟨v, Set.mem_univ _, hv⟩

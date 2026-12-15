@@ -157,7 +157,7 @@ private theorem coeff_eq_of_isPullback_restrict' {X Z : Scheme.{u}} [IsIntegral 
   have hR := isPullback_comapDomain' (Z.homOfLE (g.preimage_mono h)) hQc
   have hT' := Divisor.IsPullback.comp hL hQ hR
     (map_componentGenericPoint_notMem_supp_of_isDominant _ _)
-  have hT'' := Helpers_lem_bcv_model_dlt_lc.isPullback_of_eq_hom
+  have hT'' := MMP.DltLogCanonical.isPullback_of_eq_hom
     (homOfLE_comp_morphismRestrict g h)
     (hB' := fun W => map_componentGenericPoint_notMem_supp_of_isDominant _ L W) hT'
   have e := Divisor.IsPullback.eq hL hT hT''

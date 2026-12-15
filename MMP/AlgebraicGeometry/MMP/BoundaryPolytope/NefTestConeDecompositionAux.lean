@@ -7,13 +7,13 @@ public import MMP.AlgebraicGeometry.Intersection.CurveDegreeAdditive
 public import MMP.AlgebraicGeometry.Positivity.RelativeAmpleContractedCurve
 
 /-!
-Helpers of card `lem_bcv_poly_nef_test`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bcv_poly_nef_test` is a card.
+Degrees of divisors on curves and their relative classes, used to test nefness on the curves of a
+cone decomposition (`MMP/AlgebraicGeometry/MMP/BoundaryPolytope/NefTestConeDecomposition.lean`).
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bcv_poly_nef_test
+namespace MMP.NefTestConeDecomposition
 
 universe u
 
@@ -186,4 +186,4 @@ theorem pairing_append {n m : ℕ} (s : Fin n → ℝ) (N : Fin n → Divisor Y)
 
 end Helpers
 
-end Helpers_lem_bcv_poly_nef_test
+end MMP.NefTestConeDecomposition

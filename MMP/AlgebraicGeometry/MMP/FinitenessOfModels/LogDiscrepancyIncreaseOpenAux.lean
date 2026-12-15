@@ -9,13 +9,13 @@ public import MMP.AlgebraicGeometry.Morphisms.Birational.Representatives
 public import MMP.AlgebraicGeometry.Singularities.BoundaryPerturbation
 
 /-!
-Helpers of card `lem_bfm_negative_open`, copied by the card engine from its accepted proof file.
-They rest on nothing open. Generated, and not edited while `lem_bfm_negative_open` is a card.
+Bounds for linear and affine maps and discrepancies of Cartier differences, used to show that the
+strict increase of log discrepancies is an open condition.
 -/
 
 @[expose] public section
 
-namespace Helpers_lem_bfm_negative_open
+namespace MMP.LogDiscrepancyIncreaseOpen
 
 universe u
 
@@ -121,4 +121,4 @@ theorem exists_isDiscrepancy_of_isCartierCombination_sub {k : Type u} [Field k]
   exact ⟨_, IsDiscrepancy.sub_of_isMultiplicityAlong h hμ⟩
 
 
-end Helpers_lem_bfm_negative_open
+end MMP.LogDiscrepancyIncreaseOpen
